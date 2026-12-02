@@ -1,0 +1,341 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-01",
+ "erstellt": "2026-12-02T20:03:49+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 38,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 29,
+    "bots": 13,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Mehrheit der Schweizer will Weitergabe von Waffen an die Ukraine erlauben - Der Bund",
+      "quelle": "Der Bund",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbjhwVWMwTHRzNWlsWXo2TEVZU2hxTGRqaWRiakZ6aTVVRDdiTVRQdndEaUkwOE5heTV4ZkNYdDVlUGN6cHdlMUtTcE9FRkJrUWZaY19sOG1yTXh4UDdyR1ZWWDVtcGFBVXZJb25Hb0gxUWlzaDhsV05Ua1lQb3BRaVdqWFdqZ01ZSzdra0Q4X3pVR2VnTnZRR0l6Mmw?oc=5",
+      "publiziert": "2026-12-01T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.derbund.ch/kriegsmaterialgesetz-schweiz-mehrheit-fuer-waffen-an-ukraine-622574806036",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 138.6,
+    "impressionen_min": 5000.0,
+    "impressionen_max": 7018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.5426,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8527,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 41,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1100.0,
+    "ausgaben_max": 1892.0,
+    "impressionen_min": 156000.0,
+    "impressionen_max": 185992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8527,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 13,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 697.0,
+    "impressionen_min": 31000.0,
+    "impressionen_max": 41997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.3359,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 52,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Handyverbot an Schulen: Schutz vor Ablenkung oder zu viel Bevormundung? - TeleZüri",
+      "quelle": "TeleZüri",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDJIVy1WOHRjc1YtYlkycWV0b2VJcnd2eTA5NVJyXzlzNENRb0V4V2NzRXdCekhLUjFkbnlKcDh5czNKZzJpYndRRVQxczdsY2U1aEYydnBlQ0FHZ3FBMDRmWlAxTGh6R1B0UnU0Qy1UYS1JdTFJVTA3NWFUZVdJS05BbHQ3SWFCMWFuUzZoaUZxdjlxWjJDSThPcUtKRWxJRHNFUWlWMnVjUV9zX1BIYmJkVHFEWjlW?oc=5",
+      "publiziert": "2026-12-01T08:17:47+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/talktaeglich/handyverbot-an-schulen-schutz-vor-ablenkung-oder-zu-viel-bevormundung-165849402",
+      "ausschnitt": "Gäste: Nicole Wyss, Kantonsrätin AL Kanton Zürich Martin Hübscher, Nationalrat SVP Kanton Zürich Moderation: Patricia Zuber TeleZüri Thurgauerstrasse 80 8050 Zürich © by CH Regionalmedien AG 2026",
+      "ausschnitt_name": [
+       50,
+       65
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 51,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8527,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8527,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-12-02T20:40:22+01:00",
+ "config_version": 2
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ads.json: alle erfassten Meta-Anzeigen",
+  "type": "object",
+  "required": ["schema_version", "aktualisiert", "anzahl", "anzeigen"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "aktualisiert": {"type": "string"},
+    "quelle": {"type": "string"},
+    "hinweis": {"type": "string"},
+    "anzahl": {"type": "integer", "minimum": 0},
+    "anzeigen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "personen", "url", "erstmals_erfasst", "zuletzt_erfasst"],
+        "properties": {
+          "id": {"type": "string"},
+          "personen": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "personen_namen": {"type": "array", "items": {"type": "string"}},
+          "page_id": {"type": ["string", "null"]},
+          "page_name": {"type": ["string", "null"]},
+          "bylines": {"type": ["string", "null"]},
+          "start": {"type": ["string", "null"]},
+          "stopp": {"type": ["string", "null"]},
+          "plattformen": {"type": ["array", "null"], "items": {"type": "string"}},
+          "ausgaben": {"type": ["object", "null"]},
+          "impressionen": {"type": ["object", "null"]},
+          "aufgeteilt_auf": {"type": ["integer", "null"]},
+          "text_kurz": {"type": ["string", "null"]},
+          "waehrung": {"type": "string"},
+          "url": {"type": "string", "pattern": "^https://www\\.facebook\\.com/ads/library/\\?id="},
+          "erstmals_erfasst": {"type": "string"},
+          "zuletzt_erfasst": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/* Design angelehnt an politanch/swissdd (pkgdown, Bootswatch Cosmo):
+   Orange #FF6B00 für Navigationsleiste und Akzente, Navy #293c55 für Titel und Links,
+   Himbeer #B03A5B für bezahlte Werbung, Raleway als Schrift, Ubuntu Mono für Code. Flach, kaum Rundungen. */
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --ink: #212529;
+  --head: #293c55;
+  --muted: #5b6573;
+  --line: #dee2e6;
+  --zone: #f4f5f7;
+  --brand: #ff6b00;
+  --brand-ink: #ffffff;
+  --link: #293c55;
+  --paid: #b03a5b;
+  --paid-zone: #fbf0f3;
+  --warn: #fff4cc;
+  --warn-ink: #5c4200;
+  --up: #11804a;
+  --down: #c0262d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #14181f; --ink: #e6e8eb; --head: #c9d6ea; --muted: #9aa3ae; --line: #2c333d; --zone: #1c222b;
+    --brand: #ff6b00; --brand-ink: #ffffff; --link: #9fc0e8; --paid: #e27593; --paid-zone: #2a1820;
+    --warn: #3a2e05; --warn-ink: #ffe08a; --up: #4ade80; --down: #f87171;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14181f; --ink: #e6e8eb; --head: #c9d6ea; --muted: #9aa3ae; --line: #2c333d; --zone: #1c222b;
+  --brand: #ff6b00; --brand-ink: #ffffff; --link: #9fc0e8; --paid: #e27593; --paid-zone: #2a1820;
+  --warn: #3a2e05; --warn-ink: #ffe08a; --up: #4ade80; --down: #f87171;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-zone: var(--zone);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-head: var(--head);
+  --color-link: var(--link);
+  --radius-sm: 2px;
+  --radius: 3px;
+  --radius-md: 3px;
+  --color-paid: var(--paid);
+  --color-paid-zone: var(--paid-zone);
+  --color-warn: var(--warn);
+  --color-warn-ink: var(--warn-ink);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --font-sans: "Raleway", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Raleway", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Ubuntu Mono", ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { margin: 0; font: 16px/1.55 var(--font-sans); font-variant-numeric: lining-nums; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+.gutter { padding-left: max(5vw, 16px, env(safe-area-inset-left, 0px)); padding-right: max(5vw, 16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1240px; margin-inline: auto; }
+.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th { text-align: left; font-weight: 600; color: var(--muted); font-size: 13px; }
+th, td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+svg text { paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
+.recharts-wrapper svg text { stroke: none; }
+.recharts-cartesian-axis-tick-value { fill: var(--muted); font-size: 12px; }
+h1, h2, h3 { color: var(--head); }
+main a:not([class*="text-"]), .text-brand { color: var(--link); }
+code, pre { font-family: var(--font-mono); font-size: 0.95em; }
+.num { font-variant-numeric: lining-nums tabular-nums; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+@media (max-width: 600px) { table { font-size: 13px; } th, td { padding: 6px 4px; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+.hex { clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.no-underline { text-decoration: none; }
+.rank-row { display: grid; grid-template-columns: 58px minmax(0, 1fr) 88px 88px 56px 56px 44px; gap: 12px; align-items: center; color: inherit; }
+@media (max-width: 767px) { .rank-row { grid-template-columns: 50px minmax(0, 1fr) 72px 72px 48px 52px 40px; gap: 10px; } }
+@media (max-width: 639px) { .rank-row { grid-template-columns: 40px minmax(0, 1fr) 54px 54px; gap: 8px; } }
+
+/* Navigation auf schmalen Bildschirmen: rechter Rand blendet aus, damit klar ist, dass es weitergeht */
+@media (max-width: 640px) {
+  .nav-fade { mask-image: linear-gradient(to right, #000 85%, transparent); -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); }
+}
+/* Links in Tabellen: erst beim Überfahren unterstreichen */
+table a.text-link { text-decoration: none; }
+table a.text-link:hover { text-decoration: underline; }
