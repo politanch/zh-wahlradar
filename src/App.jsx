@@ -123,7 +123,7 @@ export default function App() {
               <div className="max-w-3xl">
                 <p className="text-[18px] leading-snug text-ink sm:text-[20px]">
                   Wie viel Aufmerksamkeit erhalten die Kandidierenden für den Zürcher Regierungsrat, im Netz und in den Medien?
-                  Wie rege berichten die Medien über sie? Wie oft wird ihre Wikipedia-Seite aufgerufen? Und wer wirbt bezahlt auf Facebook und Instagram?
+                  Wie rege berichten die Medien über sie? Wie oft wird ihre Wikipedia-Seite aufgerufen? Und wer schaltet Werbung auf Facebook und Instagram?
                 </p>
                 <p className="mt-2 text-[15px] text-muted">
                   Das Wahlradar misst es jeden Tag bis zur Wahl am {fmtDate(wahl)}.
