@@ -557,7 +557,7 @@
     "impressionen_min": 31000.0,
     "impressionen_max": 41997.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.3359,
+    "anteil_zh": 0.3361,
     "anzeigen": [
      {
       "id": "2056799781559587",
@@ -1102,6 +1102,6 @@
    "token_gueltig": true
   }
  },
- "aktualisiert": "2026-12-02T20:40:22+01:00",
+ "aktualisiert": "2026-12-02T21:16:26+01:00",
  "config_version": 2
 }
