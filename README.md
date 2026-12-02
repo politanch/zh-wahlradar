@@ -10,7 +10,7 @@
 
 👉 Zum Dashboard: **https://politanch.github.io/zh-wahlradar/**
 
-Das Wahlradar misst jeden Tag, wie oft die Kandidierenden auf Wikipedia aufgerufen werden, wie oft die Medien über sie berichten und wer auf Facebook und Instagram bezahlt für sich wirbt. Es zeigt nicht, wer gewinnt: Wer oft genannt wird, ist noch nicht gewählt, denn auch Kritik sorgt für Klicks und Schlagzeilen.
+Das Wahlradar misst jeden Tag, wie oft die Kandidierenden auf Wikipedia aufgerufen werden, wie oft die Medien über sie berichten und wer auf Facebook und Instagram Werbung schaltet. Es zeigt nicht, wer gewinnt: Wer oft genannt wird, ist noch nicht gewählt, denn auch Kritik sorgt für Klicks und Schlagzeilen.
 
 > **Experimentell.** Die Werte zeigen Tendenzen, keine exakten Messungen.
 
