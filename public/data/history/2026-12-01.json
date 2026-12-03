@@ -87,14 +87,14 @@
     ]
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_max": 138.6,
+    "impressionen_min": 5000.0,
+    "impressionen_max": 7018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": 0.5426,
     "anzeigen": []
    }
   },
@@ -109,14 +109,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   },
@@ -131,14 +131,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 198.0,
-    "impressionen_min": 7000.0,
-    "impressionen_max": 8998.0,
+    "ausgaben_min": 1100.0,
+    "ausgaben_max": 1892.0,
+    "impressionen_min": 166000.0,
+    "impressionen_max": 195992.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6198,
+    "anteil_zh": 0.9049,
     "anzeigen": []
    }
   },
@@ -153,14 +153,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   },
@@ -178,11 +178,11 @@
     "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
     "ausgaben_min": 400.0,
-    "ausgaben_max": 499.0,
-    "impressionen_min": 20000.0,
-    "impressionen_max": 24999.0,
+    "ausgaben_max": 697.0,
+    "impressionen_min": 31000.0,
+    "impressionen_max": 41997.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.4998,
+    "anteil_zh": 0.3347,
     "anzeigen": []
    }
   },
@@ -236,14 +236,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 2,
+    "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1400.0,
-    "ausgaben_max": 1895.0,
-    "impressionen_min": 645000.0,
-    "impressionen_max": 750095.0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9986,
+    "anteil_zh": 0.9987,
     "anzeigen": []
    }
   },
@@ -302,14 +302,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   },
@@ -324,14 +324,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   }
@@ -350,9 +350,11 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 28,
+   "anzeigen_aus_frueheren_laeufen": 0
   }
  },
- "aktualisiert": "2026-12-03T17:05:46+01:00",
+ "aktualisiert": "2026-12-03T21:08:20+01:00",
  "config_version": 2
 }

@@ -92,14 +92,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_max": 138.6,
+    "impressionen_min": 5000.0,
+    "impressionen_max": 7018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": 0.5426,
     "anzeigen": []
    }
   },
@@ -147,14 +147,14 @@
     ]
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   },
@@ -169,14 +169,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 198.0,
-    "impressionen_min": 7000.0,
-    "impressionen_max": 8998.0,
+    "ausgaben_min": 1100.0,
+    "ausgaben_max": 1892.0,
+    "impressionen_min": 166000.0,
+    "impressionen_max": 195992.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6198,
+    "anteil_zh": 0.9049,
     "anzeigen": []
    }
   },
@@ -191,14 +191,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   },
@@ -213,15 +213,54 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 2,
-    "anzeigen_neu": 1,
+    "anzeigen_aktiv": 4,
+    "anzeigen_neu": 3,
     "ausgaben_min": 400.0,
-    "ausgaben_max": 598.0,
-    "impressionen_min": 30000.0,
-    "impressionen_max": 39998.0,
+    "ausgaben_max": 994.0,
+    "impressionen_min": 61000.0,
+    "impressionen_max": 86994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.7491,
+    "anteil_zh": 0.6663,
     "anzeigen": [
+     {
+      "id": "1153340140832935",
+      "page_id": "141626852595827",
+      "page_name": "Philipp Kutter",
+      "bylines": "Philipp Kutter",
+      "start": "2026-12-02",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Zürich braucht Gehör in Bern. Philipp Kutter verschafft es sich seit 8 Jahren im Nationalrat. #kutterkanns",
+      "texte": [
+       "Zürich braucht Gehör in Bern. Philipp Kutter verschafft es sich seit 8 Jahren im Nationalrat. #kutterkanns"
+      ],
+      "link_titel": [
+       "Philipp Kutter in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Wahl am 4. April 2027"
+      ],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9978,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
+     },
      {
       "id": "4453026955008737",
       "page_id": "141626852595827",
@@ -234,6 +273,20 @@
        "instagram"
       ],
       "text_kurz": "Was braucht deine Gemeinde vom Kanton? Philipp Kutter kennt die Antwort aus 16 Jahren als Stadtpräsident. #kutterkanns",
+      "texte": [
+       "Was braucht deine Gemeinde vom Kanton? Philipp Kutter kennt die Antwort aus 16 Jahren als Stadtpräsident. #kutterkanns"
+      ],
+      "link_titel": [
+       "Philipp Kutter in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Wahl am 4. April 2027"
+      ],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [],
+      "anteil_zh": 0.9981,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -244,6 +297,45 @@
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
+     },
+     {
+      "id": "1476929051248770",
+      "page_id": "141626852595827",
+      "page_name": "Philipp Kutter",
+      "bylines": "Philipp Kutter",
+      "start": "2026-12-02",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Gute Lösungen brauchen Mehrheiten. Philipp Kutter hat sie 10 Jahre lang im Kantonsrat gefunden. #kutterkanns",
+      "texte": [
+       "Gute Lösungen brauchen Mehrheiten. Philipp Kutter hat sie 10 Jahre lang im Kantonsrat gefunden. #kutterkanns"
+      ],
+      "link_titel": [
+       "Philipp Kutter in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Wahl am 4. April 2027"
+      ],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9977,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
      }
     ]
    }
@@ -283,12 +375,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1400.0,
-    "ausgaben_max": 1895.0,
-    "impressionen_min": 645000.0,
-    "impressionen_max": 750095.0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9986,
+    "anteil_zh": 0.9987,
     "anzeigen": []
    }
   },
@@ -325,15 +417,50 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
-    "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 1,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
     "waehrung": "CHF",
-    "anteil_zh": null,
-    "anzeigen": []
+    "anteil_zh": 1.0,
+    "anzeigen": [
+     {
+      "id": "1604110404734061",
+      "page_id": "252652524823017",
+      "page_name": "EVP Kanton Zürich",
+      "bylines": "EVP Kanton Zürich",
+      "start": "2026-12-02",
+      "stopp": "2026-12-03",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Wie wohnen und altern wir morgen in den Kreisen 7 und 8? 🏘️\n\nDer Wohnungsmarkt im Zürcher Wahlkreis 7/8 steht unter enormem Druck. Steigende Immobilienwerte und energetische Sanierungen stellen Mieterinnen und Mieter genauso wie Hausbesitzende vor grosse Fragen:\n👉 Wie lässt sich ",
+      "texte": [
+       "Wie wohnen und altern wir morgen in den Kreisen 7 und 8? 🏘️\n\nDer Wohnungsmarkt im Zürcher Wahlkreis 7/8 steht unter enormem Druck. Steigende Immobilienwerte und energetische Sanierungen stellen Mieterinnen und Mieter genauso wie Hausbesitzende vor grosse Fragen:\n👉 Wie lässt sich bezahlbarer Wohnraum erhalten, ohne die wirtschaftliche Realität zu ignorieren?\n👉 Und wie sichern wir ein würdevolles Altern im vertrauten Umfeld?\n\nDarüber sprechen Sozialethikerin und Theologin Esther Gisler Fischer und Immobilienexperte Prof. Dr. Donato Scognamiglio, ein Gespräch zwischen Sozialethik und Ökonomie.\n\n📅 Donnerstag, 3. Dezember 2026\n🕖 19.00 Uhr Türöffnung, 19.30 Uhr Podium\n🥂 ca. 20.30 Uhr Apéro, Zeit für Gespräche und Vernetzung\n📍 GZ Hottingen, Blauer Saal, Gemeindestrasse 54, 8032 Zürich (mit Rollstuhllift)\n🎟️ Eintritt frei (Kollekte), keine Anmeldung nötig\n\nKommen Sie vorbei und nehmen Sie teil am Dialog!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 7000,
+       "max": 7999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1604110404734061"
+     }
+    ]
    }
   },
   "nicole-wyss": {
@@ -347,14 +474,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   },
@@ -369,14 +496,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0,
-    "ausgaben_max": 0,
-    "impressionen_min": 0,
-    "impressionen_max": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
     "waehrung": "CHF",
-    "anteil_zh": null,
+    "anteil_zh": 0.8526,
     "anzeigen": []
    }
   }
@@ -395,9 +522,11 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 28,
+   "anzeigen_aus_frueheren_laeufen": 0
   }
  },
- "aktualisiert": "2026-12-03T17:05:46+01:00",
+ "aktualisiert": "2026-12-03T21:08:20+01:00",
  "config_version": 2
 }
