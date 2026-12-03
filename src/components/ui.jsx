@@ -32,6 +32,25 @@ export function Notice({ kind = 'info', children }) {
   )
 }
 
+// Gebündelte Datenhinweise: ein Warnzeichen, die Einzelheiten erst auf Klick (z. B. Werbekanal)
+export function Warnzeichen({ warnungen, label = 'Datenhinweis' }) {
+  if (!warnungen?.length) return null
+  return (
+    <details className="block text-[14px] sm:relative sm:inline-block">
+      <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-full bg-warn px-2.5 py-1 font-semibold text-warn-ink [&::-webkit-details-marker]:hidden"
+        title="Hinweise zur Datenqualität anzeigen">
+        <TriangleAlert size={15} aria-hidden />{warnungen.length === 1 ? label : `${warnungen.length} Hinweise`}
+      </summary>
+      <div className="z-20 mt-2 rounded-md sm:absolute sm:right-0 sm:w-[22rem] border border-line bg-bg p-3 shadow-lg">
+        <p className="text-[13px] text-muted">Automatische Prüfung beim letzten Datenlauf. Die Werte können unvollständig sein.</p>
+        <ul className="mt-2 grid list-disc gap-1 pl-5 text-[14px] text-ink">
+          {warnungen.map((w, i) => <li key={i}>{w.text}</li>)}
+        </ul>
+      </div>
+    </details>
+  )
+}
+
 export function Badge({ children, tone = 'line' }) {
   const t = tone === 'brand' ? 'bg-brand text-brand-ink border-brand' : tone === 'paid' ? 'border-paid text-paid' : 'border-line text-muted'
   return <span className={`inline-flex items-center rounded border px-1.5 py-px text-[12px] font-medium leading-5 ${t}`}>{children}</span>
