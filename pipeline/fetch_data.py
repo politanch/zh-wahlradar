@@ -73,7 +73,8 @@ def live_run(cfg, days, snapshots, now, tz):
     for name, fn in (
         ("wikipedia", lambda: wikipedia.fetch(persons, days, kan["wikipedia"])),
         ("news", lambda: news.fetch(persons, [d for d in days if d >= days[-1] - timedelta(days=news_tage - 1)], kan["news"], ctx, tz)),
-        ("meta_ads", lambda: meta_ads.fetch(persons, days, kan["meta_ads"], ctx, date.fromisoformat(cfg["erhebung_start"]))),
+        ("meta_ads", lambda: meta_ads.fetch(persons, days, kan["meta_ads"], ctx, date.fromisoformat(cfg["erhebung_start"]),
+                                                   bekannt=meta_ads.bekannte_anzeigen(snapshots))),
     ):
         c = kan.get(name, {})
         if not c.get("enabled"):
@@ -84,6 +85,9 @@ def live_run(cfg, days, snapshots, now, tz):
         except Exception as e:  # Kanal fällt aus, Lauf geht weiter
             results[name], status[name] = None, {"status": "failed", "fehler": meta_ads.scrub(f"{type(e).__name__}: {e}")}
         print(f"  {name}: {status[name]['status']}" + (f" ({status[name]['fehler']})" if status[name].get("fehler") else ""))
+        if name == "meta_ads" and "anzeigen_geliefert" in status[name]:
+            print(f"    {status[name]['anzeigen_geliefert']} Anzeigen von Meta geliefert, "
+                  f"{status[name]['anzeigen_aus_frueheren_laeufen']} fehlende aus früheren Läufen übernommen")
 
     changed = []
     for d in days:

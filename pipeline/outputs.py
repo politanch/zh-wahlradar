@@ -166,11 +166,13 @@ def build(config: dict, snapshots: dict[str, dict], now: datetime):
         })
 
     # Kontrolle: Summe der aufgelisteten Anzeigen = ausgewiesene Ausgaben. Sonst fehlt eine Quelle.
-    if meta_on:
+    # Die Summen umfassen nur Anzeigen, die im Abruffenster (nachlauf_tage) noch liefen, wie im Meta-Abruf.
+    if meta_on and daten:
+        fenster = (date.fromisoformat(daten[-1]) - timedelta(days=int(kan["meta_ads"].get("nachlauf_tage", 30)))).isoformat()
         for k in kandidierende:
             w = k["werbung"]
             gelistet = sum(((a.get("ausgaben") or {}).get("max") or (a.get("ausgaben") or {}).get("min") or 0) / (a.get("aufgeteilt_auf") or 1)
-                           for a in w["anzeigen"])
+                           for a in w["anzeigen"] if not a.get("stopp") or a["stopp"][:10] >= fenster)
             summe = w["ausgaben_kumuliert"]["max"] or 0
             if abs(summe - gelistet) > 1:
                 warnungen.append({"kanal": "meta_ads", "text": f"Anzeigenliste unvollständig: {k['name']} (Summe CHF {summe:.0f}, aufgelistet CHF {gelistet:.0f})"})

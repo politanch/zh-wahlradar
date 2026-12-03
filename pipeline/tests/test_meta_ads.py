@@ -82,3 +82,32 @@ def test_ads_datensatz_ohne_duplikate():
     r = out["anzeigen"][0]
     assert r["personen"] == ["a", "b"] and r["stopp"] == "2026-11-02" and r["ausgaben"]["max"] == 199
     assert r["erstmals_erfasst"] == "2026-11-01" and r["url"].endswith("?id=1")
+
+
+def test_frueher_gelieferte_anzeige_zaehlt_weiter(monkeypatch):
+    """Meta liefert eine Anzeige nicht mehr, die ein früherer Lauf hatte: sie bleibt in Summen und Liste."""
+    from datetime import date
+    from channels.meta_ads import bekannte_anzeigen
+    monkeypatch.setenv("META_ACCESS_TOKEN", "SECRET")
+    alt = {"id": "9", "page_id": "p1", "page_name": "P", "start": "2026-11-21", "stopp": None, "plattformen": ["facebook"],
+           "text_kurz": "Anna Müller", "ausgaben": {"min": 300, "max": 399}, "impressionen": {"min": 1000, "max": 1999}, "aufgeteilt_auf": 1}
+    snaps = {"2026-11-21": {"kanal_status": {"meta_ads": {"status": "ok"}}, "werte": {"a": {"meta_ads": {"anzeigen": [alt]}}}}}
+    persons = [{"id": "a", "suchbegriffe": ["Anna Müller"], "meta_page_ids": []}]
+    werte, st = fetch(persons, [date(2026, 11, 22)], {"enabled": True, "pause_sekunden": 0}, [], date(2026, 10, 1),
+                      session=_Session(), bekannt=bekannte_anzeigen(snaps))
+    row = werte["2026-11-22"]["a"]
+    assert row["anzeigen_aktiv"] == 2 and row["ausgaben_max"] == 199 + 399
+    assert sorted(x["id"] for x in row["anzeigen"]) == ["1", "9"]
+    assert st["anzeigen_geliefert"] == 1 and st["anzeigen_aus_frueheren_laeufen"] == 1
+
+
+def test_abgelaufene_bekannte_anzeige_faellt_aus_dem_fenster(monkeypatch):
+    from datetime import date
+    from channels.meta_ads import bekannte_anzeigen
+    monkeypatch.setenv("META_ACCESS_TOKEN", "SECRET")
+    alt = {"id": "9", "start": "2026-09-01", "stopp": "2026-10-05", "ausgaben": {"min": 0, "max": 99}}
+    snaps = {"2026-10-01": {"kanal_status": {"meta_ads": {"status": "ok"}}, "werte": {"a": {"meta_ads": {"anzeigen": [alt]}}}}}
+    persons = [{"id": "a", "suchbegriffe": ["Anna Müller"], "meta_page_ids": []}]
+    werte, st = fetch(persons, [date(2026, 11, 22)], {"enabled": True, "pause_sekunden": 0}, [], date(2026, 10, 1),
+                      session=_Session(), bekannt=bekannte_anzeigen(snaps))
+    assert werte["2026-11-22"]["a"]["ausgaben_max"] == 199 and st["anzeigen_aus_frueheren_laeufen"] == 0
