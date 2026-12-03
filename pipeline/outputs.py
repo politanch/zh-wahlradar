@@ -239,6 +239,9 @@ def build_ads(config: dict, snapshots: dict[str, dict], now: datetime) -> dict:
                     row = ads[aid] = {"id": aid, "personen": [], "erstmals_erfasst": k}
                 row.update({f: a.get(f) for f in ("page_id", "page_name", "bylines", "start", "stopp", "plattformen",
                                                    "ausgaben", "impressionen", "aufgeteilt_auf", "text_kurz")})
+                for f in ("texte", "link_titel", "link_beschreibungen", "link_ziele", "sprachen", "anteil_zh"):
+                    if a.get(f) not in (None, []):  # ältere Snapshots haben nur text_kurz: neuesten vollen Stand behalten
+                        row[f] = a[f]
                 row["zuletzt_erfasst"] = k
                 if pid not in row["personen"]:
                     row["personen"].append(pid)
@@ -254,7 +257,7 @@ def build_ads(config: dict, snapshots: dict[str, dict], now: datetime) -> dict:
         "schema_version": 1,
         "aktualisiert": now.isoformat(timespec="seconds"),
         "quelle": "Meta Ad Library API, politische und gesellschaftliche Anzeigen, Region Zürich",
-        "hinweis": "Ausgaben und Impressionen sind Spannen, wie Meta sie ausweist. Ist eine Anzeige mehreren Personen zugeordnet, steht aufgeteilt_auf für die Anzahl Personen.",
+        "hinweis": "Ausgaben und Impressionen sind Spannen, wie Meta sie ausweist. Ist eine Anzeige mehreren Personen zugeordnet, steht aufgeteilt_auf für die Anzahl Personen. texte enthält den vollständigen Anzeigentext (ab 04.12.2026 erfasst, ältere Anzeigen nur text_kurz). Bilder und Videos liegen bei Meta (url).",
         "anzahl": len(rows),
         "anzeigen": rows,
     }

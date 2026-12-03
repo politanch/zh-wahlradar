@@ -111,3 +111,15 @@ def test_abgelaufene_bekannte_anzeige_faellt_aus_dem_fenster(monkeypatch):
     werte, st = fetch(persons, [date(2026, 11, 22)], {"enabled": True, "pause_sekunden": 0}, [], date(2026, 10, 1),
                       session=_Session(), bekannt=bekannte_anzeigen(snaps))
     assert werte["2026-11-22"]["a"]["ausgaben_max"] == 199 and st["anzeigen_aus_frueheren_laeufen"] == 0
+
+
+def test_archiv_volltext_in_ads_datensatz():
+    from datetime import datetime
+    from outputs import build_ads
+    cfg = {"kandidierende": [{"id": "a", "name": "A"}]}
+    alt = {"id": "1", "start": "2026-11-01", "text_kurz": "kurz"}
+    neu = dict(alt, texte=["Langer Text " * 40], link_titel=["Jetzt wählen"], anteil_zh=0.9)
+    snaps = {"2026-11-01": {"werte": {"a": {"meta_ads": {"anzeigen": [neu]}}}},
+             "2026-11-02": {"werte": {"a": {"meta_ads": {"anzeigen": [alt]}}}}}
+    r = build_ads(cfg, snaps, datetime(2026, 11, 3))["anzeigen"][0]
+    assert r["texte"] == neu["texte"] and r["link_titel"] == ["Jetzt wählen"] and r["anteil_zh"] == 0.9

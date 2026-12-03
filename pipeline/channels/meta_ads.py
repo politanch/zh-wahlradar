@@ -20,6 +20,7 @@ FIELDS = ",".join([
     "id", "page_id", "page_name", "bylines", "ad_creation_time", "ad_delivery_start_time",
     "ad_delivery_stop_time", "ad_creative_bodies", "publisher_platforms", "spend", "impressions",
     "currency", "delivery_by_region", "ad_snapshot_url",
+    "ad_creative_link_titles", "ad_creative_link_descriptions", "ad_creative_link_captions", "languages",
 ])
 _TOKEN_RE = re.compile(r"(access_token=)[^&\s\"']+", re.I)
 
@@ -120,9 +121,11 @@ def _als_rohdaten(a: dict) -> dict:
         "id": a["id"], "page_id": a.get("page_id"), "page_name": a.get("page_name"), "bylines": a.get("bylines"),
         "ad_delivery_start_time": a.get("start"), "ad_delivery_stop_time": a.get("stopp"),
         "publisher_platforms": [x.upper() for x in a.get("plattformen") or []],
-        "ad_creative_bodies": [a["text_kurz"]] if a.get("text_kurz") else [],
+        "ad_creative_bodies": a.get("texte") or ([a["text_kurz"]] if a.get("text_kurz") else []),
+        "ad_creative_link_titles": a.get("link_titel"), "ad_creative_link_descriptions": a.get("link_beschreibungen"),
+        "ad_creative_link_captions": a.get("link_ziele"), "languages": a.get("sprachen"),
         "spend": b(a.get("ausgaben")), "impressions": b(a.get("impressionen")),
-        "currency": "CHF", "ad_snapshot_url": a.get("snapshot_url"), "_aus_frueherem_abruf": True,
+        "currency": "CHF", "ad_snapshot_url": a.get("snapshot_url"), "_anteil_zh": a.get("anteil_zh"),
     }
 
 
@@ -203,6 +206,8 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
                 if p["id"] not in owners.get(aid, set()):
                     continue
                 share = _zh_share(ad, region) if region and not region.startswith("<") else None
+                if share is None:
+                    share = ad.get("_anteil_zh")  # aus früherem Abruf übernommen
                 if share == 0:
                     continue  # nicht im Kanton Zürich ausgespielt
                 start, stop = parse_ts(ad.get("ad_delivery_start_time")), parse_ts(ad.get("ad_delivery_stop_time"))
@@ -228,6 +233,13 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
                         "stopp": ad.get("ad_delivery_stop_time"),
                         "plattformen": [x.lower() for x in ad.get("publisher_platforms") or []],
                         "text_kurz": (" ".join(ad.get("ad_creative_bodies") or []))[:280],
+                        # Archiv: vollständige Texte der Anzeige, wie Meta sie ausweist
+                        "texte": ad.get("ad_creative_bodies") or [],
+                        "link_titel": ad.get("ad_creative_link_titles") or [],
+                        "link_beschreibungen": ad.get("ad_creative_link_descriptions") or [],
+                        "link_ziele": ad.get("ad_creative_link_captions") or [],
+                        "sprachen": ad.get("languages") or [],
+                        "anteil_zh": None if share is None else round(share, 4),
                         "ausgaben": {"min": _bound(ad.get("spend"), "lower_bound"), "max": _bound(ad.get("spend"), "upper_bound")},
                         "impressionen": {"min": _bound(ad.get("impressions"), "lower_bound"), "max": _bound(ad.get("impressions"), "upper_bound")},
                         "aufgeteilt_auf": n, "snapshot_url": strip_token(ad.get("ad_snapshot_url")),
