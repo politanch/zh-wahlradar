@@ -92,14 +92,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
-    "ausgaben_max": 138.6,
-    "impressionen_min": 5000.0,
-    "impressionen_max": 7018.6,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.5426,
+    "anteil_zh": 0.2326,
     "anzeigen": []
    }
   },
@@ -147,14 +147,14 @@
     ]
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
@@ -169,14 +169,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 5,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1100.0,
-    "ausgaben_max": 1892.0,
-    "impressionen_min": 156000.0,
-    "impressionen_max": 185992.0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 8998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9049,
+    "anteil_zh": 0.6198,
     "anzeigen": []
    }
   },
@@ -191,14 +191,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
@@ -213,38 +213,15 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 4,
-    "anzeigen_neu": 3,
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 1,
     "ausgaben_min": 400.0,
-    "ausgaben_max": 994.0,
-    "impressionen_min": 47000.0,
-    "impressionen_max": 60994.0,
+    "ausgaben_max": 598.0,
+    "impressionen_min": 30000.0,
+    "impressionen_max": 39998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6675,
+    "anteil_zh": 0.7491,
     "anzeigen": [
-     {
-      "id": "1153340140832935",
-      "page_id": "141626852595827",
-      "page_name": "Philipp Kutter",
-      "bylines": "Philipp Kutter",
-      "start": "2026-12-02",
-      "stopp": null,
-      "plattformen": [
-       "facebook",
-       "instagram"
-      ],
-      "text_kurz": "Zürich braucht Gehör in Bern. Philipp Kutter verschafft es sich seit 8 Jahren im Nationalrat. #kutterkanns",
-      "ausgaben": {
-       "min": 0,
-       "max": 99
-      },
-      "impressionen": {
-       "min": 5000,
-       "max": 5999
-      },
-      "aufgeteilt_auf": 1,
-      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
-     },
      {
       "id": "4453026955008737",
       "page_id": "141626852595827",
@@ -262,34 +239,11 @@
        "max": 99
       },
       "impressionen": {
-       "min": 6000,
-       "max": 6999
+       "min": 10000,
+       "max": 14999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
-     },
-     {
-      "id": "1476929051248770",
-      "page_id": "141626852595827",
-      "page_name": "Philipp Kutter",
-      "bylines": "Philipp Kutter",
-      "start": "2026-12-02",
-      "stopp": null,
-      "plattformen": [
-       "facebook",
-       "instagram"
-      ],
-      "text_kurz": "Gute Lösungen brauchen Mehrheiten. Philipp Kutter hat sie 10 Jahre lang im Kantonsrat gefunden. #kutterkanns",
-      "ausgaben": {
-       "min": 0,
-       "max": 99
-      },
-      "impressionen": {
-       "min": 5000,
-       "max": 5999
-      },
-      "aufgeteilt_auf": 1,
-      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
      }
     ]
    }
@@ -329,12 +283,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3100.0,
-    "ausgaben_max": 4490.0,
-    "impressionen_min": 1755000.0,
-    "impressionen_max": 2015090.0,
+    "ausgaben_min": 1400.0,
+    "ausgaben_max": 1895.0,
+    "impressionen_min": 645000.0,
+    "impressionen_max": 750095.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9987,
+    "anteil_zh": 0.9986,
     "anzeigen": []
    }
   },
@@ -371,40 +325,15 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
-    "anzeigen_neu": 1,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 4000.0,
-    "impressionen_max": 4999.0,
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 1.0,
-    "anzeigen": [
-     {
-      "id": "1604110404734061",
-      "page_id": "252652524823017",
-      "page_name": "EVP Kanton Zürich",
-      "bylines": "EVP Kanton Zürich",
-      "start": "2026-12-02",
-      "stopp": null,
-      "plattformen": [
-       "facebook",
-       "instagram",
-       "threads"
-      ],
-      "text_kurz": "Wie wohnen und altern wir morgen in den Kreisen 7 und 8? 🏘️\n\nDer Wohnungsmarkt im Zürcher Wahlkreis 7/8 steht unter enormem Druck. Steigende Immobilienwerte und energetische Sanierungen stellen Mieterinnen und Mieter genauso wie Hausbesitzende vor grosse Fragen:\n👉 Wie lässt sich ",
-      "ausgaben": {
-       "min": 0,
-       "max": 99
-      },
-      "impressionen": {
-       "min": 4000,
-       "max": 4999
-      },
-      "aufgeteilt_auf": 1,
-      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1604110404734061"
-     }
-    ]
+    "anteil_zh": null,
+    "anzeigen": []
    }
   },
   "nicole-wyss": {
@@ -418,14 +347,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
@@ -440,14 +369,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   }
@@ -469,6 +398,6 @@
    "token_gueltig": true
   }
  },
- "aktualisiert": "2026-12-03T08:02:47+01:00",
+ "aktualisiert": "2026-12-03T17:05:46+01:00",
  "config_version": 2
 }

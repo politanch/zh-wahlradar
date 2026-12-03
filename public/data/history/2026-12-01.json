@@ -10,8 +10,25 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Reduzierte Sozialhilfe für Ukrainer: Heks und Refbejuso üben Kritik, andere Landeskirchen halten sich zurück - ref.ch",
+      "quelle": "ref.ch",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDRlNYQ19ObE5keVlLQTNTZ0hEUmRZbWFROWE1UWdRUWNHeDNLTU1jVVB0Y3ZTRzlQNE5SS1Q1bmJEUnRZZ2I5REVYSU1iekVTOWtkeERsTVktM1lrOWR1OXEzWDBPRnpReGhoN1V6TUl0TnMzX0Jv?oc=5",
+      "publiziert": "2026-12-01T04:30:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.ref.ch/news/heks-refbejuso-sozialhilfe-ukraine-status-s/",
+      "ausschnitt": "… Jessica Van Wezemael auf Anfrage von ref.ch. Über das Austauschgremium von Regierungsrat Mario Fehr mit den Religionsgemeinschaften sei man in die entsprechenden Diskussionen eingebunden. Der Regierungsrat will das Sozialhilfegesetz …",
+      "ausschnitt_name": [
+       91,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -70,14 +87,14 @@
     ]
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
-    "ausgaben_max": 138.6,
-    "impressionen_min": 5000.0,
-    "impressionen_max": 7018.6,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.5426,
+    "anteil_zh": 0.2326,
     "anzeigen": []
    }
   },
@@ -92,14 +109,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
@@ -114,14 +131,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 5,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1100.0,
-    "ausgaben_max": 1892.0,
-    "impressionen_min": 156000.0,
-    "impressionen_max": 185992.0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 8998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9049,
+    "anteil_zh": 0.6198,
     "anzeigen": []
    }
   },
@@ -136,14 +153,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
@@ -161,11 +178,11 @@
     "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
     "ausgaben_min": 400.0,
-    "ausgaben_max": 697.0,
-    "impressionen_min": 31000.0,
-    "impressionen_max": 41997.0,
+    "ausgaben_max": 499.0,
+    "impressionen_min": 20000.0,
+    "impressionen_max": 24999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.3354,
+    "anteil_zh": 0.4998,
     "anzeigen": []
    }
   },
@@ -219,14 +236,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 5,
+    "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3100.0,
-    "ausgaben_max": 4490.0,
-    "impressionen_min": 1755000.0,
-    "impressionen_max": 2015090.0,
+    "ausgaben_min": 1400.0,
+    "ausgaben_max": 1895.0,
+    "impressionen_min": 645000.0,
+    "impressionen_max": 750095.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9987,
+    "anteil_zh": 0.9986,
     "anzeigen": []
    }
   },
@@ -285,14 +302,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
@@ -307,14 +324,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
+    "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": null,
     "anzeigen": []
    }
   }
@@ -336,6 +353,6 @@
    "token_gueltig": true
   }
  },
- "aktualisiert": "2026-12-03T08:02:47+01:00",
+ "aktualisiert": "2026-12-03T17:05:46+01:00",
  "config_version": 2
 }
