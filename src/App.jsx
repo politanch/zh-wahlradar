@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Moon, Sun } from 'lucide-react'
 import logo from './assets/logo.png'
 import { daysBetween, fmtDate, fmtDateTime, hasData, loadAll } from './lib/data.js'
-import { Notice } from './components/ui.jsx'
+import { Notice, Warnzeichen } from './components/ui.jsx'
 import Overview from './components/Overview.jsx'
 import Timeline from './components/Timeline.jsx'
 import Paid from './components/Paid.jsx'
@@ -138,8 +138,9 @@ export default function App() {
               </Notice>
             )}
             {c.meta.archiviert && <Notice>Archiv: Die Datenerhebung ist beendet, letzter Bezugstag {fmtDate(c.meta.letzter_bezugstag)}.</Notice>}
-            {stale && !c.meta.archiviert && <Notice kind="warn">Daten seit {fmtDate(c.meta.letzter_bezugstag)} nicht aktualisiert.</Notice>}
-            {c.meta.warnungen.filter((w) => w.kanal !== 'meta_ads').map((w, i) => <Notice key={i} kind="warn">{w.text}</Notice>)}
+            {stale && !c.meta.archiviert && (
+              <div><Warnzeichen align="left" label="Daten nicht aktuell" warnungen={[{ text: `Die Daten wurden seit ${fmtDate(c.meta.letzter_bezugstag)} nicht aktualisiert. Der tägliche Datenlauf ist vermutlich ausgefallen.` }]} /></div>
+            )}
           </div>
 
           {tab === 'uebersicht' && <Overview {...ctx} umfrageOffen={route === 'umfrage'} />}

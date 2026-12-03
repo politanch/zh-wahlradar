@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Area, AreaChart, CartesianGrid, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { hasData, CHANNEL_LABEL, FENSTER, datenStart, fmtDate, fmtInt, listenReihen, listenWerte, rows } from '../lib/data.js'
 import { LISTEN } from './Overview.jsx'
-import { DataTable, Ereignisse, ereignisseFuer, Section, Segmented, tooltipStyle } from './ui.jsx'
+import { DataTable, Ereignisse, ereignisseFuer, Section, Segmented, tooltipStyle, Warnzeichen } from './ui.jsx'
 import { Notice } from './ui.jsx'
 
 export default function Timeline({ c, ts, polls, active, byId }) {
@@ -34,7 +34,7 @@ export default function Timeline({ c, ts, polls, active, byId }) {
 
   return (
     <Section title="Verlauf" lead="Gleitendes 7-Tage-Fenster. Lücken entstehen, wenn ein Kanal an mehr als drei von sieben Tagen fehlt."
-      right={<Segmented label="Kennzahl" value={metric} onChange={setMetric} options={opts} />}>
+      right={<div className="flex flex-wrap items-center gap-2"><Warnzeichen warnungen={c.meta.warnungen.filter((w) => w.kanal !== 'meta_ads')} /><Segmented label="Kennzahl" value={metric} onChange={setMetric} options={opts} /></div>}>
       <div className="mb-3 flex flex-wrap items-center gap-1.5" role="group" aria-label="Personen hervorheben">
         {active.map((p) => (
           <button key={p.id} onClick={() => toggle(p.id)} aria-pressed={sel.includes(p.id)}

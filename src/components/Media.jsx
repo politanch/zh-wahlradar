@@ -1,13 +1,13 @@
 import { ExternalLink, Search } from 'lucide-react'
 import { GRUND_LABEL } from '../lib/data.js'
-import { Badge, Excerpt, Notice, Panel, Section } from './ui.jsx'
+import { Badge, Excerpt, Notice, Panel, Section, Warnzeichen } from './ui.jsx'
 
 const GRUND_KURZ = { name_im_titel: 'im Titel', name_im_anriss: 'im Anriss', phrasensuche: 'im Text', name_im_artikel: 'im Text' }
 // Google hängt die Quelle an den Titel («… - NZZ»); sie steht ohnehin darunter
 const ohneQuelle = (t, q) => (q && t.endsWith(` - ${q}`) ? t.slice(0, -(q.length + 3)) : t)
 const tagLabel = (d) => new Date(d + 'T12:00:00').toLocaleDateString('de-CH', { weekday: 'long', day: 'numeric', month: 'long' })
 
-export default function Media({ news, active, byId, person }) {
+export default function Media({ c, news, active, byId, person }) {
   const sel = person && byId[person] ? person : ''
   const counts = Object.fromEntries(active.map((p) => [p.id, news.artikel.filter((a) => a.person === p.id).length]))
   const q = sel ? news.abfragen[sel] : null
@@ -25,13 +25,14 @@ export default function Media({ news, active, byId, person }) {
   return (
     <Section title="Gezählte Medienmeldungen"
       lead="Jede Meldung, die in die Medien-Zahlen eingeht, mit Quelle und Ausschnitt. So lässt sich jede Zahl nachprüfen."
-      right={
+      right={<div className="flex flex-wrap items-center gap-2">
+        <Warnzeichen align="left" warnungen={(c?.meta.warnungen || []).filter((w) => w.kanal === 'news')} />
         <select className="min-h-10 rounded-md border border-line bg-bg px-3 text-[16px]" value={sel} aria-label="Person"
           onChange={(e) => { location.hash = e.target.value ? `medien-${e.target.value}` : 'medien' }}>
           <option value="">Alle Personen ({meldungen.length} Meldungen)</option>
           {active.map((p) => <option key={p.id} value={p.id}>{p.name} ({counts[p.id]})</option>)}
         </select>
-      }>
+      </div>}>
       <div className="grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <div>
           {tage.length === 0 ? <Notice>Keine gezählten Meldungen im erfassten Zeitraum.</Notice> : tage.map((d, ti) => {

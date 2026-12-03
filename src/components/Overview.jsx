@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { BookOpen, Newspaper } from 'lucide-react'
 import { fmtDate, fmtInt, fmtNum, hasData, latestWave, listenWerte, plaetze, vorwocheOk } from '../lib/data.js'
 import Polls from './Polls.jsx'
-import { Studie } from './ui.jsx'
+import { Studie, Warnzeichen } from './ui.jsx'
 
 const fmtKurz = (v) => (v >= 10000 ? `${fmtNum(v / 1000, v >= 100000 ? 0 : 1)}k` : fmtInt(v))
 
@@ -20,7 +20,7 @@ function Veraenderung({ now, prev, fmt }) {
   return <span className={d > 0 ? 'text-up' : 'text-down'}>{d > 0 ? '+' : '−'}{fmt(Math.abs(d))}</span>
 }
 
-function Liste({ l, ts, active, alle, news }) {
+function Liste({ l, ts, active, alle, news, warnungen }) {
   const werte = listenWerte(ts, l.k, active)
   const vorher = vorwocheOk(ts, l.k) ? listenWerte(ts, l.k, active, 7) : {}
   const platz = plaetze(werte)
@@ -33,6 +33,7 @@ function Liste({ l, ts, active, alle, news }) {
     <div className="min-w-0">
       <div className="flex items-baseline justify-between gap-2 border-b-2 border-head pb-2">
         <h3 className="flex items-center gap-1.5 text-[18px] font-bold text-head"><l.Icon size={17} aria-hidden />{l.titel}</h3>
+        <Warnzeichen warnungen={warnungen.filter((w) => w.kanal === l.k)} />
         {l.test && <span className="rounded-full border border-line px-2 text-[11px] font-bold uppercase tracking-[0.05em] text-muted" title="Testbetrieb: Werte sind klein und schwanken stark">Test</span>}
       </div>
       <p className="mt-1 text-[12px] text-muted">{l.einheit}</p>
@@ -119,7 +120,7 @@ export default function Overview({ c, ts, polls, news, active, byId, umfrageOffe
       </p>
       {live ? (
         <div className="mt-6 grid gap-x-10 gap-y-10 md:grid-cols-2">
-          {listen.map((l) => <Liste key={l.k} l={l} ts={ts} active={active} alle={alle} news={news} />)}
+          {listen.map((l) => <Liste key={l.k} l={l} ts={ts} active={active} alle={alle} news={news} warnungen={c.meta.warnungen} />)}
         </div>
       ) : <p className="mt-5 rounded-md bg-zone px-4 py-3 text-[15px]">Die Listen erscheinen mit dem ersten Datenlauf.</p>}
       {live && active.length > 8 && (
