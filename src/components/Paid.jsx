@@ -1,18 +1,19 @@
 import { useState } from 'react'
 import { CheckCircle2, CircleDashed, ExternalLink, KeyRound, Megaphone } from 'lucide-react'
 import { fmtDate, fmtInt, fmtNum } from '../lib/data.js'
-import { Notice, Panel, Section, Segmented } from './ui.jsx'
+import { Notice, Panel, Section, Segmented, Warnzeichen } from './ui.jsx'
 
 const HINWEIS = 'Nur Meta (Facebook, Instagram), nur als politisch deklarierte Anzeigen, Werte nur als Spannen.'
 
 export default function Paid({ c, ts, active }) {
   const [mass, setMass] = useState('chf')
   const st = c.meta.kanal_status.meta_ads || { status: 'disabled' }
+  const hinweise = <Warnzeichen warnungen={c.meta.warnungen.filter((w) => w.kanal === 'meta_ads')} />
 
   if (st.status !== 'ok' && st.status !== 'partial') {
     const pending = st.status === 'disabled'
     return (
-      <Section title="Bezahlte Werbung auf Facebook und Instagram" lead="Getrennt von der unbezahlten Aufmerksamkeit: Werbung ist gekauft, Wikipedia-Aufrufe und Medienberichte sind verdient.">
+      <Section title="Bezahlte Werbung auf Facebook und Instagram" lead="Getrennt von der unbezahlten Aufmerksamkeit: Werbung ist gekauft, Wikipedia-Aufrufe und Medienberichte sind verdient." right={hinweise}>
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
           <Panel tone="paid">
             <div className="flex items-center gap-2 text-paid"><Megaphone size={20} aria-hidden /><span className="font-semibold">Kanal Meta Ad Library</span></div>
@@ -53,7 +54,7 @@ export default function Paid({ c, ts, active }) {
   const kurzZahl = (v) => v >= 1e6 ? `${fmtNum(v / 1e6, v % 1e6 ? 1 : 0)} Mio.` : v >= 1e4 ? `${fmtInt(v / 1e3)}k` : fmtInt(v)
   const achse = mass === 'chf' ? fmtInt : kurzZahl
   return (
-    <Section title="Bezahlte Werbung auf Facebook und Instagram" lead={`${HINWEIS} Letzte erfolgreiche Abfrage: ${fmtDate(st.letzter_erfolg)}.`}>
+    <Section title="Bezahlte Werbung auf Facebook und Instagram" lead={`${HINWEIS} Letzte erfolgreiche Abfrage: ${fmtDate(st.letzter_erfolg)}.`} right={hinweise}>
       <div className="grid max-w-3xl gap-6">
         <Panel>
           <div className="flex flex-wrap items-center justify-between gap-2">

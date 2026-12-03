@@ -2,7 +2,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react'
 import { CartesianGrid, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { useState } from 'react'
 import { FENSTER, GRUND_LABEL, fmtInt, fmtDate, fmtPct, datenStart, hasData, listenReihen, listenWerte, plaetze, rows, vorwocheOk } from '../lib/data.js'
-import { Badge, Ereignisse, ereignisseFuer, Notice, Panel, Section, Segmented, tooltipStyle, Excerpt, Studie } from './ui.jsx'
+import { Badge, Ereignisse, ereignisseFuer, Notice, Panel, Section, Segmented, tooltipStyle, Excerpt, Studie, Warnzeichen } from './ui.jsx'
 import { LISTEN } from './Overview.jsx'
 
 
@@ -91,7 +91,10 @@ export default function Detail({ c, ts, polls, byId, id, active }) {
             </ul>
           </Panel>
           <Panel tone="paid">
-            <h3 className="font-display text-[17px] font-semibold">Bezahlte Werbung (Meta)</h3>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="font-display text-[17px] font-semibold">Bezahlte Werbung (Meta)</h3>
+              <Warnzeichen warnungen={c.meta.warnungen.filter((w) => w.kanal === 'meta_ads' && w.text.includes(p.name))} />
+            </div>
             {p.werbung.status === 'ok'
               ? <p className="mt-1 text-[15px]">Aktive Anzeigen: {p.werbung.anzeigen_aktiv ?? '–'}. Ausgaben letzte 30 Tage im Kanton Zürich: CHF {Math.round(p.werbung.ausgaben_kumuliert.min ?? 0).toLocaleString('de-CH')}–{Math.round(p.werbung.ausgaben_kumuliert.max ?? 0).toLocaleString('de-CH')}. <a className="underline" href="#werbung">Zur Werbung</a></p>
               : <p className="mt-1 text-[15px] font-semibold text-paid">Ausstehend</p>}

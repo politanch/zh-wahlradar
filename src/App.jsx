@@ -139,7 +139,7 @@ export default function App() {
             )}
             {c.meta.archiviert && <Notice>Archiv: Die Datenerhebung ist beendet, letzter Bezugstag {fmtDate(c.meta.letzter_bezugstag)}.</Notice>}
             {stale && !c.meta.archiviert && <Notice kind="warn">Daten seit {fmtDate(c.meta.letzter_bezugstag)} nicht aktualisiert.</Notice>}
-            {c.meta.warnungen.map((w, i) => <Notice key={i} kind="warn">{w.text}</Notice>)}
+            {c.meta.warnungen.filter((w) => w.kanal !== 'meta_ads').map((w, i) => <Notice key={i} kind="warn">{w.text}</Notice>)}
           </div>
 
           {tab === 'uebersicht' && <Overview {...ctx} umfrageOffen={route === 'umfrage'} />}
