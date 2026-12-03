@@ -166,11 +166,13 @@ def build(config: dict, snapshots: dict[str, dict], now: datetime):
         })
 
     # Kontrolle: Summe der aufgelisteten Anzeigen = ausgewiesene Ausgaben. Sonst fehlt eine Quelle.
-    if meta_on:
+    # Die Summen umfassen nur Anzeigen, die im Abruffenster (nachlauf_tage) noch liefen, wie im Meta-Abruf.
+    if meta_on and daten:
+        fenster = (date.fromisoformat(daten[-1]) - timedelta(days=int(kan["meta_ads"].get("nachlauf_tage", 30)))).isoformat()
         for k in kandidierende:
             w = k["werbung"]
             gelistet = sum(((a.get("ausgaben") or {}).get("max") or (a.get("ausgaben") or {}).get("min") or 0) / (a.get("aufgeteilt_auf") or 1)
-                           for a in w["anzeigen"])
+                           for a in w["anzeigen"] if not a.get("stopp") or a["stopp"][:10] >= fenster)
             summe = w["ausgaben_kumuliert"]["max"] or 0
             if abs(summe - gelistet) > 1:
                 warnungen.append({"kanal": "meta_ads", "text": f"Anzeigenliste unvollständig: {k['name']} (Summe CHF {summe:.0f}, aufgelistet CHF {gelistet:.0f})"})
@@ -237,6 +239,9 @@ def build_ads(config: dict, snapshots: dict[str, dict], now: datetime) -> dict:
                     row = ads[aid] = {"id": aid, "personen": [], "erstmals_erfasst": k}
                 row.update({f: a.get(f) for f in ("page_id", "page_name", "bylines", "start", "stopp", "plattformen",
                                                    "ausgaben", "impressionen", "aufgeteilt_auf", "text_kurz")})
+                for f in ("texte", "link_titel", "link_beschreibungen", "link_ziele", "sprachen", "anteil_zh"):
+                    if a.get(f) not in (None, []):  # ältere Snapshots haben nur text_kurz: neuesten vollen Stand behalten
+                        row[f] = a[f]
                 row["zuletzt_erfasst"] = k
                 if pid not in row["personen"]:
                     row["personen"].append(pid)
@@ -252,7 +257,7 @@ def build_ads(config: dict, snapshots: dict[str, dict], now: datetime) -> dict:
         "schema_version": 1,
         "aktualisiert": now.isoformat(timespec="seconds"),
         "quelle": "Meta Ad Library API, politische und gesellschaftliche Anzeigen, Region Zürich",
-        "hinweis": "Ausgaben und Impressionen sind Spannen, wie Meta sie ausweist. Ist eine Anzeige mehreren Personen zugeordnet, steht aufgeteilt_auf für die Anzahl Personen.",
+        "hinweis": "Ausgaben und Impressionen sind Spannen, wie Meta sie ausweist. Ist eine Anzeige mehreren Personen zugeordnet, steht aufgeteilt_auf für die Anzahl Personen. texte enthält den vollständigen Anzeigentext (ab 04.12.2026 erfasst, ältere Anzeigen nur text_kurz). Bilder und Videos liegen bei Meta (url).",
         "anzahl": len(rows),
         "anzeigen": rows,
     }
