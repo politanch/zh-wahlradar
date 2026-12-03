@@ -1,0 +1,1006 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-26",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 72,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 6,
+    "schlagzeilen": [
+     {
+      "titel": "Palästina-Trio schreit Polizei-Boss Mario Fehr nieder - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kaVQzbnFEd2UxSXBIWThfYVZVb293Ym1rM2pBSEpydC10NHlIa3VQb3NTZzJhT2ZaSW0wMHJYalA1TWhsejRFRm53VEJUUWQxUDV5ejZLdU55MmdNazE2TmdKQnhLblVkS0N6dzZ5WVZ5STVzajRyeWJaTQ?oc=5",
+      "publiziert": "2026-11-26T06:13:37+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/11/26/palaestina-statt-regierungsrat/",
+      "ausschnitt": "… Kandidaten-Unterstützung trotz der Plattform „Zäme für Züri“ zu wünschen übrig. Kaum wurde Mario Fehr (parteilos, ehemals SP), dem unbestrittenen „Primus inter pares“ in der Runde, das Wort erteilt, störten Gaza-Aktivisten die im …",
+      "ausschnitt_name": [
+       93,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "ausschnitt": "… Bisherige wollen im April 2027 noch einmal in den Zürcher Regierungsrat einziehen: Neben Mario Fehr (parteilos), Natalie Rickli (SVP) und Martin Neukom (Grüne) buhlen zehn neue Kandidierende um einen Sitz in der Regierung des grössten …",
+      "ausschnitt_name": [
+       91,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
+      "quelle": "Tsüri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxEdkdUbjVHQm1aSHVydUNKTGEwdy00TV9sUjZlNS1XTGh1Tm50TVJ2MEpSaHJncVA1Z2x5Vm9PY2t6aHFGWUN1VmlXU2djbkNsWUxoekhjNUM1M1lXaGFUZDQ3MmE5ai1ldk1Pd1FCRXp6TUZZY1pHQjdfb0VFUG1xNEltOG5famhNNllqMkk?oc=5",
+      "publiziert": "2026-11-26T10:13:17+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/umfrage-zeigt-svp-koennte-ernst-stockers-regierungsratssitz-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… zwei Sitze im Zürcher Regierungsrat verlieren. Mehr als die Hälfte der Befragten wollen Mario Fehr (parteilos) weiter im Regierungsrat sehen, 48 Prozent sprechen sich für Natalie Rickli (SVP) aus und auch für die SP-Nationalrätin …",
+      "ausschnitt_name": [
+       90,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Spektrum gestärkt – wobei man nicht genau weiss, wo man den parteilosen Mario Fehr dazuzählen soll. Er positioniert sich von Thema zu Thema anders. Von den sieben Regierungsmitgliedern kämen dann aber mit Natalie Rickli …",
+      "ausschnitt_name": [
+       74,
+       84
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… zu den Zürcher Wahlen 2027 sieht die drei erneut kandidierenden Regierungsmitglieder Mario Fehr (parteilos), Natalie Rickli (SVP) und Martin Neukom (Grüne) auf Kurs zur Wiederwahl. Sie würden derzeit 56, 48 und 41 Prozent der …",
+      "ausschnitt_name": [
+       87,
+       97
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 30,
+    "bots": 17,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 6,
+    "schlagzeilen": [
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "ausschnitt": "… 2027 noch einmal in den Zürcher Regierungsrat einziehen: Neben Mario Fehr (parteilos), Natalie Rickli (SVP) und Martin Neukom (Grüne) buhlen zehn neue Kandidierende um einen Sitz in der Regierung des grössten Kantons der Schweiz. Wer …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
+      "quelle": "Tsüri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxEdkdUbjVHQm1aSHVydUNKTGEwdy00TV9sUjZlNS1XTGh1Tm50TVJ2MEpSaHJncVA1Z2x5Vm9PY2t6aHFGWUN1VmlXU2djbkNsWUxoekhjNUM1M1lXaGFUZDQ3MmE5ai1ldk1Pd1FCRXp6TUZZY1pHQjdfb0VFUG1xNEltOG5famhNNllqMkk?oc=5",
+      "publiziert": "2026-11-26T10:13:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/umfrage-zeigt-svp-koennte-ernst-stockers-regierungsratssitz-verlieren",
+      "ausschnitt": "… Mario Fehr (parteilos) weiter im Regierungsrat sehen, 48 Prozent sprechen sich für Natalie Rickli (SVP) aus und auch für die SP-Nationalrätin Priska Seiler Graf sieht es gut aus. In der Umfrage des Meinungsforschungsinstituts Sotomo …",
+      "ausschnitt_name": [
+       85,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "ausschnitt": "… sich von Thema zu Thema anders. Von den sieben Regierungsmitgliedern kämen dann aber mit Natalie Rickli (SVP) und Andri Silberschmidt (FDP) tatsächlich nur noch zwei sicher aus dem rechtsbürgerlichen Lager. Das wäre eine Zäsur. Frage: …",
+      "ausschnitt_name": [
+       91,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Palästina-Trio schreit Polizei-Boss Mario Fehr nieder - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kaVQzbnFEd2UxSXBIWThfYVZVb293Ym1rM2pBSEpydC10NHlIa3VQb3NTZzJhT2ZaSW0wMHJYalA1TWhsejRFRm53VEJUUWQxUDV5ejZLdU55MmdNazE2TmdKQnhLblVkS0N6dzZ5WVZ5STVzajRyeWJaTQ?oc=5",
+      "publiziert": "2026-11-26T06:13:37+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/11/26/palaestina-statt-regierungsrat/",
+      "ausschnitt": "… der grossen Streitthemen. Ungefragt, aber ganz persönlich, äusserte sich Regierungsrätin Natalie Rickli dazu. Das Dossier Asyl, und somit das Eidgenössische Justiz- und Polizeidepartement (EJPD), hätte sie als Bundesrätin von Beat Jans …",
+      "ausschnitt_name": [
+       91,
+       105
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… 2027 sieht die drei erneut kandidierenden Regierungsmitglieder Mario Fehr (parteilos), Natalie Rickli (SVP) und Martin Neukom (Grüne) auf Kurs zur Wiederwahl. Sie würden derzeit 56, 48 und 41 Prozent der Stimmen erhalten. Auch die neu …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 21,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 5,
+    "schlagzeilen": [
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "ausschnitt": "Die Sotomo-Umfrage im Kanton Zürich sieht Mario Fehr vorn, Priska Seiler Graf überrascht auf Platz 3, der SVP droht ein Sitzverlust.",
+      "ausschnitt_name": [
+       59,
+       77
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
+      "quelle": "Tsüri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxEdkdUbjVHQm1aSHVydUNKTGEwdy00TV9sUjZlNS1XTGh1Tm50TVJ2MEpSaHJncVA1Z2x5Vm9PY2t6aHFGWUN1VmlXU2djbkNsWUxoekhjNUM1M1lXaGFUZDQ3MmE5ai1ldk1Pd1FCRXp6TUZZY1pHQjdfb0VFUG1xNEltOG5famhNNllqMkk?oc=5",
+      "publiziert": "2026-11-26T10:13:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/umfrage-zeigt-svp-koennte-ernst-stockers-regierungsratssitz-verlieren",
+      "ausschnitt": "… Prozent sprechen sich für Natalie Rickli (SVP) aus und auch für die SP-Nationalrätin Priska Seiler Graf sieht es gut aus. In der Umfrage des Meinungsforschungsinstituts Sotomo im Auftrag der Zürcher Handelskammer landet sie auf Platz 3, …",
+      "ausschnitt_name": [
+       87,
+       105
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "ausschnitt": "… Nur 37 Prozent der Befragten kennen ihn. Bei den Bisherigen sowie der SP-Kandidatin Priska Seiler Graf und dem Freisinnigen Andri Silberschmidt ist es dank grosser Medien- und Social-Media-Präsenz ganz anders. Sie sind Aushängeschilder …",
+      "ausschnitt_name": [
+       86,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… 41 Prozent der Stimmen erhalten. Auch die neu antretenden Kandidatinnen und Kandidaten Priska Seiler Graf (SP), Andri Silberschmidt (FDP), Nicolas Galladé (SP) und Philipp Kutter (Mitte) würden gewählt. SVP-Kandidat Martin Hübscher …",
+      "ausschnitt_name": [
+       89,
+       107
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "ausschnitt": "… nach dem Motto «Fehr richtet es». Frage: Auch die anderen Bisherigen, Natalie Rickli und Martin Neukom, scheinen ungefährdet im Sattel zu sitzen. Müssen sie sich nicht sorgen? Antwort: Für die Bisherigen ist die Gesamtkonstellation ein …",
+      "ausschnitt_name": [
+       91,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Zürcher Regierungsrat einziehen: Neben Mario Fehr (parteilos), Natalie Rickli (SVP) und Martin Neukom (Grüne) buhlen zehn neue Kandidierende um einen Sitz in der Regierung des grössten Kantons der Schweiz. Wer hat die besten Chancen? Um …",
+      "ausschnitt_name": [
+       90,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "ausschnitt": "… kandidierenden Regierungsmitglieder Mario Fehr (parteilos), Natalie Rickli (SVP) und Martin Neukom (Grüne) auf Kurs zur Wiederwahl. Sie würden derzeit 56, 48 und 41 Prozent der Stimmen erhalten. Auch die neu antretenden Kandidatinnen …",
+      "ausschnitt_name": [
+       87,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 37,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
+      "quelle": "Tsüri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxEdkdUbjVHQm1aSHVydUNKTGEwdy00TV9sUjZlNS1XTGh1Tm50TVJ2MEpSaHJncVA1Z2x5Vm9PY2t6aHFGWUN1VmlXU2djbkNsWUxoekhjNUM1M1lXaGFUZDQ3MmE5ai1ldk1Pd1FCRXp6TUZZY1pHQjdfb0VFUG1xNEltOG5famhNNllqMkk?oc=5",
+      "publiziert": "2026-11-26T10:13:17+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/umfrage-zeigt-svp-koennte-ernst-stockers-regierungsratssitz-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Walker Späh (FDP) und Silvia Steiner (Mitte) ihr Amt nieder. Gemäss der Umfrage könnte Andri Silberschmidt den FDP-Sitz halten und Philipp Kutter (Mitte) für Silvia Steiner nachrutschen. Schlechte Karten hat aktuell Martin Hübscher (SVP), …",
+      "ausschnitt_name": [
+       89,
+       108
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Von den sieben Regierungsmitgliedern kämen dann aber mit Natalie Rickli (SVP) und Andri Silberschmidt (FDP) tatsächlich nur noch zwei sicher aus dem rechtsbürgerlichen Lager. Das wäre eine Zäsur. Frage: Martin Hübscher tritt neben …",
+      "ausschnitt_name": [
+       84,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Auch die neu antretenden Kandidatinnen und Kandidaten Priska Seiler Graf (SP), Andri Silberschmidt (FDP), Nicolas Galladé (SP) und Philipp Kutter (Mitte) würden gewählt. SVP-Kandidat Martin Hübscher hingegen landet momentan nur …",
+      "ausschnitt_name": [
+       81,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1792.0,
+    "impressionen_min": 155000.0,
+    "impressionen_max": 184992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 7,
+    "schlagzeilen": [
+     {
+      "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
+      "quelle": "Tsüri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxEdkdUbjVHQm1aSHVydUNKTGEwdy00TV9sUjZlNS1XTGh1Tm50TVJ2MEpSaHJncVA1Z2x5Vm9PY2t6aHFGWUN1VmlXU2djbkNsWUxoekhjNUM1M1lXaGFUZDQ3MmE5ai1ldk1Pd1FCRXp6TUZZY1pHQjdfb0VFUG1xNEltOG5famhNNllqMkk?oc=5",
+      "publiziert": "2026-11-26T10:13:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/umfrage-zeigt-svp-koennte-ernst-stockers-regierungsratssitz-verlieren",
+      "ausschnitt": "… Hübscher (SVP), der antritt, um den Sitz von Ernst Stocker zu verteidigen. Ihm könnte Nicolas Galladé (SP) einen Strich durch die Rechnung machen, der aktuell im Winterthurer Stadtrat sitzt. Schafft er neben Priska Seiler Graf den …",
+      "ausschnitt_name": [
+       88,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "ausschnitt_status": "nicht_im_text"
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Palästina-Trio schreit Polizei-Boss Mario Fehr nieder - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kaVQzbnFEd2UxSXBIWThfYVZVb293Ym1rM2pBSEpydC10NHlIa3VQb3NTZzJhT2ZaSW0wMHJYalA1TWhsejRFRm53VEJUUWQxUDV5ejZLdU55MmdNazE2TmdKQnhLblVkS0N6dzZ5WVZ5STVzajRyeWJaTQ?oc=5",
+      "publiziert": "2026-11-26T06:13:37+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/11/26/palaestina-statt-regierungsrat/",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Martin Hübscher erfahren. Dafür wird der Winterthurer Stadtrat und Bildungsexperte Nicolas Galladé (SP) nicht unwesentlich vom langjährigen politischen Wirken seiner Schwester profitieren können. Wahl der Genferin Amaudruz würde 2. …",
+      "ausschnitt_name": [
+       85,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… – obwohl er einer im Kanton Zürich eher kleinen Partei angehört. Frage: Auch bei Nicolas Galladé überraschen die guten Werte – den SP-Stadtrat kennt man ausserhalb von Winterthur doch kaum. Antwort: Sein Resultat hat auch mich …",
+      "ausschnitt_name": [
+       83,
+       98
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Zürcher Regierungsratswahlen: SP könnte laut Studie SVP-Sitz erobern - TeleZüri",
+      "quelle": "TeleZüri",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR3VyeUZodUsyNmlyWTVMaGJuc1BuMVA0cU4xWVg3YUZmaEw5cHRZcVp5NnFWTV8tSDhhZ254dGNYOTJtbWYzNm90N1dHbGJSbjY1M2JzTms2bTVocklxSHBvdlRHbFVtSVVPc1I1WXBNQTBmQWIxT2FNeXY3aWw0Tl9sUkhQMHlleVVEay1QS1FiV3BTSldGanhGeF90YnRlNlZic2FfUGt1TkJjQkFsRi1TdmM?oc=5",
+      "publiziert": "2026-11-26T07:07:23+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/zuerinews/zuercher-regierungsratswahlen-sp-koennte-laut-studie-svp-sitz-erobern-166123737",
+      "ausschnitt": "… Sotomo-Umfrage im Auftrag von TeleZüri, NZZ und Zürcher Handelskammer sieht SP-Kandidat Nicolas Galladé auf einem der sieben Regierungsratssitze. SVP-Kandidat Martin Hübscher landet nur auf Platz acht und würde damit den Sitz des …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Kandidatinnen und Kandidaten Priska Seiler Graf (SP), Andri Silberschmidt (FDP), Nicolas Galladé (SP) und Philipp Kutter (Mitte) würden gewählt. SVP-Kandidat Martin Hübscher hingegen landet momentan nur auf Platz acht, womit die …",
+      "ausschnitt_name": [
+       83,
+       98
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 26,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 6,
+    "schlagzeilen": [
+     {
+      "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
+      "quelle": "Tsüri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxEdkdUbjVHQm1aSHVydUNKTGEwdy00TV9sUjZlNS1XTGh1Tm50TVJ2MEpSaHJncVA1Z2x5Vm9PY2t6aHFGWUN1VmlXU2djbkNsWUxoekhjNUM1M1lXaGFUZDQ3MmE5ai1ldk1Pd1FCRXp6TUZZY1pHQjdfb0VFUG1xNEltOG5famhNNllqMkk?oc=5",
+      "publiziert": "2026-11-26T10:13:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/umfrage-zeigt-svp-koennte-ernst-stockers-regierungsratssitz-verlieren",
+      "ausschnitt": "… ihr Amt nieder. Gemäss der Umfrage könnte Andri Silberschmidt den FDP-Sitz halten und Philipp Kutter (Mitte) für Silvia Steiner nachrutschen. Schlechte Karten hat aktuell Martin Hübscher (SVP), der antritt, um den Sitz von Ernst …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "ausschnitt": "… anders. Sie sind Aushängeschilder ihrer Parteien. Frage: Aber auch der Mitte-Politiker Philipp Kutter schneidet deutlich besser ab als Hübscher. Wie erklären Sie sich das? Antwort: Er verfügt über einen grossen Bekanntheitsgrad, …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "ausschnitt_status": "nicht_im_text"
+     },
+     {
+      "titel": "Regierungsrat Zürich: Wie die Bürgerlichen ihre Mehrheit noch retten können - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbklQcU1vVXZqcGdPUXNaSWZlWHFteFJRT1ZYcWVjV19qRzk1OHF1S2diV1pjaWQ1Um9PYUVjeTNZdzl2bHhCSFJsT2haa0tKT1Y2aE1rV280aG4xTElxb3hIN1hPUXVRRVdjMEJUdEFFTHgwTzJBRW5ZeVV6ajZoQUNaMTZlcjZQM3J6Y2RpWlpZYVNUeDFZb0RsVmtSUER6UV9wVDZkaWoxWElOS2o5QlNVaWpGd0wxaXZoOUtPWlN6eUJVQmJhVXpzMF93RHh3U0kxalE0WDBpSFYwUVc1T0NWd25EdGlWZF9TX2dJZlZGdGFxNFJLTTlFdEJPdVVWV2NWTXRzcGkwbF9SeUlPTUh6aWU?oc=5",
+      "publiziert": "2026-11-26T04:10:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/meinung/der-svp-droht-ein-sitzverlust-im-zuercher-regierungsrat-die-buergerlichen-muessen-sich-zusammenraufen-wenn-sie-ihre-mehrheit-nicht-verlieren-wollen-ld.10074672",
+      "ausschnitt": "… stritten SVP und Mitte darüber, unter welchen Bedingungen die SVP den Mitte-Kandidaten Philipp Kutter unterstützen will. Am Ende gab die SVP nach. Es sei ein Vernunftentscheid gewesen, sagte der Zürcher SVP-Präsident Domenik Ledergerber …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Kandidaten Priska Seiler Graf (SP), Andri Silberschmidt (FDP), Nicolas Galladé (SP) und Philipp Kutter (Mitte) würden gewählt. SVP-Kandidat Martin Hübscher hingegen landet momentan nur auf Platz acht, womit die SVP den Sitz von Ernst …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 300.0,
+    "ausgaben_max": 597.0,
+    "impressionen_min": 26000.0,
+    "impressionen_max": 36997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.337,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 36,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 8,
+    "schlagzeilen": [
+     {
+      "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
+      "quelle": "Tsüri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxEdkdUbjVHQm1aSHVydUNKTGEwdy00TV9sUjZlNS1XTGh1Tm50TVJ2MEpSaHJncVA1Z2x5Vm9PY2t6aHFGWUN1VmlXU2djbkNsWUxoekhjNUM1M1lXaGFUZDQ3MmE5ai1ldk1Pd1FCRXp6TUZZY1pHQjdfb0VFUG1xNEltOG5famhNNllqMkk?oc=5",
+      "publiziert": "2026-11-26T10:13:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/umfrage-zeigt-svp-koennte-ernst-stockers-regierungsratssitz-verlieren",
+      "ausschnitt": "Gleich vier Regierungsrät:innen treten nächstes Jahr ab. Die erste Umfrage zeigt: Martin Hübscher (SVP) könnte sich schwer tun, den Sitz des scheidenden Ernst Stockers zu halten. Im Kantonsrat könnte die SVP gemäss Umfragen jedoch zulegen. …",
+      "ausschnitt_name": [
+       82,
+       97
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "ausschnitt": "… nur noch zwei sicher aus dem rechtsbürgerlichen Lager. Das wäre eine Zäsur. Frage: Martin Hübscher tritt neben Rickli für die SVP an, die mit Abstand wählerstärkste Partei im Kanton. Weshalb liegt der Nationalrat in der Umfrage so …",
+      "ausschnitt_name": [
+       85,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Palästina-Trio schreit Polizei-Boss Mario Fehr nieder - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kaVQzbnFEd2UxSXBIWThfYVZVb293Ym1rM2pBSEpydC10NHlIa3VQb3NTZzJhT2ZaSW0wMHJYalA1TWhsejRFRm53VEJUUWQxUDV5ejZLdU55MmdNazE2TmdKQnhLblVkS0N6dzZ5WVZ5STVzajRyeWJaTQ?oc=5",
+      "publiziert": "2026-11-26T06:13:37+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/11/26/palaestina-statt-regierungsrat/",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Nationalrat zu sein, ist kein Garant für eine erfolgreiche Wahl. Das durfte SVP-Landwirt Martin Hübscher erfahren. Dafür wird der Winterthurer Stadtrat und Bildungsexperte Nicolas Galladé (SP) nicht unwesentlich vom langjährigen …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Zürcher Regierungsratswahlen: SP könnte laut Studie SVP-Sitz erobern - TeleZüri",
+      "quelle": "TeleZüri",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR3VyeUZodUsyNmlyWTVMaGJuc1BuMVA0cU4xWVg3YUZmaEw5cHRZcVp5NnFWTV8tSDhhZ254dGNYOTJtbWYzNm90N1dHbGJSbjY1M2JzTms2bTVocklxSHBvdlRHbFVtSVVPc1I1WXBNQTBmQWIxT2FNeXY3aWw0Tl9sUkhQMHlleVVEay1QS1FiV3BTSldGanhGeF90YnRlNlZic2FfUGt1TkJjQkFsRi1TdmM?oc=5",
+      "publiziert": "2026-11-26T07:07:23+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/zuerinews/zuercher-regierungsratswahlen-sp-koennte-laut-studie-svp-sitz-erobern-166123737",
+      "ausschnitt": "… sieht SP-Kandidat Nicolas Galladé auf einem der sieben Regierungsratssitze. SVP-Kandidat Martin Hübscher landet nur auf Platz acht und würde damit den Sitz des abtretenden Ernst Stocker verlieren. Das Rennen bleibt allerdings eng.",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "ausschnitt_status": "nicht_im_text"
+     },
+     {
+      "titel": "Regierungsrat Zürich: Wie die Bürgerlichen ihre Mehrheit noch retten können - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbklQcU1vVXZqcGdPUXNaSWZlWHFteFJRT1ZYcWVjV19qRzk1OHF1S2diV1pjaWQ1Um9PYUVjeTNZdzl2bHhCSFJsT2haa0tKT1Y2aE1rV280aG4xTElxb3hIN1hPUXVRRVdjMEJUdEFFTHgwTzJBRW5ZeVV6ajZoQUNaMTZlcjZQM3J6Y2RpWlpZYVNUeDFZb0RsVmtSUER6UV9wVDZkaWoxWElOS2o5QlNVaWpGd0wxaXZoOUtPWlN6eUJVQmJhVXpzMF93RHh3U0kxalE0WDBpSFYwUVc1T0NWd25EdGlWZF9TX2dJZlZGdGFxNFJLTTlFdEJPdVVWV2NWTXRzcGkwbF9SeUlPTUh6aWU?oc=5",
+      "publiziert": "2026-11-26T04:10:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/meinung/der-svp-droht-ein-sitzverlust-im-zuercher-regierungsrat-die-buergerlichen-muessen-sich-zusammenraufen-wenn-sie-ihre-mehrheit-nicht-verlieren-wollen-ld.10074672",
+      "ausschnitt": "… richtig einsetzte. Trotzdem muss das Ergebnis den bürgerlichen Parteien zu denken geben. Martin Hübscher, der Mann, der für die SVP den Sitz von Ernst Stocker verteidigen soll, liegt deutlich hinter dem rettenden siebten Platz zurück. Und …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ3S3NWNUNYc2pudFdtVkJ4XzRwWUxPZk1MYlhLSUVDYm94bDFBZTNzWDBPQ1M5WUhjd0NmZkZBQ3MycjhIUDIyQ3FIcWR5RU1vaV84a05Da0EtN2ZhdlJuTjB6XzYtcklaTkZfajQ5RU5lVGRLeVFUdG0wYU5aM1hEcVozOEZBS2libzNWMXhHaEsyb1FiaUEtSkpGdw?oc=5",
+      "publiziert": "2026-11-26T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahl-zuerich-svp-verliert-sitz-in-umfrage-736154803738",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… (FDP), Nicolas Galladé (SP) und Philipp Kutter (Mitte) würden gewählt. SVP-Kandidat Martin Hübscher hingegen landet momentan nur auf Platz acht, womit die SVP den Sitz von Ernst Stocker verlieren würde. Im Kantonsrat könnte die SVP …",
+      "ausschnitt_name": [
+       86,
+       101
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
+      "ausschnitt_status": "nicht_im_text"
+     },
+     {
+      "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
+      "publiziert": "2026-11-26T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
+      "ausschnitt_status": "nicht_im_text"
+     },
+     {
+      "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1FDOEs4SzFsYi1qX2U1VDhlZEdCZFc2NDhIb2pOOGhTdVhocnhNWjR0Z0ZRU0h4OV83U1F4MGg4U2JENHZQYlF3eUQ2NVpXRTdTTEctYmhyOVhkczl0Nkc4dlNrcGgyTU50NC1fQ3U2Vjh3MUxFUnZNNWJRLXd2cDFXT2E2TWo3SmZScnh3NE9EMTNxRnZ2Yl92aTJHaWhxRVFNaE5PMERhZVNSNkp3cGF2WVZXZlZ3R0F1VDk3RVNydnNwMlgwLWZ1NTZ6UHJYZlE?oc=5",
+      "publiziert": "2026-11-26T16:15:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-regierungsratswahlen-so-praesentieren-sich-die-13-kandidierenden-ld.4274454",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-12-01T19:58:15+01:00",
+ "config_version": 2
+}

@@ -1,0 +1,897 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-25",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 26,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Denn die Ausgangslage für die Sozialdemokraten ist schwierig. Seit der Sicherheitsdirektor Mario Fehr (parteilos) aus der Partei ausgetreten ist, haben sie nur noch einen Sitz. Und da die Justizdirektorin Jacqueline Fehr auf eine erneute …",
+      "ausschnitt_name": [
+       93,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… guten Ergebnis kann – wie auch bei früheren Wahlen – der bisherige Sicherheitsdirektor Mario Fehr (parteilos) rechnen. Er dürfte seinen Sitz problemlos verteidigen. Dies geht aus der am Mittwoch publizierten, repräsentativen …",
+      "ausschnitt_name": [
+       89,
+       99
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… guten Ergebnis kann – wie auch bei früheren Wahlen – der bisherige Sicherheitsdirektor Mario Fehr (parteilos) rechnen. Er dürfte seinen Sitz problemlos verteidigen. Dies geht aus der am Mittwoch publizierten, repräsentativen …",
+      "ausschnitt_name": [
+       89,
+       99
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 37,
+    "bots": 34,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "ausschnitt": "… droht ein Sitzverlust, und zwar zugunsten der SP. Zwar kann die Gesundheitsdirektorin Natalie Rickli (SVP) gemäss Prognose ihren Sitz locker verteidigen, doch der neue SVP-Kandidat, Martin Hübscher, kommt nur auf den achten Rang und …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "ausschnitt": "… 4. April voraussichtlich wählen. Hinter Fehr schaffen es auch SVP-Gesundheitsdirektorin Natalie Rickli und SP-Nationalrätin Priska Seiler Graf auf die vorderen Ränge. Dahinter, aber immer noch gewählt, wären der bisherige Baudirektor …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Umfrage: SP vor Sitzgewinn im Zürcher Regierungsrat - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTBCeVNlTmlpM2tudmlIX0xXSGYwX3ZFT1hSSGlqQVdPSUNTMEZOcjB4NDVDR3JMUGlvdmRqcnFtSVNEX1V0bHdvZW92RElRbzRfR09RLWtuY25vS1hNcG1VcFRoY0VMRVRUb2dDYndQNnE4NlNkX2VRQnRTRWd4eElsUkRfQ1Bid0k0ZFhlam51QXIzSElVQnFNNEFQN0VFa19VWUZ6YkFnaDRqRmdOeE4zYw?oc=5",
+      "publiziert": "2026-11-25T17:39:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/svp-verliert-sitz-sp-gewinnt-in-zuercher-regierung-ld.4272888",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… 4. April voraussichtlich wählen. Hinter Fehr schaffen es auch SVP-Gesundheitsdirektorin Natalie Rickli und SP-Nationalrätin Priska Seiler Graf auf die vorderen Ränge. Dahinter, aber immer noch gewählt, wären der bisherige Baudirektor …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 24,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 5,
+    "schlagzeilen": [
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "ausschnitt": "… Frühling aus dem Stand zwei Sitze erobern. Laut der Umfrage gelingt dies Nationalrätin Priska Seiler Graf und dem Winterthurer Sozialvorsteher Nicolas Galladé. Seiler Graf würde es demgemäss gar auf den dritten Platz schaffen, Galladé …",
+      "ausschnitt_name": [
+       89,
+       107
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "ausschnitt": "… Fehr schaffen es auch SVP-Gesundheitsdirektorin Natalie Rickli und SP-Nationalrätin Priska Seiler Graf auf die vorderen Ränge. Dahinter, aber immer noch gewählt, wären der bisherige Baudirektor Martin Neukom (Grüne), FDP-Nationalrat …",
+      "ausschnitt_name": [
+       86,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Umfrage: SP vor Sitzgewinn im Zürcher Regierungsrat - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTBCeVNlTmlpM2tudmlIX0xXSGYwX3ZFT1hSSGlqQVdPSUNTMEZOcjB4NDVDR3JMUGlvdmRqcnFtSVNEX1V0bHdvZW92RElRbzRfR09RLWtuY25vS1hNcG1VcFRoY0VMRVRUb2dDYndQNnE4NlNkX2VRQnRTRWd4eElsUkRfQ1Bid0k0ZFhlam51QXIzSElVQnFNNEFQN0VFa19VWUZ6YkFnaDRqRmdOeE4zYw?oc=5",
+      "publiziert": "2026-11-25T17:39:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/svp-verliert-sitz-sp-gewinnt-in-zuercher-regierung-ld.4272888",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Fehr schaffen es auch SVP-Gesundheitsdirektorin Natalie Rickli und SP-Nationalrätin Priska Seiler Graf auf die vorderen Ränge. Dahinter, aber immer noch gewählt, wären der bisherige Baudirektor Martin Neukom (Grüne), FDP-Nationalrat …",
+      "ausschnitt_name": [
+       86,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Politour - WOZ Die Wochenzeitung",
+      "quelle": "WOZ Die Wochenzeitung",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Na0l5LXVZbDJ6YkNnRU41MlVjVlhTd21XRXRfUGJ6aXN2SkM2aENVSU94NWZDQ1ZaWUZSTTZPWWZSMjhGdm8yeG81VXpyTlNMcXJkQVZnbDZuZw?oc=5",
+      "publiziert": "2026-11-25T16:57:32+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.woz.ch/2648/politour/!D2WX1HJASANF",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… diskutiert «Denknetz» mit den linken Kandidat:innen für den Zürcher Regierungsrat: Priska Seiler Graf (SP), Nicolas Galladé (SP), Martin Neukom (Grüne) sowie Nicole Wyss und Melanie Berner (beide AL). ▶ Zürich Photobastei, Sihlquai …",
+      "ausschnitt_name": [
+       85,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 12,
+    "bots": 13,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "ausschnitt": "… die vorderen Ränge. Dahinter, aber immer noch gewählt, wären der bisherige Baudirektor Martin Neukom (Grüne), FDP-Nationalrat Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit …",
+      "ausschnitt_name": [
+       89,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Platz, vor der Gesundheitsdirektorin Natalie Rickli (SVP). Für den grünen Baudirektor Martin Neukom reicht es auf Platz vier. Doch das Rennen um die übrigen vier Sitze verspricht Spannung und womöglich sogar neue Mehrheitsverhältnisse …",
+      "ausschnitt_name": [
+       88,
+       101
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… die vorderen Ränge. Dahinter, aber immer noch gewählt, wären der bisherige Baudirektor Martin Neukom (Grüne), FDP-Nationalrat Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit …",
+      "ausschnitt_name": [
+       89,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Politour - WOZ Die Wochenzeitung",
+      "quelle": "WOZ Die Wochenzeitung",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Na0l5LXVZbDJ6YkNnRU41MlVjVlhTd21XRXRfUGJ6aXN2SkM2aENVSU94NWZDQ1ZaWUZSTTZPWWZSMjhGdm8yeG81VXpyTlNMcXJkQVZnbDZuZw?oc=5",
+      "publiziert": "2026-11-25T16:57:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.woz.ch/2648/politour/!D2WX1HJASANF",
+      "ausschnitt": "… für den Zürcher Regierungsrat: Priska Seiler Graf (SP), Nicolas Galladé (SP), Martin Neukom (Grüne) sowie Nicole Wyss und Melanie Berner (beide AL). ▶ Zürich Photobastei, Sihlquai 125, Mi, 2. Dezember 2026, 19.30 Uhr. …",
+      "ausschnitt_name": [
+       80,
+       93
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 45,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… landet abgeschlagen auf dem neunten Platz. Besser ergeht es dem FDP-Spitzenkandidaten Andri Silberschmidt. Die Prognose sieht ihn auf dem fünften Platz. Silberschmidt würde damit das Quartett der neuen Zürcher Regierungsräte …",
+      "ausschnitt_name": [
+       88,
+       107
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… noch gewählt, wären der bisherige Baudirektor Martin Neukom (Grüne), FDP-Nationalrat Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit der Wahl von Seiler Graf und Galladé könnte …",
+      "ausschnitt_name": [
+       87,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… noch gewählt, wären der bisherige Baudirektor Martin Neukom (Grüne), FDP-Nationalrat Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit der Wahl von Seiler Graf und Galladé könnte …",
+      "ausschnitt_name": [
+       87,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1792.0,
+    "impressionen_min": 155000.0,
+    "impressionen_max": 184992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 6,
+    "schlagzeilen": [
+     {
+      "titel": "Umfrage: SP vor Sitzgewinn im Zürcher Regierungsrat - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTBCeVNlTmlpM2tudmlIX0xXSGYwX3ZFT1hSSGlqQVdPSUNTMEZOcjB4NDVDR3JMUGlvdmRqcnFtSVNEX1V0bHdvZW92RElRbzRfR09RLWtuY25vS1hNcG1VcFRoY0VMRVRUb2dDYndQNnE4NlNkX2VRQnRTRWd4eElsUkRfQ1Bid0k0ZFhlam51QXIzSElVQnFNNEFQN0VFa19VWUZ6YkFnaDRqRmdOeE4zYw?oc=5",
+      "publiziert": "2026-11-25T17:39:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/svp-verliert-sitz-sp-gewinnt-in-zuercher-regierung-ld.4272888",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Wahlumfrage: SVP dürfte im Zürcher Kantonsrat zulegen – im Regierungsrat droht ein Sitzverlust - TeleZüri",
+      "quelle": "TeleZüri",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaFZTSm00LThGSWdubkRBZnl4QkVubnVwNHFZRFQ1bTc4Y05DYjh4OTZEelZLdTZIZkNzOXN6UkdrNTBxalhUN2NtRDBBZWRqZnRucWh0RFFQQkV0ZkRpc2w4VWlzMTczVnVtcGktY2R1c1RlYTJ1RHdWSWROWVpueFg4QzRkNXNJTHJQTGEyazg3MmRnQ1k1N1BsQmJ2bnk1UmlJVUZPZHhzM2hON2dLUUNGVjRqZXZLdUpqRzNQUU9UeGp6M19yeW1vNUZndw?oc=5",
+      "publiziert": "2026-11-25T07:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/news/wahlumfrage-svp-duerfte-im-zuercher-kantonsrat-zulegen-im-regierungsrat-droht-ein-sitzverlust-166117907",
+      "ausschnitt": "… © TeleZüri / Liron Blumberg / CH Media Video Unit / Linus Bauer Die Umfrage sieht Nicolas Galladé (SP) im Regierungsrat: © TeleZüri / Daniel Fernandez / CH Media Video Unit / Linus Bauer Martin Hübscher (SVP) liegt im Rennen um den …",
+      "ausschnitt_name": [
+       84,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "ausschnitt": "… Martin Neukom (Grüne), FDP-Nationalrat Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit der Wahl von Seiler Graf und Galladé könnte sich die SP den zweiten Sitz zurückholen, den …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "ausschnitt": "… gelingt dies Nationalrätin Priska Seiler Graf und dem Winterthurer Sozialvorsteher Nicolas Galladé. Seiler Graf würde es demgemäss gar auf den dritten Platz schaffen, Galladé wäre auf Platz sechs klassiert. Doch wie wahrscheinlich …",
+      "ausschnitt_name": [
+       85,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Martin Neukom (Grüne), FDP-Nationalrat Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit der Wahl von Seiler Graf und Galladé könnte sich die SP den zweiten Sitz zurückholen, den …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Politour - WOZ Die Wochenzeitung",
+      "quelle": "WOZ Die Wochenzeitung",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Na0l5LXVZbDJ6YkNnRU41MlVjVlhTd21XRXRfUGJ6aXN2SkM2aENVSU94NWZDQ1ZaWUZSTTZPWWZSMjhGdm8yeG81VXpyTlNMcXJkQVZnbDZuZw?oc=5",
+      "publiziert": "2026-11-25T16:57:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.woz.ch/2648/politour/!D2WX1HJASANF",
+      "ausschnitt": "… mit den linken Kandidat:innen für den Zürcher Regierungsrat: Priska Seiler Graf (SP), Nicolas Galladé (SP), Martin Neukom (Grüne) sowie Nicole Wyss und Melanie Berner (beide AL). ▶ Zürich Photobastei, Sihlquai 125, Mi, 2. Dezember …",
+      "ausschnitt_name": [
+       88,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 25,
+    "bots": 17,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 5,
+    "schlagzeilen": [
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "ausschnitt": "… beträgt ±2,7 Prozentpunkte. Doch der Abstand zwischen Hübscher und dem siebtplatzierten Philipp Kutter (Mitte) ist beträchtlich. 38 Prozent der Befragten geben an, Kutter zu wählen, bei Hübscher sind es nur 30 Prozent. Damit ist das …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Wahlumfrage: SVP dürfte im Zürcher Kantonsrat zulegen – im Regierungsrat droht ein Sitzverlust - TeleZüri",
+      "quelle": "TeleZüri",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaFZTSm00LThGSWdubkRBZnl4QkVubnVwNHFZRFQ1bTc4Y05DYjh4OTZEelZLdTZIZkNzOXN6UkdrNTBxalhUN2NtRDBBZWRqZnRucWh0RFFQQkV0ZkRpc2w4VWlzMTczVnVtcGktY2R1c1RlYTJ1RHdWSWROWVpueFg4QzRkNXNJTHJQTGEyazg3MmRnQ1k1N1BsQmJ2bnk1UmlJVUZPZHhzM2hON2dLUUNGVjRqZXZLdUpqRzNQUU9UeGp6M19yeW1vNUZndw?oc=5",
+      "publiziert": "2026-11-25T07:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/news/wahlumfrage-svp-duerfte-im-zuercher-kantonsrat-zulegen-im-regierungsrat-droht-ein-sitzverlust-166117907",
+      "ausschnitt": "… CH Media Video Unit / Linus Bauer Chancen auf den Einzug in die Regierung darf sich auch Philipp Kutter (Die Mitte) ausrechnen: © TeleZüri / Benno Kälin / CH Media Video Unit / Linus Bauer TeleZüri Thurgauerstrasse 80 8050 Zürich © by CH …",
+      "ausschnitt_name": [
+       91,
+       105
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Umfrage: SP vor Sitzgewinn im Zürcher Regierungsrat - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTBCeVNlTmlpM2tudmlIX0xXSGYwX3ZFT1hSSGlqQVdPSUNTMEZOcjB4NDVDR3JMUGlvdmRqcnFtSVNEX1V0bHdvZW92RElRbzRfR09RLWtuY25vS1hNcG1VcFRoY0VMRVRUb2dDYndQNnE4NlNkX2VRQnRTRWd4eElsUkRfQ1Bid0k0ZFhlam51QXIzSElVQnFNNEFQN0VFa19VWUZ6YkFnaDRqRmdOeE4zYw?oc=5",
+      "publiziert": "2026-11-25T17:39:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/svp-verliert-sitz-sp-gewinnt-in-zuercher-regierung-ld.4272888",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "ausschnitt": "… Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit der Wahl von Seiler Graf und Galladé könnte sich die SP den zweiten Sitz zurückholen, den sie 2021 wegen dem Parteiaustritt von …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Andri Silberschmidt, der Winterthurer SP-Stadtrat Nicolas Galladé und Mitte-Nationalrat Philipp Kutter. Mit der Wahl von Seiler Graf und Galladé könnte sich die SP den zweiten Sitz zurückholen, den sie 2021 wegen dem Parteiaustritt von …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 300.0,
+    "ausgaben_max": 597.0,
+    "impressionen_min": 26000.0,
+    "impressionen_max": 36997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.337,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 33,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 5,
+    "schlagzeilen": [
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "ausschnitt": "… könnte den Sitz des abtretenden Finanzdirektors Ernst Stocker verlieren. SVP-Nationalrat Martin Hübscher würde nicht gewählt. Dafür hätte die SP wieder zwei Sitze. Mit einem sehr guten Ergebnis kann – wie auch bei früheren Wahlen – der …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Wahlumfrage: SVP dürfte im Zürcher Kantonsrat zulegen – im Regierungsrat droht ein Sitzverlust - TeleZüri",
+      "quelle": "TeleZüri",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaFZTSm00LThGSWdubkRBZnl4QkVubnVwNHFZRFQ1bTc4Y05DYjh4OTZEelZLdTZIZkNzOXN6UkdrNTBxalhUN2NtRDBBZWRqZnRucWh0RFFQQkV0ZkRpc2w4VWlzMTczVnVtcGktY2R1c1RlYTJ1RHdWSWROWVpueFg4QzRkNXNJTHJQTGEyazg3MmRnQ1k1N1BsQmJ2bnk1UmlJVUZPZHhzM2hON2dLUUNGVjRqZXZLdUpqRzNQUU9UeGp6M19yeW1vNUZndw?oc=5",
+      "publiziert": "2026-11-25T07:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/news/wahlumfrage-svp-duerfte-im-zuercher-kantonsrat-zulegen-im-regierungsrat-droht-ein-sitzverlust-166117907",
+      "ausschnitt": "… (SP) im Regierungsrat: © TeleZüri / Daniel Fernandez / CH Media Video Unit / Linus Bauer Martin Hübscher (SVP) liegt im Rennen um den Regierungsrat wiederum hinten: © TeleZüri / Daniel Fernandez / CH Media Video Unit / Linus Bauer Chancen …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Umfrage: SP vor Sitzgewinn im Zürcher Regierungsrat - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTBCeVNlTmlpM2tudmlIX0xXSGYwX3ZFT1hSSGlqQVdPSUNTMEZOcjB4NDVDR3JMUGlvdmRqcnFtSVNEX1V0bHdvZW92RElRbzRfR09RLWtuY25vS1hNcG1VcFRoY0VMRVRUb2dDYndQNnE4NlNkX2VRQnRTRWd4eElsUkRfQ1Bid0k0ZFhlam51QXIzSElVQnFNNEFQN0VFa19VWUZ6YkFnaDRqRmdOeE4zYw?oc=5",
+      "publiziert": "2026-11-25T17:39:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/svp-verliert-sitz-sp-gewinnt-in-zuercher-regierung-ld.4272888",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "ausschnitt": "… Rickli (SVP) gemäss Prognose ihren Sitz locker verteidigen, doch der neue SVP-Kandidat, Martin Hübscher, kommt nur auf den achten Rang und würde damit knapp den Sprung in den siebenköpfigen Regierungsrat verpassen. Die Umfrageresultate …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… könnte den Sitz des abtretenden Finanzdirektors Ernst Stocker verlieren. SVP-Nationalrat Martin Hübscher würde nicht gewählt. Dafür hätte die SP wieder zwei Sitze. Mit einem sehr guten Ergebnis kann – wie auch bei früheren Wahlen – der …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - Neue Zürcher Zeitung",
+      "quelle": "Neue Zürcher Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
+      "publiziert": "2026-11-25T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
+      "ausschnitt_status": "nicht_im_text"
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "ausschnitt": "… (SVP), Kantonsrat Martin Huber (FDP), Kantonsrätin Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       82,
+       101
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Umfrage: SP vor Sitzgewinn im Zürcher Regierungsrat - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTBCeVNlTmlpM2tudmlIX0xXSGYwX3ZFT1hSSGlqQVdPSUNTMEZOcjB4NDVDR3JMUGlvdmRqcnFtSVNEX1V0bHdvZW92RElRbzRfR09RLWtuY25vS1hNcG1VcFRoY0VMRVRUb2dDYndQNnE4NlNkX2VRQnRTRWd4eElsUkRfQ1Bid0k0ZFhlam51QXIzSElVQnFNNEFQN0VFa19VWUZ6YkFnaDRqRmdOeE4zYw?oc=5",
+      "publiziert": "2026-11-25T17:39:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/svp-verliert-sitz-sp-gewinnt-in-zuercher-regierung-ld.4272888",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… (SVP), Kantonsrat Martin Huber (FDP), Kantonsrätin Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       82,
+       101
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-12-01T19:58:15+01:00",
+ "config_version": 2
+}
