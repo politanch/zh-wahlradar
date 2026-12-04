@@ -6,7 +6,6 @@ import { Studie, Warnzeichen } from './ui.jsx'
 
 const fmtKurz = (v) => (v >= 10000 ? `${fmtNum(v / 1000, v >= 100000 ? 0 : 1)}k` : fmtInt(v))
 
-const kurz = (p) => p.name.split(' ').slice(1).join(' ')
 // Die drei Listen der Übersicht. Jede ist für sich sortiert, nichts wird zusammengerechnet.
 export const LISTEN = [
   { k: 'wikipedia', titel: 'Wikipedia', einheit: 'Seitenaufrufe, Summe 7 Tage', Icon: BookOpen, fmt: fmtInt },
@@ -79,14 +78,9 @@ export default function Overview({ c, ts, polls, news, active, byId, umfrageOffe
     const w = Object.values(listenWerte(ts, k, active, off)).filter((v) => v != null)
     return w.length ? w.reduce((a, b) => a + b, 0) : null
   }
-  const val = (k, p) => listenWerte(ts, k, [p])[p.id] ?? null
 
-  // Wer liegt wo vorne: pro Liste die Person(en) mit dem höchsten Wert
-  const vorne = listen.map((l) => {
-    const w = active.map((p) => [p, val(l.k, p)]).filter(([, v]) => v != null)
-    const m = Math.max(...w.map(([, v]) => v))
-    return [l, w.filter(([, v]) => v === m && m > 0).map(([p]) => kurz(p))]
-  }).filter(([, ps]) => ps.length)
+  // Zeitraum der Listen: die letzten 7 Datentage
+  const fenster = live ? [ts.daten[Math.max(0, ts.daten.length - 7)], ts.daten[ts.daten.length - 1]] : null
 
   const chf = metaOk ? active.reduce((a, p) => [a[0] + (p.werbung.ausgaben_kumuliert.min ?? 0), a[1] + (p.werbung.ausgaben_kumuliert.max ?? 0)], [0, 0]) : null
   const anzeigen = metaOk ? active.reduce((a, p) => a + (p.werbung.anzeigen_aktiv ?? 0), 0) : null
@@ -114,10 +108,12 @@ export default function Overview({ c, ts, polls, news, active, byId, umfrageOffe
 
     <div className="py-8">
       <h2 className="text-[24px] font-bold leading-tight tracking-[-0.01em] sm:text-[28px]">Wer wo Aufmerksamkeit erhält</h2>
-      <p className="mt-1.5 max-w-3xl text-[15px] text-muted">
-        Jede Liste ist für sich sortiert, nichts wird zusammengerechnet.
-        {vorne.length > 0 && <> Vorne: {vorne.map(([l, ps]) => `${l.titel} ${ps.join(' und ')}`).join(', ')}.</>}
-      </p>
+      {fenster && (
+        <p className="mt-1.5 max-w-3xl text-[15px] text-muted">
+          Woche vom {fmtDate(fenster[0], true)} bis {fmtDate(fenster[1])}
+          {listen.some((l) => vorwocheOk(ts, l.k)) && ' · kleine Zahl: Veränderung zur Vorwoche'}
+        </p>
+      )}
       {live ? (
         <div className="mt-6 grid gap-x-10 gap-y-10 md:grid-cols-2">
           {listen.map((l) => <Liste key={l.k} l={l} ts={ts} active={active} alle={alle} news={news} warnungen={c.meta.warnungen} />)}
@@ -126,7 +122,7 @@ export default function Overview({ c, ts, polls, news, active, byId, umfrageOffe
       {live && active.length > 8 && (
         <p className="mt-4 text-[13px] text-muted">
           <button className="font-semibold text-head underline underline-offset-2" onClick={() => setAlle((v) => !v)}>{alle ? 'Nur die ersten 8' : `Alle ${active.length} anzeigen`}</button>
-          {' · '}Zahl unter dem Wert: Veränderung zur Vorwoche · * kein Wikipedia-Artikel
+          {' · '}* kein Wikipedia-Artikel
         </p>
       )}
     </div>
