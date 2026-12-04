@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { CheckCircle2, CircleDashed, ExternalLink, KeyRound, Megaphone } from 'lucide-react'
 import { fmtDate, fmtInt, fmtNum } from '../lib/data.js'
-import { Notice, Panel, Section, Segmented, Warnzeichen } from './ui.jsx'
+import { Panel, Section, Segmented, Warnzeichen } from './ui.jsx'
 
 const HINWEIS = 'Nur Meta (Facebook, Instagram), nur als politisch deklarierte Anzeigen, Werte nur als Spannen.'
 
@@ -122,7 +122,6 @@ export default function Paid({ c, ts, active }) {
           </Panel>
         )
       })()}
-      <Notice kind="paid">Keine Trendlinie und keine Korrelation. Viele Kandidierende schalten wenig oder keine Anzeigen, lange Reihen mit 0 sind normal.</Notice>
     </Section>
   )
 }
