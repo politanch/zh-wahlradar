@@ -137,12 +137,35 @@ export const tooltipStyle = {
   labelStyle: { color: 'var(--muted)', marginBottom: 4 },
 }
 
+// Sekunden als «m:ss» bzw. «h:mm:ss»
+export const fmtZeit = (s) => {
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = String(Math.floor(s % 60)).padStart(2, '0')
+  return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`
+}
+
+// Link auf das SRF-Video ab der Zeitstelle (SRF Play: Parameter startTime in Sekunden)
+export const videoAb = (url, s) => {
+  try {
+    const u = new URL(url)
+    u.searchParams.set('startTime', String(Math.max(0, s - 5)))
+    return u.toString()
+  } catch { return url }
+}
+
 export function Excerpt({ h }) {
   if (!h.ausschnitt) return null
   const [a, b] = h.ausschnitt_name || [0, 0]
   const t = h.ausschnitt
+  const untertitel = h.ausschnitt_quelle === 'untertitel' && h.zeitstelle != null
   return (
     <blockquote className="mt-1.5 border-l-2 border-brand pl-3 text-[14px] leading-relaxed text-ink/80">
+      {untertitel && (
+        <span className="mb-0.5 block text-[12px] text-muted">
+          Untertitel, erwähnt bei{' '}
+          <a href={videoAb(h.artikel_url || h.url, h.zeitstelle)} target="_blank" rel="noopener noreferrer" className="num font-semibold text-head underline">{fmtZeit(h.zeitstelle)}</a>
+          {' '}(Live-Untertitel, Schreibweise kann abweichen)
+        </span>
+      )}
       {b > a ? <>{t.slice(0, a)}<mark className="bg-brand/20 px-0.5 font-semibold text-ink">{t.slice(a, b)}</mark>{t.slice(b)}</> : t}
     </blockquote>
   )

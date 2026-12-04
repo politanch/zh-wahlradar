@@ -104,7 +104,8 @@ def build(config: dict, snapshots: dict[str, dict], now: datetime):
             if not s:
                 continue
             for h in ((s.get("werte", {}).get(pid) or {}).get("news") or {}).get("schlagzeilen", []):
-                out.append(dict(h, bezugstag=s["bezugstag"]))
+                if h.get("zaehlt") is not False:
+                    out.append(dict(h, bezugstag=s["bezugstag"]))
             if len(out) >= n:
                 break
         return out[:n]
@@ -197,17 +198,25 @@ def build(config: dict, snapshots: dict[str, dict], now: datetime):
     # Medienliste: jede gezählte Meldung mit Grund, dazu die exakten Abfragen (Transparenz)
     from channels.news import search_urls
     news_cfg = kan.get("news", {})
-    artikel = []
+    artikel, nicht_gezaehlt = [], []
     for snap in snaps:
         if not snap:
             continue
         for pid in ids:
             for h in ((snap.get("werte", {}).get(pid) or {}).get("news") or {}).get("schlagzeilen", []):
-                artikel.append({"bezugstag": snap["bezugstag"], "person": pid, "titel": h["titel"], "quelle": h["quelle"],
-                                "url": h["url"], "publiziert": h["publiziert"], "grund": h.get("grund"), "kanal": h.get("kanal", "google_news"),
-                                "artikel_url": h.get("artikel_url"), "ausschnitt": h.get("ausschnitt"), "ausschnitt_name": h.get("ausschnitt_name"),
-                                "ausschnitt_status": h.get("ausschnitt_status")})
+                eintrag = {"bezugstag": snap["bezugstag"], "person": pid, "titel": h["titel"], "quelle": h["quelle"],
+                           "url": h["url"], "publiziert": h["publiziert"], "grund": h.get("grund"), "kanal": h.get("kanal", "google_news"),
+                           "artikel_url": h.get("artikel_url"), "ausschnitt": h.get("ausschnitt"), "ausschnitt_name": h.get("ausschnitt_name"),
+                           "ausschnitt_status": h.get("ausschnitt_status")}
+                if h.get("video_urn"):  # SRF-Video: Beleg aus den Untertiteln mit Zeitstelle
+                    eintrag.update(video_urn=h["video_urn"], untertitel=h.get("untertitel"), zeitstelle=h.get("zeitstelle"),
+                                   ausschnitt_quelle=h.get("ausschnitt_quelle"))
+                if h.get("zaehlt") is False:
+                    nicht_gezaehlt.append(dict(eintrag, nicht_gezaehlt=h.get("nicht_gezaehlt")))
+                else:
+                    artikel.append(eintrag)
     artikel.sort(key=lambda a: (a["publiziert"], a["person"]), reverse=True)
+    nicht_gezaehlt.sort(key=lambda a: (a["publiziert"], a["person"]), reverse=True)
     medien = {
         "schema_version": 1,
         "aktualisiert": now.isoformat(timespec="seconds"),
@@ -218,6 +227,8 @@ def build(config: dict, snapshots: dict[str, dict], now: datetime):
         "rss_feeds": [{"name": f["name"], "url": f["url"]} for f in news_cfg.get("rss_feeds", []) if f.get("url", "").startswith("http")],
         "max_schlagzeilen_pro_tag": 20,
         "artikel": artikel,
+        # Gefundene, aber nicht gezählte Treffer bleiben sichtbar (z. B. SRF-Video ohne Namen in den Untertiteln)
+        "nicht_gezaehlt": nicht_gezaehlt,
     }
     return cand, ts, medien
 

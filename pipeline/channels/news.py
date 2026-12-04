@@ -149,4 +149,9 @@ def merge(old: dict | None, new: dict) -> dict:
         if normalize_title(h["titel"]) not in seen:
             merged.append(h)
             seen.add(normalize_title(h["titel"]))
-    return {"artikel": max(old.get("artikel") or 0, new.get("artikel") or 0, len(merged)), "schlagzeilen": merged[:MAX_HEADLINES]}
+    out = {"artikel": max(old.get("treffer", old.get("artikel") or 0), new.get("artikel") or 0, len(merged)), "schlagzeilen": merged[:MAX_HEADLINES]}
+    if "treffer" in old:  # nicht gezählte Treffer (z. B. SRF-Video ohne Namen in den Untertiteln) wieder abziehen
+        from channels.srf_video import zaehle
+        out["treffer"] = out["artikel"]
+        zaehle(out)
+    return out

@@ -70,6 +70,7 @@ const LIMITS = [
     'Bei häufigen Namen (Martin Huber, Nora Ernst, Nicole Wyss, Melanie Berner) muss ein Kontextbegriff wie Partei oder Regierungsrat vorkommen. Verwechslungen lassen sich so verringern, aber nicht ausschliessen.',
     'Gefundene Artikel werden geöffnet und allen darin voll genannten Personen zugeordnet. Hinter einer Paywall ist der Text oft nicht lesbar; dann fehlt der Ausschnitt und weitere Nennungen werden nicht erkannt.',
     'Gespeichert wird nur ein kurzer Ausschnitt um die erste Nennung, nie der ganze Artikel.',
+    'SRF-Videos (SRF Play) haben keinen Artikeltext. Sie zählen nur, wenn der Name in den Untertiteln vorkommt (oder im Titel bzw. in der Sendungsbeschreibung steht). Weil Live-Untertitel Namen oft verschreiben, wird unscharf gesucht; gezeigt werden Zeitstelle und Ausschnitt. Dasselbe Video unter mehreren Titeln zählt einmal. Nicht gezählte Treffer bleiben im Medien-Tab aufgeführt. SRF-Textbeiträge sind davon nicht betroffen.',
   ]],
   ['Bezahlte Werbung (Meta)', [
     'Erfasst seit 30.11.2026 (rückwirkend ab 1.11.2026), nur Anzeigen, die im Kanton Zürich ausgespielt wurden.',

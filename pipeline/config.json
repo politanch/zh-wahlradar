@@ -49,6 +49,13 @@
         "zeichen": 240,
         "max_pro_lauf": 150,
         "pause_sekunden": 1
+      },
+      "srf_videos": {
+        "enabled": true,
+        "aehnlichkeit": 0.85,
+        "nachname_allein_min_zeichen": 9,
+        "zeichen": 240,
+        "pause_sekunden": 0.5
       }
     },
     "meta_ads": {

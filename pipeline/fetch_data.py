@@ -5,6 +5,7 @@
     python pipeline/fetch_data.py --backfill 2026-10-01
     python pipeline/fetch_data.py --dry-run          # schreibt nach ./out/
     python pipeline/fetch_data.py --rebuild          # nur Aggregate aus vorhandenen Snapshots
+    python pipeline/fetch_data.py --srf-videos       # nur SRF-Videos über die Untertitel prüfen, dann Aggregate
 """
 from __future__ import annotations
 
@@ -23,7 +24,7 @@ import jsonschema  # noqa: E402
 
 import checks  # noqa: E402
 import outputs  # noqa: E402
-from channels import excerpts, meta_ads, news, wikipedia  # noqa: E402
+from channels import excerpts, meta_ads, news, srf_video, wikipedia  # noqa: E402
 
 ROOT = HERE.parent
 PFLICHT = ("wikipedia", "news")
@@ -125,8 +126,25 @@ def live_run(cfg, days, snapshots, now, tz):
             print(f"  im Artikeltext nachgetragen: {kreuz_zuordnen(items, st['seiten'], cfg, snapshots)}")
         except Exception as e:  # Ausschnitte sind Zusatz, der Lauf geht weiter
             print(f"  ausschnitte: fehlgeschlagen ({type(e).__name__})")
+    changed += srf_pruefen(cfg, snapshots, changed)
     ok = [c for c in PFLICHT if status.get(c, {}).get("status") in ("ok", "partial")]
     return changed, ok
+
+
+def srf_pruefen(cfg, snapshots, changed) -> list[str]:
+    """SRF-Videos zählen nur mit Namen in den Untertiteln (alle Tage, auch ältere). Liefert zusätzlich geänderte Tage."""
+    vcfg = cfg["kanaele"].get("news", {}).get("srf_videos", {})
+    vorher = {k: json.dumps(s, sort_keys=True) for k, s in snapshots.items()}
+    try:
+        st = srf_video.pruefen(snapshots, {p["id"]: p for p in cfg["kandidierende"]}, vcfg)
+    except Exception as e:  # Zusatzprüfung, der Lauf geht weiter
+        print(f"  srf-videos: fehlgeschlagen ({type(e).__name__}: {e})")
+        return []
+    if st.get("videos"):
+        print(f"  srf-videos: {st['videos']} Treffer, {st['abgerufen']} Untertitel abgerufen "
+              f"(Name gefunden {st['gefunden']}, nicht gefunden {st['nicht_gefunden']}, keine Untertitel {st['keine']}, "
+              f"nicht erreichbar {st['nicht_erreichbar']}), {st['dubletten']} Dubletten")
+    return [k for k, s in snapshots.items() if k not in changed and json.dumps(s, sort_keys=True) != vorher.get(k)]
 
 
 def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
@@ -160,6 +178,8 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
             if len(nw["schlagzeilen"]) < news.MAX_HEADLINES:
                 nw["schlagzeilen"].append(neu)
             nw["artikel"] = (nw.get("artikel") or 0) + 1
+            if "treffer" in nw:
+                nw["treffer"] += 1
             row["news"] = nw
             n += 1
     return n
@@ -170,6 +190,7 @@ def main():
     ap.add_argument("--backfill", metavar="YYYY-MM-DD")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--rebuild", action="store_true")
+    ap.add_argument("--srf-videos", action="store_true", help="nur SRF-Video-Treffer prüfen (alle Snapshots)")
     ap.add_argument("--today", metavar="YYYY-MM-DD", help="Stichtag überschreiben (Tests)")
     a = ap.parse_args()
     load_env()
@@ -184,8 +205,8 @@ def main():
     data = ROOT / ("out" if a.dry_run else "public") / "data"
     hist_src = ROOT / "public" / "data" / "history"
     snapshots = load_snapshots(hist_src)
-    if a.rebuild:
-        changed = []
+    if a.rebuild or a.srf_videos:
+        changed = srf_pruefen(cfg, snapshots, []) if a.srf_videos else []
     else:
         start = date.fromisoformat(a.backfill) if a.backfill else yesterday - timedelta(days=cfg.get("nachlauf_tage", 3) - 1)
         days = [start + timedelta(days=i) for i in range((yesterday - start).days + 1)]
@@ -230,7 +251,7 @@ def main():
     oldest = snapshots.get((yesterday - timedelta(days=2)).isoformat()) or {}
     seit_laengerem = oldest.get("erstellt", now.isoformat())[:10] <= (now.date() - timedelta(days=2)).isoformat()
     for c in PFLICHT:
-        if seit_laengerem and outputs._consecutive_bad([snapshots.get((yesterday - timedelta(days=i)).isoformat()) for i in (2, 1, 0)], c) >= 3 and not a.rebuild:
+        if seit_laengerem and outputs._consecutive_bad([snapshots.get((yesterday - timedelta(days=i)).isoformat()) for i in (2, 1, 0)], c) >= 3 and not (a.rebuild or a.srf_videos):
             sys.exit(f"Pflichtkanal {c} seit 3 Tagen ausgefallen")
     print(f"Fertig: {len(changed)} Snapshot(s), letzter Bezugstag {cand['meta']['letzter_bezugstag']}")
 

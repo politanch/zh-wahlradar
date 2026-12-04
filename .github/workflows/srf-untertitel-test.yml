@@ -1,0 +1,36 @@
+name: SRF-Untertitel Test (temporär)
+
+on:
+  push:
+    branches: [claude/project-thread-0x63r9]
+    paths: [pipeline/**, .github/workflows/srf-untertitel-test.yml, .github/scripts/srf_test.py]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r pipeline/requirements.txt
+      - name: Integration Layer ansehen
+        run: python .github/scripts/srf_test.py
+      - name: Prüfung über alle Snapshots (dry-run, schreibt nichts ins Repo)
+        run: python pipeline/fetch_data.py --srf-videos --dry-run
+      - name: Ergebnis
+        run: |
+          python - <<'PY'
+          import json, glob
+          for f in sorted(glob.glob("out/data/history/*.json")):
+              s = json.load(open(f))
+              for pid, row in s["werte"].items():
+                  nw = (row or {}).get("news") or {}
+                  for h in nw.get("schlagzeilen", []):
+                      if h.get("video_urn"):
+                          print(f[-15:-5], pid, "artikel", nw.get("artikel"), "treffer", nw.get("treffer"), "|", h["titel"][:50], "|",
+                                h.get("untertitel"), h.get("zeitstelle"), h.get("nicht_gezaehlt"), "|", (h.get("ausschnitt") or "")[:160] if h.get("ausschnitt_quelle") == "untertitel" else "")
+          PY
