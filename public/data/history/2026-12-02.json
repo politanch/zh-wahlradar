@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Vom Tüftler zum Täter: Wie ein Mechaniker zum Staatsverweigerer und Entführer wurde - NZZ",
@@ -26,6 +26,17 @@
        103
       ],
       "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Dachstuhlbrand: 16 Bewohner fliehen – Mehrfamilienhaus teilweise abgebrochen - Polizei.news",
+      "quelle": "Polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlU5bVUzcEZ5Wk9BWnZmcHFLZG1xa3BvZFczZmF1U1JjdFlhYkp5NlR4bVpJNnBSNFlxOEpqTjR0UGV4d0hxcXFPWi1PZXk2SGdnN09XcHZFOUstZHpDVnJhdFl6WDA0NnV2VlE2SUpfX2RGQzkwQjltRGtFME51WFdEdUs3bW5JLWZqVjhUUjhUbFE4MWQySHd5eWp6bF91UDBzYVFuNjFvUQ?oc=5",
+      "publiziert": "2026-12-02T08:58:57+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/02/dachstuhlbrand-16-bewohner-fliehen-mehrfamilienhaus-teilweise-abgebrochen/",
+      "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": true
      }
     ]
@@ -171,10 +182,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1100.0,
-    "ausgaben_max": 1892.0,
-    "impressionen_min": 166000.0,
-    "impressionen_max": 195992.0,
+    "ausgaben_min": 1200.0,
+    "ausgaben_max": 1992.0,
+    "impressionen_min": 167000.0,
+    "impressionen_max": 196992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -217,10 +228,10 @@
     "anzeigen_neu": 3,
     "ausgaben_min": 400.0,
     "ausgaben_max": 994.0,
-    "impressionen_min": 61000.0,
-    "impressionen_max": 86994.0,
+    "impressionen_min": 91000.0,
+    "impressionen_max": 116994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6663,
+    "anteil_zh": 0.6653,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -249,14 +260,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9978,
+      "anteil_zh": 0.9961,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 10000,
-       "max": 14999
+       "min": 20000,
+       "max": 24999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -286,14 +297,14 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9981,
+      "anteil_zh": 0.9966,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 10000,
-       "max": 14999
+       "min": 20000,
+       "max": 24999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
@@ -325,14 +336,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9977,
+      "anteil_zh": 0.9962,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 10000,
-       "max": 14999
+       "min": 20000,
+       "max": 24999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -432,7 +443,7 @@
       "page_name": "EVP Kanton Zürich",
       "bylines": "EVP Kanton Zürich",
       "start": "2026-12-02",
-      "stopp": "2026-12-03",
+      "stopp": "2026-12-04",
       "plattformen": [
        "facebook",
        "instagram",
@@ -527,6 +538,6 @@
    "anzeigen_aus_frueheren_laeufen": 0
   }
  },
- "aktualisiert": "2026-12-03T21:08:20+01:00",
+ "aktualisiert": "2026-12-04T15:43:07+01:00",
  "config_version": 2
 }
