@@ -174,8 +174,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1200.0,
     "ausgaben_max": 1992.0,
-    "impressionen_min": 167000.0,
-    "impressionen_max": 196992.0,
+    "impressionen_min": 168000.0,
+    "impressionen_max": 197992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -218,10 +218,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 400.0,
     "ausgaben_max": 994.0,
-    "impressionen_min": 91000.0,
-    "impressionen_max": 116994.0,
+    "impressionen_min": 106000.0,
+    "impressionen_max": 131994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6653,
+    "anteil_zh": 0.665,
     "anzeigen": []
    }
   },
@@ -377,6 +377,6 @@
    "anzeigen_aus_frueheren_laeufen": 0
   }
  },
- "aktualisiert": "2026-12-04T15:43:07+01:00",
+ "aktualisiert": "2026-12-04T22:39:07+01:00",
  "config_version": 2
 }
