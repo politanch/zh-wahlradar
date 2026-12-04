@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "config.json",
+  "type": "object",
+  "required": [
+    "config_version",
+    "wahl",
+    "zeitzone",
+    "erhebung_start",
+    "kanaele",
+    "kandidierende"
+  ],
+  "properties": {
+    "config_version": {
+      "type": "integer"
+    },
+    "wahl": {
+      "type": "object",
+      "required": [
+        "datum",
+        "sitze",
+        "absolutes_mehr"
+      ],
+      "properties": {
+        "datum": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "datum_zweiter_wahlgang": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "sitze": {
+          "type": "integer"
+        },
+        "absolutes_mehr": {
+          "type": "object",
+          "required": [
+            "wert_prozent",
+            "status",
+            "quelle",
+            "stand"
+          ],
+          "properties": {
+            "wert_prozent": {
+              "type": "number"
+            },
+            "status": {
+              "enum": [
+                "schaetzung",
+                "amtlich"
+              ]
+            },
+            "quelle": {
+              "type": "string"
+            },
+            "stand": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      }
+    },
+    "erhebung_start": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "nachlauf_tage": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "glaettung_tage": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "kanaele": {
+      "type": "object",
+      "required": [
+        "wikipedia",
+        "news"
+      ],
+      "properties": {
+        "wikipedia": {
+          "type": "object",
+          "required": [
+            "enabled"
+          ],
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            }
+          }
+        },
+        "news": {
+          "type": "object",
+          "required": [
+            "enabled"
+          ],
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            }
+          }
+        },
+        "meta_ads": {
+          "type": "object",
+          "required": [
+            "enabled",
+            "api_version"
+          ],
+          "not": {
+            "required": [
+              "gewicht"
+            ]
+          },
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "token_ablauf": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      }
+    },
+    "kandidierende": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "partei",
+          "bisher",
+          "aktiv",
+          "suchbegriffe",
+          "kontext_pflicht",
+          "wikipedia_artikel"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "partei": {
+            "type": "string"
+          },
+          "bisher": {
+            "type": "boolean"
+          },
+          "aktiv": {
+            "type": "boolean"
+          },
+          "suchbegriffe": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "kontextbegriffe": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "kontext_pflicht": {
+            "type": "boolean"
+          },
+          "ausschlussbegriffe": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "wikipedia_artikel": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "meta_page_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "partei_page_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "farbe": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+        }
+      }
+    },
+    "ereignisse": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "datum",
+          "text",
+          "quellen"
+        ],
+        "properties": {
+          "datum": {
+            "type": "string",
+            "format": "date"
+          },
+          "kurz": {
+            "type": "string",
+            "maxLength": 24
+          },
+          "text": {
+            "type": "string"
+          },
+          "person": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "kanal": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "wikipedia",
+              "news",
+              null
+            ]
+          },
+          "quellen": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "titel",
+                "url"
+              ],
+              "properties": {
+                "titel": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
