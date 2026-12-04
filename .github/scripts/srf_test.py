@@ -26,16 +26,29 @@ for urn in sorted(urns):
         txt = " ".join(c[1] for c in res["cues"])
         for w in ("silber", "schmid", "andri"):
             print("   ", w, [txt[max(0, m.start()-60):m.start()+60] for m in re.finditer(w, txt, re.I)][:4])
+# Positivtest: Arena-Artikel mit Silberschmidt, eingebettetes Video
+import json as _j
+cfg = _j.load(open("pipeline/config.json"))
+P = {p["id"]: p for p in cfg["kandidierende"]}
+art = s.get("https://www.srf.ch/news/schweiz/arena-zu-bundesbudget-2027-schon-vor-dem-showdown-im-parlament-fliegen-die-fetzen", timeout=30).text
+vids = sorted(set(m.lower() for m in srf_video.URN_RE.findall(art)))
+print("Arena-Artikel: Video-URNs", vids)
+for urn in vids[:4]:
+    res = srf_video.laden(urn, s)
+    print(" ", urn, res["status"], res.get("fehler"), len(res.get("cues", [])))
+    for pid in ("andri-silberschmidt", "priska-seiler-graf", "mario-fehr"):
+        if res.get("cues"):
+            print("   ", pid, srf_video.suchen(res["cues"], P[pid]))
 # Player: versteht SRF Play den Parameter startTime?
 page = s.get("https://www.srf.ch/play/tv/late-night-switzerland/video/x?urn=" + sorted(urns)[0], timeout=30).text
-js = set(re.findall(r'src="([^"]+\.js)"', page))
-print("JS-Dateien", len(js))
-for j in list(js)[:40]:
+print("startTime in HTML:", [page[max(0, m.start()-100):m.start()+100] for m in re.finditer("startTime|start_time|position=", page)][:5])
+js = set(re.findall(r'<script[^>]+src="([^"]+)"', page)) | set(re.findall(r'"(/play/[^"]+\.js)"', page)) | set(re.findall(r'(https://[^"\s]+srf[^"\s]+\.js)', page))
+print("JS-Dateien", len(js), list(js)[:20])
+for j in list(js)[:60]:
     u = j if j.startswith("http") else "https://www.srf.ch" + j
     try:
         t = s.get(u, timeout=30).text
     except Exception:
         continue
-    for m in re.finditer(r"startTime", t):
-        print("  startTime in", u[-60:], t[max(0, m.start()-80):m.start()+80].replace("\n", " "))
-        break
+    for m in list(re.finditer(r"startTime", t))[:3]:
+        print("  startTime in", u[-60:], t[max(0, m.start()-120):m.start()+120].replace("\n", " "))
