@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-22",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 14,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 48,
+    "bots": 35,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 12,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 27,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "mit Christian Jott Jenny - SRF",
+      "quelle": "SRF",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObS1KV3hISWFLVllMSEdHSVFiY2xpOGJnQlNPN2c2alRtOFZJX1hSQUtrcEg2aWliVEctS0JJc2V4UFJFX0F2SVZxVjVjNmVsTG9lVXY5TlBGTXRLMEZUUVJRZmVNbkd3RkNYVEk1UUhmOGVSS1VQa09XMU5SWmhoa05mcVU5bTA3YmE4MUxkWXpvVDlMQzF6a1lhRmZobFhsQTFlNHpwejRIZnZSSTlON2dkOXFfM3h5NnlvRmF6X2s5aWdsM2E5Sm1pc2xjYUFlUnZMT3ZmOW8?oc=5",
+      "publiziert": "2026-11-22T07:59:18+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/late-night-switzerland/video/mit-christian-jott-jenny?urn=urn%3Asrf%3Avideo%3A30991547-d03f-4db9-bc4f-bbb090b30bf1",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true,
+      "video_urn": "urn:srf:video:30991547-d03f-4db9-bc4f-bbb090b30bf1",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     },
+     {
+      "titel": "Stefan Büsser empfängt Christian Jott Jenny - SRF",
+      "quelle": "SRF",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlFoSE8wQ2hZalEyZVE1WmhTckQ1Z3JrZzE0bERYZDNEMkJMZmpDelBRTE5CRFVsbXE5cEVpeFcyRkxmYUotVkNaaEttRXNqUl9rYjVhd1pSRTdBYXMwRi04X1JrbEQ1a25rTDF2MWU4UVhFUXFGNDBXRVBPdlhEWmJZYmhCWlVWdnNzVXdOVmdZdUI0bkQwUE9hYnE4SHBVSktwUDlSVm9BaGN0OGhzeTNOT2ZuaDIzRTAzNDN3Y2RHa1FNdzZjYmgwSDNlQXVD?oc=5",
+      "publiziert": "2026-11-22T20:45:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/late-night-switzerland/video/mit-christian-jott-jenny?urn=urn:srf:video:30991547-d03f-4db9-bc4f-bbb090b30bf1",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true,
+      "video_urn": "urn:srf:video:30991547-d03f-4db9-bc4f-bbb090b30bf1",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     }
+    ],
+    "treffer": 2
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 7,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1792.0,
+    "impressionen_min": 155000.0,
+    "impressionen_max": 184992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 300.0,
+    "ausgaben_max": 597.0,
+    "impressionen_min": 26000.0,
+    "impressionen_max": 36997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.337,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 10,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-12-01T19:58:15+01:00",
+ "config_version": 2
+}
