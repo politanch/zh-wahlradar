@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "Tiertransporte ohne Tierschutzverstösse – drei Anzeigen wegen Arbeits- und Ruhezeiten - Polizei.news",
@@ -21,7 +21,9 @@
       "kanal": "google_news",
       "artikel_url": "https://polizei.news/2026/12/03/tiertransporte-ohne-tierschutzverstoesse-drei-anzeigen-wegen-arbeits-und-ruhezeiten/",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      },
      {
       "titel": "Zwei Autos brennen, Hotel evakuiert: Polizei nimmt 43-jährigen Tatverdächtigen fest - Polizei.news",
@@ -32,9 +34,12 @@
       "kanal": "google_news",
       "artikel_url": "https://polizei.news/2026/12/03/zwei-autos-brennen-hotel-evakuiert-polizei-nimmt-43-jaehrigen-tatverdaechtigen-fest/",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      }
-    ]
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

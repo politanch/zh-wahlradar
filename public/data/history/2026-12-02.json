@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 1,
     "schlagzeilen": [
      {
       "titel": "Vom Tüftler zum Täter: Wie ein Mechaniker zum Staatsverweigerer und Entführer wurde - NZZ",
@@ -37,9 +37,12 @@
       "kanal": "google_news",
       "artikel_url": "https://polizei.news/2026/12/02/dachstuhlbrand-16-bewohner-fliehen-mehrfamilienhaus-teilweise-abgebrochen/",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      }
-    ]
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

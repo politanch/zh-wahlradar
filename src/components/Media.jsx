@@ -110,6 +110,7 @@ const NICHT_GEZAEHLT = {
   untertitel_nicht_erreichbar: 'Untertitel noch nicht geprüft',
   dublette: 'gleiches Video schon gezählt',
   kein_kontextbegriff: 'kein Kontextbegriff (Namensgleichheit)',
+  quelle_ausgeschlossen: 'Quelle zählt nicht (amtliche Mitteilungen oder Kopierseite)',
 }
 
 // Treffer, die Google gefunden hat, die aber nicht zählen: bleiben mit Link auffindbar
@@ -118,7 +119,7 @@ function NichtGezaehlt({ liste, byId }) {
   return (
     <details className="mt-6 rounded-md border border-line px-4 py-3">
       <summary className="cursor-pointer text-[15px] font-semibold text-head">Gefunden, aber nicht gezählt ({liste.length})</summary>
-      <p className="mt-2 text-[13px] text-muted">Google News hat diese Meldungen über die Namenssuche gefunden, sie zählen aber nicht. Bei SRF-Videos steht der Name weder in den Untertiteln noch im Titel, oder dasselbe Video ist schon unter anderem Titel gezählt. Bei häufigen Namen fehlt in Titel und Anriss ein Kontextbegriff (Partei, Regierungsrat): Hier könnte eine andere Person gemeint sein.</p>
+      <p className="mt-2 text-[13px] text-muted">Google News hat diese Meldungen über die Namenssuche gefunden, sie zählen aber nicht. Bei SRF-Videos steht der Name weder in den Untertiteln noch im Titel, oder dasselbe Video ist schon unter anderem Titel gezählt. Bei häufigen Namen fehlt in Titel und Anriss ein Kontextbegriff (Partei, Regierungsrat): Hier könnte eine andere Person gemeint sein. Einige Quellen zählen grundsätzlich nicht, etwa Portale für amtliche Mitteilungen oder Kopierseiten.</p>
       <ul className="mt-3 grid gap-3">
         {liste.map((a) => (
           <li key={`${a.bezugstag}|${a.person}|${a.titel}`} className="text-[14px]">

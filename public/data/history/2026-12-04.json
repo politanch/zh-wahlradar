@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Kommentar: Gut, verzichtet Zürich auf höhere Unterstützung für Ukraine-Flüchtlinge - NZZ",
@@ -37,7 +37,9 @@
       "kanal": "google_news",
       "artikel_url": "https://polizei.news/2026/12/04/als-metallbehaelter-deklariert-zoll-entdeckt-eine-tonne-marihuana-in-fracht-aus-bangkok/",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      },
      {
       "titel": "Wahlen in Uster, Dübendorf, Wetzikon, Wädenswil und Kloten: Das steht auf dem Spiel - Tages-Anzeiger",
@@ -55,7 +57,8 @@
       ],
       "ausschnitt_status": "ok"
      }
-    ]
+    ],
+    "treffer": 3
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

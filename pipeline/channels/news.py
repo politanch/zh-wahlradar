@@ -48,6 +48,10 @@ def _quelle(e, name: str) -> str:
     return src or name
 
 
+def _quelle_url(e) -> str | None:
+    return (e.get("source") or {}).get("href") if isinstance(e.get("source"), dict) else None
+
+
 def _publiziert(e) -> str:
     return datetime(*(e.get("published_parsed") or e.get("updated_parsed"))[:6], tzinfo=ZoneInfo("UTC")).isoformat()
 
@@ -141,7 +145,7 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
             byid = {p["id"]: p for p in targets}
             for pid in ids:
                 hits[day.isoformat()][pid].setdefault(_key(e), {
-                    "titel": e.get("title", "")[:300], "quelle": _quelle(e, name),
+                    "titel": e.get("title", "")[:300], "quelle": _quelle(e, name), "quelle_url": _quelle_url(e),
                     "url": e.get("link", ""), "publiziert": _publiziert(e),
                     "grund": _grund(e, byid[pid], global_ctx, via_phrase),
                     "kanal": "google_news" if only else "medien_rss",
@@ -194,3 +198,40 @@ def _merge_ohne_kontext(alt: list | None, neu: list | None) -> list:
             seen.add(t)
             out.append(dict(h))
     return out[:MAX_HEADLINES]
+
+
+def _domain(u: str | None) -> str:
+    host = urlsplit(u or "").netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def ausgeschlossene_quelle(h: dict, domains) -> str | None:
+    """Domain aus der Ausschlussliste, wenn der Artikel (Original-URL oder Quellen-URL) von dort stammt."""
+    for u in (h.get("artikel_url"), h.get("quelle_url"), h.get("url")):
+        d = _domain(u)
+        for x in domains:
+            if d == x or d.endswith("." + x):
+                return x
+    return None
+
+
+def quellen_pruefen(snapshots: dict, domains) -> list[str]:
+    """Treffer aus ausgeschlossenen Quellen: bleiben sichtbar, zählen aber nicht. Liefert geänderte Tage."""
+    from channels.srf_video import zaehle
+    domains = [d for d in domains if not d.startswith("_")]
+    changed = []
+    for k, snap in snapshots.items():
+        for row in (snap.get("werte") or {}).values():
+            nw = (row or {}).get("news")
+            if not nw:
+                continue
+            neu = False
+            for h in nw.get("schlagzeilen", []):
+                if h.get("zaehlt") is not False and ausgeschlossene_quelle(h, domains):
+                    h["zaehlt"] = False
+                    h["nicht_gezaehlt"] = "quelle_ausgeschlossen"
+                    neu = True
+            if neu:
+                zaehle(nw)
+                changed.append(k)
+    return sorted(set(changed))

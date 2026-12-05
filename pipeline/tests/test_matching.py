@@ -80,3 +80,17 @@ def test_news_ohne_kontextbegriff_sichtbar_aber_nicht_gezaehlt():
     assert m["artikel"] == 1 and len(m["ohne_kontext"]) == 2
     m2 = news.merge(m, {"artikel": 1, "schlagzeilen": [dict(titel["Podium im Volkshaus"], grund="name_im_artikel")]})
     assert [x["titel"] for x in m2["ohne_kontext"]] == ["Martin Huber eröffnet Bäckerei"]
+
+
+def test_quellen_ausschluss():
+    from channels import news
+    pol = {"titel": "Dachstuhlbrand - Polizei.news", "quelle": "Polizei.news", "url": "https://news.google.com/rss/articles/x",
+           "artikel_url": "https://polizei.news/2026/12/02/dachstuhlbrand/", "publiziert": "2026-12-02T08:00:00+00:00"}
+    nzz = {"titel": "Fehr im Kantonsrat - NZZ", "quelle": "NZZ", "url": "https://news.google.com/rss/articles/y",
+           "quelle_url": "https://www.nzz.ch", "publiziert": "2026-12-02T09:00:00+00:00"}
+    snaps = {"2026-12-02": {"werte": {"f": {"news": {"artikel": 2, "schlagzeilen": [pol, nzz]}}}}}
+    assert news.quellen_pruefen(snaps, {"_hinweis": "x", "polizei.news": "Grund"}) == ["2026-12-02"]
+    nw = snaps["2026-12-02"]["werte"]["f"]["news"]
+    assert nw["artikel"] == 1 and nw["treffer"] == 2
+    assert pol["zaehlt"] is False and pol["nicht_gezaehlt"] == "quelle_ausgeschlossen" and "zaehlt" not in nzz
+    assert news.quellen_pruefen(snaps, ["polizei.news"]) == []   # zweiter Lauf ändert nichts

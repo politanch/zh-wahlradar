@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "33 Festnahmen und rund 60 Wegweisungen: Mario Fehr dankt Zürcher Polizeikräften - Polizei.news",
@@ -21,9 +21,12 @@
       "kanal": "google_news",
       "artikel_url": "https://polizei.news/2026/11/21/33-festnahmen-und-rund-60-wegweisungen-mario-fehr-dankt-zuercher-polizeikraeften/",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      }
-    ]
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

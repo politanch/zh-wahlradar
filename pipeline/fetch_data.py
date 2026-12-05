@@ -180,7 +180,7 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
             sn = excerpts.snippet(blocks, p.get("suchbegriffe", []) + [p["name"]], int(cfg["kanaele"]["news"].get("ausschnitte", {}).get("zeichen", 240)))
             if not sn:
                 continue
-            neu = {kk: h[kk] for kk in ("titel", "quelle", "url", "publiziert", "kanal", "artikel_url") if kk in h}
+            neu = {kk: h[kk] for kk in ("titel", "quelle", "quelle_url", "url", "publiziert", "kanal", "artikel_url") if kk in h}
             neu.update(grund="name_im_artikel", kreuz_geprueft=True, ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok")
             if len(nw["schlagzeilen"]) < news.MAX_HEADLINES:
                 nw["schlagzeilen"].append(neu)
@@ -225,6 +225,9 @@ def main():
         changed, ok = live_run(cfg, days, snapshots, now, tz)
         if not ok:
             sys.exit("Alle Pflichtkanäle ausgefallen, kein Schreiben.")
+
+    # Treffer aus ausgeschlossenen Quellen (z. B. polizei.news) zählen nicht, bleiben aber sichtbar
+    changed += [k for k in news.quellen_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("quellen_ausschluss", {})) if k not in changed]
 
     cand, ts, medien = outputs.build(cfg, snapshots, now)
     cand["meta"]["pruefungen"] = checks.pruefen(cfg, snapshots)

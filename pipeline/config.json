@@ -43,6 +43,11 @@
         "ceid": "CH:de"
       },
       "rss_feeds": [],
+      "quellen_ausschluss": {
+        "_hinweis": "Domains, deren Treffer sichtbar bleiben, aber nicht zählen (Entscheid 05.12.2026)",
+        "polizei.news": "Portal für amtliche Mitteilungen, keine eigene Berichterstattung; Name oft nicht im Text",
+        "suaragarut.id": "ausländische Kopierseite"
+      },
       "backfill_tage": 14,
       "ausschnitte": {
         "enabled": true,
