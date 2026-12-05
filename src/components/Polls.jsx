@@ -2,11 +2,40 @@ import { useState } from 'react'
 import { fmtDate, fmtInt, fmtNum, fmtPct, listenWerte, plaetze } from '../lib/data.js'
 import { Notice, Panel, Section, Studie } from './ui.jsx'
 
+// Sortierbare Spalten der Vergleichstabelle. Erster Klick: absteigend (Name: A–Z), zweiter Klick: umgekehrt.
+const SPALTEN = { name: 'Name', umfrage: 'Umfrage', medien: 'Medien', wiki: 'Wikipedia' }
 
+function SortTh({ id, sort, setSort, title, label, extra, align = 'right' }) {
+  const aktiv = sort.key === id
+  const pfeil = aktiv ? (sort.dir === 'desc' ? '▼' : '▲') : '↕'
+  const klick = () => setSort((s) => s.key === id ? { key: id, dir: s.dir === 'desc' ? 'asc' : 'desc' } : { key: id, dir: id === 'name' ? 'asc' : 'desc' })
+  return (
+    <th style={{ textAlign: align }} title={title} aria-sort={aktiv ? (sort.dir === 'desc' ? 'descending' : 'ascending') : 'none'}>
+      <button type="button" onClick={klick} className={`cursor-pointer whitespace-nowrap font-semibold hover:text-head ${aktiv ? 'text-head' : ''}`} title={`Nach ${SPALTEN[id]} sortieren`}>
+        {label} <span aria-hidden className={aktiv ? '' : 'opacity-50'}>{pfeil}</span>
+      </button>
+      {extra && <> {extra}</>}
+    </th>
+  )
+}
+
+// Ausserhalb von Polls, damit ein Sortierklick die Tabelle nicht neu aufbaut (Fokus bleibt auf dem Knopf)
+function Rahmen({ kompakt, hinweis, wellen, wid, setWid, children }) {
+  if (kompakt) return <div className="mt-4">{children}</div>
+  return (
+    <Section title="Aufmerksamkeit und Umfrage" lead={hinweis}
+      right={wellen.length > 1 && (
+        <select className="min-h-10 rounded-md border border-line bg-bg px-3 text-[16px]" value={wid} onChange={(e) => setWid(e.target.value)} aria-label="Umfragewelle">
+          {wellen.map((x) => <option key={x.id} value={x.id}>{x.institut}, {fmtDate(x.publiziert)}</option>)}
+        </select>
+      )}>{children}</Section>
+  )
+}
 
 export default function Polls({ c, ts, polls, active, kompakt }) {
   const wellen = [...(polls.wellen || [])].sort((a, b) => b.publiziert.localeCompare(a.publiziert))
   const [wid, setWid] = useState(wellen[0]?.id)
+  const [sort, setSort] = useState({ key: 'umfrage', dir: 'desc' })
   const w = wellen.find((x) => x.id === wid)
   const am = c.wahl.absolutes_mehr
   const amLabel = am.status === 'schaetzung' ? `Absolutes Mehr (Schätzung, Stand ${fmtDate(am.stand)})` : 'Absolutes Mehr (amtlich)'
@@ -19,22 +48,22 @@ export default function Polls({ c, ts, polls, active, kompakt }) {
   const umf = Object.fromEntries(mit.map((p) => [p.id, w.werte[p.id]]))
   const med = listenWerte(ts, 'news', mit), wiki = listenWerte(ts, 'wikipedia', mit)
   const pu = plaetze(umf), pm = plaetze(med), pw = plaetze(wiki)
-  const zeilen = [...mit].sort((a, b) => umf[b.id] - umf[a.id])
+  const spalte = { umfrage: umf, medien: med, wiki }[sort.key]
+  const richtung = sort.dir === 'desc' ? -1 : 1
+  const zeilen = [...mit].sort((a, b) => {
+    if (sort.key === 'name') return richtung * a.name.localeCompare(b.name, 'de-CH')
+    const x = spalte[a.id], y = spalte[b.id]
+    if (x == null || y == null) return (x == null) - (y == null) || umf[b.id] - umf[a.id] // fehlende Werte immer unten
+    return richtung * (x - y) || umf[b.id] - umf[a.id]
+  })
+  const mitLinie = sort.key === 'umfrage' && sort.dir === 'desc'
   const hatMess = Object.values(med).some((v) => v != null) || Object.values(wiki).some((v) => v != null)
 
   const quellen = w.quelle_url && !w.quelle_url.startsWith('<') && (
     <><a className="underline" href={w.quelle_url}>Medienmitteilung</a>{w.quelle_bericht_url && <>, <a className="underline" href={w.quelle_bericht_url}>Kurzbericht (PDF)</a></>}</>
   )
-  const Rahmen = kompakt
-    ? ({ children }) => <div className="mt-4">{children}</div>
-    : ({ children }) => <Section title="Aufmerksamkeit und Umfrage" lead={hinweis}
-      right={wellen.length > 1 && (
-        <select className="min-h-10 rounded-md border border-line bg-bg px-3 text-[16px]" value={wid} onChange={(e) => setWid(e.target.value)} aria-label="Umfragewelle">
-          {wellen.map((x) => <option key={x.id} value={x.id}>{x.institut}, {fmtDate(x.publiziert)}</option>)}
-        </select>
-      )}>{children}</Section>
   return (
-    <Rahmen>
+    <Rahmen kompakt={kompakt} hinweis={hinweis} wellen={wellen} wid={wid} setWid={setWid}>
       {kompakt ? (
         <p className="mb-3 text-[13px] text-muted">
           {w.institut}{w.auftraggeber && !w.auftraggeber.startsWith('<') ? ` im Auftrag ${w.auftraggeber.replace(/^Zürcher/, 'der Zürcher')}` : ''}, Feldzeit {fmtDate(w.feldzeit_start)} bis {fmtDate(w.feldzeit_ende)}, n = {fmtInt(w.n)}, ±{fmtNum(w.fehlerbereich_prozentpunkte)} Pp. Wahlabsicht, bis zu 7 Namen möglich. {hinweis}{quellen && <> Quellen: {quellen}.</>}
@@ -67,15 +96,15 @@ export default function Polls({ c, ts, polls, active, kompakt }) {
           <table className="min-w-[640px]">
             <thead>
               <tr>
-                <th>Person</th>
-                <th style={{ textAlign: 'right' }}>Umfrage <Studie w={w} /></th><th style={{ textAlign: 'right' }}>Platz</th>
-                <th style={{ textAlign: 'right' }} title="Zugeordnete Medienmeldungen, letzte 7 Tage">Medien 7 T.</th><th style={{ textAlign: 'right' }}>Platz</th>
-                <th style={{ textAlign: 'right' }} title="Wikipedia-Seitenaufrufe, letzte 7 Tage">Wikipedia 7 T.</th><th style={{ textAlign: 'right' }}>Platz</th>
+                <SortTh id="name" sort={sort} setSort={setSort} align="left" label="Person" />
+                <SortTh id="umfrage" sort={sort} setSort={setSort} label="Umfrage" extra={<Studie w={w} />} /><th style={{ textAlign: 'right' }}>Platz</th>
+                <SortTh id="medien" sort={sort} setSort={setSort} title="Zugeordnete Medienmeldungen, letzte 7 Tage" label="Medien 7 T." /><th style={{ textAlign: 'right' }}>Platz</th>
+                <SortTh id="wiki" sort={sort} setSort={setSort} title="Wikipedia-Seitenaufrufe, letzte 7 Tage" label="Wikipedia 7 T." /><th style={{ textAlign: 'right' }}>Platz</th>
               </tr>
             </thead>
             <tbody>
               {zeilen.map((p, i) => {
-                const grenze = i > 0 && umf[zeilen[i - 1].id] >= am.wert_prozent && umf[p.id] < am.wert_prozent
+                const grenze = mitLinie && i > 0 && umf[zeilen[i - 1].id] >= am.wert_prozent && umf[p.id] < am.wert_prozent
                 return (
                   <tr key={p.id} className={grenze ? 'border-t-2 border-dashed border-ink' : ''}>
                     <td><a href={`#p-${p.id}`} className="flex items-center gap-2 whitespace-nowrap font-semibold"><span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: p.farbe }} aria-hidden />{p.name}</a></td>
@@ -87,7 +116,7 @@ export default function Polls({ c, ts, polls, active, kompakt }) {
               })}
             </tbody>
           </table>
-          <p className="px-3 py-2 text-[13px] text-muted">Sortiert nach Umfrage (<Studie w={w} klammer={false} />). Gestrichelte Linie: {amLabel} von {fmtPct(am.wert_prozent, 0)}. Fehlerbereich ±{fmtNum(w.fehlerbereich_prozentpunkte)} Pp. Medien und Wikipedia: aktuelle 7 Tage, nicht der Stand zur Feldzeit. * kein Wikipedia-Artikel. Gleiche Werte teilen sich den Platz.</p>
+          <p className="px-3 py-2 text-[13px] text-muted">{sort.key === 'umfrage' ? <>Sortiert nach Umfrage (<Studie w={w} klammer={false} />)</> : <>Sortiert nach {SPALTEN[sort.key]}</>}{sort.dir === 'asc' && sort.key !== 'name' ? ', aufsteigend' : ''}. Klick auf einen Spaltenkopf ändert die Sortierung. {mitLinie ? <>Gestrichelte Linie: {amLabel} von {fmtPct(am.wert_prozent, 0)}. </> : <>{amLabel}: {fmtPct(am.wert_prozent, 0)}. </>} Fehlerbereich ±{fmtNum(w.fehlerbereich_prozentpunkte)} Pp. Medien und Wikipedia: aktuelle 7 Tage, nicht der Stand zur Feldzeit. * kein Wikipedia-Artikel. Gleiche Werte teilen sich den Platz.</p>
         </div>
       )}
       {!kompakt && <p className="mt-3 text-[14px] text-muted">In einer Majorzwahl können Wählende mehrere Namen aufschreiben. Umfragewerte summieren sich darum nicht zu 100 % und stehen auf einer anderen Skala als Medien- und Wikipedia-Zahlen.</p>}
