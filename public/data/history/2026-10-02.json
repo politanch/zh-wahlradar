@@ -1,0 +1,129 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-10-02",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 23,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 2381,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 24,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 28,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 12,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": null
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": null
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "failed",
+   "fehler": "keine Daten für Bezugstag"
+  },
+  "meta_ads": {
+   "status": "disabled",
+   "fehler": null,
+   "token_gueltig": null,
+   "hinweis": "Meta-Verifizierung ausstehend"
+  }
+ },
+ "aktualisiert": "2026-11-28T23:15:07+01:00",
+ "config_version": 2
+}

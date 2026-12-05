@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-24",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 17,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Mario Fehr präsentiert neuen Bericht zur Alterspolitik im Kanton Zürich - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeHlOWnpTR2xHYm03alVLZU5YaUxVWjV6NHllaFRQeDNnNUZZTUtXYUJncG0wOE00THIyeGlDb0VhanAxRTBjZWU3RVliSHFma2lwaTBuckhJRWhWUW5Za2g3cnlPV1REZDRSMjZDUnlLQzFiZFhJNC1VWjJzaTVJM0MtWURFRFJHckpnYnQ1T3ZxS01RWk11TW9xM0I4UGRaZ2xPMklJSkNoVFNiMzlWd2xUbUM?oc=5",
+      "publiziert": "2026-11-24T15:09:19+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/mario-fehr-praesentiert-neue-zuercher-alterspolitik-ld.4273300",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Alterspolitik im Kanton: Bedürfnisse der älteren Menschen stehen im Fokus - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHVlMU9qdVJfWmg1UTFVbERRbTdBN0hyWkRQU2podldNMFVOdHRkakxnREkzd2RCb19SNF96M2l1S0REVjFJb1E2S2RXY2ZqU21KMFVhdDJaVnd5b0VVaks3TlcxSEZyTVplMFg1eHhSc1dFdXJ2MzlScDdaVk5oR2FUc0VqR1QxdFZWVlZ3eFM4ekgwZkxfMkZaMjJtb09kd0MzekxEZmxMQkwyV2FhVGFUUzFvNk9NYXprMTR5Tzc3M0FPd2xiMl9QZncxREwySjFlS29MYVRaM28?oc=5",
+      "publiziert": "2026-11-24T09:18:44+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/11/alterspolitik-im-kanton-beduerfnisse-der-aelteren-menschen-stehen-im-fokus.html",
+      "ausschnitt": "… älteren Mitbürgerinnen und Mitbürger sind uns wichtig», betonte Sicherheitsdirektor Mario Fehr bei der Präsentation des Berichts und der Erkenntnisse daraus heute vor den Medien: «Eine zeitgemässe Alterspolitik muss die Vielfalt …",
+      "ausschnitt_name": [
+       86,
+       96
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Mit Handschlag und Gelübde: Mario Fehr nimmt erfahrene Polizisten ins Korps auf - Polizeinews.ch",
+      "quelle": "Polizeinews.ch",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnY1UENUX1RWY1U4Z3Y2a3owb2ttaVlhaW52LUdwNVNMMHhrdkxxRnMxUDdiOFJVTVFBTUdUNHFxZFBLb29LSHJiU0JZdk9FNkY5eUlDZTc1bXlLek5UVkcyTmwtU3hycWUzQzZuLVNRcl96QnZYVkp3c3RhM3pZTzBoRE5zSWt6WVJ2RmZubVRJY2NtU1M0dXpub2pTRExVMzZma1ZDUnl4Q0tmcTNOOE9kWExicEhwX3c?oc=5",
+      "publiziert": "2026-11-24T21:41:39+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.polizeinews.ch/2026/11/24/mit-handschlag-und-geluebde-mario-fehr-nimmt-erfahrene-polizisten-ins-korps-auf/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 31,
+    "bots": 20,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "«Zäme für Züri»: Zürcher Handelskammer unterstützt das bürgerliche Fünferticket - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT01kWlRYdDVQZnRTa1J3MkFSWlJoS0IxV2FoMFZTbFd2aHR0Y2M2UTlEcG9ZTENnQnI0MWZselFaeU1RaUlWMVRVR0RsR0tXbW5fSFZERjd4aG1MczhlbGduMzUycm5wdEhLTFFXWTdnTTI3WHU4VEdDMnVYLVU4Q1FOX0R3TlpHVzFvUFo1cUJKUnMyUmlVT3pXRWlhcTJXTkM1cDJFXzkycEN2eV9yWk5hSG9nM3FlVV9LODlJdUduZmk3UU1CRUV2R3gzaGFzZFhfbw?oc=5",
+      "publiziert": "2026-11-24T14:50:14+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/zaeme-fuer-zueri-zuercher-handelskammer-unterstuetzt-das-buergerliche-fuenferticket.html",
+      "ausschnitt": "… «Zäme für Züri» für das gemeinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an. Die …",
+      "ausschnitt_name": [
+       82,
+       96
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "GZO-Poker: Der Kanton ist die grosse Unbekannte - Medinside",
+      "quelle": "Medinside",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYVpXSF9DWFhaSXRMZHVjY21fc3M4a1phdkJqWU1hd2VqLTZZQWRxaFJPUEZKTVdUVTMxdWJhcTJRRTRTdXNIaW9aMjl0dmJSMnZPenNQV0Z6V2gxR2gtb3R4LVJfSHlxaEY0WTA2Tms2dFdxWnZTMkNISnE1dDFaTkl3VENwRngzaVA4?oc=5",
+      "publiziert": "2026-11-24T01:51:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/gzo-poker-der-kanton-ist-die-grosse-unbekannte-20261124",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 49,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Zäme für Züri»: Zürcher Handelskammer unterstützt das bürgerliche Fünferticket - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT01kWlRYdDVQZnRTa1J3MkFSWlJoS0IxV2FoMFZTbFd2aHR0Y2M2UTlEcG9ZTENnQnI0MWZselFaeU1RaUlWMVRVR0RsR0tXbW5fSFZERjd4aG1MczhlbGduMzUycm5wdEhLTFFXWTdnTTI3WHU4VEdDMnVYLVU4Q1FOX0R3TlpHVzFvUFo1cUJKUnMyUmlVT3pXRWlhcTJXTkM1cDJFXzkycEN2eV9yWk5hSG9nM3FlVV9LODlJdUduZmk3UU1CRUV2R3gzaGFzZFhfbw?oc=5",
+      "publiziert": "2026-11-24T14:50:14+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/zaeme-fuer-zueri-zuercher-handelskammer-unterstuetzt-das-buergerliche-fuenferticket.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an. Die angekündigten Wegzüge von Vontobel und Cembra Money …",
+      "ausschnitt_name": [
+       73,
+       92
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1792.0,
+    "impressionen_min": 155000.0,
+    "impressionen_max": 184992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Zäme für Züri»: Zürcher Handelskammer unterstützt das bürgerliche Fünferticket - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT01kWlRYdDVQZnRTa1J3MkFSWlJoS0IxV2FoMFZTbFd2aHR0Y2M2UTlEcG9ZTENnQnI0MWZselFaeU1RaUlWMVRVR0RsR0tXbW5fSFZERjd4aG1MczhlbGduMzUycm5wdEhLTFFXWTdnTTI3WHU4VEdDMnVYLVU4Q1FOX0R3TlpHVzFvUFo1cUJKUnMyUmlVT3pXRWlhcTJXTkM1cDJFXzkycEN2eV9yWk5hSG9nM3FlVV9LODlJdUduZmk3UU1CRUV2R3gzaGFzZFhfbw?oc=5",
+      "publiziert": "2026-11-24T14:50:14+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/zaeme-fuer-zueri-zuercher-handelskammer-unterstuetzt-das-buergerliche-fuenferticket.html",
+      "ausschnitt": "… FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an. Die angekündigten Wegzüge von Vontobel und Cembra Money Bank sowie der …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 300.0,
+    "ausgaben_max": 597.0,
+    "impressionen_min": 26000.0,
+    "impressionen_max": 36997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.337,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Zäme für Züri»: Zürcher Handelskammer unterstützt das bürgerliche Fünferticket - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT01kWlRYdDVQZnRTa1J3MkFSWlJoS0IxV2FoMFZTbFd2aHR0Y2M2UTlEcG9ZTENnQnI0MWZselFaeU1RaUlWMVRVR0RsR0tXbW5fSFZERjd4aG1MczhlbGduMzUycm5wdEhLTFFXWTdnTTI3WHU4VEdDMnVYLVU4Q1FOX0R3TlpHVzFvUFo1cUJKUnMyUmlVT3pXRWlhcTJXTkM1cDJFXzkycEN2eV9yWk5hSG9nM3FlVV9LODlJdUduZmk3UU1CRUV2R3gzaGFzZFhfbw?oc=5",
+      "publiziert": "2026-11-24T14:50:14+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/zaeme-fuer-zueri-zuercher-handelskammer-unterstuetzt-das-buergerliche-fuenferticket.html",
+      "ausschnitt": "… Züri» für das gemeinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an. Die angekündigten Wegzüge …",
+      "ausschnitt_name": [
+       88,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Zäme für Züri»: Zürcher Handelskammer unterstützt das bürgerliche Fünferticket - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT01kWlRYdDVQZnRTa1J3MkFSWlJoS0IxV2FoMFZTbFd2aHR0Y2M2UTlEcG9ZTENnQnI0MWZselFaeU1RaUlWMVRVR0RsR0tXbW5fSFZERjd4aG1MczhlbGduMzUycm5wdEhLTFFXWTdnTTI3WHU4VEdDMnVYLVU4Q1FOX0R3TlpHVzFvUFo1cUJKUnMyUmlVT3pXRWlhcTJXTkM1cDJFXzkycEN2eV9yWk5hSG9nM3FlVV9LODlJdUduZmk3UU1CRUV2R3gzaGFzZFhfbw?oc=5",
+      "publiziert": "2026-11-24T14:50:14+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/zaeme-fuer-zueri-zuercher-handelskammer-unterstuetzt-das-buergerliche-fuenferticket.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… gemeinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an. Die …",
+      "ausschnitt_name": [
+       91,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-12-01T19:58:15+01:00",
+ "config_version": 2
+}
