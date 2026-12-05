@@ -9,6 +9,7 @@ import Paid from './components/Paid.jsx'
 import Detail from './components/Detail.jsx'
 import Method from './components/Method.jsx'
 import Media from './components/Media.jsx'
+import Rueckblick, { useRueckblicke } from './components/Rueckblick.jsx'
 
 const TABS = [
   ['uebersicht', 'Übersicht'],
@@ -17,6 +18,8 @@ const TABS = [
   ['werbung', 'Werbung'],
   ['methodik', 'Methode'],
 ]
+// Tab «Rückblick» erscheint erst, wenn mindestens eine Ausgabe freigegeben ist
+const TAB_RUECKBLICK = ['rueckblick', 'Rückblick']
 
 function useHash() {
   const read = () => (typeof location !== 'undefined' ? location.hash.slice(1) : '') || 'uebersicht'
@@ -58,6 +61,7 @@ export default function App() {
   const [error, setError] = useState(null)
   const route = useHash()
   const [dark, toggleTheme] = useTheme()
+  const rueckblicke = useRueckblicke()
 
   useEffect(() => { loadAll().then(setData).catch((e) => setError(e.message)) }, [])
 
@@ -79,7 +83,9 @@ export default function App() {
   const stale = c.meta.letzter_bezugstag && daysBetween(c.meta.letzter_bezugstag) > 2
   const personId = route.startsWith('p-') ? route.slice(2) : null
   const mediaId = route.startsWith('medien-') ? route.slice(7) : null
-  const tab = personId ? null : mediaId ? 'medien' : route === 'umfrage' ? 'uebersicht' : (TABS.find(([k]) => k === route)?.[0] ?? 'uebersicht')
+  const rbDatum = route.startsWith('rueckblick-') ? route.slice(11) : null
+  const tabs = rueckblicke.length ? [...TABS.slice(0, 4), TAB_RUECKBLICK, ...TABS.slice(4)] : TABS
+  const tab = personId ? null : mediaId ? 'medien' : rbDatum ? 'rueckblick' : route === 'umfrage' ? 'uebersicht' : (tabs.find(([k]) => k === route)?.[0] ?? 'uebersicht')
 
   return (
     <div className="min-h-screen">
@@ -101,7 +107,7 @@ export default function App() {
               </span>
             </a>
             <nav aria-label="Ansichten" className="nav-fade -mx-1 flex max-w-full gap-0.5 overflow-x-auto px-1 pb-1">
-              {TABS.map(([k, l]) => (
+              {tabs.map(([k, l]) => (
                 <a key={k} href={`#${k}`} aria-current={tab === k ? 'page' : undefined}
                   className={`shrink-0 whitespace-nowrap rounded-full px-3 py-2 text-[14px] font-semibold no-underline sm:px-3.5 sm:py-2.5 ${tab === k ? 'bg-head text-bg' : 'text-head hover:bg-zone'}`}>
                   {l}
@@ -130,6 +136,13 @@ export default function App() {
                   Was es nicht zeigt: wer gewinnt. Wer oft genannt wird, ist noch nicht gewählt. Aufmerksamkeit steigert die Bekanntheit, ist aber keine Zustimmung, denn auch Kritik sorgt für Klicks und Schlagzeilen.
                   {' '}<strong className="text-ink">Experimentell:</strong> Die Werte zeigen Tendenzen, keine exakten Messungen. <a className="underline" href="#methodik">Methode und Grenzen</a>
                 </p>
+                {rueckblicke[0] && (
+                  <a href="#rueckblick" className="mt-4 flex items-baseline gap-3 rounded-md border border-line px-4 py-3 no-underline hover:border-brand">
+                    <span className="shrink-0 text-[12px] font-bold uppercase tracking-[0.1em] text-brand">Rückblick</span>
+                    <span className="text-[16px] font-semibold text-head">{rueckblicke[0].titel}</span>
+                    <span className="ml-auto hidden shrink-0 text-[13px] text-muted sm:inline">bis {fmtDate(rueckblicke[0].datum)} →</span>
+                  </a>
+                )}
               </div>
             )}
             {!hasData(ctx.ts) && (
@@ -148,6 +161,7 @@ export default function App() {
           {tab === 'werbung' && <Paid {...ctx} />}
           {tab === 'methodik' && <Method {...ctx} />}
           {tab === 'medien' && <Media {...ctx} person={mediaId} />}
+          {tab === 'rueckblick' && <Rueckblick liste={rueckblicke} datum={rbDatum} />}
           {personId && <Detail {...ctx} id={personId} />}
         </div>
       </main>

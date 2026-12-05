@@ -46,7 +46,7 @@ jobs:
         run: |
           if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::Secret ANTHROPIC_API_KEY fehlt"; exit 1; fi
           pip install -q anthropic==2.17.0
-          ZIEL=$(python pipeline/analyse/entwurf.py ${BIS:+--bis "$BIS"} --aus analysen)
+          ZIEL=$(python pipeline/analyse/entwurf.py ${BIS:+--bis "$BIS"} --aus public/rueckblick)
           echo "ziel=$ZIEL" >> "$GITHUB_OUTPUT"
           echo "tag=$(basename "$ZIEL")" >> "$GITHUB_OUTPUT"
       - name: Als Pull Request zur Freigabe vorlegen
@@ -60,9 +60,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$ZWEIG"
-          git add "$ZIEL"
+          git add "$ZIEL" public/rueckblick/index.json
           git commit -m "analyse: Entwurf bis $TAG"
           git push -f origin "$ZWEIG"
-          TEXT="Automatischer Entwurf des Zweiwochen-Rückblicks bis $TAG. Bitte lesen, Links stichprobenartig prüfen, im PR direkt bearbeiten und erst dann mergen. Alle Zahlen stammen aus \`$ZIEL/fakten.json\`; die Prüfung hat keine Ziffer ausserhalb der Fakten gefunden. cc @tlorusso"
+          TEXT="Automatischer Entwurf des Zweiwochen-Rückblicks bis $TAG. Bitte lesen, Links stichprobenartig prüfen, im PR direkt bearbeiten und erst dann mergen. Mergen publiziert den Text im Tab «Rückblick». Alle Zahlen stammen aus \`$ZIEL/fakten.json\`; die Prüfung hat keine Ziffer ausserhalb der Fakten gefunden. cc @tlorusso"
           gh pr create --base main --head "$ZWEIG" --title "Analyse-Entwurf bis $TAG" --body "$TEXT" \
             || gh issue create --title "Analyse-Entwurf bis $TAG" --body "$TEXT (PR konnte nicht automatisch erstellt werden: Zweig $ZWEIG)"

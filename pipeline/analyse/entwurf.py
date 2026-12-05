@@ -122,7 +122,7 @@ Aufrufe von Menschen (ohne erkannte Bots); ohne Artikel und daher ohne Wert: {f[
 Medien zählt Beiträge, die Google News findet, vollständig erst ab {f['medien.start']['anzeige']}; bei häufigen Namen sind Fehlzuordnungen
 möglich. Werbung zeigt, was die Meta-Werbebibliothek für Zürich ausweist, Beträge als Spannen.
 
-Alle Zahlen wurden aus den offenen Daten gerechnet ([Fakten zu diesem Text](fakten.json), [Daten und Code]({REPO})),
+Alle Zahlen wurden aus den offenen Daten gerechnet ([Fakten zu diesem Text]({SEITE}rueckblick/{daten['zeitraum']['ende']}/fakten.json), [Daten und Code]({REPO})),
 jede ist mit ihrer Quelle verlinkt. Den Text hat ein Sprachmodell (Claude) aus diesen Fakten entworfen;
 eine Person von politan hat ihn geprüft und freigegeben. Fehler bitte an [politan]({REPO}/issues).
 """
@@ -139,13 +139,24 @@ def baue(daten: dict, text: str) -> str:
     return kopf + f"# {titel}\n\n" + setze_ein(text, daten["fakten"]).strip() + "\n\n" + hinweis(daten)
 
 
+def trage_ein(pfad: Path, daten: dict, md: str):
+    """Ausgabe ins Archiv der Seite aufnehmen (sichtbar erst, wenn der PR gemergt ist)."""
+    idx = json.loads(pfad.read_text(encoding="utf-8")) if pfad.exists() else {"ausgaben": []}
+    titel = re.search(r'^titel: "(.*)"$', md, re.M).group(1)
+    z = daten["zeitraum"]
+    eintrag = {"datum": z["ende"], "titel": titel, "zeitraum": [z["start"], z["ende"]]}
+    idx["ausgaben"] = sorted([e for e in idx["ausgaben"] if e["datum"] != z["ende"]] + [eintrag],
+                             key=lambda e: e["datum"], reverse=True)
+    pfad.write_text(json.dumps(idx, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--daten", default="public/data")
     ap.add_argument("--bis", default=None)
     ap.add_argument("--text", help="Platzhaltertext aus Datei statt vom Modell (zum Testen)")
-    ap.add_argument("--aus", default="analysen")
+    ap.add_argument("--aus", default="public/rueckblick")
     a = ap.parse_args()
 
     daten = rechne(Path(a.daten), a.bis)
@@ -167,7 +178,9 @@ def main():
     ziel.mkdir(parents=True, exist_ok=True)
     (ziel / "fakten.json").write_text(json.dumps(daten, ensure_ascii=False, indent=1), encoding="utf-8")
     (ziel / "platzhalter.md").write_text(text, encoding="utf-8")
-    (ziel / "index.md").write_text(baue(daten, text), encoding="utf-8")
+    md = baue(daten, text)
+    (ziel / "index.md").write_text(md, encoding="utf-8")
+    trage_ein(Path(a.aus) / "index.json", daten, md)
     print(ziel)
 
 
