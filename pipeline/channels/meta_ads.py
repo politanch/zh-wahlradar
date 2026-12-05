@@ -158,6 +158,7 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
     ads: dict[str, dict] = {}
     owners: dict[str, set[str]] = {}
     eigene = {i for p in persons for i in (p.get("meta_page_ids") or [])}
+    neue_seiten: dict[str, dict] = {}  # Seiten mit Kandidierendennamen, deren ID nicht hinterlegt ist
     try:
         for p in persons:
             ids = list(p.get("meta_page_ids") or [])
@@ -169,7 +170,13 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
                 for ad in _get_all(s, url, dict(base, search_terms=term[:100], search_type="KEYWORD_EXACT_PHRASE"), token, cfg.get("pause_sekunden", 2)):
                     if ad.get("page_id") in eigene:
                         continue  # Anzeige einer eigenen Kandidierendenseite gehört nur dieser Person
-                    text = " ".join(ad.get("ad_creative_bodies") or [])
+                    # Der Name kann auch nur im Seitennamen oder bei «Bezahlt von» stehen (z. B. neue eigene Seite,
+                    # deren Anzeigentext den Namen nicht nennt). Deshalb diese Felder mitprüfen.
+                    text = " ".join([*(ad.get("ad_creative_bodies") or []), *(ad.get("ad_creative_link_titles") or []),
+                                     ad.get("page_name") or "", ad.get("bylines") or ""])
+                    for pid in assign(ad.get("page_name") or "", persons, global_ctx):
+                        if ad.get("page_id"):
+                            neue_seiten.setdefault(ad["page_id"], {"page_name": ad.get("page_name"), "person": pid})
                     for pid in assign(text, persons, global_ctx):
                         ads[ad["id"]] = ad
                         owners.setdefault(ad["id"], set()).add(pid)
@@ -249,4 +256,5 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
             row["anteil_zh"] = round(sum(zh) / len(zh), 4) if zh else None
             werte[k][p["id"]] = row
     return werte, {"status": "ok", "fehler": None, "token_gueltig": True,
-                   "anzeigen_geliefert": geliefert, "anzeigen_aus_frueheren_laeufen": nachgetragen}
+                   "anzeigen_geliefert": geliefert, "anzeigen_aus_frueheren_laeufen": nachgetragen,
+                   "seiten_ohne_hinterlegte_id": [dict(page_id=k, **v) for k, v in sorted(neue_seiten.items())]}

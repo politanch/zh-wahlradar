@@ -123,3 +123,24 @@ def test_archiv_volltext_in_ads_datensatz():
              "2026-11-02": {"werte": {"a": {"meta_ads": {"anzeigen": [alt]}}}}}
     r = build_ads(cfg, snaps, datetime(2026, 11, 3))["anzeigen"][0]
     assert r["texte"] == neu["texte"] and r["link_titel"] == ["Jetzt wählen"] and r["anteil_zh"] == 0.9
+
+
+class _SessionNeueSeite:
+    """Neue eigene Seite: Anzeigentext ohne Namen, Name nur im Seitennamen."""
+    def get(self, url, params=None, timeout=None):
+        return _Resp({"data": [{
+            "id": "7", "page_id": "p9", "page_name": "Anna Müller", "bylines": "Anna Müller",
+            "ad_delivery_start_time": "2026-11-20", "ad_creative_bodies": ["Am 8. März in den Regierungsrat!"],
+            "spend": {"lower_bound": "0", "upper_bound": "99"}, "impressions": {"lower_bound": "0", "upper_bound": "999"},
+            "currency": "CHF", "publisher_platforms": ["FACEBOOK"],
+        }]})
+
+
+def test_neue_seite_ohne_namen_im_text_wird_erkannt(monkeypatch):
+    from datetime import date
+    monkeypatch.setenv("META_ACCESS_TOKEN", "SECRET")
+    persons = [{"id": "a", "suchbegriffe": ["Anna Müller"], "meta_page_ids": []}]
+    werte, st = fetch(persons, [date(2026, 11, 20)], {"enabled": True, "pause_sekunden": 0}, [], date(2026, 10, 1),
+                      session=_SessionNeueSeite())
+    assert werte["2026-11-20"]["a"]["anzeigen_aktiv"] == 1
+    assert st["seiten_ohne_hinterlegte_id"] == [{"page_id": "p9", "page_name": "Anna Müller", "person": "a"}]
