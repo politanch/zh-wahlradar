@@ -110,7 +110,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 1,
     "schlagzeilen": [
      {
       "titel": "Stefan Büsser empfängt Guy Parmelin - SRF",
@@ -121,7 +121,11 @@
       "kanal": "google_news",
       "artikel_url": "https://www.srf.ch/play/tv/late-night-switzerland/video/mit-guy-parmelin?urn=urn:srf:video:a3797478-a8b0-4478-aa94-80416ccb79f3",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "video_urn": "urn:srf:video:a3797478-a8b0-4478-aa94-80416ccb79f3",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
      },
      {
       "titel": "Dorfleben: Flughafen Zürich: Bilaterale III: Arbeitgeber diskutieren Auswirkungen auf die Schweizer Wirtschaft - Tages-Anzeiger",
@@ -139,7 +143,8 @@
       "ausschnitt_status": "ok",
       "kreuz_geprueft": true
      }
-    ]
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 3,

@@ -98,7 +98,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "mit Christian Jott Jenny - SRF",
@@ -109,7 +109,11 @@
       "kanal": "google_news",
       "artikel_url": "https://www.srf.ch/play/tv/late-night-switzerland/video/mit-christian-jott-jenny?urn=urn%3Asrf%3Avideo%3A30991547-d03f-4db9-bc4f-bbb090b30bf1",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "video_urn": "urn:srf:video:30991547-d03f-4db9-bc4f-bbb090b30bf1",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
      },
      {
       "titel": "Stefan Büsser empfängt Christian Jott Jenny - SRF",
@@ -120,9 +124,14 @@
       "kanal": "google_news",
       "artikel_url": "https://www.srf.ch/play/tv/late-night-switzerland/video/mit-christian-jott-jenny?urn=urn:srf:video:30991547-d03f-4db9-bc4f-bbb090b30bf1",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "video_urn": "urn:srf:video:30991547-d03f-4db9-bc4f-bbb090b30bf1",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
      }
-    ]
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 7,

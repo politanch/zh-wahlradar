@@ -251,7 +251,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "Die letzte Folge (Staffel 2026, Folge 8) - SRF",
@@ -262,9 +262,14 @@
       "kanal": "google_news",
       "artikel_url": "https://www.srf.ch/play/tv/die-sendung-des-monats/video/die-letzte-folge?urn=urn:srf:video:45b4622c-b49b-44d8-baba-f7daaecfe5d9",
       "ausschnitt_status": "nicht_im_text",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "video_urn": "urn:srf:video:45b4622c-b49b-44d8-baba-f7daaecfe5d9",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
      }
-    ]
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,

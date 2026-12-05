@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-04",
+ "erstellt": "2026-12-05T14:58:41+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 16,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Kommentar: Gut, verzichtet Zürich auf höhere Unterstützung für Ukraine-Flüchtlinge - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmhjT3piSS1YbHdpT3BZblZURjljQTQ2ZkpqRGJkUS1faWxLeXRTaTMxSzVHSXdieGlBU19sTE5VSGM4M2lLWnpnWGJxODJWRUpocmkzaXpvYnI2V3p0SWF3bzlhVERHS0pia29RTDdtVFE0RmhCUW8ycFRvbEJ5WnY5YUlDY2l4QTQ4NTFJdklkU0V6V1Bfd2RPeFdaNHA4NkJYbVMyTWRob04walFvNA?oc=5",
+      "publiziert": "2026-12-04T04:02:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/meinung/gut-verzichtet-zuerich-auf-mehr-unterstuetzung-fuer-ukraine-fluechtlinge-ld.10082077",
+      "ausschnitt": "… kommen: Die Mehrheit des Zürcher Kantonsparlaments ist dem Antrag von Sozialdirektor Mario Fehr (parteilos) gefolgt und hat das Sozialhilfegesetz angepasst. Schutzbedürftige werden im Kanton Zürich weiterhin nach tieferen Ansätzen …",
+      "ausschnitt_name": [
+       87,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Als Metallbehälter deklariert: Zoll entdeckt eine Tonne Marihuana in Fracht aus Bangkok - Polizei.news",
+      "quelle": "Polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM2Y2V09abWtLeHJWUUphdUJnUHA5cjRBLVRKblhEU3JhazUxaFRzYS1BZlZtUDR1bFRNMWV3ZEp2el9RUHJJZFF0US1zUDFOYXNZY1JxYUhMWXl3bS1rU29ZcWo3QVFuNVJQVmlNX1ptdlRnd3pHd0liSS1HZDdlRzhNTVdMQVRIaGdnNzFaN0tHd2gwdFFyZTdrZzZISmp0ejZsY2JWUVRCNHRvV0pDV3JpWV84bF9OUDdEYw?oc=5",
+      "publiziert": "2026-12-04T14:30:57+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/04/als-metallbehaelter-deklariert-zoll-entdeckt-eine-tonne-marihuana-in-fracht-aus-bangkok/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 23,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Das ist bisher in der Wetziker Spitalkrise passiert - ZO-Online",
+      "quelle": "ZO-Online",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmFMRTdBRU5nTmV3WERpeEJXSEp3dlkxWFcyUk8zWmhIOFdvaEpaRGFsZW11cGozNENncGZHMnc0OW1aT0N5VFZxbHRveTlMbTFDSTVxbWwzMWIzVm5pZjYxR0hCMmpGYkdqZWdmc19xTVExMFRqOHQ0V2d4Ync1S05rMVBNeGFoYmlmSFUwa18tZHltVGs3WlRiVjFaYzA?oc=5",
+      "publiziert": "2026-12-04T15:17:02+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zo-online.ch/gesundheit/2026-12-04/das-ist-bisher-in-der-wetziker-spitalkrise-passiert",
+      "ausschnitt": "… Lage des Spitals beurteilen und Sanierungsoptionen prüfen. Gesundheitsdirektorin Natalie Rickli (SVP) legt offen, dass das Spital bereits vor zwei Jahren die Eigenkapitalquote nicht erfüllt hatte und deshalb darlegen musste, dass …",
+      "ausschnitt_name": [
+       83,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Aeschi, ein WEF-Jünger von Klaus Schwab - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjUyU1V2UDEtX21aLUtsTUxDUFMweFpJS0hBcnY5TW5NX2p3dkxodXJTdDRRUFAxOU5Lby1DWXZKWjhMZFFWd0xLeUhKNUh3d2k1eDkwX2RUZXNDUTF6YzJ6OGgyem85dnZ5UkljaFhJemdKMmNIZlNxTzlTbWZaVlB3ZDZLWGc?oc=5",
+      "publiziert": "2026-12-04T11:53:51+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/04/aeschi-ein-wef-juenger-von-klaus-schwab/",
+      "ausschnitt": "… Politlandschaft gehören Pascale Bruderer (SP, ehemalige Nationalrats-Präsidentin), Natalie Rickli (SVP, Regierungsrätin Zürich), Christa Markwalder (FDP, ehemalige Nationalrätin) dazu. Unter den Mitgliedschaften fehlt auf Aeschis …",
+      "ausschnitt_name": [
+       85,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 13,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 37,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1200.0,
+    "ausgaben_max": 1992.0,
+    "impressionen_min": 168000.0,
+    "impressionen_max": 197992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Bundesrat will Asylverfahren mit umstrittenem Mittel straffen - Radio BeO",
+      "quelle": "Radio BeO",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDI0QTlRcXAxd3VXMFM3UnhFWGprZ3NyWkdoZGdQb2ZkMmhRS2Q1XzBJY05ZRDZTVFZ5LTY2ZU5LSHFmVEI3M2VXZE92UHgwNjBBaDlNcU5RdGdPTlNkV0xkOWl1dDJRMzhhSHRva2ozNm1ZMzJGaDVUS181a1p4ckZZZEJONFh3RnF6QU5Cdw?oc=5",
+      "publiziert": "2026-12-04T16:38:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.radiobeo.ch/bundesrat-will-asylverfahren-mit-umstrittenem-mittel-straffen/",
+      "ausschnitt": "… und lange Pendenzen bremsten die Gemeinden. Der Delegierte des Städteverbands, Nicolas Galladé, verwies auf Fortschritte und eine um zehn Prozent höhere Erwerbstätigenquote drei Jahre nach Einreise. Schon kurz nach Bekanntgabe …",
+      "ausschnitt_name": [
+       81,
+       96
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wahlen in Uster, Dübendorf, Wetzikon, Wädenswil und Kloten: Das steht auf dem Spiel - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTG1BTVM0Y3RjYUMyaVNJa3prUENjUlBRRFRUdTJwTXZySjJBZkdJUXN4YVZKSC0wQUtuZ1lDaFdNLXkwY2xVUTg1RHMxSEF6REV1aENwN0ZGVTgwM256Z0lNTFZWX1hFaE1SQmxSX1o4eE90MWt6djFrUlV6LVM5QjVDZXE5eHJCRjhydHdiV29vc1BuRFRiU0dzbTVvQXdTZEwtZUlvTWh5dw?oc=5",
+      "publiziert": "2026-12-04T21:15:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 4,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 994.0,
+    "impressionen_min": 126000.0,
+    "impressionen_max": 151994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6652,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Regierungsratskandidat Martin Huber auf Besuch bei der FDP-Schlieren - Aargauer Zeitung",
+      "quelle": "Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQy1kcFRvT3BLR1BuWFc4TU5MQ2w0MlM2Q2RWUF8xbE5IbjhpQ3RGdUgyaVpEWVU5dWtWWkZDc1d1VkV3LUFmQjJlWXctWWNlZVRlTE9wR2pVVDRJcFBNMERPRjlnZm5hTUJIRm1FTTM5Z1N0WkNiUEtGRmdtZEpKV0lva0t0eVRLRUlfZm1uR3d2Sjc4Sm4yQmVaOEZQN1Uzd1paYTY3MktEb2lQQy1IWjh6MG91SDlHVTg0OTBHWkxURkNR?oc=5",
+      "publiziert": "2026-12-04T14:40:40+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 27,
+   "anzeigen_aus_frueheren_laeufen": 0
+  }
+ },
+ "aktualisiert": "2026-12-05T14:58:41+01:00",
+ "config_version": 2
+}
