@@ -152,8 +152,17 @@ export const videoAb = (url, s) => {
   } catch { return url }
 }
 
+// Treffer ohne Ausschnitt: zählen weiter, aber der Beleg fehlt (meist Paywall)
+const OHNE_BELEG = {
+  nicht_im_text: 'Name nicht im frei lesbaren Text',
+  nicht_erreichbar: 'Artikel nicht abrufbar, Name nicht geprüft',
+}
+
 export function Excerpt({ h }) {
-  if (!h.ausschnitt) return null
+  if (!h.ausschnitt) {
+    const hinweis = OHNE_BELEG[h.ausschnitt_status]
+    return hinweis ? <p className="mt-1 text-[12px] italic text-muted" title="Google News hat den Namen gefunden; im frei abrufbaren Text steht er nicht.">{hinweis}</p> : null
+  }
   const [a, b] = h.ausschnitt_name || [0, 0]
   const t = h.ausschnitt
   const untertitel = h.ausschnitt_quelle === 'untertitel' && h.zeitstelle != null
