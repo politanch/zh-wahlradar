@@ -38,14 +38,21 @@ Harte Regeln:
 4. Bei Personen mit kontext_pflicht=true sind Medienzählungen unsicherer (häufiger Name); erwähne das,
    wenn du ihre Medienwerte nennst. Kleine Werte (unter etwa zwanzig Aufrufen am Tag) nicht dramatisieren.
 5. Werbeausgaben sind Spannen von Meta; nenne sie immer als Spanne. Keine Warnungen oder Vorwürfe.
-6. Ton: nüchtern, kurz, Schweizer Rechtschreibung (ss statt ß). Kein Clickbait.
 
-Format (Markdown, ohne Titel, ohne Schlussformel, höchstens etwa 450 Wörter):
-- Ein Lead-Absatz mit dem Zeitraum.
-- ## Wikipedia
-- ## Medien
-- ## Werbung auf Meta
-- ## Was auffällt (zwei bis vier Stichpunkte, jeder mit einem Beleg)
+Stil:
+- Schreib wie eine gute Zürcher Lokalredaktion: konkret, lebendig, mit Gespür für den Ort. Beginne mit
+  einer Szene oder Beobachtung aus den Belegen, nicht mit «Im Zeitraum vom …».
+- Verankere die Zahlen in Zürich: Kantonsrat, Direktionen, Gemeinden, Regionen (Oberland, Glattal,
+  Unterland, Stadt), Sendungen und Zeitungen, die in den Belegen vorkommen. Erfinde keine Orte oder
+  Ereignisse, die nicht in den Belegen stehen.
+- Kurze Sätze, aktive Verben, ab und zu ein trockener Zwischenton. Keine Fachsprache wie «Bezugstag».
+- Zwischentitel dürfen originell sein, solange klar bleibt, um welchen Kanal es geht.
+- Trotzdem nüchtern: keine Häme, keine Wertung von Personen, kein Clickbait. Schweizer Rechtschreibung (ss).
+
+Format (Markdown, höchstens etwa 500 Wörter):
+- Erste Zeile: ein Titel als «# …» (ohne Platzhalter).
+- Ein Lead-Absatz, dann je ein Abschnitt zu Wikipedia, Medien und Werbung auf Meta.
+- Zum Schluss «## Was auffällt» mit zwei bis vier Stichpunkten, jeder mit einem Beleg.
 Den Hinweis zu Methode und Grenzen fügt das System selbst an, schreibe ihn nicht."""
 
 
@@ -123,9 +130,13 @@ eine Person von politan hat ihn geprüft und freigegeben. Fehler bitte an [polit
 
 def baue(daten: dict, text: str) -> str:
     z = daten["zeitraum"]
-    kopf = (f"---\ntitel: \"Wahlradar-Rückblick {z['start']} bis {z['ende']}\"\nzeitraum: [{z['start']}, {z['ende']}]\n"
+    titel = f"Wahlradar-Rückblick {z['start']} bis {z['ende']}"
+    zeilen = text.strip().splitlines()
+    if zeilen and zeilen[0].startswith("# "):
+        titel, text = zeilen[0][2:].strip(), "\n".join(zeilen[1:])
+    kopf = (f"---\ntitel: \"{titel}\"\nzeitraum: [{z['start']}, {z['ende']}]\n"
             f"daten_stand: \"{daten['daten_stand']}\"\nmodell: \"{MODELL}\"\nstatus: entwurf\n---\n\n")
-    return kopf + setze_ein(text, daten["fakten"]).strip() + "\n\n" + hinweis(daten)
+    return kopf + f"# {titel}\n\n" + setze_ein(text, daten["fakten"]).strip() + "\n\n" + hinweis(daten)
 
 
 def main():

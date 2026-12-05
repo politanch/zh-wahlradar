@@ -76,6 +76,7 @@ def rechne(daten_dir: Path, bis: str | None = None, tage: int = FENSTER_TAGE) ->
     fakt("wahl.tage_bis", (_tag(cand["wahl"]["datum"]) - _tag(ende)).days,
          _zahl((_tag(cand["wahl"]["datum"]) - _tag(ende)).days), SEITE, "Tage vom Zeitraumende bis zur Wahl")
 
+    fakt("wahl.sitze", cand["wahl"]["sitze"], _zahl(cand["wahl"]["sitze"]), SEITE, "Sitze im Regierungsrat")
     personen = [p for p in cand["kandidierende"] if p["aktiv"]]
     fakt("personen.anzahl", len(personen), _zahl(len(personen)), SEITE, "Anzahl erfasster Kandidierender")
 
