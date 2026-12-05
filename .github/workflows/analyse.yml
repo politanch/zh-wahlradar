@@ -1,0 +1,68 @@
+name: Zweiwochen-Analyse (Entwurf)
+
+# Erstellt alle zwei Wochen einen Textentwurf als Pull Request. Nichts wird ohne Freigabe publiziert:
+# Erst das Mergen des PR durch einen Menschen macht den Text öffentlich.
+on:
+  schedule:
+    - cron: "30 7 * * 1"   # jeden Montag, 08:30 Zürich (Winterzeit); läuft nur in geraden Kalenderwochen
+  workflow_dispatch:
+    inputs:
+      bis:
+        description: "Letzter Bezugstag (YYYY-MM-DD), leer = neuester"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  entwurf:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Nur in geraden Kalenderwochen
+        id: woche
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ $(( 10#$(date -u +%V) % 2 )) -ne 0 ]; then
+            echo "laufen=nein" >> "$GITHUB_OUTPUT"; echo "Ungerade Woche, kein Entwurf."
+          else
+            echo "laufen=ja" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.woche.outputs.laufen == 'ja'
+      - uses: actions/setup-python@v5
+        if: steps.woche.outputs.laufen == 'ja'
+        with:
+          python-version: "3.11"
+      - name: Entwurf schreiben und prüfen
+        if: steps.woche.outputs.laufen == 'ja'
+        id: entwurf
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # nur in diesem Schritt
+          BIS: ${{ github.event.inputs.bis }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::Secret ANTHROPIC_API_KEY fehlt"; exit 1; fi
+          pip install -q anthropic==2.17.0
+          ZIEL=$(python pipeline/analyse/entwurf.py ${BIS:+--bis "$BIS"} --aus analysen)
+          echo "ziel=$ZIEL" >> "$GITHUB_OUTPUT"
+          echo "tag=$(basename "$ZIEL")" >> "$GITHUB_OUTPUT"
+      - name: Als Pull Request zur Freigabe vorlegen
+        if: steps.woche.outputs.laufen == 'ja'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ZIEL: ${{ steps.entwurf.outputs.ziel }}
+          TAG: ${{ steps.entwurf.outputs.tag }}
+        run: |
+          ZWEIG="analyse/$TAG"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$ZWEIG"
+          git add "$ZIEL"
+          git commit -m "analyse: Entwurf bis $TAG"
+          git push -f origin "$ZWEIG"
+          TEXT="Automatischer Entwurf des Zweiwochen-Rückblicks bis $TAG. Bitte lesen, Links stichprobenartig prüfen, im PR direkt bearbeiten und erst dann mergen. Alle Zahlen stammen aus \`$ZIEL/fakten.json\`; die Prüfung hat keine Ziffer ausserhalb der Fakten gefunden. cc @tlorusso"
+          gh pr create --base main --head "$ZWEIG" --title "Analyse-Entwurf bis $TAG" --body "$TEXT" \
+            || gh issue create --title "Analyse-Entwurf bis $TAG" --body "$TEXT (PR konnte nicht automatisch erstellt werden: Zweig $ZWEIG)"
