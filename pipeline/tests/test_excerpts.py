@@ -75,3 +75,24 @@ def test_kreuz_zuordnen_adds_other_named_person():
     b = snaps["2026-11-26"]["werte"]["b"]["news"]
     assert b["artikel"] == 1 and b["schlagzeilen"][0]["grund"] == "name_im_artikel"
     assert "c" not in snaps["2026-11-26"]["werte"] or not snaps["2026-11-26"]["werte"]["c"].get("news")
+
+
+def test_kreuz_zuordnen_auch_bei_kontext_pflicht():
+    import fetch_data
+    html = "<html><body><p>Gäste: Nicole Wyss und Martin Huber diskutieren über das Handyverbot an Schulen.</p></body></html>"
+    cfg = {"kandidierende": [
+        {"id": "a", "name": "Martin Hübscher", "suchbegriffe": ["Martin Hübscher"]},
+        {"id": "w", "name": "Nicole Wyss", "suchbegriffe": ["Nicole Wyss"], "kontext_pflicht": True},
+        {"id": "h", "name": "Martin Huber", "suchbegriffe": ["Martin Huber"], "kontext_pflicht": True, "ausschlussbegriffe": ["Handyverbot"]},
+    ], "kanaele": {"news": {}}}
+    h = {"titel": "Handyverbot an Schulen - TeleZüri", "quelle": "TeleZüri", "url": "u", "publiziert": "2026-12-01T08:00:00+00:00"}
+    alt = {"titel": "Handyverbot an Schulen - TeleZüri", "quelle": "TeleZüri", "url": "u2", "publiziert": "2026-12-01T08:00:00+00:00",
+           "nicht_gezaehlt": "kein_kontextbegriff"}
+    snaps = {"2026-12-01": {"werte": {"a": {"news": {"artikel": 1, "schlagzeilen": [h]}},
+                                      "w": {"news": {"artikel": 0, "schlagzeilen": [], "ohne_kontext": [alt]}}}}}
+    seiten = {"u": ("https://x.ch/a", excerpts.texts(html))}
+    assert fetch_data.kreuz_zuordnen([(h, cfg["kandidierende"][0], "2026-12-01")], seiten, cfg, snaps) == 1
+    w = snaps["2026-12-01"]["werte"]["w"]["news"]
+    assert w["artikel"] == 1 and w["schlagzeilen"][0]["grund"] == "name_im_artikel"
+    assert "ohne_kontext" not in w   # zählt jetzt, nicht mehr unter «nicht gezählt»
+    assert not (snaps["2026-12-01"]["werte"].get("h") or {}).get("news")  # Ausschlussbegriff gilt weiter

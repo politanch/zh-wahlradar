@@ -1344,8 +1344,25 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Handyverbot an Schulen: Schutz vor Ablenkung oder zu viel Bevormundung? - TeleZüri",
+      "quelle": "TeleZüri",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDJIVy1WOHRjc1YtYlkycWV0b2VJcnd2eTA5NVJyXzlzNENRb0V4V2NzRXdCekhLUjFkbnlKcDh5czNKZzJpYndRRVQxczdsY2U1aEYydnBlQ0FHZ3FBMDRmWlAxTGh6R1B0UnU0Qy1UYS1JdTFJVTA3NWFUZVdJS05BbHQ3SWFCMWFuUzZoaUZxdjlxWjJDSThPcUtKRWxJRHNFUWlWMnVjUV9zX1BIYmJkVHFEWjlW?oc=5",
+      "publiziert": "2026-12-01T08:17:47+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/talktaeglich/handyverbot-an-schulen-schutz-vor-ablenkung-oder-zu-viel-bevormundung-165849402",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "Gäste: Nicole Wyss, Kantonsrätin AL Kanton Zürich Martin Hübscher, Nationalrat SVP Kanton Zürich Moderation: Patricia Zuber TeleZüri Thurgauerstrasse 80 8050 Zürich © by CH Regionalmedien AG 2026",
+      "ausschnitt_name": [
+       7,
+       18
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 1,

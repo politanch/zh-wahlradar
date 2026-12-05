@@ -114,16 +114,22 @@ def live_run(cfg, days, snapshots, now, tz):
     aus_cfg = kan.get("news", {}).get("ausschnitte", {})
     if status.get("news", {}).get("status") in ("ok", "partial") and aus_cfg.get("enabled", True):
         byid = {p["id"]: p for p in cfg["kandidierende"]}
-        items = []
+        items, ohne = [], []
         for k in sorted(changed, reverse=True)[:news_tage]:
             for pid, row in snapshots[k]["werte"].items():
                 for h in ((row or {}).get("news") or {}).get("schlagzeilen", []):
                     if pid in byid:
                         items.append((h, byid[pid], k))
+                for h in ((row or {}).get("news") or {}).get("ohne_kontext", []):
+                    if pid in byid:  # nicht gezählt, aber mit Ausschnitt zum Nachprüfen
+                        ohne.append((h, byid[pid], k))
         try:
-            st = excerpts.enrich([(h, p) for h, p, _ in items], aus_cfg)
+            st = excerpts.enrich([(h, p) for h, p, _ in items + ohne], aus_cfg)
             print(f"  ausschnitte: {st['gefunden']} Ausschnitte aus {st['versucht']} abgerufenen Artikeln")
             print(f"  im Artikeltext nachgetragen: {kreuz_zuordnen(items, st['seiten'], cfg, snapshots)}")
+            for h, _, _ in ohne:  # nicht bei jedem Lauf neu abrufen
+                if h.get("ausschnitt_status") in ("ok", "nicht_im_text"):
+                    h["kreuz_geprueft"] = True
         except Exception as e:  # Ausschnitte sind Zusatz, der Lauf geht weiter
             print(f"  ausschnitte: fehlgeschlagen ({type(e).__name__})")
     changed += srf_pruefen(cfg, snapshots, changed)
@@ -151,11 +157,12 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
     """Ein abgerufener Artikel zählt für alle Kandidierenden, deren vollständiger Name im Artikeltext steht.
 
     Google News liefert pro Namenssuche nur eine Auswahl. Erwähnt ein Artikel, der über die Suche nach Person A
-    gefunden wurde, auch Person B, fehlt er sonst bei B. Gilt nicht bei Namensgleichheit (kontext_pflicht).
+    gefunden wurde, auch Person B, fehlt er sonst bei B. Das gilt auch bei Namensgleichheit (kontext_pflicht): Der Artikel
+    wurde über eine andere Kandidatur gefunden, es geht also um die Regierungsratswahl. Ausschlussbegriffe gelten immer.
     """
     from matching import normalize_title
     n = 0
-    kandidat = [p for p in cfg["kandidierende"] if p.get("aktiv", True) and not p.get("kontext_pflicht")]
+    kandidat = [p for p in cfg["kandidierende"] if p.get("aktiv", True)]
     gesehen = set()
     for h, _, k in items:
         target, blocks = seiten.get(h.get("url") or "", (None, None))
@@ -180,6 +187,10 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
             nw["artikel"] = (nw.get("artikel") or 0) + 1
             if "treffer" in nw:
                 nw["treffer"] += 1
+            if nw.get("ohne_kontext"):  # zählt jetzt: aus den nicht gezählten Treffern nehmen
+                nw["ohne_kontext"] = [x for x in nw["ohne_kontext"] if normalize_title(x["titel"]) != normalize_title(h["titel"])]
+                if not nw["ohne_kontext"]:
+                    del nw["ohne_kontext"]
             row["news"] = nw
             n += 1
     return n

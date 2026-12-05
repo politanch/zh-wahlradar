@@ -302,8 +302,25 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Zäme für Züri»: Zürcher Handelskammer unterstützt das bürgerliche Fünferticket - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT01kWlRYdDVQZnRTa1J3MkFSWlJoS0IxV2FoMFZTbFd2aHR0Y2M2UTlEcG9ZTENnQnI0MWZselFaeU1RaUlWMVRVR0RsR0tXbW5fSFZERjd4aG1MczhlbGduMzUycm5wdEhLTFFXWTdnTTI3WHU4VEdDMnVYLVU4Q1FOX0R3TlpHVzFvUFo1cUJKUnMyUmlVT3pXRWlhcTJXTkM1cDJFXzkycEN2eV9yWk5hSG9nM3FlVV9LODlJdUduZmk3UU1CRUV2R3gzaGFzZFhfbw?oc=5",
+      "publiziert": "2026-11-24T14:50:14+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/zaeme-fuer-zueri-zuercher-handelskammer-unterstuetzt-das-buergerliche-fuenferticket.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… gemeinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an. Die …",
+      "ausschnitt_name": [
+       91,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 9,

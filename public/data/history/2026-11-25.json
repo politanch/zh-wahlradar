@@ -718,8 +718,41 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… (SVP), Kantonsrat Martin Huber (FDP), Kantonsrätin Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       20,
+       32
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… (SVP), Kantonsrat Martin Huber (FDP), Kantonsrätin Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       20,
+       32
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 9,
@@ -740,8 +773,41 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… (SVP), Kantonsrat Martin Huber (FDP), Kantonsrätin Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       53,
+       63
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… (SVP), Kantonsrat Martin Huber (FDP), Kantonsrätin Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       53,
+       63
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -837,8 +903,57 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Politour - WOZ Die Wochenzeitung",
+      "quelle": "WOZ Die Wochenzeitung",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Na0l5LXVZbDJ6YkNnRU41MlVjVlhTd21XRXRfUGJ6aXN2SkM2aENVSU94NWZDQ1ZaWUZSTTZPWWZSMjhGdm8yeG81VXpyTlNMcXJkQVZnbDZuZw?oc=5",
+      "publiziert": "2026-11-25T16:57:32+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.woz.ch/2648/politour/!D2WX1HJASANF",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Regierungsrat: Priska Seiler Graf (SP), Nicolas Galladé (SP), Martin Neukom (Grüne) sowie Nicole Wyss und Melanie Berner (beide AL). ▶ Zürich Photobastei, Sihlquai …",
+      "ausschnitt_name": [
+       92,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       91,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Nora Ernst (GLP), Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       91,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -859,8 +974,57 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Politour - WOZ Die Wochenzeitung",
+      "quelle": "WOZ Die Wochenzeitung",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Na0l5LXVZbDJ6YkNnRU41MlVjVlhTd21XRXRfUGJ6aXN2SkM2aENVSU94NWZDQ1ZaWUZSTTZPWWZSMjhGdm8yeG81VXpyTlNMcXJkQVZnbDZuZw?oc=5",
+      "publiziert": "2026-11-25T16:57:32+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.woz.ch/2648/politour/!D2WX1HJASANF",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Seiler Graf (SP), Nicolas Galladé (SP), Martin Neukom (Grüne) sowie Nicole Wyss und Melanie Berner (beide AL). ▶ Zürich Photobastei, Sihlquai …",
+      "ausschnitt_name": [
+       86,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzczdzI1Tm9felBVbTkzYXJOa2l5b2JvYUdoTDBIbTQxam5lS213MHRyTzh5dU8yNmtXQUVvQ3BzZk9NU3cxbDFTcklJWk43dEp4UURlS2lHT3V3QkJ2bzEwMTZRSHZISEpSVGhLZ203aDlrRk84SnhYZ0NjWDRSR1d4c0pFWXBnTnlpdDBMMlZ1WlBHWWxMNUZ0THZvdHpwek9sRHVVcmNFdVVCa0tkNnRxZHdRbjNP?oc=5",
+      "publiziert": "2026-11-25T18:22:07+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/svp/937721562-erste-umfrage-svp-zuerich-koennte-zweiten-sitz-in-der-regierung-verlieren",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjF4ZDJVZFg5OTJ2ZmUzZ3c4ak5hV1ZPeGFmeW9zNUhCQU92VGszSzJXb3ZfdU5jYmNZajY0RXphWklobURvYW9BMERlT3NTQUkzaDlZal9wZG51NGJ6OXY1WkpZalBZeXBUcUtfVzcwb1oxNEJ0TTU1a25LQk5VcmlsQU5uMlgycmNOLXhBWDhPNUQ1Ni04RWNHVk1ZQnN5OTlNTmFNczVEQnZCRTBz?oc=5",
+      "publiziert": "2026-11-25T16:54:16+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/gemass-erster-umfrage-verliert-svp-zweiten-zurcher-regierungssitz-67206766",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Kantonsrat Donato Scognamiglio (EVP) sowie die beiden AL-Kandidatinnen Nicole Wyss und Melanie Berner, die das Regierungsratsamt im Jobsharing ausführen wollen. …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

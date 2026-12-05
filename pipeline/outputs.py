@@ -215,6 +215,12 @@ def build(config: dict, snapshots: dict[str, dict], now: datetime):
                     nicht_gezaehlt.append(dict(eintrag, nicht_gezaehlt=h.get("nicht_gezaehlt")))
                 else:
                     artikel.append(eintrag)
+            # Treffer der eigenen Namenssuche ohne Kontextbegriff (Namensgleichheit): sichtbar, aber nicht gezählt
+            for h in ((snap.get("werte", {}).get(pid) or {}).get("news") or {}).get("ohne_kontext", []):
+                nicht_gezaehlt.append({"bezugstag": snap["bezugstag"], "person": pid, "titel": h["titel"], "quelle": h["quelle"],
+                                       "url": h["url"], "publiziert": h["publiziert"], "grund": h.get("grund"), "kanal": h.get("kanal", "google_news"),
+                                       "artikel_url": h.get("artikel_url"), "ausschnitt": h.get("ausschnitt"), "ausschnitt_name": h.get("ausschnitt_name"),
+                                       "ausschnitt_status": h.get("ausschnitt_status"), "nicht_gezaehlt": "kein_kontextbegriff"})
     artikel.sort(key=lambda a: (a["publiziert"], a["person"]), reverse=True)
     nicht_gezaehlt.sort(key=lambda a: (a["publiziert"], a["person"]), reverse=True)
     medien = {

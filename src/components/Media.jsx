@@ -93,7 +93,7 @@ export default function Media({ c, news, active, byId, person }) {
               <li>Jede Meldung zählt einmal pro Tag und Person. Doppelte werden über Link und Titel entfernt.</li>
               <li>Jeder Artikel wird geöffnet. Nennt er weitere Kandidierende mit vollem Namen, zählt er auch für sie.</li>
               <li>SRF-Videos zählen nur, wenn der Name in den Untertiteln vorkommt (oder im Titel bzw. in der Sendungsbeschreibung steht). Gezeigt wird die Zeitstelle.</li>
-              <li>Bei Namensgleichheit muss ein Kontextbegriff (Partei, Regierungsrat) vorkommen; Ausschlussbegriffe streichen die Meldung.</li>
+              <li>Bei häufigen Namen muss bei der Namenssuche ein Kontextbegriff (Partei, Regierungsrat) in Titel oder Anriss vorkommen. Meldungen ohne Kontextbegriff bleiben unter «Gefunden, aber nicht gezählt» sichtbar. Nennt ein Artikel, der über eine andere Kandidatur gefunden wurde, die Person ebenfalls, zählt er auch ohne Kontextbegriff. Ausschlussbegriffe streichen die Meldung immer.</li>
               <li>Gespeichert werden Titel, Quelle, Link und ein Ausschnitt von rund 240 Zeichen, nie der ganze Text.</li>
             </ol>
             <p className="mt-3 text-[13px] text-muted">Google News deckt nicht alle Medien ab; Paywall- und Lokalmedien fehlen teilweise. Verpasste Tage lassen sich nicht nachholen.</p>
@@ -109,6 +109,7 @@ const NICHT_GEZAEHLT = {
   keine_untertitel: 'keine Untertitel verfügbar',
   untertitel_nicht_erreichbar: 'Untertitel noch nicht geprüft',
   dublette: 'gleiches Video schon gezählt',
+  kein_kontextbegriff: 'kein Kontextbegriff (Namensgleichheit)',
 }
 
 // Treffer, die Google gefunden hat, die aber nicht zählen: bleiben mit Link auffindbar
@@ -117,7 +118,7 @@ function NichtGezaehlt({ liste, byId }) {
   return (
     <details className="mt-6 rounded-md border border-line px-4 py-3">
       <summary className="cursor-pointer text-[15px] font-semibold text-head">Gefunden, aber nicht gezählt ({liste.length})</summary>
-      <p className="mt-2 text-[13px] text-muted">Google News hat diese SRF-Videos über die Namenssuche gefunden. Sie zählen nicht, weil der Name weder in den Untertiteln noch im Titel steht, oder weil dasselbe Video schon unter anderem Titel gezählt ist.</p>
+      <p className="mt-2 text-[13px] text-muted">Google News hat diese Meldungen über die Namenssuche gefunden, sie zählen aber nicht. Bei SRF-Videos steht der Name weder in den Untertiteln noch im Titel, oder dasselbe Video ist schon unter anderem Titel gezählt. Bei häufigen Namen fehlt in Titel und Anriss ein Kontextbegriff (Partei, Regierungsrat): Hier könnte eine andere Person gemeint sein.</p>
       <ul className="mt-3 grid gap-3">
         {liste.map((a) => (
           <li key={`${a.bezugstag}|${a.person}|${a.titel}`} className="text-[14px]">

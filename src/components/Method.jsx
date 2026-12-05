@@ -67,7 +67,7 @@ const LIMITS = [
     'Eigene Medien-RSS-Feeds sind noch nicht eingebunden.',
   ]],
   ['Zuordnung und Textausschnitte', [
-    'Bei häufigen Namen (Martin Huber, Nora Ernst, Nicole Wyss, Melanie Berner) muss ein Kontextbegriff wie Partei oder Regierungsrat vorkommen. Verwechslungen lassen sich so verringern, aber nicht ausschliessen.',
+    'Bei häufigen Namen (Martin Huber, Nora Ernst, Nicole Wyss, Melanie Berner) muss bei der Namenssuche ein Kontextbegriff wie Partei oder Regierungsrat in Titel oder Anriss vorkommen. Meldungen ohne Kontextbegriff bleiben unter «Gefunden, aber nicht gezählt» sichtbar. Wird ein Artikel über eine andere Kandidatur gefunden und nennt er die Person auch, zählt er ohne Kontextbegriff. Verwechslungen lassen sich so verringern, aber nicht ausschliessen.',
     'Gefundene Artikel werden geöffnet und allen darin voll genannten Personen zugeordnet. Hinter einer Paywall ist der Text oft nicht lesbar; dann fehlt der Ausschnitt und weitere Nennungen werden nicht erkannt. Solche Meldungen zählen weiter, weil Google den Namen gefunden hat, sind aber mit «Name nicht im frei lesbaren Text» gekennzeichnet.',
     'Gespeichert wird nur ein kurzer Ausschnitt um die erste Nennung, nie der ganze Artikel.',
     'SRF-Videos (SRF Play) haben keinen Artikeltext. Sie zählen nur, wenn der Name in den Untertiteln vorkommt (oder im Titel bzw. in der Sendungsbeschreibung steht). Weil Live-Untertitel Namen oft verschreiben, wird unscharf gesucht; gezeigt werden Zeitstelle und Ausschnitt. Dasselbe Video unter mehreren Titeln zählt einmal. Nicht gezählte Treffer bleiben im Medien-Tab aufgeführt. SRF-Textbeiträge sind davon nicht betroffen.',

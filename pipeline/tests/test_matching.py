@@ -50,3 +50,33 @@ def test_news_personenfeed_ohne_namen_im_titel():
     assert werte["2026-11-27"]["b"]["artikel"] == 1   # Phrasensuche, kein Ausschluss
     assert werte["2026-11-27"]["b"]["schlagzeilen"][0]["grund"] == "phrasensuche"
     assert werte["2026-11-27"]["a"]["artikel"] == 0   # kontext_pflicht: Name muss im Text stehen
+
+
+def test_news_ohne_kontextbegriff_sichtbar_aber_nicht_gezaehlt():
+    from datetime import date
+    from zoneinfo import ZoneInfo
+    from channels import news
+    huber = {"id": "h", "name": "Martin Huber", "suchbegriffe": ["Martin Huber"], "kontextbegriffe": ["FDP"],
+             "kontext_pflicht": True, "ausschlussbegriffe": ["Skirennläufer"]}
+    feed = {"entries": [
+        {"title": "Martin Huber eröffnet Bäckerei", "summary": "", "link": "https://x.ch/a", "published_parsed": (2026, 11, 27, 10, 0, 0)},
+        {"title": "Skirennläufer Martin Huber gewinnt", "summary": "", "link": "https://x.ch/b", "published_parsed": (2026, 11, 27, 11, 0, 0)},
+        {"title": "FDP: Martin Huber kandidiert", "summary": "", "link": "https://x.ch/c", "published_parsed": (2026, 11, 27, 12, 0, 0)},
+        {"title": "Podium im Volkshaus", "summary": "", "link": "https://x.ch/d", "published_parsed": (2026, 11, 27, 13, 0, 0)},
+    ]}
+
+    class F(dict):
+        bozo = False
+    werte, _ = news.fetch([huber], [date(2026, 11, 27)], {"google_news": {"enabled": True}, "pause_sekunden": 0}, [], ZoneInfo("Europe/Zurich"), parse=lambda u: F(feed))
+    v = werte["2026-11-27"]["h"]
+    assert v["artikel"] == 1 and v["schlagzeilen"][0]["titel"] == "FDP: Martin Huber kandidiert"
+    titel = {x["titel"]: x for x in v["ohne_kontext"]}
+    assert set(titel) == {"Martin Huber eröffnet Bäckerei", "Podium im Volkshaus"}   # Ausschluss (Skirennläufer) fehlt
+    assert titel["Martin Huber eröffnet Bäckerei"]["grund"] == "name_im_titel"
+    assert titel["Podium im Volkshaus"]["grund"] == "phrasensuche"
+    assert all(x["nicht_gezaehlt"] == "kein_kontextbegriff" for x in titel.values())
+    # Zusammenführen: bleibt erhalten, fällt weg sobald der Artikel gezählt ist
+    m = news.merge({"artikel": 0, "schlagzeilen": [], "ohne_kontext": [titel["Podium im Volkshaus"]]}, v)
+    assert m["artikel"] == 1 and len(m["ohne_kontext"]) == 2
+    m2 = news.merge(m, {"artikel": 1, "schlagzeilen": [dict(titel["Podium im Volkshaus"], grund="name_im_artikel")]})
+    assert [x["titel"] for x in m2["ohne_kontext"]] == ["Martin Huber eröffnet Bäckerei"]

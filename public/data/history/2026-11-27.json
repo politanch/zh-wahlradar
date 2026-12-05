@@ -637,8 +637,25 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Philipp Kutter wies auf die erheblichen Belastungen der Gemeinden hin. FDP-Kantonsrat Martin Huber betonte, dass Integrationsleistungen auch mit …",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 9,

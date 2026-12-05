@@ -43,6 +43,15 @@ def _grund(e, person: dict, global_ctx: list[str], via_phrase: bool) -> str:
     return "name_im_anriss"
 
 
+def _quelle(e, name: str) -> str:
+    src = (e.get("source") or {}).get("title") if isinstance(e.get("source"), dict) else None
+    return src or name
+
+
+def _publiziert(e) -> str:
+    return datetime(*(e.get("published_parsed") or e.get("updated_parsed"))[:6], tzinfo=ZoneInfo("UTC")).isoformat()
+
+
 def _entry_day(e, tz) -> date | None:
     st = e.get("published_parsed") or e.get("updated_parsed")
     if not st:
@@ -82,6 +91,8 @@ def _download(url: str):
 def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str], tz: ZoneInfo, parse=None):
     wanted = {d.isoformat() for d in days}
     hits: dict[str, dict[str, dict]] = {d: {p["id"]: {} for p in persons} for d in wanted}
+    # Treffer der eigenen Namenssuche, die nur wegen fehlendem Kontextbegriff nicht zählen (kontext_pflicht)
+    ohne_kontext: dict[str, dict[str, dict]] = {d: {p["id"]: {} for p in persons} for d in wanted}
     ok = err = 0
     feeds: list[tuple[str, str, list[dict] | None]] = []
     gn = cfg.get("google_news", {})
@@ -116,20 +127,32 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
                 # nicht in Titel oder Anriss steht. Gilt nicht bei Namensgleichheit (kontext_pflicht), dort
                 # muss der Treffer die Regeln aus Abschnitt 6 im Titel erfüllen. Ausschlussbegriffe gelten immer.
                 p0 = only[0]
-                if not p0.get("kontext_pflicht") and not assign(text, [dict(p0, suchbegriffe=p0.get("ausschlussbegriffe") or ["\x00"], ausschlussbegriffe=[], kontext_pflicht=False)], []):
+                ausgeschlossen = bool(assign(text, [dict(p0, suchbegriffe=p0.get("ausschlussbegriffe") or ["\x00"], ausschlussbegriffe=[], kontext_pflicht=False)], []))
+                if not p0.get("kontext_pflicht") and not ausgeschlossen:
                     ids = [p0["id"]]
+                elif not ausgeschlossen:
+                    # Bleibt mit Link sichtbar, zählt aber nicht: kein Kontextbegriff in Titel oder Anriss
+                    ohne_kontext[day.isoformat()][p0["id"]].setdefault(_key(e), {
+                        "titel": e.get("title", "")[:300], "quelle": _quelle(e, name), "url": e.get("link", ""),
+                        "publiziert": _publiziert(e), "kanal": "google_news", "nicht_gezaehlt": "kein_kontextbegriff",
+                        "grund": "name_im_titel" if assign(text, [dict(p0, kontext_pflicht=False)], []) else "phrasensuche",
+                    })
             via_phrase = bool(only) and not assign(text, targets, global_ctx)
             byid = {p["id"]: p for p in targets}
             for pid in ids:
-                src = (e.get("source") or {}).get("title") if isinstance(e.get("source"), dict) else None
                 hits[day.isoformat()][pid].setdefault(_key(e), {
-                    "titel": e.get("title", "")[:300], "quelle": src or name,
-                    "url": e.get("link", ""), "publiziert": datetime(*(e.get("published_parsed") or e.get("updated_parsed"))[:6], tzinfo=ZoneInfo("UTC")).isoformat(),
+                    "titel": e.get("title", "")[:300], "quelle": _quelle(e, name),
+                    "url": e.get("link", ""), "publiziert": _publiziert(e),
                     "grund": _grund(e, byid[pid], global_ctx, via_phrase),
                     "kanal": "google_news" if only else "medien_rss",
                 })
         time.sleep(cfg.get("pause_sekunden", 2))
     werte = {d: {pid: {"artikel": len(h), "schlagzeilen": list(h.values())[:MAX_HEADLINES], "_keys": list(h.keys())} for pid, h in per.items()} for d, per in hits.items()}
+    for d, per in ohne_kontext.items():
+        for pid, h in per.items():
+            neu = [x for k, x in h.items() if k not in hits[d][pid]]
+            if neu:
+                werte[d][pid]["ohne_kontext"] = neu[:MAX_HEADLINES]
     total = ok + err
     status = "failed" if total and ok == 0 else ("partial" if err else "ok")
     return werte, {"status": status, "fehler": (f"{err} Quelle(n) nicht erreichbar: " + "; ".join(sorted(set(fehler)))[:240]) if err else None, "quellen_ok": ok, "quellen_fehler": err}
@@ -139,6 +162,7 @@ def merge(old: dict | None, new: dict) -> dict:
     """RSS ist nicht nachträglich füllbar: alte und neue Treffer vereinigen (eindeutige Artikel)."""
     if not old:
         return {k: v for k, v in new.items() if k != "_keys"}
+    ohne = _merge_ohne_kontext(old.get("ohne_kontext"), new.get("ohne_kontext"))
     merged = [dict(h) for h in old.get("schlagzeilen", [])]
     by_title = {normalize_title(h["titel"]): h for h in merged}
     seen = set(by_title)
@@ -150,8 +174,23 @@ def merge(old: dict | None, new: dict) -> dict:
             merged.append(h)
             seen.add(normalize_title(h["titel"]))
     out = {"artikel": max(old.get("treffer", old.get("artikel") or 0), new.get("artikel") or 0, len(merged)), "schlagzeilen": merged[:MAX_HEADLINES]}
+    if ohne:  # nur behalten, was nicht inzwischen gezählt ist
+        gezaehlt = {normalize_title(h["titel"]) for h in merged}
+        ohne = [h for h in ohne if normalize_title(h["titel"]) not in gezaehlt]
+        if ohne:
+            out["ohne_kontext"] = ohne
     if "treffer" in old:  # nicht gezählte Treffer (z. B. SRF-Video ohne Namen in den Untertiteln) wieder abziehen
         from channels.srf_video import zaehle
         out["treffer"] = out["artikel"]
         zaehle(out)
     return out
+
+
+def _merge_ohne_kontext(alt: list | None, neu: list | None) -> list:
+    out, seen = [], set()
+    for h in (alt or []) + (neu or []):
+        t = normalize_title(h["titel"])
+        if t not in seen:
+            seen.add(t)
+            out.append(dict(h))
+    return out[:MAX_HEADLINES]
