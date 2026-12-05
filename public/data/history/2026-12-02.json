@@ -331,8 +331,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1200.0,
     "ausgaben_max": 1992.0,
-    "impressionen_min": 168000.0,
-    "impressionen_max": 197992.0,
+    "impressionen_min": 178000.0,
+    "impressionen_max": 207992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": [
@@ -570,8 +570,8 @@
        "max": 699
       },
       "impressionen": {
-       "min": 60000,
-       "max": 69999
+       "min": 70000,
+       "max": 79999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1732523351725566"
@@ -808,8 +808,8 @@
     "anzeigen_neu": 3,
     "ausgaben_min": 400.0,
     "ausgaben_max": 994.0,
-    "impressionen_min": 126000.0,
-    "impressionen_max": 151994.0,
+    "impressionen_min": 141000.0,
+    "impressionen_max": 166994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6651,
     "anzeigen": [
@@ -840,14 +840,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9953,
+      "anteil_zh": 0.9952,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 30000,
-       "max": 34999
+       "min": 35000,
+       "max": 39999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -877,14 +877,14 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9963,
+      "anteil_zh": 0.9964,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 30000,
-       "max": 34999
+       "min": 35000,
+       "max": 39999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
@@ -916,14 +916,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9959,
+      "anteil_zh": 0.9958,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 30000,
-       "max": 34999
+       "min": 35000,
+       "max": 39999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -1064,7 +1064,38 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Zürcher Sozialhilfepanne: Fast 360'000 Franken flossen an falsche Empfänger - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSG1uVFpaeWROTHAyMDJ3WFZuRzlpcHRZUTJUSVdUclpKR0F4N2k5TDRWa2Rwdzd6UnJCdnNUNHFqNTBDTHh5NmppaGFldE1DNTRxUWRSQVdOTGlTRFB1RXRNVGJIVTNVcVZWakpob3hjMWs4b2tCSGxUd2lvakNlYlFJcUF3TzctRmlfYVByc1lBdFNSWEZFLWFhejV4X00?oc=5",
+      "publiziert": "2026-12-02T15:11:11+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.tagesanzeiger.ch/citysoftnet-zuerich-360000-franken-an-falsche-empfaenger-974387243824",
+      "ausschnitt": "Martin Huber ist Redaktor im Ressort Zürich Politik & Wirtschaft und berichtet schwerpunktmässig über die Stadt Zürich.",
+      "ausschnitt_name": [
+       0,
+       12
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Auf fast allen Bergen drehen sich Lifte, auch geschaukelt darf werden - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWZVUnVkeHRGUVlsenZheFM1M3lsdmhWQ3dLSHFkWXY5WWJfc1pKTzlvQUJfLUZOM0xPMmpfY1djM29HMDBwN3VoNWMtMlltOUw0c2VBWkh0TFFYdE8zMW9laUsyWFpGRVljcG4wcy11TWdMYWJtUVdsb1Z6WWlHak84bWo2VGtMUXdnUzVJVTlnU0NxdHMtYl9tNTFzTVZ2aHJfVXVhM3ZHbTZCTzFaR1VhNmk?oc=5",
+      "publiziert": "2026-12-02T18:51:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41513195/bezirk-liezen-ski-fahren-auf-fast-allen-bergen-auch-geschaukelt-wird",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -1695,9 +1726,10 @@
    "fehler": null,
    "token_gueltig": true,
    "anzeigen_geliefert": 27,
-   "anzeigen_aus_frueheren_laeufen": 0
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-05T16:31:28+01:00",
+ "aktualisiert": "2026-12-05T22:30:21+01:00",
  "config_version": 2
 }

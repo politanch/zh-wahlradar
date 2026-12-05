@@ -179,15 +179,33 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [
+     {
+      "titel": "33 Zimmer und keine Dusche – wie geht das? - Ding Dong - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT1FHR1ZEMzNiS2didmNkY3dPUm5sSUpFNDdNMDZyYk5mdVV2bDBIblFuQTA5a2Rtd1N2X1JSOUtwb1RidFRkRlFwYTJWSmZyeGpPNHFheGp0OERoeS1tZkZrVXpFTExMZnJIR1hxWmd6ZnhyUXROWXpzWm8wY2Y0OHM3LWVLMXlkOTRyancyR2hHMEdoNWRqaWhJVGFNakNYZFRvZEN2cmFtN1hTMXg0Vm9MdE9PX2NHbnBLcFFXMEoyWkdPelJwclk4S1JlY3RobDFubmtB?oc=5",
+      "publiziert": "2026-12-04T18:28:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/ding-dong/video/33-zimmer-und-keine-dusche---wie-geht-das?urn=urn:srf:video:4d3dc348-5ebe-475e-97c2-8e107b789942",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true,
+      "video_urn": "urn:srf:video:4d3dc348-5ebe-475e-97c2-8e107b789942",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     }
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
     "ausgaben_min": 1200.0,
     "ausgaben_max": 1992.0,
-    "impressionen_min": 168000.0,
-    "impressionen_max": 197992.0,
+    "impressionen_min": 178000.0,
+    "impressionen_max": 207992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -264,8 +282,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 400.0,
     "ausgaben_max": 994.0,
-    "impressionen_min": 126000.0,
-    "impressionen_max": 151994.0,
+    "impressionen_min": 141000.0,
+    "impressionen_max": 166994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6651,
     "anzeigen": []
@@ -312,6 +330,20 @@
       "ausschnitt_status": "nicht_erreichbar",
       "ausschnitt_versuche": 2,
       "artikel_url": "https://www.aargauerzeitung.ch/leserbeitrag/li/regierungsratskandidat-martin-huber-auf-besuch-bei-der-fdp-schlieren-ld.4279834"
+     }
+    ],
+    "ohne_kontext": [
+     {
+      "titel": "Haben Touristiker selbst hohe Nächtigungsabgabe vorgeschlagen? - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2lhcVc2RjlrUExtOVRBSjZDOWdSeTVrYlg0OFB6VjZGUEZiX2dvVVlNUjQ4N3FVYkhyeGZaVXlPNVItLWV1eEJYVDVTV2preDVfd3VWVS1BTHFRNS1PbEkwZnh2VE1CNzEyZHZIVXRvU3V6d0RXamtuNGtGZ2J1MHNGdDF1enZVaVJwQVRpa2VnMFYwVjM1SkdMY0sxRjZKdVhiZGpXZ0VuRkl5?oc=5",
+      "publiziert": "2026-12-04T17:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41467494/haben-touristiker-selbst-hohe-naechtigungsabgabe-vorgeschlagen",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
      }
     ]
    },
@@ -379,7 +411,26 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Drei Fragen an... Nicole Wyss und Melanie Berner - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFB1dWVhajY4OUxjUmtReXVNTkF4dnE0eWxxUGlfaHZHSC1NYW9vN0wycGo2alRMTVlxVEo0RjZnRVh4am5lQmFfQmtTSEdYbWdzTXdHMnNxSEFKV2NzemhteGNTbXdIcjVWT1VhSEwzekJnaVM4MGdnTlY5bDRXR2hEYmkydjZSeWl6dV9aVmVyODUyanNwOWd3OE1uT3VZMmc?oc=5",
+      "publiziert": "2026-12-04T12:41:34+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "name_im_titel",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/drei-fragen-an-nicole-wyss-und-melanie-berner.html",
+      "ausschnitt": "… Home // Wirtschaftspolitik Foto: Amanda Nikolic 04. Dezember 2026 Nicole Wyss und Melanie Berner, AL, im «Top-Sharing» Nicole Wyss (50) und Melanie Berner (45) politisieren seit Jahren für die Alternative Linke …",
+      "ausschnitt_name": [
+       68,
+       79
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -401,7 +452,26 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Drei Fragen an... Nicole Wyss und Melanie Berner - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFB1dWVhajY4OUxjUmtReXVNTkF4dnE0eWxxUGlfaHZHSC1NYW9vN0wycGo2alRMTVlxVEo0RjZnRVh4am5lQmFfQmtTSEdYbWdzTXdHMnNxSEFKV2NzemhteGNTbXdIcjVWT1VhSEwzekJnaVM4MGdnTlY5bDRXR2hEYmkydjZSeWl6dV9aVmVyODUyanNwOWd3OE1uT3VZMmc?oc=5",
+      "publiziert": "2026-12-04T12:41:34+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "name_im_titel",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/drei-fragen-an-nicole-wyss-und-melanie-berner.html",
+      "ausschnitt": "… Home // Wirtschaftspolitik Foto: Amanda Nikolic 04. Dezember 2026 Nicole Wyss und Melanie Berner, AL, im «Top-Sharing» Nicole Wyss (50) und Melanie Berner (45) politisieren seit Jahren für die Alternative Linke (AL). Nicole Wyss …",
+      "ausschnitt_name": [
+       84,
+       98
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -432,9 +502,10 @@
    "fehler": null,
    "token_gueltig": true,
    "anzeigen_geliefert": 27,
-   "anzeigen_aus_frueheren_laeufen": 0
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-05T16:31:28+01:00",
+ "aktualisiert": "2026-12-05T22:30:21+01:00",
  "config_version": 2
 }

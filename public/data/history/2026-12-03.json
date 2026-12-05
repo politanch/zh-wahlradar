@@ -184,8 +184,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1200.0,
     "ausgaben_max": 1992.0,
-    "impressionen_min": 168000.0,
-    "impressionen_max": 197992.0,
+    "impressionen_min": 178000.0,
+    "impressionen_max": 207992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -228,8 +228,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 400.0,
     "ausgaben_max": 994.0,
-    "impressionen_min": 126000.0,
-    "impressionen_max": 151994.0,
+    "impressionen_min": 141000.0,
+    "impressionen_max": 166994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6651,
     "anzeigen": []
@@ -265,7 +265,26 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Maischberger treibt Linken-Chefin in die Enge: \"Ich muss darauf beharren, wo sinken denn die Mieten?\" - freenet Mail",
+      "quelle": "freenet Mail",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeXpybnQyc2JhYmR4dVpwaXVsNURVa081RnA2UmVhOGRfaktlYWFyMFM5bGhhZkdzWVFadkNwOWFlMm53a0tMdUJrc3ZQUEdaUW52ZVZkSkFWYkVYZWh2VElpSExSRFpuSHV1Mlc0T2h5RDZIQTlhenRrMFRWTU5JYkx5bVZqYmViX2s4SG5QTVhrRUM2Q2NZRmdvdTh6VWVPVWpqb05YaW9yQmF1SThyTGN4bFZ1VVhUOXRNTWJPYlNEMHBlUlFzY0JpWlFVd1dSTEY5Ulg4LWRkenB4NktNYkVoZ3RKX29jbTE5OEZNZUtoXzV6Z2hoMWRR?oc=5",
+      "publiziert": "2026-12-03T05:50:01+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://mail.freenet.de/unterhaltung/medien/pictureshow/maischberger-treibt-linken-chefin-in-die-enge-ich-muss-darauf-beharren-wo-sinken-denn-die-mieten-40522236.html",
+      "ausschnitt": "Sandra Maischberger (rechts) begrüßte in ihrem ARD-Talk Ines Schwerdtner (links) und Martin Huber.",
+      "ausschnitt_name": [
+       85,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -384,9 +403,10 @@
    "fehler": null,
    "token_gueltig": true,
    "anzeigen_geliefert": 27,
-   "anzeigen_aus_frueheren_laeufen": 0
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-05T16:31:28+01:00",
+ "aktualisiert": "2026-12-05T22:30:21+01:00",
  "config_version": 2
 }
