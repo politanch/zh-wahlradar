@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 3,
     "schlagzeilen": [
      {
       "titel": "Kommentar: Gut, verzichtet Zürich auf höhere Unterstützung für Ukraine-Flüchtlinge - NZZ",
@@ -38,6 +38,22 @@
       "artikel_url": "https://polizei.news/2026/12/04/als-metallbehaelter-deklariert-zoll-entdeckt-eine-tonne-marihuana-in-fracht-aus-bangkok/",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": true
+     },
+     {
+      "titel": "Wahlen in Uster, Dübendorf, Wetzikon, Wädenswil und Kloten: Das steht auf dem Spiel - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTG1BTVM0Y3RjYUMyaVNJa3prUENjUlBRRFRUdTJwTXZySjJBZkdJUXN4YVZKSC0wQUtuZ1lDaFdNLXkwY2xVUTg1RHMxSEF6REV1aENwN0ZGVTgwM256Z0lNTFZWX1hFaE1SQmxSX1o4eE90MWt6djFrUlV6LVM5QjVDZXE5eHJCRjhydHdiV29vc1BuRFRiU0dzbTVvQXdTZEwtZUlvTWh5dw?oc=5",
+      "publiziert": "2026-12-04T21:15:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/wahl-uebersicht-fuer-uster-duebendorf-wetzikon-waedenswil-kloten-362110251832",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… gewesen (2012 bis 2017). Er überwarf sich mit der Partei im Zuge der Querelen um Mario Fehr und wechselte 2019 zu den Grünliberalen. Feldmann fehlten 66 Stimmen, um die Wiederwahl zu schaffen. Knapp geschafft hat es handkehrum …",
+      "ausschnitt_name": [
+       83,
+       93
+      ],
+      "ausschnitt_status": "ok"
      }
     ]
    },
@@ -229,8 +245,14 @@
       "publiziert": "2026-12-04T21:15:00+00:00",
       "grund": "phrasensuche",
       "kanal": "google_news",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.tagesanzeiger.ch/wahl-uebersicht-fuer-uster-duebendorf-wetzikon-waedenswil-kloten-362110251832",
+      "ausschnitt": "… 2006 von Ernst Stocker (SVP) beerbt worden war. Wolfer folgt auf den langjährigen Stapi Philipp Kutter (Mitte). Kutter war als Einziger der siebenköpfigen Stadtregierung nicht wieder angetreten. Doch die Mitte bleibt in der Regierung. …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "kreuz_geprueft": true
      }
     ]
    },
@@ -242,7 +264,7 @@
     "impressionen_min": 126000.0,
     "impressionen_max": 151994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6652,
+    "anteil_zh": 0.6651,
     "anzeigen": []
    }
   },
@@ -285,7 +307,8 @@
       "grund": "name_im_titel",
       "kanal": "google_news",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2,
+      "artikel_url": "https://www.aargauerzeitung.ch/leserbeitrag/li/regierungsratskandidat-martin-huber-auf-besuch-bei-der-fdp-schlieren-ld.4279834"
      }
     ]
    },
@@ -409,6 +432,6 @@
    "anzeigen_aus_frueheren_laeufen": 0
   }
  },
- "aktualisiert": "2026-12-05T14:58:41+01:00",
+ "aktualisiert": "2026-12-05T16:31:28+01:00",
  "config_version": 2
 }
