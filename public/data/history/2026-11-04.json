@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-04",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 19,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 36,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 109,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 600.0,
+    "ausgaben_max": 798.0,
+    "impressionen_min": 95000.0,
+    "impressionen_max": 109998.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 10,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 9,
+    "ausgaben_min": 3000.0,
+    "ausgaben_max": 4291.0,
+    "impressionen_min": 1675000.0,
+    "impressionen_max": 1925091.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9985,
+    "anzeigen": [
+     {
+      "id": "885189164619165",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "🤝 Wer entscheidet, muss auch geradestehen, wenn es unbequem wird.\n\nAls Gemeindepräsident von Neftenbach habe ich eine Verwaltung geführt, schwierige Entscheide getroffen und gelernt, Verantwortung zu übernehmen.\n\n👉 Genau diese Erfahrung möchte ich in den Regierungsrat einbringen.",
+      "ausgaben": {
+       "min": 400,
+       "max": 499
+      },
+      "impressionen": {
+       "min": 150000,
+       "max": 174999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=885189164619165"
+     },
+     {
+      "id": "978903395296665",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "Was gehört eigentlich alles zu einem Wahlkampf? 🚀\n\nIn den nächsten Monaten nehme ich euch mit hinter die Kulissen meiner Regierungsratskandidatur. Ich zeige euch, was mich beschäftigt, wo ich unterwegs bin und was ein Wahlkampf neben Podien und Plakaten alles mit sich bringt.\n\nVo",
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 90000,
+       "max": 99999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=978903395296665"
+     },
+     {
+      "id": "1492641427255876",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "👔 Wer bin ich überhaupt?\n\nChemielaborant, Betriebsökonom, Gemeindepräsident, Kantonsrat und Unternehmer. Ich bringe vielfältige Erfahrungen mit und kenne unterschiedliche Perspektiven aus der Praxis.\n\n💡 Ob in der Gemeinde, in der Wirtschaft oder in der Politik: Ich weiss, wie wic",
+      "ausgaben": {
+       "min": 1000,
+       "max": 1499
+      },
+      "impressionen": {
+       "min": 700000,
+       "max": 799999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1492641427255876"
+     },
+     {
+      "id": "1771905814097791",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "Was gehört eigentlich alles zu einem Wahlkampf? 🚀\n\nIn den nächsten Monaten nehme ich euch mit hinter die Kulissen meiner Regierungsratskandidatur. Ich zeige euch, was mich beschäftigt, wo ich unterwegs bin und was ein Wahlkampf neben Podien und Plakaten alles mit sich bringt.\n\nVo",
+      "ausgaben": {
+       "min": 300,
+       "max": 399
+      },
+      "impressionen": {
+       "min": 150000,
+       "max": 174999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1771905814097791"
+     },
+     {
+      "id": "1805664587151190",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "",
+      "ausgaben": {
+       "min": 900,
+       "max": 999
+      },
+      "impressionen": {
+       "min": 350000,
+       "max": 399999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1805664587151190"
+     },
+     {
+      "id": "2189703561931065",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "🤝 Wer entscheidet, muss auch geradestehen, wenn es unbequem wird.\n\nAls Gemeindepräsident von Neftenbach habe ich eine Verwaltung geführt, schwierige Entscheide getroffen und gelernt, Verantwortung zu übernehmen. \n\n👉 Genau diese Erfahrung möchte ich in den Regierungsrat einbringen",
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 45000,
+       "max": 49999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2189703561931065"
+     },
+     {
+      "id": "2378822282950142",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "🎬 Was passiert eigentlich an einem Studiotag?\n\nEin Wahlkampf besteht nicht nur aus Podien, Plakaten und Terminen. Auch vor der Kamera gibt es einiges zu tun: Ideen sammeln, Inhalte vorbereiten, verschiedene Formate umsetzen und Botschaften auf den Punkt bringen.\n\nDabei nehme ich ",
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 90000,
+       "max": 99999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2378822282950142"
+     },
+     {
+      "id": "29542159655471351",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "🎬 Was passiert eigentlich an einem Studiotag?\n\nEin Wahlkampf besteht nicht nur aus Podien, Plakaten und Terminen. Auch vor der Kamera gibt es einiges zu tun: Ideen sammeln, Inhalte vorbereiten, verschiedene Formate umsetzen und Botschaften auf den Punkt bringen.\n\nDabei nehme ich ",
+      "ausgaben": {
+       "min": 200,
+       "max": 299
+      },
+      "impressionen": {
+       "min": 100000,
+       "max": 124999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29542159655471351"
+     },
+     {
+      "id": "4618509945028166",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-11-04",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Was gehört eigentlich alles zu einem Wahlkampf? 🚀\n\nIn den nächsten Monaten nehme ich euch mit hinter die Kulissen meiner Regierungsratskandidatur. Ich zeige euch, was mich beschäftigt, wo ich unterwegs bin und was ein Wahlkampf neben Podien und Plakaten alles mit sich bringt.\n\nVo",
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4618509945028166"
+     }
+    ]
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": false
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": null,
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "failed",
+   "fehler": "keine Daten für Bezugstag"
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "config_version": 2
+}
