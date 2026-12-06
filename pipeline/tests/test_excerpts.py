@@ -113,3 +113,18 @@ def test_kontext_im_artikel_zaehlt_treffer_ohne_kontext():
     assert nw["artikel"] == 1 and nw["schlagzeilen"][0]["grund"] == "kontext_im_artikel"
     assert "nicht_gezaehlt" not in nw["schlagzeilen"][0]
     assert [x["titel"] for x in nw["ohne_kontext"]] == ["Nicole Wyss eröffnet Café"]
+
+
+def test_kontext_aufgehoben_uebernimmt_zurueckgehaltene_treffer():
+    import fetch_data
+    cfg = {"kandidierende": [{"id": "w", "name": "Nicole Wyss", "suchbegriffe": ["Nicole Wyss"], "kontext_pflicht": False},
+                             {"id": "h", "name": "Martin Huber", "suchbegriffe": ["Martin Huber"], "kontext_pflicht": True}]}
+    a = {"titel": "Wahlumfrage RR-Wahlen 2027", "quelle": "TA", "url": "u", "publiziert": "x", "grund": "phrasensuche", "nicht_gezaehlt": "kein_kontextbegriff"}
+    b = {"titel": "Skispringen Ramsau", "quelle": "Q", "url": "v", "publiziert": "x", "grund": "phrasensuche", "nicht_gezaehlt": "kein_kontextbegriff"}
+    snaps = {"2026-11-26": {"werte": {"w": {"news": {"artikel": 0, "schlagzeilen": [], "ohne_kontext": [a]}},
+                                      "h": {"news": {"artikel": 0, "schlagzeilen": [], "ohne_kontext": [b]}}}}}
+    assert fetch_data.kontext_aufgehoben(cfg, snaps) == ["2026-11-26"]
+    w = snaps["2026-11-26"]["werte"]["w"]["news"]
+    assert w["artikel"] == 1 and "ohne_kontext" not in w and "nicht_gezaehlt" not in w["schlagzeilen"][0]
+    assert snaps["2026-11-26"]["werte"]["h"]["news"]["ohne_kontext"] == [b]   # Huber: Pflicht bleibt
+    assert fetch_data.kontext_aufgehoben(cfg, snaps) == []

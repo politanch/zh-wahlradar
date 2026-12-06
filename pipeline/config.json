@@ -322,7 +322,7 @@
         "Regierungsrat",
         "Regierungsratswahl"
       ],
-      "kontext_pflicht": true,
+      "kontext_pflicht": false,
       "ausschlussbegriffe": [],
       "wikipedia_artikel": null,
       "meta_page_ids": [],
@@ -365,7 +365,7 @@
         "Regierungsrat",
         "Regierungsratswahl"
       ],
-      "kontext_pflicht": true,
+      "kontext_pflicht": false,
       "ausschlussbegriffe": [],
       "wikipedia_artikel": "Nicole Wyss",
       "meta_page_ids": [],
@@ -387,7 +387,7 @@
         "Regierungsrat",
         "Regierungsratswahl"
       ],
-      "kontext_pflicht": true,
+      "kontext_pflicht": false,
       "ausschlussbegriffe": [],
       "wikipedia_artikel": null,
       "meta_page_ids": [],

@@ -76,7 +76,7 @@ export const GRUND_LABEL = {
   name_im_anriss: 'Name im Anriss',
   phrasensuche: 'Name im Artikeltext (Google-Phrasensuche)',
   name_im_artikel: 'Name im Artikeltext (beim Abruf gefunden)',
-  kontext_im_artikel: 'Name mit Kontextbegriff im Artikeltext (häufiger Name)',
+  kontext_im_artikel: 'Name mit Kontextbegriff im Artikeltext (Namensvetter möglich)',
 }
 
 // Kanalwert einer Person über 7 Tage: Summe der Tageswerte.

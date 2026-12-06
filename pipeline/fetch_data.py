@@ -222,6 +222,30 @@ def kontext_im_artikel(ohne, cfg, snapshots) -> int:
     return n
 
 
+def kontext_aufgehoben(cfg, snapshots) -> list[str]:
+    """ohne_kontext-Treffer von Personen ohne kontext_pflicht in die gezählten Treffer übernehmen. Liefert geänderte Tage."""
+    from matching import normalize_title
+    frei = {p["id"] for p in cfg["kandidierende"] if not p.get("kontext_pflicht")}
+    changed = []
+    for k, snap in snapshots.items():
+        for pid, row in (snap.get("werte") or {}).items():
+            nw = (row or {}).get("news")
+            if pid not in frei or not nw or not nw.get("ohne_kontext"):
+                continue
+            titel = {normalize_title(x["titel"]) for x in nw.get("schlagzeilen", [])}
+            for h in nw.pop("ohne_kontext"):
+                if normalize_title(h["titel"]) in titel:
+                    continue
+                titel.add(normalize_title(h["titel"]))
+                if len(nw.setdefault("schlagzeilen", [])) < news.MAX_HEADLINES:
+                    nw["schlagzeilen"].append({kk: v for kk, v in h.items() if kk != "nicht_gezaehlt"})
+                nw["artikel"] = (nw.get("artikel") or 0) + 1
+                if "treffer" in nw:
+                    nw["treffer"] += 1
+            changed.append(k)
+    return sorted(set(changed))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--backfill", metavar="YYYY-MM-DD")
@@ -252,6 +276,8 @@ def main():
         if not ok:
             sys.exit("Alle Pflichtkanäle ausgefallen, kein Schreiben.")
 
+    # Kontext-Pflicht aufgehoben (z. B. Ernst, Wyss, Berner seit 06.12.2026): früher zurückgehaltene Treffer zählen
+    changed += [k for k in kontext_aufgehoben(cfg, snapshots) if k not in changed]
     # Treffer aus ausgeschlossenen Quellen (z. B. polizei.news) zählen nicht, bleiben aber sichtbar
     changed += [k for k in news.quellen_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("quellen_ausschluss", {})) if k not in changed]
 

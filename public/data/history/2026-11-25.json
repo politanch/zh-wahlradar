@@ -789,7 +789,7 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 2,
+    "artikel": 3,
     "schlagzeilen": [
      {
       "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
@@ -822,16 +822,13 @@
        100
       ],
       "ausschnitt_status": "ok"
-     }
-    ],
-    "ohne_kontext": [
+     },
      {
       "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - NZZ",
       "quelle": "NZZ",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
       "publiziert": "2026-11-25T08:00:00+00:00",
       "kanal": "google_news",
-      "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
       "ausschnitt_status": "nicht_im_text",
@@ -933,7 +930,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "Politour - WOZ Die Wochenzeitung",
@@ -982,16 +979,13 @@
        102
       ],
       "ausschnitt_status": "ok"
-     }
-    ],
-    "ohne_kontext": [
+     },
      {
       "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - NZZ",
       "quelle": "NZZ",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
       "publiziert": "2026-11-25T08:00:00+00:00",
       "kanal": "google_news",
-      "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
       "ausschnitt_status": "nicht_im_text",
@@ -1018,7 +1012,7 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 3,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "Politour - WOZ Die Wochenzeitung",
@@ -1067,16 +1061,13 @@
        103
       ],
       "ausschnitt_status": "ok"
-     }
-    ],
-    "ohne_kontext": [
+     },
      {
       "titel": "Kippt Zürichs bürgerliche Mehrheit? Umfrage zeigt überraschende Wendung - NZZ",
       "quelle": "NZZ",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOejVTeHJKUF94eE9UbE9SbGphNE5DWUlkN3JELU1SMVgydUtGMlBDdktldmdTU3kyRHdqNjBHNHU2ZlpuLWVTbXF1ckx5OUFNVDc1UGJTUkRyMGJnaXppTnVpZXM5VFlCWnBwNDFvM2MtSVBHdnlFeEt2NHdtRjZrY2hyLWdmUEJCb0oxRER0Z1hEMml0RDV3OHYxaFRYZjJwS1JydEhrenlpSGJhQVRpYlJrdDZXMmtDbkhaNTdrN1ZYRVR5bEgzNWZuZkJkbGl4N1kyMFdFZkp0VDBYbVVTbVpLR1NHQ1NXSFpJenlrZFpOekpkMDBhanZObVE?oc=5",
       "publiziert": "2026-11-25T08:00:00+00:00",
       "kanal": "google_news",
-      "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "artikel_url": "https://www.nzz.ch/zuerich/kippt-die-buergerliche-mehrheit-im-kanton-zuerich-die-erste-umfrage-zu-den-regierungsratswahlen-liefert-eine-grosse-ueberraschung-ld.10073422",
       "ausschnitt_status": "nicht_im_text",

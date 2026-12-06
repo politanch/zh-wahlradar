@@ -914,16 +914,14 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": [],
-    "ohne_kontext": [
+    "artikel": 2,
+    "schlagzeilen": [
      {
       "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
       "quelle": "Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
       "publiziert": "2026-11-26T08:00:00+00:00",
       "kanal": "google_news",
-      "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
       "ausschnitt_status": "nicht_im_text",
@@ -935,7 +933,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZS1DbHlWUHhNTjZFNzhhcExxdkVVRGktbkJtQ0c2andDMTVCbkRqSWx4MHc4T2owbXZXRDU0YUNUYkNVN3FWVFljd01GODBtSVlNN2RSTWhlQXNYZGJBb0ZTUDlZSHc4UTdxYnRNMXU1djhoY2lwNlE4SWlpZjFIU2I4VGJ1LTBURjlNX1o2Z1I3MTRRY3FNY0dXa3RvR2I0OVVnMm5fU3NjeC15dURlS1BET0lSYVhhbmVVSy15N3B5cFBBM2FLY1B3MW5iTW94NE9ZQWF6Nlo5cEx2SWxONzNzR1hQb056ZF9uZ21ZQVM2UVI5Y2JUbmdldzlLVHlESENJbmlGdll5akpyYVE?oc=5",
       "publiziert": "2026-11-26T08:00:00+00:00",
       "kanal": "google_news",
-      "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "artikel_url": "https://www.nzz.ch/zuerich/politologin-sarah-buetikofer-zu-den-zuercher-wahlen-martin-huebscher-von-der-svp-hat-schlicht-das-pech-gegen-mehrere-schwergewichte-anzutreten-ld.10073566",
       "ausschnitt_status": "nicht_im_text",
@@ -1016,16 +1013,14 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": [],
-    "ohne_kontext": [
+    "artikel": 1,
+    "schlagzeilen": [
      {
       "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
       "quelle": "Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
       "publiziert": "2026-11-26T08:00:00+00:00",
       "kanal": "google_news",
-      "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
       "ausschnitt_status": "nicht_im_text",
@@ -1052,16 +1047,14 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": [],
-    "ohne_kontext": [
+    "artikel": 1,
+    "schlagzeilen": [
      {
       "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
       "quelle": "Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpzRm9pM2tNOFIwcV9UTndDVHI1RzlXYzRySjBBa0U4U3R2RjR2Tm50VUhjT2dCQjJxYmtqWVJVVDZkaTMxSnlSUUZQUVRsS2ZqYk9zVFdVV2dpZzdXS0NQVHpZOXVkUFhaaFlNMlgzRTBHWHc4UXdLcXlZWEtzQVdrVHg3VmRScjc3RFZGMzNXcTV2WGQ2YXI0cUd0OFZtVjB5UWx0UjcwZDI5X1h0bUdHU2NvT1ZSZXduekYxVQ?oc=5",
       "publiziert": "2026-11-26T08:00:00+00:00",
       "kanal": "google_news",
-      "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "artikel_url": "https://www.tagesanzeiger.ch/regierungsratswahlen-zuerich-mario-fehr-fuehrt-in-wahlumfrage-vor-natalie-rickli-892638521517",
       "ausschnitt_status": "nicht_im_text",
