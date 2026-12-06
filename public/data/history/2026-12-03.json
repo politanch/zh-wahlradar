@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-03",
+ "erstellt": "2026-12-04T15:43:07+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 14,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "Tiertransporte ohne Tierschutzverstösse – drei Anzeigen wegen Arbeits- und Ruhezeiten - Polizei.news",
+      "quelle": "Polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVjhldXVaQmo4V251VUF2LTlMOGdPQ3BPSjA2MlVQT3p2LWF0S3MwVER2ZkgyQ1VVaGllRnVOSV8wb2FkZE1QS25xUFdJWnlJX0JSX0pZaWpPUTJUcWVUd19PejdoOEVaV1hxWmVaS2VrVXdTREtMZ1FaM3RCZktraC1UMzUyMXZsNVU3d09DTjFWdFJRZkxJTGpxdlpUdkpZeEdZRkpEcEJRYmVoZk9FbUF6dWdfa2c?oc=5",
+      "publiziert": "2026-12-03T14:29:09+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/03/tiertransporte-ohne-tierschutzverstoesse-drei-anzeigen-wegen-arbeits-und-ruhezeiten/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Zwei Autos brennen, Hotel evakuiert: Polizei nimmt 43-jährigen Tatverdächtigen fest - Polizei.news",
+      "quelle": "Polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTdOUTM0NndwTDAzOWpQWU9lVE1PdVNpUHF4V2V5blZBYS1jLWgyTy1Yak13MURRTDJEODNUa3gxUzQ3Vlk2aF9IUlctdnpsQkQwdjFXUW8tOTUxT1FJbm5wcHZUaEdObC01bGdjUzlNRmVRdEpFVzZ2WlFXay1oTlBqX29oQUJGb1pqRHZvQ1ZLZi12SzNQUzRiS0llX3pCalREcmVtUTU4aGR3MlAyUmNmbjBHRzA?oc=5",
+      "publiziert": "2026-12-03T11:13:08+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/03/zwei-autos-brennen-hotel-evakuiert-polizei-nimmt-43-jaehrigen-tatverdaechtigen-fest/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 2
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 37,
+    "bots": 17,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 14,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Aufbruch im Glattal - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmxsSlVOdF96WlM5VDNIQVZ4SjVmZUtMaUhiZ0d5RzhiOW95eWgwUGpPb3pZZVpKYWZidnhtWjg1TWlfRlVDQ3QtdWtNTGEzRm01ZVJVOU9meE56SHRKaXl1cktMM0YyT1puYTYwc1lKbFc4Z1hTdUtKeDBqejJpYk1SdUE0RF8yQ2k4X1JSdFU3cVpYenF4UTYxbmNPMTd5Vnc4QUpwNndaSDVqSHp4TklybGM3TDhF?oc=5",
+      "publiziert": "2026-12-03T22:41:01+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/mitteilungen/2026/bildung/schulblatt/schulblatt-04-2026/aufbruch-im-glattal.html",
+      "ausschnitt": "… mit Klassen- und Fachzimmern. Als Bildungsdirektorin Silvia Steiner und Baudirektor Martin Neukom das neue Schulhaus im August feierlich eröffneten, strahlte es noch mit der Sommersonne um die Wette. Bereits damals fiel auch der …",
+      "ausschnitt_name": [
+       86,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Films for Future feiert Besucherrekord - Zürich24",
+      "quelle": "Zürich24",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzJlbjBGRWtLRHJMRU9KVkxsUWI2R2w5TUlVRDBjQTZueHRUREh3NjBoaXVDX2ZpRTRoMVRlQnAxWE5QUlpCb3hOVWZVVUhtcVRtMTZhTXlRS3d4aTI0TUhwaE15aWpkUTZtT3VNcEJib01yejJLd2V1akJWY2w0Ug?oc=5",
+      "publiziert": "2026-12-03T13:47:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerich24.ch/articles/423202-films-for-future-feiert-besucherrekord",
+      "ausschnitt": "… Bühne. Insgesamt 264 Gäste diskutierten mit dem Publikum. Darunter waren Regierungsrat Martin Neukom (Grüne) und SVP-Gemeinderat Stephan Iten. Weitere bekannte Gäste waren die Aktivistin Marlene Engelhorn, die Wirtschaftsjournalistin …",
+      "ausschnitt_name": [
+       89,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 36,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "Von der Turnhalle zum Wohntraum - SRF",
+      "quelle": "SRF",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV1BaM3NVNjRfQ2I4QmNhZmhqc2V4T3dwMHViNUh1Sm95d2xYUVVFTGhUbVZ4UmM4RGJsSkhFZ3EtcUFEdWxvYThkVTNXbjZJdTJ3ZEpaSk5MMEEtN0lvX0JnRHk2bTFWSTYzeVp5NkhMdHV2VGRTZWRQaVlQRTlfanI1YjBMN3h5dHR1aVpYTGROVVNXYk42NGFfa0gtbzJ2akNKOUVDR3gzVG41aExJQ1pVeURrblBJa0dHVnNiUnVJVDAxa2lGbm1JV0lPc21i?oc=5",
+      "publiziert": "2026-12-03T12:47:24+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/ding-dong/video/von-der-turnhalle-zum-wohntraum?urn=urn%3Asrf%3Avideo%3Aad6157cd-895d-4ece-8bf0-3f60648f0bc7",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:ad6157cd-895d-4ece-8bf0-3f60648f0bc7",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1200.0,
+    "ausgaben_max": 1992.0,
+    "impressionen_min": 180000.0,
+    "impressionen_max": 209992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 4,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 994.0,
+    "impressionen_min": 156000.0,
+    "impressionen_max": 181994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6651,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Maischberger treibt Linken-Chefin in die Enge: \"Ich muss darauf beharren, wo sinken denn die Mieten?\" - freenet Mail",
+      "quelle": "freenet Mail",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeXpybnQyc2JhYmR4dVpwaXVsNURVa081RnA2UmVhOGRfaktlYWFyMFM5bGhhZkdzWVFadkNwOWFlMm53a0tMdUJrc3ZQUEdaUW52ZVZkSkFWYkVYZWh2VElpSExSRFpuSHV1Mlc0T2h5RDZIQTlhenRrMFRWTU5JYkx5bVZqYmViX2s4SG5QTVhrRUM2Q2NZRmdvdTh6VWVPVWpqb05YaW9yQmF1SThyTGN4bFZ1VVhUOXRNTWJPYlNEMHBlUlFzY0JpWlFVd1dSTEY5Ulg4LWRkenB4NktNYkVoZ3RKX29jbTE5OEZNZUtoXzV6Z2hoMWRR?oc=5",
+      "publiziert": "2026-12-03T05:50:01+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://mail.freenet.de/unterhaltung/medien/pictureshow/maischberger-treibt-linken-chefin-in-die-enge-ich-muss-darauf-beharren-wo-sinken-denn-die-mieten-40522236.html",
+      "ausschnitt": "Sandra Maischberger (rechts) begrüßte in ihrem ARD-Talk Ines Schwerdtner (links) und Martin Huber.",
+      "ausschnitt_name": [
+       85,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 26,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-06T16:38:50+01:00",
+ "config_version": 2
+}

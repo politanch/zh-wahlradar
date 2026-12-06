@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-05",
+ "erstellt": "2026-12-06T16:34:32+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 22,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Streit am Flughafen: Zwei Schweizer erleiden Stichverletzungen, Montenegriner verhaftet - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzBZSXU0NWtUaVY5VXlPcnVFbDVUQXFNN09fOUFsZ0R0T2wtLUpXZ3A5QVBiU183NGtqNDAyUEhoTGE0MXJTMGN3cEpHUTNWd0dsbUxTbXpVT25LbGViQl9UVG5rM21GY21JLVFfdlJ1cE91TFBQTHBkUU1TSVA0bTEwYTlnTDNXbDlFT2MzZUEwcWtTNFZFVVJCOHYzV2RMdllHN3VHVWhNdjBKZ3RYaFlyUkxDTWdZMEE?oc=5",
+      "publiziert": "2026-12-05T15:37:43+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/05/streit-am-flughafen-zwei-schweizer-erleiden-stichverletzungen-montenegriner-verhaftet/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Ukraine: Aus vorübergehender Nothilfe wird Dauerbelastung - Report24",
+      "quelle": "Report24",
+      "quelle_url": "https://report24.news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYnAwOTdvQktjUGc2NzJnSWJmTFZxZHBxeGRJOWs5dlJNNENTTEs0eXRLQnFTcmtvSS1aVEpnaGdJWDRoMTRuMjQ3ZXBwa1h2NHNXaFNweEpsYjNmcW1RN2VBU1pCVXdQcVZFUmlfLWRDdmQ3LWk4WWtNTlV2STFOX3VaSVVqanc?oc=5",
+      "publiziert": "2026-12-05T13:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://report24.news/ukraine-aus-voruebergehender-nothilfe-wird-dauerbelastung/",
+      "ausschnitt": "… gesetzte Zielwert von 50 Prozent erreicht. Für den parteilosen Zürcher Sicherheitsdirektor Mario Fehr ist es zumutbar, nach fünf Jahren in der Schweiz eine Arbeit gefunden zu haben. Die Gegner der Gesetzesänderung verweisen hingegen …",
+      "ausschnitt_name": [
+       93,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Polizei stoppt über 250 Fahrzeuge – neun Fahrer sind fahrunfähig, fünf verlieren Ausweis - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakREUlB2d0c3MkhkR1d4RXl5NFZxbzZIVkUyd1d2SzJOOWQ2WkYxMFVDeFJ2QUdWLXY2WWhCaGY5ZE9IMDhIbmtRMG1mS3VUYk5OWFdWSGtsNy1fMlZUYnRsVm52VHAxTDFnbmNtWEJFa2VZX09wZEQzQlBYdi1CZ3lWX2RweWxTVGQ5MDV1VzRMMkhtdWYwZ2gwT1lOU3BhNXdWRGxpcEczV014dEFYR0szd1lVTTk3U0o3ZkJB?oc=5",
+      "publiziert": "2026-12-05T15:17:43+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/05/polizei-stoppt-ueber-250-fahrzeuge-neun-fahrer-sind-fahrunfaehig-fuenf-verlieren-ausweis/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 3
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 30,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Die Zürcher SVP geht mitten in Turbulenzen in die Kantonswahlen 2027 - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFNmemo1LUotV3VwUFozZXRkTU1CbEVyX2VOZnl2M3MwQlNHTTdlSTFXNUljZXBDR2FwY0dEUjhOYkFCYjdVY3VkWGEyQWM2RUQwdzZDNjNqZWt0bko1Umpld0l4bTdyaFhHZ0NnR0F2T3dXdzlzUldlMk0wTWNlcFNjel9lSWJRVC1xRTlQSWV2THNydEwzLThLT3pnQVJNRzBWcXppU19QRlJtdUplQ1lRS1RqcFNQ?oc=5",
+      "publiziert": "2026-12-05T10:42:54+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/die-zurcher-svp-geht-mitten-in-turbulenzen-in-die-kantonswahlen-2027",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 43,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Bundesratswahl ist der SVP entglitten. Die anderen müssen korrigieren. - soaktuell.ch",
+      "quelle": "soaktuell.ch",
+      "quelle_url": "https://www.soaktuell.ch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXdTcWF5OVpuN1k3MjJrSWtkdDV1MEdCMjdwTmJsR1NHVDRoeXd5eUZQWnhibElybTRxSU5OWWZ1V3hLWUQ3RTN1UWtQTVo3QzYtUVhnS2twdmpqdW9pOHk0NEZBQzlES3JkWmIyUWIyVTVBUk01Nkhzd3BzbEc3TldlMjVWR3hLZDBFcFBPR21oUVd2VERudEU4NDVoZTJxS0g1NmRB?oc=5",
+      "publiziert": "2026-12-05T15:50:16+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.soaktuell.ch/post/die-bundesratswahl-ist-der-svp-entglitten-die-anderen-muessen-korrigieren",
+      "ausschnitt": "… «nicht tragbar» und «höchst fragwürdig». Die FDP hingegen betonte durch Nationalrat Andri Silberschmidt, man stehe zur Konkordanz. Dass ausgerechnet Thomas Aeschi den Sprung in die Landesregierung schafft, gilt unter vielen …",
+      "ausschnitt_name": [
+       86,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1200.0,
+    "ausgaben_max": 1992.0,
+    "impressionen_min": 180000.0,
+    "impressionen_max": 209992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 10,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 4,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 994.0,
+    "impressionen_min": 156000.0,
+    "impressionen_max": 181994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6651,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Die Zürcher SVP geht mitten in Turbulenzen in die Kantonswahlen 2027 - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFNmemo1LUotV3VwUFozZXRkTU1CbEVyX2VOZnl2M3MwQlNHTTdlSTFXNUljZXBDR2FwY0dEUjhOYkFCYjdVY3VkWGEyQWM2RUQwdzZDNjNqZWt0bko1Umpld0l4bTdyaFhHZ0NnR0F2T3dXdzlzUldlMk0wTWNlcFNjel9lSWJRVC1xRTlQSWV2THNydEwzLThLT3pnQVJNRzBWcXppU19QRlJtdUplQ1lRS1RqcFNQ?oc=5",
+      "publiziert": "2026-12-05T10:42:54+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/die-zurcher-svp-geht-mitten-in-turbulenzen-in-die-kantonswahlen-2027",
+      "ausschnitt_status": "nicht_im_text"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 26,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-06T16:38:50+01:00",
+ "config_version": 2
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "news.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "abfragen",
+    "artikel"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "abfragen": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "suche",
+          "rss",
+          "web"
+        ]
+      }
+    },
+    "artikel": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "bezugstag",
+          "person",
+          "titel",
+          "quelle",
+          "url",
+          "publiziert",
+          "grund"
+        ],
+        "properties": {
+          "grund": {
+            "enum": [
+              "name_im_titel",
+              "name_im_anriss",
+              "phrasensuche",
+              "name_im_artikel",
+              "kontext_im_artikel",
+              null
+            ]
+          },
+          "kanal": {
+            "enum": [
+              "google_news",
+              "medien_rss"
+            ]
+          },
+          "artikel_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 600
+          },
+          "ausschnitt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 320
+          },
+          "ausschnitt_name": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "maxItems": 2
+          },
+          "ausschnitt_status": {
+            "enum": [
+              "ok",
+              "nicht_im_text",
+              "nicht_erreichbar",
+              null
+            ]
+          }
+        }
+      }
+    }
+  }
+}
