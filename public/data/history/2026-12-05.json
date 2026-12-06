@@ -158,7 +158,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Bundesratswahl ist der SVP entglitten. Die anderen müssen korrigieren. - soaktuell.ch",
@@ -176,14 +176,74 @@
       ],
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Live aus Halle - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGI0NzNJcGE4dnk3cVB1VEJlT1VLMXBCa3BlMlNFbXFJYTJyQWw1R0hFbDFpdFlwenJXMjlkN2tFMmt1bkZ6em9oQmpPVGREVVdEQWQ1X3RWSWpXcjN3Y1hRWHVzcDhOdktEdUtYaE16d2VWNEh5UERIWTFwbUU2RWVOOWh5cG9Z?oc=5",
+      "publiziert": "2026-12-05T19:15:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "33 Zimmer und keine Dusche – wie geht das? - Ding Dong - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT1FHR1ZEMzNiS2didmNkY3dPUm5sSUpFNDdNMDZyYk5mdVV2bDBIblFuQTA5a2Rtd1N2X1JSOUtwb1RidFRkRlFwYTJWSmZyeGpPNHFheGp0OERoeS1tZkZrVXpFTExMZnJIR1hxWmd6ZnhyUXROWXpzWm8wY2Y0OHM3LWVLMXlkOTRyancyR2hHMEdoNWRqaWhJVGFNakNYZFRvZEN2cmFtN1hTMXg0Vm9MdE9PX2NHbnBLcFFXMEoyWkdPelJwclk4S1JlY3RobDFubmtB?oc=5",
+      "publiziert": "2026-12-05T19:43:56+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/ding-dong/video/33-zimmer-und-keine-dusche---wie-geht-das?urn=urn:srf:video:4d3dc348-5ebe-475e-97c2-8e107b789942",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:4d3dc348-5ebe-475e-97c2-8e107b789942",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     },
+     {
+      "titel": "Mit Barbara Steinemann (Folge 4) - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFVmRGpwNWN5TmNwdTRNdzRSMU5Lb3hDVzhVSlBYVm5IbGJiNFE4T3M0SGdfdng5WHpWWHR6NVRpNEhRRDExQU81T004WElUMVFkSFZXd2dhVDdqdHU1Y0VsaUVWdnAtVHFxNnJxSGpOMjFlQzlDUUFwMFk0NEV1QnhlTHd3WV9IQzVKb0kwWFVsZ0hCTTI2OWtaUkFVTllUUl9UZEd2bjRGb21KdTctT1lnd0VvVThBZTFVWXJRLTBLeHJzT2xN?oc=5",
+      "publiziert": "2026-12-05T16:06:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/pattis-fight-club/video/mit-barbara-steinemann?urn=urn:srf:video:5861cb22-db01-4224-8c88-7010888cff48",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:5861cb22-db01-4224-8c88-7010888cff48",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     },
+     {
+      "titel": "Mit Fredy Gantner (Folge 2) - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYlQtNE1hMVhCUjkwS2JnNXBUemtMUFZObEVQNFpad1RqdG02T0IwdW16ZWZ1SW41endTVU1UaWRNdkxfYjFhWm1mMlhnOTBtODAwamtubGxXUTF5dnlwb1Brb01XVTdGNmNoaEU5WFVZQUdOUGdjTlRwbVF1ZEtHTVBSZjJsNm9iMUdrTzRyY2Z4YWlPNUZJcDhjOHR6Z3pGZTl1ME4zVkJwekNyUWZqNFRTY3NPVU5NMHRtSFFHU0I?oc=5",
+      "publiziert": "2026-12-05T16:06:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/pattis-fight-club/video/mit-fredy-gantner?urn=urn:srf:video:53025ce5-465e-4945-ae1a-8d1381d78257",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:53025ce5-465e-4945-ae1a-8d1381d78257",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
      }
-    ]
+    ],
+    "treffer": 5
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1200.0,
-    "ausgaben_max": 1992.0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 2092.0,
     "impressionen_min": 180000.0,
     "impressionen_max": 209992.0,
     "waehrung": "CHF",
@@ -228,10 +288,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 400.0,
     "ausgaben_max": 994.0,
-    "impressionen_min": 156000.0,
-    "impressionen_max": 181994.0,
+    "impressionen_min": 171000.0,
+    "impressionen_max": 196994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6651,
+    "anteil_zh": 0.6652,
     "anzeigen": []
    }
   },
@@ -277,7 +337,21 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Die Zürcher SVP geht mitten in Turbulenzen in die Kantonswahlen 2027 - Le Temps",
+      "quelle": "Le Temps",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFNmemo1LUotV3VwUFozZXRkTU1CbEVyX2VOZnl2M3MwQlNHTTdlSTFXNUljZXBDR2FwY0dEUjhOYkFCYjdVY3VkWGEyQWM2RUQwdzZDNjNqZWt0bko1Umpld0l4bTdyaFhHZ0NnR0F2T3dXdzlzUldlMk0wTWNlcFNjel9lSWJRVC1xRTlQSWV2THNydEwzLThLT3pnQVJNRzBWcXppU19QRlJtdUplQ1lRS1RqcFNQ?oc=5",
+      "publiziert": "2026-12-05T10:42:54+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/die-zurcher-svp-geht-mitten-in-turbulenzen-in-die-kantonswahlen-2027",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -368,14 +442,14 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 0,
+    "anzeigen_aktiv": 1,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 12000.0,
+    "impressionen_max": 18018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
+    "anteil_zh": 0.8695,
     "anzeigen": []
    }
   }
@@ -395,11 +469,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 26,
+   "anzeigen_geliefert": 27,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-06T16:38:50+01:00",
+ "aktualisiert": "2026-12-06T22:29:33+01:00",
  "config_version": 2
 }
