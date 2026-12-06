@@ -96,3 +96,20 @@ def test_kreuz_zuordnen_auch_bei_kontext_pflicht():
     assert w["artikel"] == 1 and w["schlagzeilen"][0]["grund"] == "name_im_artikel"
     assert "ohne_kontext" not in w   # zählt jetzt, nicht mehr unter «nicht gezählt»
     assert not (snaps["2026-12-01"]["werte"].get("h") or {}).get("news")  # Ausschlussbegriff gilt weiter
+
+
+def test_kontext_im_artikel_zaehlt_treffer_ohne_kontext():
+    import fetch_data
+    p = {"id": "w", "name": "Nicole Wyss", "suchbegriffe": ["Nicole Wyss"], "kontextbegriffe": ["AL"], "kontext_pflicht": True}
+    zhk = {"titel": "Drei Fragen an... Nicole Wyss und Melanie Berner - ZHK", "quelle": "ZHK", "url": "u", "publiziert": "2026-12-04T08:00:00+00:00",
+           "nicht_gezaehlt": "kein_kontextbegriff", "ausschnitt_status": "ok",
+           "ausschnitt": "Nicole Wyss und Melanie Berner, AL, im «Top-Sharing»"}
+    andere = {"titel": "Nicole Wyss eröffnet Café", "quelle": "Q", "url": "v", "publiziert": "2026-12-04T09:00:00+00:00",
+              "nicht_gezaehlt": "kein_kontextbegriff", "ausschnitt_status": "ok", "ausschnitt": "Die Wirtin Nicole Wyss eröffnet ein Café."}
+    snaps = {"2026-12-04": {"werte": {"w": {"news": {"artikel": 0, "schlagzeilen": [], "ohne_kontext": [zhk, andere]}}}}}
+    cfg = {"globale_kontextbegriffe": ["Regierungsrat"]}
+    assert fetch_data.kontext_im_artikel([(zhk, p, "2026-12-04"), (andere, p, "2026-12-04")], cfg, snaps) == 1
+    nw = snaps["2026-12-04"]["werte"]["w"]["news"]
+    assert nw["artikel"] == 1 and nw["schlagzeilen"][0]["grund"] == "kontext_im_artikel"
+    assert "nicht_gezaehlt" not in nw["schlagzeilen"][0]
+    assert [x["titel"] for x in nw["ohne_kontext"]] == ["Nicole Wyss eröffnet Café"]

@@ -63,6 +63,8 @@ class _Text(HTMLParser):
             self._buf.append(data)
 
 
+KREUZ_VERSION = 2
+
 def _ld_bodies(chunks: list[str]) -> list[str]:
     out = []
 
@@ -170,7 +172,8 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
     pages: dict[str, tuple[str | None, list[str] | None]] = {}
     versucht = gefunden = 0
     for h, p in items:
-        if (h.get("ausschnitt_status") in ("ok", "nicht_im_text") and h.get("kreuz_geprueft")) or versucht >= limit:
+        # kreuz_geprueft: 2 = auch für Personen mit kontext_pflicht geprüft (seit 06.12.2026); ältere Werte neu prüfen
+        if (h.get("ausschnitt_status") in ("ok", "nicht_im_text") and h.get("kreuz_geprueft") == KREUZ_VERSION) or versucht >= limit:
             continue
         if h.get("ausschnitt_status") == "nicht_erreichbar" and h.get("ausschnitt_versuche", 0) >= 2:
             continue

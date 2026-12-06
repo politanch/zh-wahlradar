@@ -2,7 +2,7 @@ import { ExternalLink, Search } from 'lucide-react'
 import { GRUND_LABEL } from '../lib/data.js'
 import { Badge, Excerpt, Notice, Panel, Section, Warnzeichen } from './ui.jsx'
 
-const GRUND_KURZ = { name_im_titel: 'im Titel', name_im_anriss: 'im Anriss', phrasensuche: 'im Text', name_im_artikel: 'im Text' }
+const GRUND_KURZ = { name_im_titel: 'im Titel', name_im_anriss: 'im Anriss', phrasensuche: 'im Text', name_im_artikel: 'im Text', kontext_im_artikel: 'im Text' }
 // Google hängt die Quelle an den Titel («… - NZZ»); sie steht ohnehin darunter
 const ohneQuelle = (t, q) => (q && t.endsWith(` - ${q}`) ? t.slice(0, -(q.length + 3)) : t)
 const tagLabel = (d) => new Date(d + 'T12:00:00').toLocaleDateString('de-CH', { weekday: 'long', day: 'numeric', month: 'long' })
@@ -93,7 +93,7 @@ export default function Media({ c, news, active, byId, person }) {
               <li>Jede Meldung zählt einmal pro Tag und Person. Doppelte werden über Link und Titel entfernt.</li>
               <li>Jeder Artikel wird geöffnet. Nennt er weitere Kandidierende mit vollem Namen, zählt er auch für sie.</li>
               <li>SRF-Videos zählen nur, wenn der Name in den Untertiteln vorkommt (oder im Titel bzw. in der Sendungsbeschreibung steht). Gezeigt wird die Zeitstelle.</li>
-              <li>Bei häufigen Namen muss bei der Namenssuche ein Kontextbegriff (Partei, Regierungsrat) in Titel oder Anriss vorkommen. Meldungen ohne Kontextbegriff bleiben unter «Gefunden, aber nicht gezählt» sichtbar. Nennt ein Artikel, der über eine andere Kandidatur gefunden wurde, die Person ebenfalls, zählt er auch ohne Kontextbegriff. Ausschlussbegriffe streichen die Meldung immer.</li>
+              <li>Bei häufigen Namen muss bei der Namenssuche ein Kontextbegriff (Partei, Regierungsrat) in Titel, Anriss oder im Artikeltext direkt beim Namen vorkommen. Meldungen ohne Kontextbegriff bleiben unter «Gefunden, aber nicht gezählt» sichtbar. Nennt ein Artikel, der über eine andere Kandidatur gefunden wurde, die Person ebenfalls, zählt er auch ohne Kontextbegriff. Ausschlussbegriffe streichen die Meldung immer.</li>
               <li>Gespeichert werden Titel, Quelle, Link und ein Ausschnitt von rund 240 Zeichen, nie der ganze Text.</li>
             </ol>
             <p className="mt-3 text-[13px] text-muted">Google News deckt nicht alle Medien ab; Paywall- und Lokalmedien fehlen teilweise. Verpasste Tage lassen sich nicht nachholen.</p>
@@ -119,7 +119,7 @@ function NichtGezaehlt({ liste, byId }) {
   return (
     <details className="mt-6 rounded-md border border-line px-4 py-3">
       <summary className="cursor-pointer text-[15px] font-semibold text-head">Gefunden, aber nicht gezählt ({liste.length})</summary>
-      <p className="mt-2 text-[13px] text-muted">Google News hat diese Meldungen über die Namenssuche gefunden, sie zählen aber nicht. Bei SRF-Videos steht der Name weder in den Untertiteln noch im Titel, oder dasselbe Video ist schon unter anderem Titel gezählt. Bei häufigen Namen fehlt in Titel und Anriss ein Kontextbegriff (Partei, Regierungsrat): Hier könnte eine andere Person gemeint sein. Einige Quellen zählen grundsätzlich nicht, etwa Portale für amtliche Mitteilungen oder Kopierseiten.</p>
+      <p className="mt-2 text-[13px] text-muted">Google News hat diese Meldungen über die Namenssuche gefunden, sie zählen aber nicht. Bei SRF-Videos steht der Name weder in den Untertiteln noch im Titel, oder dasselbe Video ist schon unter anderem Titel gezählt. Bei häufigen Namen fehlt ein Kontextbegriff (Partei, Regierungsrat): Hier könnte eine andere Person gemeint sein. Einige Quellen zählen grundsätzlich nicht, etwa Portale für amtliche Mitteilungen oder Kopierseiten.</p>
       <ul className="mt-3 grid gap-3">
         {liste.map((a) => (
           <li key={`${a.bezugstag}|${a.person}|${a.titel}`} className="text-[14px]">

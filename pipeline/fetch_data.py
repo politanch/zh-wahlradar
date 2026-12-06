@@ -127,9 +127,10 @@ def live_run(cfg, days, snapshots, now, tz):
             st = excerpts.enrich([(h, p) for h, p, _ in items + ohne], aus_cfg)
             print(f"  ausschnitte: {st['gefunden']} Ausschnitte aus {st['versucht']} abgerufenen Artikeln")
             print(f"  im Artikeltext nachgetragen: {kreuz_zuordnen(items, st['seiten'], cfg, snapshots)}")
+            print(f"  Kontextbegriff im Artikeltext: {kontext_im_artikel(ohne, cfg, snapshots)}")
             for h, _, _ in ohne:  # nicht bei jedem Lauf neu abrufen
                 if h.get("ausschnitt_status") in ("ok", "nicht_im_text"):
-                    h["kreuz_geprueft"] = True
+                    h["kreuz_geprueft"] = excerpts.KREUZ_VERSION
         except Exception as e:  # Ausschnitte sind Zusatz, der Lauf geht weiter
             print(f"  ausschnitte: fehlgeschlagen ({type(e).__name__})")
     changed += srf_pruefen(cfg, snapshots, changed)
@@ -169,7 +170,7 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
         if not blocks or (h.get("url"), k) in gesehen:
             continue
         gesehen.add((h.get("url"), k))
-        h["kreuz_geprueft"] = True
+        h["kreuz_geprueft"] = excerpts.KREUZ_VERSION
         for p in kandidat:
             row = snapshots[k]["werte"].setdefault(p["id"], {"wikipedia": None, "news": None, "meta_ads": None})
             nw = row.get("news") or {"artikel": 0, "schlagzeilen": []}
@@ -181,7 +182,7 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
             if not sn:
                 continue
             neu = {kk: h[kk] for kk in ("titel", "quelle", "quelle_url", "url", "publiziert", "kanal", "artikel_url") if kk in h}
-            neu.update(grund="name_im_artikel", kreuz_geprueft=True, ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok")
+            neu.update(grund="name_im_artikel", kreuz_geprueft=excerpts.KREUZ_VERSION, ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok")
             if len(nw["schlagzeilen"]) < news.MAX_HEADLINES:
                 nw["schlagzeilen"].append(neu)
             nw["artikel"] = (nw.get("artikel") or 0) + 1
@@ -193,6 +194,31 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
                     del nw["ohne_kontext"]
             row["news"] = nw
             n += 1
+    return n
+
+
+def kontext_im_artikel(ohne, cfg, snapshots) -> int:
+    """Treffer der eigenen Namenssuche ohne Kontextbegriff in Titel/Anriss: zählt, wenn der Ausschnitt um den Namen
+    im Artikeltext einen Kontextbegriff enthält (z. B. «Nicole Wyss und Melanie Berner, AL»)."""
+    from matching import matches_person, normalize_title
+    n = 0
+    for h, p, k in ohne:
+        if h.get("ausschnitt_status") != "ok" or not matches_person(h.get("ausschnitt") or "", p, cfg.get("globale_kontextbegriffe", [])):
+            continue
+        nw = snapshots[k]["werte"][p["id"]]["news"]
+        nw["ohne_kontext"] = [x for x in nw.get("ohne_kontext", []) if x is not h]
+        if not nw["ohne_kontext"]:
+            del nw["ohne_kontext"]
+        if any(normalize_title(x["titel"]) == normalize_title(h["titel"]) for x in nw.get("schlagzeilen", [])):
+            continue
+        neu = {kk: v for kk, v in h.items() if kk != "nicht_gezaehlt"}
+        neu.update(grund="kontext_im_artikel", kreuz_geprueft=excerpts.KREUZ_VERSION)
+        if len(nw.setdefault("schlagzeilen", [])) < news.MAX_HEADLINES:
+            nw["schlagzeilen"].append(neu)
+        nw["artikel"] = (nw.get("artikel") or 0) + 1
+        if "treffer" in nw:
+            nw["treffer"] += 1
+        n += 1
     return n
 
 
