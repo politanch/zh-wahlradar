@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-28",
+ "erstellt": "2026-11-29T16:27:51+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 15,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Markus Gilli est un Indien: Seul un journaliste mort est un bon journaliste - weltwoche.ch",
+      "quelle": "weltwoche.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdi1lZ0hCa1hadXZxcDczVmNjNi0xYUtaYnF3NFZmTWVBNms4Njc3eW01RU1IeGxRbG56OG5pT0xFWVQ4UVRzR0JGZDkwWVk5QXNidk55WVpjWTRaZ1FITzl3OXJGSnQtV29tRURCNnAtMzBKa1oxVFNiV3JoVGNkYmpDdXI5c1VhNXR4QmFsN0tjUmYxQ1UxaHVRREtoU1NXQUVnVF9nSVA?oc=5",
+      "publiziert": "2026-11-28T13:18:53+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://weltwoche.ch/fr/daily/markus-gilli-est-un-indien-seul-un-journaliste-mort-est-un-bon-journaliste/",
+      "ausschnitt": "… et Gerhard Pfister. Du côté gauche, la chaîne a mis en avant des politiciens comme Mario Fehr, Jacqueline Badran et Cédric Wermuth. Gilli a appris le métier dans l’écurie de Roger Schawinski, avant que celui-ci ne vende, il y a 25 …",
+      "ausschnitt_name": [
+       85,
+       95
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 25,
+    "bots": 10,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 16,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 9,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 786,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Arena: Mitte-Stadler will «Ticket-Zwang» abschaffen - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWUpKSjJiX0NxbHRJYkpKOFJkYTBJSGdQMU40RkUwanE2M09Zbi0xTS1qS05LN21tSm1NVTN5Q3RSWkMySlJYYW10ajZ0WUZpWDZ5UHQ4bTF5ODV1RHZtaGdRMmloZ1g3RDBYc0dkYXh6dVdETUpEcXZVSHVlQ29lUjlHYklpR2ZMVXR4UklvMEJxQzlvaTloSjdoaw?oc=5",
+      "publiziert": "2026-11-28T02:19:31+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/bundeshaus/arena-mitte-stadler-will-ticket-zwang-abschaffen-67208000",
+      "ausschnitt": "… und dann ihr Urteil fällen. Das wird auch die FDP machen, sagt deren Nationalrat Andri Silberschmidt. Er plädiert dafür, einen der beiden offiziellen Kandidaten zu wählen, denn das sei das System, das zur politischen Stabilität …",
+      "ausschnitt_name": [
+       83,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«So geht es nicht»: Mitte-Stadler rechnet in der «Arena» mit SP und SVP ab - Aargauer Zeitung",
+      "quelle": "Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGMwRGp5V3R0ZkpjNm4tdnhfb2F4WFJXekFWczFCbHZBT1J3ZUxsenhrNVdUZF9JUW9lSzI2TWpFQ0ZCZGNBUG9oSlhNWEtKQ0Y0enZBNUZSaVVuaHo2MU1yenk0bkZNM3hxX3BrTkRnNnpMTEJaamM4bExGdlJ5VGxVVGtnZE50X1pfODR3UDlfNUdvQ2ZQYXFOTG9oMWZDMjh4MkxFMTM4aDRRRlpR?oc=5",
+      "publiziert": "2026-11-28T05:46:26+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.aargauerzeitung.ch/schweiz/mitte-nationalrat-stadler-kritisiert-sp-und-svp-in-der-arena-ld.4275881",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Aeschi und Graber geraten wegen Bundeshausvorfall unter Druck - SuaraGarut.ID",
+      "quelle": "SuaraGarut.ID",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zWUZZbnp3VnlhTUtKV1laYzlvRDBvbzE3MzJHUDRaRzRpSko3d0xBeHc4dl8tV21oNEt1ajNuYTFSTzhKNDdMZkRqMzNOTE1tb3RzTmNyUVNWckFuR01kNC1WeTlEYTZjNVZnNFhn?oc=5",
+      "publiziert": "2026-11-28T11:17:15+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://suaragarut.id/de/aeschi-graber-bundeshaus-handgemenge",
+      "ausschnitt": "… Verhalten bei den bevorstehenden Anhörungen anzusprechen. Der Zürcher FDP-Nationalrat Andri Silberschmidt unterstützte die Idee, eine Entschuldigung zum Thema zu machen. Die Basler SP-Nationalrätin Sarah Wyss äusserte ebenfalls deutliche …",
+      "ausschnitt_name": [
+       88,
+       107
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Politiker rechnen in der «Arena» mit dem SVP-Bundesratsticket ab - blue News",
+      "quelle": "blue News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWdIMFE4QWdDZ2Rfc0czMHl5NXZtWmhsX0s5ajJTdjF1d2h1WXp3b1dYSWcwbWRodG5BRjhxVlhNWnVkN3BQTGtJZ1oydkVnMjlNdzM0aFhqTXFncXphYU5pTkVLNC1VMGltRDFFdWpPMDJUZW42ekN2VGkzX214UTAzTF9iZVVpa3JLN0JxMWEyYUNmQklza0NFaG1id0JsYmlrbXhWbXNsV19naDJueHd3?oc=5",
+      "publiziert": "2026-11-28T08:48:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.bluewin.ch/de/news/politik/politiker-rechnen-in-der-arena-mit-dem-svp-bundesratsticket-ab-li.3690051",
+      "ausschnitt": "… Entschuldigung von Aeschi gehört.» Unterstützung erhielt Stadler von FDP-Vizepräsident Andri Silberschmidt. Auch er wolle die damalige Auseinandersetzung bei den Hearings thematisieren. Eine Entschuldigung Aeschis würde er begrüssen: «Das …",
+      "ausschnitt_name": [
+       89,
+       108
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Blocher-Familie führt die Liste der reichen Schweizer Politiker an - SuaraGarut.ID",
+      "quelle": "SuaraGarut.ID",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfSUVPeDE4anNnZUlNWnA0WV9aeUtxbUVyRlZrX2tzc082bFYtLUxBOHgtMDU2Y1pHNjB3RG5CeC1qeFVGbi1OWEx3RVAwRU1zcHAteS1PeFNWcWpvajVwWDNwQWdrOENTcHkzbzB2b1BUclU?oc=5",
+      "publiziert": "2026-11-28T09:28:58+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://suaragarut.id/de/blocher-familie-reiche-schweizer-politik",
+      "ausschnitt": "… seiner Familie wird auf rund sechs Milliarden Franken geschätzt. FDP-Nationalrat Andri Silberschmidt (32), der Zürcher Regierungsratskandidat, steht selbst nicht auf der Liste der 300 Reichsten. Seine Schwiegerfamilie Buhofers aus …",
+      "ausschnitt_name": [
+       83,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Neues Video zeigt weitere Eskalation mit SVP-Politikern - SuaraGarut.ID",
+      "quelle": "SuaraGarut.ID",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56cXphc09ncERON3kyby03V0ZJamJsRVNldDhDSVB0QVhXTkRuU1F0V0xYOHJ4ZkdYX2Roc1BfMU1CbjJHc3pBYV9XVUNOMVBqcG83cDluaDhJWEFYSVQzRXZhc2lmeDQ?oc=5",
+      "publiziert": "2026-11-28T14:17:37+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://suaragarut.id/de/video-zeigt-bundeshaus-rangelei",
+      "ausschnitt": "… bei den Polizisten entschuldigen würde“, forderte Simon Stadler. Auch FDP-Nationalrat Andri Silberschmidt kann sich laut dem Bericht vorstellen, beim Hearing mit den Bundesratskandidaten eine Entschuldigung einzufordern. SP-Nationalrätin …",
+      "ausschnitt_name": [
+       88,
+       107
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 6
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1200.0,
+    "ausgaben_max": 1992.0,
+    "impressionen_min": 180000.0,
+    "impressionen_max": 209992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 12,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 697.0,
+    "impressionen_min": 36000.0,
+    "impressionen_max": 46997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.3345,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 10,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 26,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-06T16:38:50+01:00",
+ "config_version": 2
+}

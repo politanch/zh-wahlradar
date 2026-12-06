@@ -1,0 +1,523 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-20",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 26,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Armee übt Schutz des Kernkraftwerks Gösgen: Mario Fehr besucht Zürcher \"Götti\"-Bataillon - Polizeinews.ch",
+      "quelle": "Polizeinews.ch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaXZOcUVZam1jbTREWUVVT0luQUhzVkE2WXRDbUJLaEhrVDlyR0VfRjFuWWp2MkdseV9tUmhlZjNCWTBWZ0tSQy11d1ZXMjlMcm9ZTGp1czVjbFFKMkN1dVE3MEtpcEEtY0tXejZwTGJEZjNidDc4OHpFNVpoT1RELTUtNGhyRGdNM1g5Zi1GTUZGVlZ5QnduLVN3S00yOW5KOEwtcWxfSUlzS2M4dzUybDJLcWplRmJzRGd3a1NmM2xwX1Q5UmZz?oc=5",
+      "publiziert": "2026-11-20T22:52:05+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.polizeinews.ch/2026/11/20/armee-uebt-schutz-des-kernkraftwerks-goesgen-mario-fehr-besucht-zuercher-goetti-bataillon/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Sicherheitsdirektor besucht Zürcher «Götti»-Bataillon «Schützesächsi» - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaU9UTmZ2TS1sYUhKRjRDTzZlajc2MzJxb3Z4Szd6Q3VTWXZwVG82TDVNVmpzd2phM1ZwbVZfNDg3c3NVMkZqeV80QmVHRjBOWlRZb1NUWkhkdEY5V1RqOExubzh5V0dwVTlFWGs5akJuSllhdHQyNGhEWDY5QlQtWFBUdDZMc0VJR0FHSFdIQ3QxNjNxQzFab3Q2SGVFQ09fWENCVlYzZ3REVmRoNEV1dDhuYlo2am9OdzhZN3hMRXVQX0JLbl9xNHFUMEg2MUZITE5MaQ?oc=5",
+      "publiziert": "2026-11-20T16:33:14+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/11/sicherheitsdirektor-besucht-zuercher-goetti-bataillon-schuetzesaechsi.html",
+      "ausschnitt": "… Versuchen Sie allgemeinere Stichwörter. Medienmitteilung 20.11.2026 Regierungsrat Mario Fehr hat heute das Gebirgsschützenbataillon 6 während des Wiederholungskurses besucht. Die Verbandsübung im Raum Aargau-Solothurn mit dem …",
+      "ausschnitt_name": [
+       84,
+       94
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Neues Talkformat in Rapperswil-Jona: Drei Promis, neun Songs, eine Liveband - Südostschweiz",
+      "quelle": "Südostschweiz",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0E2RVVkYlhrSk53dVVKejNaM2V5MkEtUzhab3dmWV9vS0twaG1qcmhzckpsbWVHVlZjU2xfcHNJU3JicGk4Rmg3QV9HZmNFOWFTLVo2STYzWEFFd0U1UmFTYXMxLVFHbldaRmE2ZVdtSldTZmVJWDFGN1pVN2hXalBaNlVlTVlZeE1rTHVWMmVpallQZDVLQzhlSFRoMWp2cFFlZkR2Y1lfV19VcmJsNHM5ZzFIVjg?oc=5",
+      "publiziert": "2026-11-20T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.suedostschweiz.ch/linth/neues-talkformat-in-rapperswil-jona-drei-promis-neun-songs-eine-liveband-2232684",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 51,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 10,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Schweizer Munition in Russland: Vorfall zeigt, was mit dem neuen Gesetz in Zukunft an der Tagesordnung wäre - SP Schweiz",
+      "quelle": "SP Schweiz",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFBoLXBGOGZlLXlUQTdTNF9abE10aXRrdWc3Y0NiY2pOVnVmcThwTWZXUTRveWVfRkl1N1YwaUtBeGdZYTBTM2V6VUZKT0MydG1tekVsazY0Mm5PUmYzM0tUd1ZmdjhRM1hFVnB0Vk1DN3V2WXFVUDFhdXViRFFlWTY4VFU4Qm9YRU5TcVdyOTVfdm1JRE50cFBUNmFWZHh5REFtNXRqdE5zb0I4VDJRdFV6eWNCc2pENjBPUlh4SjNlNlBWQllCZGJMdTVHUDY1d1E?oc=5",
+      "publiziert": "2026-11-20T09:28:40+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.sp-ps.ch/artikel/schweizer-munition-in-russland-vorfall-zeigt-was-mit-dem-neuen-gesetz-in-zukunft-an-der-tagesordnung-waere/",
+      "ausschnitt": "… die Bewilligungspraxis des Seco die Weitergabe begünstigt hat», sagt SP-Nationalrätin Priska Seiler Graf. Zudem braucht es am 29. November ein klares Nein zur Aushöhlung des Kriegsmaterialgesetzes. Denn im neuen Gesetz werden die …",
+      "ausschnitt_name": [
+       88,
+       106
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "43 Prozent befürchten laut SP-Umfrage Wohnungsverlust - bezirk.ch",
+      "quelle": "bezirk.ch",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0dGdW1TRk9zWWRFMlhKM0tVVF9YdTNHTGJuU3ZjeF8tX21XcnpfYkhlS280a2I4bjVhU2RDMWtpMWFXb25GZzhtRnhZUXk0TTBtSWVhWW1UZzhHaEQybXhzcW5hTkszcmM5eGhWZ3RMVWNLdDlWLU4ydkg1TGNsUDE0d3dKNEE?oc=5",
+      "publiziert": "2026-11-20T18:21:09+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://bezirk.ch/thalwil/43-prozent-befurchten-laut-sp-umfrage-wohnungsverlust/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kanton will Artenvielfalt mit Zuschüssen für Private fördern - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44R1V0bW5GWnFrODVlS1hieEtzOHJsWHdUOUpHUWhOZUR5aGhKVFdVSGI5NnNxYWhOVVZuT1A5eGV0cFVVVWNjQ04xbEgwOGl6NXVZQllrbDltQjR4RzlySXBpZ1A3V3gwOUt1RVdRamN0S0xSRXI3b3RR?oc=5",
+      "publiziert": "2026-11-20T17:23:41+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/artikel-ld.4271549",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 24,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 7,
+    "anzeigen_neu": 5,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1792.0,
+    "impressionen_min": 150000.0,
+    "impressionen_max": 174992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": [
+     {
+      "id": "1696307645235017",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1696307645235017"
+     },
+     {
+      "id": "2205538780083518",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2205538780083518"
+     },
+     {
+      "id": "995207860327878",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=995207860327878"
+     },
+     {
+      "id": "1423932706140942",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 2000,
+       "max": 2999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1423932706140942"
+     },
+     {
+      "id": "1732523351725566",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "ausgaben": {
+       "min": 400,
+       "max": 499
+      },
+      "impressionen": {
+       "min": 45000,
+       "max": 49999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1732523351725566"
+     }
+    ]
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Die Forderung nach einkommensabhängigen Krankenkassenprämien - Schaffhauser Nachrichten",
+      "quelle": "Schaffhauser Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0ZhVjJwb0l1U2czdHp0Tkp1eXN0RW4wZlJ1QktQal9QRkdFNFlMT3ZRT2FOdVAweGJLb1U2Qm0tRVhLZkZzdlV1NUVncV9WTzFqeF9sdGlBYi1nbUpVQm1YZmZhMXV0UEFhTVMxMkxXN0NhZFJFUmRnUVhQeThITF90blpRM05WWlZLRlNWSDhnU0VTX3FaSjR1ekUwdw?oc=5",
+      "publiziert": "2026-11-20T03:35:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.shn.ch/region/weinland-rafzerfeld/2026-11-20/die-forderung-nach-einkommensabhaengigen",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 11000.0,
+    "impressionen_max": 16998.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2522,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1745000.0,
+    "impressionen_max": 2005090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Es wäre Platz für über 20'000 Wohnungen mehr - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTXo3a0FWanViVzBPb015U0VuUk5NR1ZSQkNOT3ZmVGY3VUVqWDFRdHhOelJkN2ctdnhwaWtKS1FxNUUxNzlHbG0zNzkyUzN6QjE3MWJ4RTlPSG1yUzRNdnRKZlVWSC1MVlhYdGhqWW13cmlwS0IwczNiczRNZkladFM4M1Q5czM2V2IxN0NScWE3U01JMEFCTlc5eGhxdVQyZDVMWFZLM1BDTFJVeFdEUzJVaHJCd0Z2RzJSa0tsTHhrbmtreVlqNw?oc=5",
+      "publiziert": "2026-11-20T08:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/kanton-zuerich-es-waere-platz-fuer-ueber-20000-wohnungen-vorhanden-ld.4269894",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "config_version": 2
+}

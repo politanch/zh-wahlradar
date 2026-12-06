@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-18",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 15,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 27,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Nach dem Verzicht von Natalie Rickli auf das Bundesratsrennen setzt die Westschweizer SVP auf Céline Amaudruz - Le Temps",
+      "quelle": "Le Temps",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUkIzNXVBVXdFc2VXRXRLUEtLeG43aVU4MXo5b0FKZ0VTdzd3bFpMLUN6WExzZmFiODhReWxWa1JpYmZrdU5xZzhmdzNJTEVWMzdNbnRMS0tZSzhqZDFBRzVmRWVCTTFfcEduYXN4VUw2ckRwRXVTaFZhd2dxWVNQWEN4bVMxZEgzcEtBY3FvOE9vdWswQ3Y0ZFN1bmpQU2JGOEstUFZOcGhZVFh1UFZjOTZUeGJyV0VPcjFDZlZLM1Zwd2t5c0EyaHFsanp2Q3g4Tk5tZWNQWC10bXM?oc=5",
+      "publiziert": "2026-11-18T08:00:00+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/nach-dem-verzicht-von-natalie-rickli-auf-das-bundesratsrennen-setzt-die-westschweizer-svp-auf-celine-amaudruz",
+      "ausschnitt": "… zu den Favoritinnen für die Nachfolge von Guy Parmelin zählen können: Die Zürcherin Natalie Rickli steigt nicht ins Rennen. Nach dem Rückzug von Esther Friedli verzichtet damit eine weitere bekannte Figur der Deutschschweizer SVP. …",
+      "ausschnitt_name": [
+       86,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 15,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Wer Natur schützt, soll künftig Geld erhalten - Zürich24",
+      "quelle": "Zürich24",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0wzcXZTZ3l0LW5xdURaR1NuLWY5YmlIZllpUjRNVDNtZFp3S0R1Unplc0JhVjFHa2xZOFg3V3V5TlpyeGF5XzN3eExqSUxFQ1BBUC1sOHVmeTcyUWlNLWVUTnNXczFrTkx5RjlhNWRvb0gwVjEwM2dCdlRoUU5OcGNRUWVqM3Exc0Fz?oc=5",
+      "publiziert": "2026-11-18T04:36:51+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerich24.ch/articles/419732-wer-natur-schuetzt-soll-kuenftig-geld-erhalten",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Der grüne Zürcher Baudirektor Martin Neukom bewegt sich: Hitzegeplagte sollen Klimaanlagen unkomplizierter einbauen können - Die Weltwoche",
+      "quelle": "Die Weltwoche",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYngzbDk4c2VHeGxSV01DWmp4bHlEV3pOdTcySndIcmg2MzM1OGtHWHo3TmFIMlZoVFNCMjVmeUZCdC1YREdsZHFycjRDdzY3a2FFMURFOGttY3RJcm0xaklGYTVOQUtSd3p6NHFVV0VMeVRYYXF6U2txM1JJaVVMaTB0QWJKNmtIU01pc0VpVXNESl9XNHRUci14Z2lyZk0wQmVZZV9vMFF1YktBdmFGY1lLbW4xSDE1RmJRWG1EVm9hVW1xa2wzMWFTalNDVno2Q1NacDZMS2ZDRFBteWhWelFtTFRqc2M?oc=5",
+      "publiziert": "2026-11-18T08:00:00+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://weltwoche.ch/daily/der-gruene-zuercher-baudirektor-martin-neukom-bewegt-sich-hitzegeplagte-sollen-klimaanlagen-unkomplizierter-einbauen-koennen/",
+      "ausschnitt": "… zu teuer wegen des Stromverbrauchs, dann zu schädlich wegen des Klimas. Regierungsrat Martin Neukom an einer Medienkonferenz in Zürich ... Dieses Abonnement kann im Moment leider nicht bestellt werden. Bitte versuchen Sie es später …",
+      "ausschnitt_name": [
+       88,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Le directeur vert des travaux publics zurichois Martin Neukom bouge: les personnes accablées par la chaleur devraient pouvoir installer plus facilement des climatiseurs - weltwoche.ch",
+      "quelle": "weltwoche.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNTUdBTEVqWnN1M3BMMHB5NkUzQU5iZjJXUHI3Ry1mYTVrNzQ1QWFoc1k1RDNNYmRBclNwdXBYaXNSNHVaQk1FX1gyWVprYzZEcjRQclNYeWRZWk5TSDhmTE95N0djbU9ySzNZNlZQSGVRZnk0Q1dGR0dYLU5sTWFkN3hrTjV0Y2JGWTVRdi1tYzNuX2c0OXNmODZqQjVYR004ZGtmN0o0UDdmYXRaNHdYSkJPbXBqWjZSdVRud3Izd3d2LTBRc2NhWWZuV25ma3hjalI3cEg1M1dKbUpJOE9aRXVBeUl0RE44QU80aW54Z01RWkItLThFOUJndlY1UG1RVnpnbEVobGtLcmZ5Q3pfTWdaZDFaYlh4ODJjQlVVOVVXalZq?oc=5",
+      "publiziert": "2026-11-18T12:51:20+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://weltwoche.ch/fr/daily/le-directeur-vert-des-travaux-publics-zurichois-martin-neukom-bouge-les-personnes-accablees-par-la-chaleur-devraient-pouvoir-installer-plus-facilement-des-climatiseurs/",
+      "ausschnitt": "… de leur consommation d’électricité, puis trop nuisibles pour le climat. Regierungsrat Martin Neukom an einer Medienkonferenz in Zürich ... Dieses Abonnement kann im Moment leider nicht bestellt werden. Bitte versuchen Sie es später …",
+      "ausschnitt_name": [
+       88,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 32,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 600.0,
+    "ausgaben_max": 897.0,
+    "impressionen_min": 100000.0,
+    "impressionen_max": 115997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.7465,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 10000.0,
+    "impressionen_max": 14999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2221,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Microsoft-Ausfall «war nur ein Vorgeschmack» - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRXBnbmFTNy1wOVJCNkp3Mi02ZGllaU12Qkd3OUFpcXVkaFVDcWFHeTdWOFE4U09SQWRqNGthc3FiQm9qZ3puc0lZNE5oR0NpQW14akF6RXkxUENsclpvcmNhSWhQUjQ4X2JURko3X3FiaW9FZ1lGOThLdkROMWhFc194ejlIQ09fcU9Z?oc=5",
+      "publiziert": "2026-11-18T08:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/news/schweiz/microsoft-ausfall-war-nur-ein-vorgeschmack-67202637",
+      "ausschnitt": "… war zu 70 Prozent reduziert.» Auch der Zürcher SVP-Nationalrat und Landwirt Martin Hübscher kämpfte mit dem Ausfall. «Es gingen keine Mails mehr raus und es kamen keine mehr rein», sagt er. Auch habe ein Browser nicht mehr …",
+      "ausschnitt_name": [
+       78,
+       93
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1745000.0,
+    "impressionen_max": 2005090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "config_version": 2
+}

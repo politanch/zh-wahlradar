@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-29",
+ "erstellt": "2026-11-30T16:10:58+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 32,
+    "bots": 14,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Marcel Dettling, Präsident der SVP: «Ich verstehe den Frust der Romands» - Le Temps",
+      "quelle": "Le Temps",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmg1YmpVbjAxQ240TF9GNWRXekxWbHJxdGxCbW5heVVTNEpBUlhxTWgtUWIyTXV2bXFSZ243eDU1cWtMdmQycHp1YUd2b0k2TlFFWkkwLTRTLVA3MTRkRTdvVkJYMzlhZVg0RGlVWjBHVXVpRTZtdmJ1QlZqZHVSc0hWbDM5ZVNBanVhRXFqOUJQUUNoMEFUeGh0SFJTdTVJWGJ3MQ?oc=5",
+      "publiziert": "2026-11-29T10:43:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/marcel-dettling-prasident-der-svp-ich-verstehe-den-frust-der-romands",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 61,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "«Weiterhin keine Lösung für die Ukraine»: Kriegsmaterial-Verlierer machen jetzt Druck - Der Bund",
+      "quelle": "Der Bund",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMUhCVmk3V1JkT2tFMlJ5OGZuTlNyZkgxQXlmQnZabWtVazV6VlpDeFp1aTZubG1kYlgxX0NzVlhFdnZtZGNCQkI0VUFDcGplNm0wa3lQWHBWSFpJVWhjVXRqYmhSaEVfTDRxZUJQS0ZfMGVDXzA1Z2xOdFJPN1M3ODlqbVFhemg3ZUpMcE16MDlfOTJHVW5BTWcySQ?oc=5",
+      "publiziert": "2026-11-29T16:02:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.derbund.ch/ja-zum-kriegsmaterialgesetz-aber-keine-loesung-fuer-ukraine-288786866646",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Parteien zu Abstimmungen - Verlierer warnen: «Keine Carte Blanche für Ausfuhr von Waffen» - SRF",
+      "quelle": "SRF",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelVaVmRTdFM2QVk2MF9zOHBNVG1mQ0MxcGU1cm5VVGxoZ1M2d3NhckN4MkZjN0FLWWozN2w2NlNLLTduUzY2WS1qc1pMSFlVV3A3VTFkSF9jVU9vakZzWDJHdnlvNTU2YTdTbDZxM2VsR2pMVWl6Q2ViQWp0VGxDcFBhZkZIM3lwbXRJd0E1cDVWNWlxQW85S2ROX29JdDU5aG9Kd1RCbnNsZ19VMXc?oc=5",
+      "publiziert": "2026-11-29T16:24:05+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/news/parteien-zu-abstimmungen-verlierer-warnen-keine-carte-blanche-fuer-ausfuhr-von-waffen",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«Weiterhin keine Lösung für die Ukraine»: Kriegsmaterial-Verlierer machen jetzt Druck - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWhvZkpZUE1nSUxfY05vYXp3Y1R5ZGdSMTFLNFZZV0x3emIzTy16NU1BMzlFWEYyQTRNT250TWpQQzBCVjlDS1YwMTVlZU55cUF1Mmp4TWh4cGhabEhIWExIcWRmeEtveGVRdUo2RkN4VXlVSGhheWc2aUJNU05VX2llajhrbE5ialB4LUdmOU1XZGhhbGoxeEpka2lzZ3pkMjFr?oc=5",
+      "publiziert": "2026-11-29T16:02:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/ja-zum-kriegsmaterialgesetz-aber-keine-loesung-fuer-ukraine-288786866646",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 10,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 177,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "Die letzte Folge (Staffel 2026, Folge 8) - SRF",
+      "quelle": "SRF",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSjIydmxFWDRRdVhLUjJCczJlOC1Yak9uVGxqV1ZDOHI0TWVmOVpIcVZsLVFidTVFX2pKc2MxdGE0eHBHamYwVnBKYXk5ZUR6ZlMxbk5tTThlLUZwMEFxWmhXazA4Tkw5X3Jrc2EzOUowdEIzMndNVS1sQXd1ajZrTHltakVTV2dNTEYxUVpoNU9SNTVvazN5a082U1ZRVHN5T2poY0dqVFp2N0hMZTRyREttczJ0NU80ZVpxaWdaMlZHVVFUV0E?oc=5",
+      "publiziert": "2026-11-29T17:16:50+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/die-sendung-des-monats/video/die-letzte-folge?urn=urn:srf:video:45b4622c-b49b-44d8-baba-f7daaecfe5d9",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:45b4622c-b49b-44d8-baba-f7daaecfe5d9",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1200.0,
+    "ausgaben_max": 1992.0,
+    "impressionen_min": 180000.0,
+    "impressionen_max": 209992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 697.0,
+    "impressionen_min": 36000.0,
+    "impressionen_max": 46997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.3345,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 26,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-06T16:38:50+01:00",
+ "config_version": 2
+}
