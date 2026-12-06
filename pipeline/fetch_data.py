@@ -246,6 +246,14 @@ def kontext_aufgehoben(cfg, snapshots) -> list[str]:
     return sorted(set(changed))
 
 
+def kontext_andere_kandidierende(cfg) -> None:
+    """Bei kontext_pflicht gilt auch die Nennung einer anderen Kandidatur als Kontext (z. B. «Martin Huber und Andri Silberschmidt»)."""
+    for p in cfg["kandidierende"]:
+        if p.get("kontext_pflicht"):
+            andere = [q["name"] for q in cfg["kandidierende"] if q["id"] != p["id"] and q.get("aktiv", True)]
+            p["kontextbegriffe"] = list(dict.fromkeys(list(p.get("kontextbegriffe", [])) + andere))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--backfill", metavar="YYYY-MM-DD")
@@ -258,6 +266,7 @@ def main():
 
     cfg = json.loads((HERE / "config.json").read_text(encoding="utf-8"))
     validate(cfg, "config", "config.json")
+    kontext_andere_kandidierende(cfg)
     tz = ZoneInfo(cfg.get("zeitzone", "Europe/Zurich"))
     now = datetime.now(tz)
     today = date.fromisoformat(a.today) if a.today else now.date()

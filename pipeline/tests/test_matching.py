@@ -94,3 +94,17 @@ def test_quellen_ausschluss():
     assert nw["artikel"] == 1 and nw["treffer"] == 2
     assert pol["zaehlt"] is False and pol["nicht_gezaehlt"] == "quelle_ausgeschlossen" and "zaehlt" not in nzz
     assert news.quellen_pruefen(snaps, ["polizei.news"]) == []   # zweiter Lauf ändert nichts
+
+
+def test_andere_kandidatur_als_kontext():
+    import fetch_data
+    cfg = {"kandidierende": [
+        {"id": "h", "name": "Martin Huber", "suchbegriffe": ["Martin Huber"], "kontextbegriffe": ["FDP"], "kontext_pflicht": True},
+        {"id": "s", "name": "Andri Silberschmidt", "suchbegriffe": ["Andri Silberschmidt"], "kontext_pflicht": False},
+        {"id": "x", "name": "Alt Kandidat", "suchbegriffe": ["Alt Kandidat"], "aktiv": False},
+    ]}
+    fetch_data.kontext_andere_kandidierende(cfg)
+    h = cfg["kandidierende"][0]
+    assert h["kontextbegriffe"] == ["FDP", "Andri Silberschmidt"]
+    assert assign("Podium mit Martin Huber und Andri Silberschmidt", [h], []) == ["h"]
+    assert assign("Martin Huber (CSU) im Interview", [dict(h, ausschlussbegriffe=["CSU"])], []) == []
