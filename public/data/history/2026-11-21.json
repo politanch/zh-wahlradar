@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-21",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 19,
+    "bots": 13,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "33 Festnahmen und rund 60 Wegweisungen: Mario Fehr dankt Zürcher Polizeikräften - Polizei.news",
+      "quelle": "Polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWnhjY2pfeG1Qd3k4aU1SMDF0YXhqam9ZY3hnSzBZWVV2SHFaN1EzaEhzMWw1VTIzWHNYc0xmQjNVUzNELTRvckxkYkpNWXJGSlZONFNBLXJGVVdlQlFaeVVHZi1KVGtJSXFtdnZ5aG5GVGRpamIyRTRsTGZrem9YRVNSWHgyejFkQ3BoRWRmV2Z1QVdWSFpvNWhCYmYyeUpUbDd0MWl1TlQwYnppN0hNZXRHNA?oc=5",
+      "publiziert": "2026-11-21T08:46:56+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/11/21/33-festnahmen-und-rund-60-wegweisungen-mario-fehr-dankt-zuercher-polizeikraeften/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 58,
+    "bots": 20,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 12,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.2326,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 10,
+    "bots": 13,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Die Grünen des Bezirks Hinwil wollen zweiten Sitz - ZO-Online",
+      "quelle": "ZO-Online",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSm5ZbUtWUmJJSG1abV9rMVQxVkZoV2JMUlVvZDBmR0lXLWoxZXdjZWtWRlB0eUdOUlpVQ2RjWkR1RWluajlMZDJRcEpXZUFkSWh3ZlkySTdyTVNzMEtlUnNFblFXbWt6ZlR5SVIzOTEyUEhMLWNQQTM0bjd0Mmc5a29YZjlCYjMzbV9Qank4R0EtV2tzblhLMHFB?oc=5",
+      "publiziert": "2026-11-21T08:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zo-online.ch/politik/2026-11-21/die-gruenen-des-bezirks-hinwil-wollen-zweiten-sitz",
+      "ausschnitt": "… zitieren. «Es gilt auch, den Sitz des grünen Regierungsrats und Baudirektors Martin Neukom zu verteidigen, der in den letzten acht Jahren viel erreicht hat», ergänzt Linda Bruggmann. Benjamin Walder ist nach Abschluss seines …",
+      "ausschnitt_name": [
+       79,
+       92
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Felchen im Zürichsee: Fischer schlagen wegen beliebtem Speisefisch Alarm - Südostschweiz",
+      "quelle": "Südostschweiz",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTBDZG0waFc4YnpDTTg2ZllyQUVKakFyU1ZWWHhKT2dwUTJXdERkZ0U0UWVCV0cxVGo0LTFBdTFrak45NW85ZF9TZHU4N0NaT1haSjdGTEN0eDg2V1hrUEpKVWx3V2VxaWVkRjhkMWdtdHc0NnpncnpkVVh1WDF0YnBUTkd3N1ZwNGVtQThXcl9DNjI0Rm41bWxERC05UXJDMlhMZS1CMVdzd1NmZV81ZDlRMUZCYVE?oc=5",
+      "publiziert": "2026-11-21T08:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.suedostschweiz.ch/linth/felchen-im-zuerichsee-fischer-schlagen-wegen-beliebtem-speisefisch-alarm-2236387",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 31,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 7,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1792.0,
+    "impressionen_min": 155000.0,
+    "impressionen_max": 184992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "„Wollte nie Karriere machen“ - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81SzBtYkRtbnZGRlNZRWJDaDVCdWtrYUZLbmlLZXlQWjVPQ1dkWWs2bGZvUmhqN2FpZ2tqVVZJWkFleUNBREZ3UGI1N1EtVFB0aWhod3hWbw?oc=5",
+      "publiziert": "2026-11-21T06:59:34+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/videos/6808709/",
+      "ausschnitt": "Er sei als damals jüngster Kandidat der SP in Winterthurer Exekutive gelangt, sagt Nicolas Galladé. Ein grosser Schritt, den der „Sozi“ im Frühling mit Wahl in Zürcher Regierungsrat wiederholen will. Studienabbrecher, Journalist – und …",
+      "ausschnitt_name": [
+       83,
+       98
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 13,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 1,
+    "ausgaben_min": 300.0,
+    "ausgaben_max": 597.0,
+    "impressionen_min": 26000.0,
+    "impressionen_max": 36997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.337,
+    "anzeigen": [
+     {
+      "id": "2056799781559587",
+      "page_id": "141626852595827",
+      "page_name": "Philipp Kutter",
+      "bylines": "Philipp Kutter",
+      "start": "2026-11-21",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Bist du dabei? Ich kandidiere für den Zürcher Regierungsrat und suche Unterstützerinnen und Unterstützer aus allen Lagern. Trag dich jetzt in mein überparteiliches Komitee ein. 🧡\n\n#kutterkanns",
+      "ausgaben": {
+       "min": 300,
+       "max": 399
+      },
+      "impressionen": {
+       "min": 15000,
+       "max": 19999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2056799781559587"
+     }
+    ]
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2015090.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true
+  }
+ },
+ "aktualisiert": "2026-12-01T19:58:15+01:00",
+ "config_version": 2
+}

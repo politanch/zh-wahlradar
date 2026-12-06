@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Snapshot",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "bezugstag",
+    "erstellt",
+    "aktualisiert",
+    "config_version",
+    "kanal_status",
+    "werte"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "bezugstag": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "kanal_status": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "status"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "ok",
+              "partial",
+              "failed",
+              "disabled"
+            ]
+          },
+          "fehler": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          }
+        }
+      }
+    },
+    "werte": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "wikipedia": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "aufrufe": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "kein_artikel": {
+                "type": "boolean"
+              },
+              "bots": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          },
+          "news": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "artikel": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "schlagzeilen": {
+                "type": "array",
+                "maxItems": 20,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "titel",
+                    "quelle",
+                    "url",
+                    "publiziert"
+                  ],
+                  "properties": {
+                    "ausschnitt": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 320
+                    },
+                    "artikel_url": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 600
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "meta_ads": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "anzeigen_aktiv": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "anzeigen_neu": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "anzeigen": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "snapshot_url"
+                  ],
+                  "properties": {
+                    "snapshot_url": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "pattern": "^(?![\\s\\S]*access_token=)[\\s\\S]*$"
+                    },
+                    "text_kurz": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 280
+                    }
+                  },
+                  "propertyNames": {
+                    "not": {
+                      "const": "access_token"
+                    }
+                  }
+                }
+              }
+            },
+            "propertyNames": {
+              "not": {
+                "const": "access_token"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "config_version": 2,
+  "platzhalter": false,
+  "archiviert": false,
+  "wahl": {
+    "name": "Regierungsratswahlen Kanton Zürich 2027",
+    "datum": "2027-04-04",
+    "datum_zweiter_wahlgang": null,
+    "sitze": 7,
+    "absolutes_mehr": {
+      "wert_prozent": 31.0,
+      "status": "schaetzung",
+      "quelle": "Sotomo-Wahlumfrage im Auftrag der Zürcher Handelskammer, publiziert 25.11.2026 (https://www.zhk.ch/de/wirtschaft-und-politik/news/sotomo-wahlumfrage-so-praesentiert-sich-die-ausgangslage-fuer-die-zuercher-wahlen-2027.html)",
+      "stand": "2026-11-25"
+    }
+  },
+  "zeitzone": "Europe/Zurich",
+  "erhebung_start": "2026-10-01",
+  "nachlauf_tage": 3,
+  "glaettung_tage": 7,
+  "glaettung_max_fehlend": 3,
+  "repository_url": "https://github.com/politanch/zh-wahlradar",
+  "globale_kontextbegriffe": [
+    "Regierungsrat",
+    "Regierungsrätin",
+    "Regierungsratswahl",
+    "Kanton Zürich"
+  ],
+  "kanaele": {
+    "wikipedia": {
+      "enabled": true,
+      "pflicht": true,
+      "projekt": "de.wikipedia"
+    },
+    "news": {
+      "enabled": true,
+      "pflicht": true,
+      "pause_sekunden": 2,
+      "google_news": {
+        "enabled": true,
+        "hl": "de-CH",
+        "gl": "CH",
+        "ceid": "CH:de"
+      },
+      "rss_feeds": [],
+      "quellen_ausschluss": {
+        "_hinweis": "Domains, deren Treffer sichtbar bleiben, aber nicht zählen (Entscheid 05.12.2026)",
+        "polizei.news": "Portal für amtliche Mitteilungen, keine eigene Berichterstattung; Name oft nicht im Text",
+        "suaragarut.id": "ausländische Kopierseite"
+      },
+      "backfill_tage": 14,
+      "ausschnitte": {
+        "enabled": true,
+        "zeichen": 240,
+        "max_pro_lauf": 150,
+        "pause_sekunden": 1
+      },
+      "srf_videos": {
+        "enabled": true,
+        "aehnlichkeit": 0.85,
+        "nachname_allein_min_zeichen": 9,
+        "zeichen": 240,
+        "pause_sekunden": 0.5
+      }
+    },
+    "meta_ads": {
+      "enabled": true,
+      "hinweis": null,
+      "api_version": "v27.0",
+      "ad_type": "POLITICAL_AND_ISSUE_ADS",
+      "ad_reached_countries": [
+        "CH"
+      ],
+      "publisher_platforms": [
+        "FACEBOOK",
+        "INSTAGRAM"
+      ],
+      "region_filter": "Zürich",
+      "nachlauf_tage": 30,
+      "token_ablauf": "2027-01-29",
+      "pause_sekunden": 2
+    }
+  },
+  "ereignisse": [
+    {
+      "datum": "2026-10-02",
+      "kurz": "Parmelin-Rücktritt",
+      "text": "Bundesrat Guy Parmelin kündigt seinen Rücktritt an. Natalie Rickli wird als mögliche SVP-Nachfolgerin genannt.",
+      "person": "natalie-rickli",
+      "kanal": "wikipedia",
+      "quellen": [
+        {
+          "titel": "SRF: Guy Parmelin tritt per Ende 2026 zurück",
+          "url": "https://www.srf.ch/news/schweiz/nach-elf-jahren-bundesrat-guy-parmelin-tritt-per-ende-2026-zurueck"
+        }
+      ]
+    },
+    {
+      "datum": "2026-10-19",
+      "kurz": "Rickli verzichtet",
+      "text": "Natalie Rickli verzichtet auf eine Bundesratskandidatur und bleibt im Zürcher Regierungsrat.",
+      "person": "natalie-rickli",
+      "kanal": "wikipedia",
+      "quellen": [
+        {
+          "titel": "SRF: Natalie Rickli will nicht Bundesrätin werden",
+          "url": "https://www.srf.ch/news/schweiz/bundesratswahl-natalie-rickli-will-nicht-bundesraetin-werden"
+        },
+        {
+          "titel": "NZZ: Rickli kandidiert nicht für den Bundesrat",
+          "url": "https://www.nzz.ch/zuerich/zuercher-regierungsraetin-rickli-kandidiert-nicht-fuer-den-bundesrat-ld.10037603"
+        }
+      ]
+    }
+  ],
+  "kandidierende": [
+    {
+      "id": "mario-fehr",
+      "name": "Mario Fehr",
+      "partei": "parteilos",
+      "bisher": true,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Mario Fehr"
+      ],
+      "kontextbegriffe": [
+        "parteilos"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Mario Fehr",
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#5b6472"
+    },
+    {
+      "id": "natalie-rickli",
+      "name": "Natalie Rickli",
+      "partei": "SVP",
+      "bisher": true,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Natalie Rickli"
+      ],
+      "kontextbegriffe": [
+        "SVP"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Natalie Rickli",
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#2e7d32"
+    },
+    {
+      "id": "priska-seiler-graf",
+      "name": "Priska Seiler Graf",
+      "partei": "SP",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Priska Seiler Graf"
+      ],
+      "kontextbegriffe": [
+        "SP",
+        "Sozialdemokrat"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Priska Seiler Graf",
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#c62828"
+    },
+    {
+      "id": "martin-neukom",
+      "name": "Martin Neukom",
+      "partei": "Grüne",
+      "bisher": true,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Martin Neukom"
+      ],
+      "kontextbegriffe": [
+        "Grüne"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Martin Neukom",
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#8a9a12"
+    },
+    {
+      "id": "andri-silberschmidt",
+      "name": "Andri Silberschmidt",
+      "partei": "FDP",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Andri Silberschmidt",
+        "Andri Silberschmidt-Buhofer"
+      ],
+      "kontextbegriffe": [
+        "FDP",
+        "Freisinn"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Andri Silberschmidt",
+      "meta_page_ids": [
+        "2011626645562796"
+      ],
+      "partei_page_ids": [],
+      "farbe": "#1565c0"
+    },
+    {
+      "id": "nicolas-gallade",
+      "name": "Nicolas Galladé",
+      "partei": "SP",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Nicolas Galladé"
+      ],
+      "kontextbegriffe": [
+        "SP",
+        "Sozialdemokrat"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": null,
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#ef6c6c"
+    },
+    {
+      "id": "philipp-kutter",
+      "name": "Philipp Kutter",
+      "partei": "Die Mitte",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Philipp Kutter"
+      ],
+      "kontextbegriffe": [
+        "Mitte"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Philipp Kutter",
+      "meta_page_ids": [
+        "141626852595827"
+      ],
+      "partei_page_ids": [],
+      "farbe": "#e68a00"
+    },
+    {
+      "id": "martin-huebscher",
+      "name": "Martin Hübscher",
+      "partei": "SVP",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Martin Hübscher"
+      ],
+      "kontextbegriffe": [
+        "SVP"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Martin Hübscher",
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#6fbf73"
+    },
+    {
+      "id": "martin-huber",
+      "name": "Martin Huber",
+      "partei": "FDP",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Martin Huber"
+      ],
+      "kontextbegriffe": [
+        "FDP",
+        "Freisinn",
+        "Regierungsrat",
+        "Regierungsratswahl"
+      ],
+      "kontext_pflicht": true,
+      "ausschlussbegriffe": [
+        "Skirennläufer",
+        "Biathlon",
+        "Biathlet",
+        "CSU",
+        "FPÖ",
+        "AfD",
+        "Bayern",
+        "Österreich"
+      ],
+      "wikipedia_artikel": null,
+      "meta_page_ids": [
+        "155659847849677"
+      ],
+      "partei_page_ids": [],
+      "farbe": "#6aa6ee"
+    },
+    {
+      "id": "nora-ernst",
+      "name": "Nora Ernst",
+      "partei": "GLP",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Nora Ernst"
+      ],
+      "kontextbegriffe": [
+        "GLP",
+        "Grünliberale",
+        "Regierungsrat",
+        "Regierungsratswahl"
+      ],
+      "kontext_pflicht": true,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": null,
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#00999a"
+    },
+    {
+      "id": "donato-scognamiglio",
+      "name": "Donato Scognamiglio",
+      "partei": "EVP",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Donato Scognamiglio"
+      ],
+      "kontextbegriffe": [
+        "EVP"
+      ],
+      "kontext_pflicht": false,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": null,
+      "meta_page_ids": [
+        "102611492900226"
+      ],
+      "partei_page_ids": [],
+      "farbe": "#b8930a"
+    },
+    {
+      "id": "nicole-wyss",
+      "name": "Nicole Wyss",
+      "partei": "AL",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Nicole Wyss"
+      ],
+      "kontextbegriffe": [
+        "AL",
+        "Alternative Liste",
+        "Regierungsrat",
+        "Regierungsratswahl"
+      ],
+      "kontext_pflicht": true,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": "Nicole Wyss",
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#8e2459"
+    },
+    {
+      "id": "melanie-berner",
+      "name": "Melanie Berner",
+      "partei": "AL",
+      "bisher": false,
+      "aktiv": true,
+      "suchbegriffe": [
+        "Melanie Berner"
+      ],
+      "kontextbegriffe": [
+        "AL",
+        "Alternative Liste",
+        "Regierungsrat",
+        "Regierungsratswahl"
+      ],
+      "kontext_pflicht": true,
+      "ausschlussbegriffe": [],
+      "wikipedia_artikel": null,
+      "meta_page_ids": [],
+      "partei_page_ids": [],
+      "farbe": "#c25a91"
+    }
+  ]
+}

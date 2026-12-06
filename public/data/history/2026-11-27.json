@@ -1,0 +1,1067 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-11-27",
+ "erstellt": "2026-11-28T22:32:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 32,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "Gaza-Aktivistinnen stören Wahlpodium mit Mario Fehr in Zürich – Polizei rückt aus - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmN4NzRhWl9aV2t0MmRISkc2Y2MzbUtMWmhhU2o1cVdjZjFfQ054U1BYNVVCWFhKVHRHWmRabktQajFSejFGUndxSWdFZFcxaWVtZVNCVU9YZDhNNzUwMC1jakhNWHpydjNfZmpyUk9ua3phc3ZtV0wxTDR2N2puSWN1MUJUWkdDcExvcWswcVJTbndZU28tSXJLMTVFeXpseWdB?oc=5",
+      "publiziert": "2026-11-27T15:23:27+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratspodium-zuerich-aktivistinnen-stoeren-auftritt-938120421011",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«Der schnellste Journalist der Schweiz» – so würdigten Prominente Gilli bei seiner Pensionierung - St. Galler Tagblatt",
+      "quelle": "St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWJMdlZTMzRpaHgwOElXT09vUExWZTBOcHZVSHNhZE5rQVN0dDdnamthNlhKY19jajVWYVg0SHZiTFhqenZvZ2JMTkhCRm9vZnkxSVNmcEZHSnJFaFhfTTdFS0FHMmYtRnZoYUUwZ1ZzN3dURjVBSHdGNE8xMVNWdHM0TWxkQ3JlWkJXQUtLVDFGSDVJYkFXTDJFTjd3VHlXT1JyY2ZVMGR6RUNqdGw2aFNoa0k5M0pnbUJSYTY0VEN1c2k1QlE0aDRFRzlqTUFiZE1n?oc=5",
+      "publiziert": "2026-11-27T19:10:03+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagblatt.ch/schweiz/der-schnellste-journalist-der-schweiz-das-sagen-zehn-weggefahrten-uber-tv-legende-markus-gilli-ld.1224548",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… in zwei Gesprächsrunden mit persönlichen und politischen Fragen. Sicherheitsdirektor Mario Fehr (parteilos) begründete seine erneute Kandidatur mit der Erfahrung, die er angesichts der zahlreichen Wechsel in die künftige Regierung …",
+      "ausschnitt_name": [
+       87,
+       97
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Markus Gilli ist mit 71 Jahren gestorben - St. Galler Tagblatt",
+      "quelle": "St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1BHajVleFNLNll0am43RE9HWFdxQ3g0SUtRRkdNT1R2NU5rMGVMLU1ET05ZYjExOUV6djBhQ2hlQVJiakxZcklPc3J5UTNKT2lqU2g2M3Z4RU0wZVhoZG45N2NrYmdIUFhxblUzYklJVDIzRHJaM0ZzeXVkX0NicW9wR1NGOTdRajJ1a0Y0NUdQMVFQbmZscXFUUVJYcWpOOVlNQ3hrNHFFUFF2ODVubm45MzhwbTRwZUhHMWZPVnI3MjdObTZRclBtc2ZnWTNDdXg1dDM5VEY?oc=5",
+      "publiziert": "2026-11-27T19:10:03+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagblatt.ch/kultur/film/der-schnellste-journalist-der-schweiz-das-sagen-zehn-weggefahrten-uber-tv-legende-markus-gilli-ld.1224548",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 43,
+    "bots": 17,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "ausschnitt": "… zahlreichen Wechsel in die künftige Regierung einbringen könne. Gesundheitsdirektorin Natalie Rickli (SVP) bekannte sich zum Kanton Zürich und erteilte einem Wechsel in den Bundesrat eine Absage. In der Asyl- und Sicherheitspolitik …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 18,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Der Zürcher Wahlkampf hat plötzlich ein brisantes Duell: Galladé gegen Hübscher - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDZyMGFqeXZvS2xBdnVNc183aXJwOFpDTW1vVmFBRmdSOVhmWmNfZzBJTDFaSmN1a1ExamZtdE85MGlCYTEtWWw3TWJLU1ZWQnRSOVZ5U21PQUdXbHpMZnMwUzNxWHNGUWNCcmo0UVpOZlpwQ3hkTnRhZFlGTGpWSm1ST09CX1l6TldBUWNSNlpHTDlYMHZRUW8yTjRIb3g0QXlLODZ1OVRDTTVWLUdMZnRR?oc=5",
+      "publiziert": "2026-11-27T04:03:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/regierungsratswahlen-in-zuerich-2027-duell-zwischen-gallade-und-huebscher-ld.10075394",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… Regierungsratswahlen. Gute Chancen haben laut der Umfrage neben den Bisherigen auch Priska Seiler Graf (SP) und Andri Silberschmidt (FDP). Das ist vor allem eine Folge ihrer grossen Bekanntheit. Relativ bekannt ist auch Philipp Kutter. …",
+      "ausschnitt_name": [
+       86,
+       104
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "ausschnitt": "… auf Bundesebene zusätzlichen Handlungsbedarf ortete, verteidigte SP-Nationalrätin Priska Seiler Graf die Arbeit von Bundesrat Beat Jans. Mitte-Nationalrat Philipp Kutter wies auf die erheblichen Belastungen der Gemeinden hin. …",
+      "ausschnitt_name": [
+       84,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "ausschnitt": "… zu nehmen seien, führte zu unterschiedlichen Einschätzungen. Baudirektor Martin Neukom (Grüne) warnte davor, aus einzelnen Firmenwegzügen eine generelle Verschlechterung der Standortattraktivität abzuleiten. Auch der …",
+      "ausschnitt_name": [
+       75,
+       88
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Der Zürcher Wahlkampf hat plötzlich ein brisantes Duell: Galladé gegen Hübscher - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDZyMGFqeXZvS2xBdnVNc183aXJwOFpDTW1vVmFBRmdSOVhmWmNfZzBJTDFaSmN1a1ExamZtdE85MGlCYTEtWWw3TWJLU1ZWQnRSOVZ5U21PQUdXbHpMZnMwUzNxWHNGUWNCcmo0UVpOZlpwQ3hkTnRhZFlGTGpWSm1ST09CX1l6TldBUWNSNlpHTDlYMHZRUW8yTjRIb3g0QXlLODZ1OVRDTTVWLUdMZnRR?oc=5",
+      "publiziert": "2026-11-27T04:03:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/regierungsratswahlen-in-zuerich-2027-duell-zwischen-gallade-und-huebscher-ld.10075394",
+      "ausschnitt_status": "nicht_im_text"
+     },
+     {
+      "titel": "Gaza-Aktivistinnen stören Wahlpodium mit Mario Fehr in Zürich – Polizei rückt aus - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmN4NzRhWl9aV2t0MmRISkc2Y2MzbUtMWmhhU2o1cVdjZjFfQ054U1BYNVVCWFhKVHRHWmRabktQajFSejFGUndxSWdFZFcxaWVtZVNCVU9YZDhNNzUwMC1jakhNWHpydjNfZmpyUk9ua3phc3ZtV0wxTDR2N2puSWN1MUJUWkdDcExvcWswcVJTbndZU28tSXJLMTVFeXpseWdB?oc=5",
+      "publiziert": "2026-11-27T15:23:27+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsratspodium-zuerich-aktivistinnen-stoeren-auftritt-938120421011",
+      "ausschnitt_status": "nicht_im_text"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 849,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 5,
+    "schlagzeilen": [
+     {
+      "titel": "Der Zürcher Wahlkampf hat plötzlich ein brisantes Duell: Galladé gegen Hübscher - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDZyMGFqeXZvS2xBdnVNc183aXJwOFpDTW1vVmFBRmdSOVhmWmNfZzBJTDFaSmN1a1ExamZtdE85MGlCYTEtWWw3TWJLU1ZWQnRSOVZ5U21PQUdXbHpMZnMwUzNxWHNGUWNCcmo0UVpOZlpwQ3hkTnRhZFlGTGpWSm1ST09CX1l6TldBUWNSNlpHTDlYMHZRUW8yTjRIb3g0QXlLODZ1OVRDTTVWLUdMZnRR?oc=5",
+      "publiziert": "2026-11-27T04:03:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/regierungsratswahlen-in-zuerich-2027-duell-zwischen-gallade-und-huebscher-ld.10075394",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Chancen haben laut der Umfrage neben den Bisherigen auch Priska Seiler Graf (SP) und Andri Silberschmidt (FDP). Das ist vor allem eine Folge ihrer grossen Bekanntheit. Relativ bekannt ist auch Philipp Kutter. Nicht nur als häufiger Gast …",
+      "ausschnitt_name": [
+       87,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Arena zu Bundesbudget 2027 - Schon vor dem Showdown im Parlament fliegen die Fetzen - SRF",
+      "quelle": "SRF",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQy1hV1RHRTZxaTk2WVYycFdBWkxPZktYeWoyTWxEM19ISDRnUDI0LUIyQUk5a3YyUTU0Q3RieF9mVVMxZHc0X01UbnBrY0V0cWFUUlEwc2hnNUxJR1RGUGRKb1BSck9zWW9QRGZLUGpzSjcxOUhzZDZMMW8xTl9tTDlMTzdkT3JOZTFNOEFnVGNuRkpEUjE5azFrN1JDSUN1Y0lxZjNYQ1dGeUl3THdxUl8wZw?oc=5",
+      "publiziert": "2026-11-27T22:01:53+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/news/schweiz/arena-zu-bundesbudget-2027-schon-vor-dem-showdown-im-parlament-fliegen-die-fetzen",
+      "ausschnitt": "… Wahlkampf auf dem Buckel des Budgets, kritisiert Stadler. Auch FDP-Vizepräsident Andri Silberschmidt wählt klare Worte: «Es wäre dramatisch, wenn sie mit dieser Haltung in den Nationalrat gehen würden.» Seinerseits prangert der …",
+      "ausschnitt_name": [
+       83,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«So geht es nicht»: Mitte-Stadler rechnet in der «Arena» mit SP und SVP ab - Watson",
+      "quelle": "Watson",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGUtbnZIclZIU2U3UHUyaWN6MHdsbE5yTGttU3hoZk9DT2d4aXhmV282LVVEcEwxTS1WN1luWDctYWp4Y2R5bkpHclJOUTB1ZEpQLXdhbU9Eak15eEVtOHlkc3Y3N2pYbkVqb2NUUG1OQ0xGYmJjelZ3NE0yY3VveUtXYjN6VFROQmdyWGxUV25TeHVac1ZuZ1dWYTJUcjVwZ1NjQ2M2ZG9MLUhkU2dqWHFkckI?oc=5",
+      "publiziert": "2026-11-27T22:36:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/reviews/876384187-so-geht-es-nicht-mitte-mann-rechnet-in-der-arena-mit-sp-und-svp-ab",
+      "ausschnitt": "… keine Entschuldigung von Aeschi gehört», sagt er. Eine Idee, die FDP-Vizepräsident Andri Silberschmidt unterstützenswert findet. Er will das Handgemenge ebenfalls bei den Hearings ansprechen. Einer Entschuldigung kann er etwas …",
+      "ausschnitt_name": [
+       85,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… dafür aus, stärker auf die bestehenden Qualitäten Zürichs zu setzen. FDP-Nationalrat Andri Silberschmidt plädierte demgegenüber für eine bessere Infrastruktur und eine ausgeprägtere Willkommenskultur gegenüber Grossunternehmen. …",
+      "ausschnitt_name": [
+       87,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Arena - TV Digital",
+      "quelle": "TV Digital",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTnRqTHlBaFFoMjZialFuZDhRNjZjRFVlRXlVdlN4Yk5EYkNjcGlFc0V5ZTl6RWY0UEVMd2tCS1ZPbURmbnV6OXdDbEEwbWdRU3JfZjdQRU85ejdVNVcwcWVTbzVuZ3ZLN21pdmNlUXNVQlA3R1NwbkxsdWl6b3Vta2JoSmpCTDlrZFZoM1V1S3FJWmtXVk5mWFFB?oc=5",
+      "publiziert": "2026-11-27T20:02:46+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tvdigital.de/tv-programm/arena-riskantes-powerplay-ums-bundesbudget/bid_205609281/",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1200.0,
+    "ausgaben_max": 1992.0,
+    "impressionen_min": 180000.0,
+    "impressionen_max": 209992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Der Zürcher Wahlkampf hat plötzlich ein brisantes Duell: Galladé gegen Hübscher - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDZyMGFqeXZvS2xBdnVNc183aXJwOFpDTW1vVmFBRmdSOVhmWmNfZzBJTDFaSmN1a1ExamZtdE85MGlCYTEtWWw3TWJLU1ZWQnRSOVZ5U21PQUdXbHpMZnMwUzNxWHNGUWNCcmo0UVpOZlpwQ3hkTnRhZFlGTGpWSm1ST09CX1l6TldBUWNSNlpHTDlYMHZRUW8yTjRIb3g0QXlLODZ1OVRDTTVWLUdMZnRR?oc=5",
+      "publiziert": "2026-11-27T04:03:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/regierungsratswahlen-in-zuerich-2027-duell-zwischen-gallade-und-huebscher-ld.10075394",
+      "ausschnitt": "… gegeben hat. Diese Ausgangslage macht aus dem Duell zwischen Martin Hübscher (SVP) und Nicolas Galladé (SP) eines um die politische Ausrichtung des Kantons. Im Sandwich zwischen den beiden Kontrahenten liegt Philipp Kutter (Mitte), der …",
+      "ausschnitt_name": [
+       89,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": true
+     },
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Verschlechterung der Standortattraktivität abzuleiten. Auch der Winterthurer SP-Stadtrat Nicolas Galladé sprach sich dafür aus, stärker auf die bestehenden Qualitäten Zürichs zu setzen. FDP-Nationalrat Andri Silberschmidt plädierte …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 17,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Der Zürcher Wahlkampf hat plötzlich ein brisantes Duell: Galladé gegen Hübscher - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDZyMGFqeXZvS2xBdnVNc183aXJwOFpDTW1vVmFBRmdSOVhmWmNfZzBJTDFaSmN1a1ExamZtdE85MGlCYTEtWWw3TWJLU1ZWQnRSOVZ5U21PQUdXbHpMZnMwUzNxWHNGUWNCcmo0UVpOZlpwQ3hkTnRhZFlGTGpWSm1ST09CX1l6TldBUWNSNlpHTDlYMHZRUW8yTjRIb3g0QXlLODZ1OVRDTTVWLUdMZnRR?oc=5",
+      "publiziert": "2026-11-27T04:03:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/regierungsratswahlen-in-zuerich-2027-duell-zwischen-gallade-und-huebscher-ld.10075394",
+      "ausschnitt": "… politische Ausrichtung des Kantons. Im Sandwich zwischen den beiden Kontrahenten liegt Philipp Kutter (Mitte), der so den bisherigen Sitz seiner Partei verteidigen würde. Nur eine gute Stunde nach Bekanntwerden der Umfrageergebnisse …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "ausschnitt": "… Priska Seiler Graf die Arbeit von Bundesrat Beat Jans. Mitte-Nationalrat Philipp Kutter wies auf die erheblichen Belastungen der Gemeinden hin. FDP-Kantonsrat Martin Huber betonte, dass Integrationsleistungen auch mit …",
+      "ausschnitt_name": [
+       75,
+       89
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 697.0,
+    "impressionen_min": 36000.0,
+    "impressionen_max": 46997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.3345,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 17,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Der Zürcher Wahlkampf hat plötzlich ein brisantes Duell: Galladé gegen Hübscher - NZZ",
+      "quelle": "NZZ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDZyMGFqeXZvS2xBdnVNc183aXJwOFpDTW1vVmFBRmdSOVhmWmNfZzBJTDFaSmN1a1ExamZtdE85MGlCYTEtWWw3TWJLU1ZWQnRSOVZ5U21PQUdXbHpMZnMwUzNxWHNGUWNCcmo0UVpOZlpwQ3hkTnRhZFlGTGpWSm1ST09CX1l6TldBUWNSNlpHTDlYMHZRUW8yTjRIb3g0QXlLODZ1OVRDTTVWLUdMZnRR?oc=5",
+      "publiziert": "2026-11-27T04:03:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/regierungsratswahlen-in-zuerich-2027-duell-zwischen-gallade-und-huebscher-ld.10075394",
+      "ausschnitt": "… Handelskammer in Auftrag gegeben hat. Diese Ausgangslage macht aus dem Duell zwischen Martin Hübscher (SVP) und Nicolas Galladé (SP) eines um die politische Ausrichtung des Kantons. Im Sandwich zwischen den beiden Kontrahenten liegt …",
+      "ausschnitt_name": [
+       88,
+       103
+      ],
+      "ausschnitt_status": "ok"
+     },
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… und eine ausgeprägtere Willkommenskultur gegenüber Grossunternehmen. SVP-Nationalrat Martin Hübscher sprach sich nach der Ablehnung der Unternehmenssteuersenkung im Mai 2025 für eine neue Vorlage aus, die auch von den Gemeinden und …",
+      "ausschnitt_name": [
+       87,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… Philipp Kutter wies auf die erheblichen Belastungen der Gemeinden hin. FDP-Kantonsrat Martin Huber betonte, dass Integrationsleistungen auch mit Anforderungen an die Zugewanderten verbunden sein müssten. Bei der Wohnpolitik, gemäss …",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 9,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… auch von den Gemeinden und den beiden grossen Städten mitgetragen werde. GLP-Kantonsrätin Nora Ernst sah eine zentrale Herausforderung darin, das Vertrauen der Bevölkerung in den Wirtschaftsstandort zu stärken. Melanie Berner (AL) zählte …",
+      "ausschnitt_name": [
+       92,
+       102
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": true,
+      "ausschnitt": "… und den Denkmalschutz mit Augenmass anzuwenden. EVP-Kantonsrat und Immobilienexperte Donato Scognamiglio warb für das Modell der zusätzlichen baulichen Ausnützung, verbunden mit einem Anteil preisgünstiger Wohnungen. Priska Seiler Graf …",
+      "ausschnitt_name": [
+       87,
+       106
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… Möglichkeiten zur effizienteren Gestaltung des öffentlichen Verkehrs. AL-Kantonsrätin Nicole Wyss unterstützte Pilotprojekte, mahnte aber zur Vorsicht beim Datenschutz. In der Bildungspolitik hob Andri Silberschmidt die Bedeutung des …",
+      "ausschnitt_name": [
+       88,
+       99
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWw3YkVCa3ZKT0dEREhfdTlIbjZiVVBXLWxIMHlUT1JkdkNRUXFLVENoZjd2QXRPaENrZlZaekdVX3MxblVOTVFQS2VySEZuU0JDZFZZd1hHQ0tpazBFdURacy01dHpNRmJkVlByU1VIYlkzdWhkZy12ZmY2QlpqbDFfeDNVVWl6MUE?oc=5",
+      "publiziert": "2026-11-27T08:15:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/wer-regiert-zuerich-ab-2027.html",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… darin, das Vertrauen der Bevölkerung in den Wirtschaftsstandort zu stärken. Melanie Berner (AL) zählte bezahlbaren Wohnraum und Kinderbetreuung sowie Mindestlöhne zu den wichtigen Standortfaktoren. Auch die Verkehrspolitik …",
+      "ausschnitt_name": [
+       78,
+       92
+      ],
+      "ausschnitt_status": "ok"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 26,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-06T16:38:50+01:00",
+ "config_version": 2
+}
