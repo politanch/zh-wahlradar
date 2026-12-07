@@ -364,8 +364,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 2092.0,
-    "impressionen_min": 181000.0,
-    "impressionen_max": 210992.0,
+    "impressionen_min": 191000.0,
+    "impressionen_max": 220992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": [
@@ -603,8 +603,8 @@
        "max": 799
       },
       "impressionen": {
-       "min": 70000,
-       "max": 79999
+       "min": 80000,
+       "max": 89999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1732523351725566"
@@ -875,8 +875,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 700.0,
     "ausgaben_max": 1294.0,
-    "impressionen_min": 196000.0,
-    "impressionen_max": 236994.0,
+    "impressionen_min": 216000.0,
+    "impressionen_max": 256994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6653,
     "anzeigen": [
@@ -907,14 +907,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9953,
+      "anteil_zh": 0.9956,
       "ausgaben": {
        "min": 100,
        "max": 199
       },
       "impressionen": {
-       "min": 50000,
-       "max": 59999
+       "min": 60000,
+       "max": 69999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -983,14 +983,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9961,
+      "anteil_zh": 0.9962,
       "ausgaben": {
        "min": 100,
        "max": 199
       },
       "impressionen": {
-       "min": 50000,
-       "max": 59999
+       "min": 60000,
+       "max": 69999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -1695,7 +1695,7 @@
     "impressionen_min": 12000.0,
     "impressionen_max": 18018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8698,
+    "anteil_zh": 0.8699,
     "anzeigen": [
      {
       "id": "1743984140646836",
@@ -1793,7 +1793,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.887,
+      "anteil_zh": 0.8873,
       "ausgaben": {
        "min": 100,
        "max": 199
@@ -1829,6 +1829,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-07T20:06:11+01:00",
+ "aktualisiert": "2026-12-07T21:45:26+01:00",
  "config_version": 2
 }

@@ -158,7 +158,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 1,
     "schlagzeilen": [
      {
       "titel": "Bundesratswahl ist der SVP entglitten. Die anderen müssen korrigieren. - soaktuell.ch",
@@ -187,7 +187,11 @@
       "kanal": "google_news",
       "ausschnitt_status": "nicht_im_text",
       "artikel_url": "https://www.srf.ch/play/tv/-/video/apigee?id=b407c327-12fc-4b18-b1de-aa51c40547d0",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:b407c327-12fc-4b18-b1de-aa51c40547d0",
+      "untertitel": "keine",
+      "zaehlt": false,
+      "nicht_gezaehlt": "keine_untertitel"
      },
      {
       "titel": "33 Zimmer und keine Dusche – wie geht das? - Ding Dong - SRF",
@@ -261,8 +265,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 2092.0,
-    "impressionen_min": 181000.0,
-    "impressionen_max": 210992.0,
+    "impressionen_min": 191000.0,
+    "impressionen_max": 220992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -305,8 +309,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 700.0,
     "ausgaben_max": 1294.0,
-    "impressionen_min": 196000.0,
-    "impressionen_max": 236994.0,
+    "impressionen_min": 216000.0,
+    "impressionen_max": 256994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6653,
     "anzeigen": []
@@ -466,7 +470,7 @@
     "impressionen_min": 12000.0,
     "impressionen_max": 18018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8698,
+    "anteil_zh": 0.8699,
     "anzeigen": []
    }
   }
@@ -491,6 +495,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-07T20:06:11+01:00",
+ "aktualisiert": "2026-12-07T21:45:26+01:00",
  "config_version": 2
 }
