@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { CheckCircle2, CircleDashed, ExternalLink, KeyRound, Megaphone } from 'lucide-react'
 import { fmtDate, fmtInt, fmtNum } from '../lib/data.js'
-import { Panel, Section, Segmented, Warnzeichen } from './ui.jsx'
+import { MeldenLink, Panel, Section, Segmented, Warnzeichen } from './ui.jsx'
 
 const HINWEIS = 'Nur Meta (Facebook, Instagram), nur als politisch deklarierte Anzeigen, Werte nur als Spannen.'
 
@@ -112,7 +112,9 @@ export default function Paid({ c, ts, active }) {
                         <td className="max-w-[360px] text-[13px] text-muted"><span className="line-clamp-2">{a.text_kurz || '–'}</span></td>
                         <td className="num text-right text-[14px]">{a.ausgaben?.min == null ? '–' : `${fmtInt(a.ausgaben.min)}–${fmtInt(a.ausgaben.max ?? a.ausgaben.min)}`}</td>
                         <td className="num whitespace-nowrap text-right text-[14px]">{a.impressionen?.min == null ? '–' : `${kurzZahl(a.impressionen.min)}–${kurzZahl(a.impressionen.max ?? a.impressionen.min)}`}</td>
-                        <td><a href={a.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 whitespace-nowrap text-[14px] text-link underline">Ansehen<ExternalLink size={13} aria-hidden /></a></td>
+                        <td><a href={a.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 whitespace-nowrap text-[14px] text-link underline">Ansehen<ExternalLink size={13} aria-hidden /></a>
+                          <div><MeldenLink kanal="Werbeanzeige" kandidat={a.personen.map((x) => x.name).join(', ')} datum={fmtDate(a.start)}
+                            eintrag={`${a.page_name}${a.text_kurz ? `: ${a.text_kurz}` : ''}`} quelle={a.url} /></div></td>
                       </tr>
                     ))}
                   </tbody>

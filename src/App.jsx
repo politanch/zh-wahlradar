@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Moon, Sun } from 'lucide-react'
 import logo from './assets/logo.png'
 import { daysBetween, fmtDate, fmtDateTime, hasData, loadAll } from './lib/data.js'
+import { meldeUrl } from './lib/melden.js'
 import { Notice, Warnzeichen } from './components/ui.jsx'
 import Overview from './components/Overview.jsx'
 import Timeline from './components/Timeline.jsx'
@@ -156,6 +157,7 @@ export default function App() {
         <div className="wrap flex flex-wrap justify-between gap-3 py-6 text-[14px] text-muted">
           <span>Aufmerksamkeit ist kein Mass für Zustimmung und keine Prognose. Daten bis {c.meta.letzter_bezugstag ? fmtDate(c.meta.letzter_bezugstag) : '–'}, aktualisiert {fmtDateTime(c.meta.aktualisiert)}.</span>
           <span className="flex gap-4"><a className="text-brand" href="#methodik">Methode und Quellen</a>
+            <a className="text-brand" href={meldeUrl()} target="_blank" rel="noopener noreferrer">Fehler melden</a>
             {c.meta.repository_url && !c.meta.repository_url.startsWith('<') && <a className="text-brand" href={c.meta.repository_url}>GitHub</a>}</span>
         </div>
       </footer>
