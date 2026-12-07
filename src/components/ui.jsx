@@ -1,5 +1,6 @@
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Info, TriangleAlert } from 'lucide-react'
+import { ArrowDownRight, ArrowRight, ArrowUpRight, Flag, Info, TriangleAlert } from 'lucide-react'
 import { fmtDate, fmtNum } from '../lib/data.js'
+import { meldeUrl } from '../lib/melden.js'
 
 export function Section({ title, lead, right, children }) {
   return (
@@ -214,5 +215,16 @@ export function Ereignisse({ liste, byId }) {
         ))}
       </ul>
     </div>
+  )
+}
+
+// Dezenter Link neben einem Eintrag: öffnet ein vorausgefülltes GitHub-Issue
+export function MeldenLink({ label = 'Fehler melden', className = '', ...felder }) {
+  return (
+    <a href={meldeUrl(felder)} target="_blank" rel="noopener noreferrer"
+      title="Öffnet ein vorausgefülltes Formular auf GitHub (öffentlich, GitHub-Konto nötig)"
+      className={`inline-flex items-center gap-1 whitespace-nowrap text-[12px] text-muted no-underline hover:text-head hover:underline ${className}`}>
+      <Flag size={11} aria-hidden />{label}
+    </a>
   )
 }

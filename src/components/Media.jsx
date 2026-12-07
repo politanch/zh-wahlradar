@@ -1,10 +1,11 @@
 import { ExternalLink, Search } from 'lucide-react'
 import { GRUND_LABEL } from '../lib/data.js'
-import { Badge, Excerpt, Notice, Panel, Section, Warnzeichen } from './ui.jsx'
+import { Badge, Excerpt, MeldenLink, Notice, Panel, Section, Warnzeichen } from './ui.jsx'
 
 const GRUND_KURZ = { name_im_titel: 'im Titel', name_im_anriss: 'im Anriss', phrasensuche: 'im Text', name_im_artikel: 'im Text', kontext_im_artikel: 'im Text' }
 // Google hängt die Quelle an den Titel («… - NZZ»); sie steht ohnehin darunter
 const ohneQuelle = (t, q) => (q && t.endsWith(` - ${q}`) ? t.slice(0, -(q.length + 3)) : t)
+const fmtTag = (d) => new Date(d + 'T12:00:00').toLocaleDateString('de-CH')
 const tagLabel = (d) => new Date(d + 'T12:00:00').toLocaleDateString('de-CH', { weekday: 'long', day: 'numeric', month: 'long' })
 
 export default function Media({ c, news, active, byId, person }) {
@@ -59,6 +60,8 @@ export default function Media({ c, news, active, byId, person }) {
                               {x.grund && <span className="text-muted">{GRUND_KURZ[x.grund]}</span>}
                             </a>
                           ))}
+                          <MeldenLink kanal="Medienmeldung" kandidat={m.treffer.map((x) => byId[x.person]?.name).filter(Boolean).join(', ')}
+                            datum={fmtTag(m.bezugstag)} eintrag={`${ohneQuelle(m.titel, m.quelle)} (${m.quelle})`} quelle={m.artikel_url || m.url} />
                         </div>
                         <Excerpt h={t} />
                       </li>
@@ -97,6 +100,7 @@ export default function Media({ c, news, active, byId, person }) {
               <li>Gespeichert werden Titel, Quelle, Link und ein Ausschnitt von rund 240 Zeichen, nie der ganze Text.</li>
             </ol>
             <p className="mt-3 text-[13px] text-muted">Google News deckt nicht alle Medien ab; Paywall- und Lokalmedien fehlen teilweise. Verpasste Tage lassen sich nicht nachholen.</p>
+            <p className="mt-2 text-[13px] text-muted">Falsch zugeordnet? Neben jeder Meldung führt «Fehler melden» zu einem vorausgefüllten Formular auf GitHub.</p>
           </Panel>
         </div>
       </div>
@@ -124,7 +128,9 @@ function NichtGezaehlt({ liste, byId }) {
         {liste.map((a) => (
           <li key={`${a.bezugstag}|${a.person}|${a.titel}`} className="text-[14px]">
             <a href={a.artikel_url || a.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-1 font-semibold text-ink no-underline hover:underline">{ohneQuelle(a.titel, a.quelle)}<ExternalLink size={12} className="mt-1 shrink-0 opacity-50" aria-hidden /></a>
-            <div className="text-[13px] text-muted">{a.quelle} · {tagLabel(a.bezugstag)} · {byId[a.person]?.name} · {NICHT_GEZAEHLT[a.nicht_gezaehlt] || 'nicht gezählt'}</div>
+            <div className="text-[13px] text-muted">{a.quelle} · {tagLabel(a.bezugstag)} · {byId[a.person]?.name} · {NICHT_GEZAEHLT[a.nicht_gezaehlt] || 'nicht gezählt'}
+              {' · '}<MeldenLink label="Sollte zählen?" kanal="Nicht gezählte Medienmeldung" kandidat={byId[a.person]?.name}
+                datum={fmtTag(a.bezugstag)} eintrag={`${ohneQuelle(a.titel, a.quelle)} (${a.quelle})`} quelle={a.artikel_url || a.url} /></div>
           </li>
         ))}
       </ul>

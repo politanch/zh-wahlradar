@@ -2,7 +2,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react'
 import { CartesianGrid, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { useState } from 'react'
 import { FENSTER, GRUND_LABEL, fmtInt, fmtDate, fmtPct, datenStart, hasData, listenReihen, listenWerte, plaetze, rows, vorwocheOk } from '../lib/data.js'
-import { Badge, Ereignisse, ereignisseFuer, Notice, Panel, Section, Segmented, tooltipStyle, Excerpt, Studie, Warnzeichen } from './ui.jsx'
+import { Badge, Ereignisse, ereignisseFuer, Notice, Panel, Section, Segmented, tooltipStyle, Excerpt, MeldenLink, Studie, Warnzeichen } from './ui.jsx'
 import { LISTEN } from './Overview.jsx'
 
 
@@ -70,7 +70,8 @@ export default function Detail({ c, ts, polls, byId, id, active }) {
             {p.schlagzeilen.map((h, i) => (
               <li key={i} className="px-4 py-2.5">
                 <a href={h.artikel_url || h.url} className="inline-flex items-start gap-1 font-medium hover:text-brand" rel="noopener noreferrer" target="_blank">{h.titel}<ExternalLink size={14} className="mt-1 shrink-0" aria-hidden /></a>
-                <div className="text-[13px] text-muted">{h.quelle}, {fmtDate(h.bezugstag)}{h.grund && <>, {GRUND_LABEL[h.grund]}</>}</div>
+                <div className="text-[13px] text-muted">{h.quelle}, {fmtDate(h.bezugstag)}{h.grund && <>, {GRUND_LABEL[h.grund]}</>}
+                  {' · '}<MeldenLink kanal="Medienmeldung" kandidat={p.name} datum={fmtDate(h.bezugstag)} eintrag={`${h.titel} (${h.quelle})`} quelle={h.artikel_url || h.url} /></div>
                 <Excerpt h={h} />
               </li>
             ))}
@@ -103,7 +104,8 @@ export default function Detail({ c, ts, polls, byId, id, active }) {
               <ul className="mt-2 grid gap-1.5 text-[14px]">
                 {p.werbung.anzeigen.slice(0, 6).map((a) => (
                   <li key={a.id}><a className="underline" target="_blank" rel="noopener noreferrer" href={a.url}>{a.page_name}, {fmtDate(a.start)}</a>
-                    <span className="text-muted"> · CHF {a.ausgaben?.min ?? 0}–{a.ausgaben?.max ?? a.ausgaben?.min ?? 0}</span></li>
+                    <span className="text-muted"> · CHF {a.ausgaben?.min ?? 0}–{a.ausgaben?.max ?? a.ausgaben?.min ?? 0} · </span>
+                    <MeldenLink kanal="Werbeanzeige" kandidat={p.name} datum={fmtDate(a.start)} eintrag={`${a.page_name}${a.text_kurz ? `: ${a.text_kurz}` : ''}`} quelle={a.url} /></li>
                 ))}
               </ul>
             )}

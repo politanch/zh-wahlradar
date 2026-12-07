@@ -1,5 +1,5 @@
 import { fmtDate, fmtNum } from '../lib/data.js'
-import { Panel, Section, Studie } from './ui.jsx'
+import { MeldenLink, Panel, Section, Studie } from './ui.jsx'
 
 export default function Method({ c, polls }) {
   const welle = [...(polls?.wellen || [])].sort((a, b) => b.publiziert.localeCompare(a.publiziert))[0]
@@ -21,6 +21,7 @@ export default function Method({ c, polls }) {
           <h3 className="text-[17px] font-semibold">Umfrage <Studie w={welle} /> und absolutes Mehr</h3>
           <p className="mt-2 text-[15px]">Die Umfrage <Studie w={welle} /> wird den Kanälen nur gegenübergestellt, es wird keine Korrelation berechnet. Das absolute Mehr steht erst nach der Auszählung fest; gezeigt wird {fmtNum(am.wert_prozent)} % als {am.status === 'schaetzung' ? `Schätzung (Stand ${fmtDate(am.stand)})` : 'amtlicher Wert'}.</p>
           {repo && !repo.startsWith('<') && <p className="mt-3 text-[15px]">Code, Daten und Konfiguration: <a className="underline" href={repo}>Repository</a></p>}
+          <p className="mt-3 text-[15px]">Falscher Treffer, fehlende Meldung oder falsch zugeordnete Anzeige? Neben jedem Eintrag steht «Fehler melden». Der Link öffnet ein vorausgefülltes, öffentliches Formular auf GitHub (Konto nötig). <MeldenLink className="text-[14px]" label="Allgemeinen Fehler melden" /></p>
         </Panel>
       </div>
 
