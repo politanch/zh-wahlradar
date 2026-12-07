@@ -185,8 +185,9 @@
       "publiziert": "2026-12-05T19:15:00+00:00",
       "grund": "phrasensuche",
       "kanal": "google_news",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text",
+      "artikel_url": "https://www.srf.ch/play/tv/-/video/apigee?id=b407c327-12fc-4b18-b1de-aa51c40547d0",
+      "kreuz_geprueft": 2
      },
      {
       "titel": "33 Zimmer und keine Dusche – wie geht das? - Ding Dong - SRF",
@@ -235,17 +236,33 @@
       "untertitel": "nicht_gefunden",
       "zaehlt": false,
       "nicht_gezaehlt": "nicht_in_untertiteln"
+     },
+     {
+      "titel": "Medeas Schminktisch vs. Andres' Fernsehwagen - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFNkRzZNcTMwbmpfb1BxZk50T1pkQ0RuVXo0M0w1R09Kd1g2WnJGSEJPSzN1V2syeGpTeTBoejF3SHZSVHctYzJlb0FKS2JvbnppRnlpbG1Ncml3TzdnTGN5M0tHTjM0T0xmM1FMaTBXS2NNT0pFckUyeTV2by12NHhTdUlBeUdabDkwRVJ3RHBvcnJlcTMzLXFJX1V4ZkJieXBiUm5Ba1JlaW44S2V1dG1YTTRza0tsX3JNanRmNENTSDJkVGVTZlVMbFlKWHRaWDJYVnhRUzk?oc=5",
+      "publiziert": "2026-12-05T21:28:20+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/schrottup/video/medeas-schminktisch-vs--andres-fernsehwagen?urn=urn:srf:video:e453f7b4-d180-4d0d-bda3-68be0f5f9c00",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:e453f7b4-d180-4d0d-bda3-68be0f5f9c00",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
      }
     ],
-    "treffer": 5
+    "treffer": 6
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 2092.0,
-    "impressionen_min": 180000.0,
-    "impressionen_max": 209992.0,
+    "impressionen_min": 181000.0,
+    "impressionen_max": 210992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -286,12 +303,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 4,
     "anzeigen_neu": 0,
-    "ausgaben_min": 400.0,
-    "ausgaben_max": 994.0,
-    "impressionen_min": 171000.0,
-    "impressionen_max": 196994.0,
+    "ausgaben_min": 700.0,
+    "ausgaben_max": 1294.0,
+    "impressionen_min": 196000.0,
+    "impressionen_max": 236994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6652,
+    "anteil_zh": 0.6653,
     "anzeigen": []
    }
   },
@@ -449,7 +466,7 @@
     "impressionen_min": 12000.0,
     "impressionen_max": 18018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8695,
+    "anteil_zh": 0.8698,
     "anzeigen": []
    }
   }
@@ -474,6 +491,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-06T22:29:33+01:00",
+ "aktualisiert": "2026-12-07T20:06:11+01:00",
  "config_version": 2
 }

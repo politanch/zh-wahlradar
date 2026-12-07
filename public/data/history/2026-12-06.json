@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-06",
+ "erstellt": "2026-12-07T20:06:11+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "Schweiz baut Luftabwehr aus – zwei weitere IRIS-T-Feuereinheiten sollen ab 2030 kommen - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb056dGhhWjc2Z0wxX08zSkNYOVg3WjVWaVBkMXlDSF9uOHFLUl9WUkpabUdHNC1DQlpvN09sX3RiN2JmUzdPVUthRndfMmJVUzZVTXZpUDZYdXZMVjRnNGxUUzNDYnBlRW5kdWltQjc4aU1CbDJxUjJHUTU5WmxITXhvWWFMS0JmbGVvYzExVW1DeVI0RnQ0aWNPVGdjUzRkY1dfYm50OENUcHR3MUI0WWRoWWh2by1L?oc=5",
+      "publiziert": "2026-12-06T13:47:13+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/06/schweiz-baut-luftabwehr-aus-zwei-weitere-iris-t-feuereinheiten-sollen-ab-2030-kommen/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "F-5 Tiger werden bis Ende 2027 ausgemustert – Bundesrat sieht Luftraumschutz gesichert - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnNVNEctYjVtS1o1bWdsX0RlRmhpT3kxcENsanloclVQWnlLY2F6WWE1YXd5M0FHdXoxODY0TGJHcnJ0VjFhUU1sRUtqRzhBWnZTaXZiaVUwc19BS3AwOTA1R1RZSzQ3UGNDY0NDNTExcXZxNHVVUjFUb09FZXhFQkRzRTF5N1ZwNl9NVnNmc2xHYVBQMGR4SVkyUFlXN3E2TjdCbTE2RUwwRmVDM05QS1Jvb0JCQmk4?oc=5",
+      "publiziert": "2026-12-06T11:47:10+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/06/f-5-tiger-werden-bis-ende-2027-ausgemustert-bundesrat-sieht-luftraumschutz-gesichert/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 2
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 64,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Parmelin hätte sich ein anderes SVP-Ticket gewünscht - 20 Minuten",
+      "quelle": "20 Minuten",
+      "quelle_url": "https://www.20min.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVmlvMXdOcTNHVzN2c3ZWekNqdDdHbGU2UUIxQ0s0bnlXd1ZHbk13NC0teXRCUUJ5WHdMR2FMSmFnMkMxTmoxVHNXSzU1a3ZXa0JiVHlLT0IycDZwX1d4aVJqN1VhTUxPei1pZlZTMWhEdmMxUUQwaS03bzBLY09INnpaRllxNENHQ0VaNWlBdm5mQ1RUZUx4TTN5bS1sdTA1b0FKYThWeUY3LU0?oc=5",
+      "publiziert": "2026-12-05T23:50:07+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.20min.ch/story/bundesratswahl-parmelin-ist-enttaeuscht-ueber-svp-ticket-ohne-romandie-103679874",
+      "ausschnitt": "… Frau auf dem SVP-Ticket steht. Neben Céline Amaudruz hätten auch Esther Friedli und Natalie Rickli kandidieren können, doch beide hätten verzichtet. Amaudruz selbst habe sich der Herausforderung gestellt und trotz der Kritik …",
+      "ausschnitt_name": [
+       86,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Für Guy Parmelin wäre nur eine Person aus der Romandie im Bundesrat «bedauerlich» - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa1FLb21vLTlsM2JWbHJPeFV0ODVHMVloNEprVHdSWllOSFpLNUFfQXNnZkM1N2ZkU0VFcjgycllzTnRFNHpBdDNRejg0NTFkYXlVdFJyVTlQcEJVZ040MnhLTGJiT1hsRmFaR3hKbDdBZWJaZlY1cGZ6ZlgtZ1FsVVpUdmZEMm5qNWxoNnBqVlM2anhQdVdkRkxJd3FjdlRmZ1UxZUxwMGZYLVhkVFF0Zkc1VQ?oc=5",
+      "publiziert": "2026-12-06T08:27:58+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/fur-guy-parmelin-ware-nur-eine-person-aus-der-romandie-im-bundesrat-bedauerlich",
+      "ausschnitt": "… von den drei Kandidatinnen, die er genannt hatte (Céline Amaudruz, Esther Friedli und Natalie Rickli), die beiden Letzteren auf eine Kandidatur verzichtet haben. Er bestreitet jedoch, dass seine Partei ein Problem mit Frauen habe, und …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Parmelin kritisiert SVP-Ticket und warnt vor Sprachungleichgewicht - SuaraGarut.ID",
+      "quelle": "SuaraGarut.ID",
+      "quelle_url": "https://suaragarut.id",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55cDZEbGFoN0dCMUg4dlZJSTBWYkkyNUFiU2QzTUt2NXk1NXg1U1UxOUZfeE43UGVCeUM3TXBNTkxjSl9QWGNOdTV0MnZ1SFRORUFPbHhiSHR4VXNaRmNGNG11dHc5ajRPR1UybkNHV2JGeWFPRElhWXVsclg?oc=5",
+      "publiziert": "2026-12-06T11:53:25+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://suaragarut.id/de/parmelin-kritisiert-svp-ticket-sprachvertretung",
+      "ausschnitt": "… Von den drei Politikerinnen Céline Amaudruz, Esther Friedli und Natalie Rickli, die er zuvor als mögliche Kandidatinnen genannt hatte, entschieden sich die beiden Letztgenannten gegen eine Kandidatur. Die fehlende …",
+      "ausschnitt_name": [
+       66,
+       80
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 3
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 33,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 2092.0,
+    "impressionen_min": 181000.0,
+    "impressionen_max": 210992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 4,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 700.0,
+    "ausgaben_max": 1294.0,
+    "impressionen_min": 196000.0,
+    "impressionen_max": 236994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6653,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Ohne Ehrenamt geht nichts: Förderverein Ampfing dankt langjährigen Helfern - Innsalzach24",
+      "quelle": "Innsalzach24",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZnlWaV9MMDM1YngtRzZGQjdBdjlZa2l4Q3hHb3E4NUN0aE43S0xxQXRFR1puUUZCNWlyOFo3UGw5MVo2TF9HakVJekNrdEtZM1FneTM0clJxU2VkNW1IdE9meEs1OHpwS205V0tMTHdWOHM1MzlXOXNFZ3FEcWF6M3V1ZFlvaXVSWUdlWklWUE4tWjJyUEdESmxRbUdyUnI3MTI1d0NLTXpBMVg1YWpiWHFFZWZBUEFhX2FsZ1J2SDJRQkdvYWE5bjJZbE5ub2lJLU51OGthTjNxYmVwcXg4?oc=5",
+      "publiziert": "2026-12-06T10:21:55+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.innsalzach24.de/innsalzach/region-muehldorf/ampfing-ort63726/ampfing-foerderverein-pfarrzentrum-ehrt-langjaehrige-helfer-94624967.html",
+      "ausschnitt": "… in der Kasse zuständig und macht auch die Abrechnung. Zuletzt ging die Ehrung an Martin Huber für die jahrelange Organisation von Musik „aufgspuit“ an Ostern. Die letzte Ehrung übernahm Peter Ebert. Er bedankte sich im Namen des …",
+      "ausschnitt_name": [
+       83,
+       95
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 12000.0,
+    "impressionen_max": 18018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8698,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 27,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-07T20:06:11+01:00",
+ "config_version": 2
+}
