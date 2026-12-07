@@ -35,6 +35,13 @@ def test_video_urn_only_for_play_videos():
     assert srf_video.video_urn(h("https://www.nzz.ch/zuerich/x?urn=urn:srf:video:30991547-d0aa")) is None
 
 
+def test_video_urn_from_apigee_id():
+    # So kam «Wetten, dass..? Live aus Halle» am 05.12.2026 ungeprüft in die Zahl von Andri Silberschmidt
+    u = "https://www.srf.ch/play/tv/-/video/apigee?id=b407c327-12fc-4b18-b1de-aa51c40547d0"
+    assert srf_video.video_urn(h(u)) == "urn:srf:video:b407c327-12fc-4b18-b1de-aa51c40547d0"
+    assert srf_video.video_urn(h("https://www.srf.ch/play/tv/-/video/apigee?id=123")) is None
+
+
 def test_parse_vtt_and_fuzzy_name_across_cues():
     cues = srf_video.parse_vtt(VTT)
     assert cues[1] == (750.5, "Heute ist auch Andri")

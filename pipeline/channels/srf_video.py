@@ -27,6 +27,7 @@ import requests
 IL = "https://il.srgssr.ch/integrationlayer/2.0/mediaComposition/byUrn/{urn}.json"
 UA = "Mozilla/5.0 (compatible; ZH-Wahlradar/1.0; +https://github.com/politanch/zh-wahlradar)"
 URN_RE = re.compile(r"urn:srf:video:[0-9a-f-]{8,}", re.IGNORECASE)
+UUID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.IGNORECASE)
 MAX_VERSUCHE = 3  # Integration Layer nicht erreichbar: so oft in späteren Läufen erneut versuchen
 
 
@@ -48,6 +49,10 @@ def video_urn(h: dict) -> str | None:
         m = URN_RE.search(unquote(u))
         if m:
             return m.group(0).lower()
+        # Google News löst manche Videos auf «/play/tv/-/video/apigee?id=<uuid>» auf, ohne urn-Parameter
+        for v in parse_qs(parts.query).get("id", []):
+            if UUID_RE.match(v.strip()):
+                return f"urn:srf:video:{v.strip().lower()}"
     return None
 
 
