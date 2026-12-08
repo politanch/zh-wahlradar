@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-07",
+ "erstellt": "2026-12-08T04:11:22+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher Kantonsrat streicht 10 Millionen für Ukraine-Geflüchtete - SWI swissinfo.ch",
+      "quelle": "SWI swissinfo.ch",
+      "quelle_url": "https://www.swissinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTVLWkI4Z2lkSnJ1dDZLWHVrcTRYNW1SV0JmRWNBOU1oTDByUWRGR1I4NzlFeFNSeVVOWGRfLWNDU3N3aklndTJfSnlhUHZPbFZySTBJTl9fMUJPS3g3dk5GMmZSVnZrdlNCR0hnY2NvUGR5Mm9vbHJJT3ptUlpXb0RnblFxME0tRHEwZFl1Tk5RR1g5RUhwU0t6ZjRQTXJoek16Q20wTENEMVlCS1hmN3RBNU4yT1Y1?oc=5",
+      "publiziert": "2026-12-07T17:35:14+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.swissinfo.ch/ger/z%C3%BCrcher-kantonsrat-streicht-10-millionen-f%C3%BCr-ukraine-gefl%C3%BCchtete/92502795",
+      "ausschnitt": "… Regierungsrat unterstützt diese Streichung ausserordentlich», sagte Sicherheitsdirektor Mario Fehr (parteilos). Regierung und bürgerliche Mehrheit im Kantonsrat wollen Ukraine-Geflüchteten, die nicht arbeiten, den Zugang zur normalen …",
+      "ausschnitt_name": [
+       90,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "SVP dankt Gefängnispersonal und spart bei ihm – Jacqueline Fehr nennt das «zynisch» - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNYUy1zczFBaC15emh6Sm0wa3NsQnE0YmNFZk9oSGw5M3N3cXlYTFl0OUFLNWJQVC04VlUtanpfZUxWYzZLVkdwcXhjY2FQWHVleHI2YzRkUHV1UFRGNkFSM2lSd2xCMjZxNThIR015cXBvR2dIMTBMZmZvUXJWMVFieHFpamRKODBQQVFsTVY4dTRqbXFPemlhVGl6eGs?oc=5",
+      "publiziert": "2026-12-07T05:06:39+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/budget-2027-zuerich-kantonsrat-beraet-ueber-100-antraege-313601556410",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Zürcher Kantonsrat streicht Budgetposten von Opferhilfe bis Sozialamt - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHBQRTg5X19VSUxEcjJQR1JuMWNSb2ZBdFp2aElWZTRCRWlsbHNGNHVsT0tWYmJiQzJjeG5xaXFXTUhhMHk2XzA2eU16YmtTb0ZfUDBMdm9TUE1mUWEwLXZHV2ZmS25yVldEQTBVY1R0aEJxTlhXTjFXS2xyLWViQlFNNWFZbmc5ME14QU9iM25GUHZxNG15ZXhPdGl6ZU81TUZpUGRjLW9mSUdDOUU3TnNCMDhoMU5qbUd3MDA4X3o?oc=5",
+      "publiziert": "2026-12-07T18:05:47+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/budget-im-zuercher-kantonsrat-buergerliche-streichen-stellen-ld.4280502",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Schreie hinter der Nachbartür? Wann Sie bei häuslicher Gewalt die Polizei rufen sollten - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVlpoelYzbEVFd3F0MV9SaHF0YnJQRzBJWDZWblpWTkhPSmMyZ0RUQV9EZjEtcl9nMTFlWUJmY3hQbFZiU0RON2N4b19ZcG9hdWdFdzB3MjlYQko0RGRZSEtEVHVma2xSTnc1dzNMM2hmcjZQWUlwSTN3alVJRzdSM2pnSi1yQU1HUmRmYUZoWjhGTERsMHhBcVZ2WUxQb2MtUHNhcGI4MGEyRFc4UkNmaWV1ZFVSaTJUVUVDdUlB?oc=5",
+      "publiziert": "2026-12-07T22:34:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/07/schreie-hinter-der-nachbartuer-wann-sie-bei-haeuslicher-gewalt-die-polizei-rufen-sollten/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Tödlicher Unfall an Haltestelle: Frau gerät unter Tram und wird 15 Meter mitgeschleift - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3YtY2NaRldfNTYzSlhaM1NZT1Boczh6dnRkZVlqeDdyaWxrRUVvWXFqOGVCUGVrN1hKVnRHRk5zQ0xsaHgyNjhqekdaY3BnbXV1eXgtNXRUWW1ncWFVcEJkWU1EZWdZRGswM2ZJRE9VRnk2dUxhR0VSX0cwZTc5ZzBhLVA3Y2VLMDlOR3ktd3NJTHhHb3VneUhzejRwbzh2S2FJbE9oUTFoVEMtU2ZwVFB6LXgxZ0haT3dVdA?oc=5",
+      "publiziert": "2026-12-07T22:04:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/07/toedlicher-unfall-an-haltestelle-frau-geraet-unter-tram-und-wird-15-meter-mitgeschleift/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 5
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 80,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 2092.0,
+    "impressionen_min": 191000.0,
+    "impressionen_max": 220992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 700.0,
+    "ausgaben_max": 1294.0,
+    "impressionen_min": 216000.0,
+    "impressionen_max": 256994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6654,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Otto Ngombi ist der Schlieremer Kandidat der FDP für die Kantonsratswahlen 2027 - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ2ptR2l1WHN1Z1pnU3ctTS1TSXV0WnB0dFN5VldQSm52ZFkwdjFZUUZHMTN6Mzl6dVhVWEdrNE1uMDBHTzUtbEFxZlhRb25pM0M3R0pjVmpxNlZpRGVHQnd3ZnE4MGZkYk5wSEVxT1pPTzd1UFBfNG84eU40Y0dCTlI5NDRhTGVuWjM1M1NPT0pNUFdtN3RzV0I0MlJhYnRYU0xlemFWUzFGUTBNaDNQNjBuQ3lQU0QzNndDMm9HSzhpMEhfcU9qTEc1eXp6R1E3UGRkeGJmYmg?oc=5",
+      "publiziert": "2026-12-07T10:03:11+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.limmattalerzeitung.ch/leserbeitrag/li/otto-ngombi-ist-der-schlieremer-kandidat-der-fdp-fuer-die-kantonsratswahlen-2027-ld.4280463",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Uni Potsdam prüft Plagiatsvorwürfe gegen FAZ-Autor Jochen Zenthöfer: Hat er selbst abgeschrieben? - Ostdeutsche Allgemeine",
+      "quelle": "Ostdeutsche Allgemeine",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUHdNVXVaMWNDZHN4RUxwSVF3RURGdDFQYW9jeDZtSkxMS0h6UmJNbklkSk9HeXZPWGdUYkdBaEgtcHpudmVma215d1ctTUNXZnRRbEo1bE1lN0k2czVFQTdVS1UtRzdYZ29vWmViYXRVQ3M1ZmMxNTVpLWdqTDhLelV3WEVBOG5XTDI2MG1yVFptRWNkN2RBZFBUS0Nab1lFUzlGcDlRcWpfc1Bua1N6YnE4X3Z0X0ppZjBGSjRIVi10Z1VqZW9KZ01xYnNjdkcybTM0LUprRDhMV2RETFhZb2dEcw?oc=5",
+      "publiziert": "2026-12-07T19:18:47+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://ostdeutscheallgemeine.com/article/uni-potsdam-prueft-plagiatsvorwuerfe-gegen-faz-autor-jochen-zenthoefer-hat-er-selbst-abgeschrieben-10676943",
+      "ausschnitt": "… früherer Masterarbeit. Auch die Überprüfung der Dissertation des CSU-Generalsekretärs Martin Huber ging auf Vorwürfe Zenthöfers zurück. Nach der Prüfung durch die Ludwig-Maximilians-Universität München kündigte Huber im November 2022 …",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 12000.0,
+    "impressionen_max": 18018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8695,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 27,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-08T04:11:22+01:00",
+ "config_version": 2
+}
