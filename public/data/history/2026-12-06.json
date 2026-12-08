@@ -191,8 +191,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 2092.0,
-    "impressionen_min": 191000.0,
-    "impressionen_max": 220992.0,
+    "impressionen_min": 192000.0,
+    "impressionen_max": 221992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -235,10 +235,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 700.0,
     "ausgaben_max": 1294.0,
-    "impressionen_min": 216000.0,
-    "impressionen_max": 256994.0,
+    "impressionen_min": 276000.0,
+    "impressionen_max": 316994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6654,
+    "anteil_zh": 0.6655,
     "anzeigen": []
    }
   },
@@ -386,10 +386,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 100.0,
     "ausgaben_max": 238.6,
-    "impressionen_min": 12000.0,
-    "impressionen_max": 18018.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8695,
+    "anteil_zh": 0.8679,
     "anzeigen": []
    }
   }
@@ -414,6 +414,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-08T04:11:22+01:00",
+ "aktualisiert": "2026-12-08T19:10:50+01:00",
  "config_version": 2
 }

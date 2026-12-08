@@ -5,8 +5,8 @@
  "werte": {
   "mario-fehr": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
+    "aufrufe": 19,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -51,7 +51,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/budget-im-zuercher-kantonsrat-buergerliche-streichen-stellen-ld.4280502",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Schreie hinter der Nachbartür? Wann Sie bei häuslicher Gewalt die Polizei rufen sollten - Polizei.news",
@@ -120,8 +120,8 @@
   },
   "priska-seiler-graf": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
+    "aufrufe": 9,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -142,8 +142,8 @@
   },
   "martin-neukom": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
+    "aufrufe": 8,
+    "bots": 4,
     "kein_artikel": false
    },
    "news": {
@@ -164,8 +164,8 @@
   },
   "andri-silberschmidt": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
+    "aufrufe": 45,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -177,8 +177,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 2092.0,
-    "impressionen_min": 191000.0,
-    "impressionen_max": 220992.0,
+    "impressionen_min": 192000.0,
+    "impressionen_max": 221992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -221,17 +221,17 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 700.0,
     "ausgaben_max": 1294.0,
-    "impressionen_min": 216000.0,
-    "impressionen_max": 256994.0,
+    "impressionen_min": 276000.0,
+    "impressionen_max": 316994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6654,
+    "anteil_zh": 0.6655,
     "anzeigen": []
    }
   },
   "martin-huebscher": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
+    "aufrufe": 5,
+    "bots": 7,
     "kein_artikel": false
    },
    "news": {
@@ -270,7 +270,7 @@
       "grund": "phrasensuche",
       "artikel_url": "https://www.limmattalerzeitung.ch/leserbeitrag/li/otto-ngombi-ist-der-schlieremer-kandidat-der-fdp-fuer-die-kantonsratswahlen-2027-ld.4280463",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Uni Potsdam prüft Plagiatsvorwürfe gegen FAZ-Autor Jochen Zenthöfer: Hat er selbst abgeschrieben? - Ostdeutsche Allgemeine",
@@ -287,6 +287,18 @@
        100
       ],
       "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Helene Fischer lockt zu Saisonbeginn 32.000 Fans nach Schladming - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2pjbnZOZlRaVGQwY3dEWVcweHdGT2tHSUNhZ3hmSjA2SFBWQThxSmk1ZHRRZkNESUFsNm0zT1hQZUhJUjlSaVR2TW8ya0xnZ2tmeXdkQ1pEeDdEMXFlQ19KbU1MM1Vid2FLZDNlQl96bklkQUhaRkJwNGFEeFdVOUZ2M0ROQi1MVGgzWXZyR1d0WWR2a0tldGhFWmNnclhFa0Y2VjhCMHZ0dUpOV1E?oc=5",
+      "publiziert": "2026-12-07T17:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41520818/helene-fischer-lockt-zu-saisonbeginn-32000-fans-nach-schladming",
+      "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
      }
     ]
@@ -349,8 +361,8 @@
   },
   "nicole-wyss": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
+    "aufrufe": 1,
+    "bots": 2,
     "kein_artikel": false
    },
    "news": {
@@ -384,10 +396,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 100.0,
     "ausgaben_max": 238.6,
-    "impressionen_min": 12000.0,
-    "impressionen_max": 18018.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8695,
+    "anteil_zh": 0.8679,
     "anzeigen": []
    }
   }
@@ -412,6 +424,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-08T04:11:22+01:00",
+ "aktualisiert": "2026-12-08T19:10:50+01:00",
  "config_version": 2
 }
