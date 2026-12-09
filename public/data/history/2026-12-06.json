@@ -333,10 +333,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1300.0,
-    "ausgaben_max": 2092.0,
-    "impressionen_min": 193000.0,
-    "impressionen_max": 222992.0,
+    "ausgaben_min": 1400.0,
+    "ausgaben_max": 2192.0,
+    "impressionen_min": 194000.0,
+    "impressionen_max": 223992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": [
@@ -382,8 +382,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1696307645235017"
@@ -570,8 +570,8 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 700,
-       "max": 799
+       "min": 800,
+       "max": 899
       },
       "impressionen": {
        "min": 80000,
@@ -812,8 +812,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 700.0,
     "ausgaben_max": 1294.0,
-    "impressionen_min": 286000.0,
-    "impressionen_max": 326994.0,
+    "impressionen_min": 336000.0,
+    "impressionen_max": 421994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6656,
     "anzeigen": [
@@ -844,14 +844,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9962,
+      "anteil_zh": 0.9964,
       "ausgaben": {
        "min": 100,
        "max": 199
       },
       "impressionen": {
-       "min": 80000,
-       "max": 89999
+       "min": 100000,
+       "max": 124999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -887,8 +887,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 90000,
-       "max": 99999
+       "min": 100000,
+       "max": 124999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
@@ -920,14 +920,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9965,
+      "anteil_zh": 0.9963,
       "ausgaben": {
        "min": 100,
        "max": 199
       },
       "impressionen": {
-       "min": 80000,
-       "max": 89999
+       "min": 100000,
+       "max": 124999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -1097,7 +1097,7 @@
       "grund": "phrasensuche",
       "artikel_url": "https://www.alpin.de/home/lawinenlage/3015/artikel_die_lawinenlage_in_den_alpen.html",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -1603,7 +1603,7 @@
     "impressionen_min": 17000.0,
     "impressionen_max": 23018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8675,
+    "anteil_zh": 0.8679,
     "anzeigen": [
      {
       "id": "1743984140646836",
@@ -1682,7 +1682,7 @@
       "page_name": "Denknetz",
       "bylines": "Denknetz",
       "start": "2026-12-01",
-      "stopp": null,
+      "stopp": "2026-12-09",
       "plattformen": [
        "facebook",
        "instagram"
@@ -1701,7 +1701,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.8825,
+      "anteil_zh": 0.8832,
       "ausgaben": {
        "min": 100,
        "max": 199
@@ -1732,11 +1732,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 27,
+   "anzeigen_geliefert": 30,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-09T01:19:52+01:00",
+ "aktualisiert": "2026-12-09T21:45:13+01:00",
  "config_version": 2
 }

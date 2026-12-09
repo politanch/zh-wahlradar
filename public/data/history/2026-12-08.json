@@ -5,8 +5,8 @@
  "werte": {
   "mario-fehr": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 15,
+    "bots": 6,
     "kein_artikel": false
    },
    "news": {
@@ -60,12 +60,12 @@
   },
   "natalie-rickli": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 53,
+    "bots": 14,
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 3,
     "schlagzeilen": [
      {
       "titel": "«Sie dürfen sich freuen»: Rickli verkündet gute Nachricht für Zürcher Spitalpersonal - Tages-Anzeiger",
@@ -90,6 +90,18 @@
       "artikel_url": "https://www.letemps.ch/de/schweiz/marco-chiesa-der-ideale-aussenseiter-fur-den-bundesrat",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Natalie Rickli: «Spitalpersonal darf sich freuen» - Medinside",
+      "quelle": "Medinside",
+      "quelle_url": "https://www.medinside.ch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjhUakVHRjcxbzRhdF83X0RxcE5qUUlkZUNlSHlDdGZTdXIzeWdDS2J6OEJ1c2NyQlBVYTlxdGgxblZ4MGllaXZZMGlyUkstUWc4YjdDaFF5Qmo0RWd4VVlBUTAyM1pTbTVKZUNXVnE0QWFlaDJtVFlsbUFyZlBBOUZkV0c3UXBhb1BrdHluM2o?oc=5",
+      "publiziert": "2026-12-08T22:16:00+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/rickli-%C2%ABspitalpersonal-darf-sich-freuen%C2%BB-20261209",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -107,8 +119,8 @@
   },
   "priska-seiler-graf": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 11,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -129,8 +141,8 @@
   },
   "martin-neukom": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 8,
+    "bots": 4,
     "kein_artikel": false
    },
    "news": {
@@ -151,8 +163,8 @@
   },
   "andri-silberschmidt": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 71,
+    "bots": 7,
     "kein_artikel": false
    },
    "news": {
@@ -162,10 +174,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1300.0,
-    "ausgaben_max": 2092.0,
-    "impressionen_min": 193000.0,
-    "impressionen_max": 222992.0,
+    "ausgaben_min": 1400.0,
+    "ausgaben_max": 2192.0,
+    "impressionen_min": 194000.0,
+    "impressionen_max": 223992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -213,8 +225,8 @@
   },
   "philipp-kutter": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 13,
+    "bots": 6,
     "kein_artikel": false
    },
    "news": {
@@ -226,8 +238,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 700.0,
     "ausgaben_max": 1294.0,
-    "impressionen_min": 286000.0,
-    "impressionen_max": 326994.0,
+    "impressionen_min": 336000.0,
+    "impressionen_max": 421994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6656,
     "anzeigen": []
@@ -235,8 +247,8 @@
   },
   "martin-huebscher": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 15,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -354,8 +366,8 @@
   },
   "nicole-wyss": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 0,
+    "bots": 1,
     "kein_artikel": false
    },
    "news": {
@@ -410,7 +422,7 @@
     "impressionen_min": 17000.0,
     "impressionen_max": 23018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8675,
+    "anteil_zh": 0.8679,
     "anzeigen": []
    }
   }
@@ -430,11 +442,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 27,
+   "anzeigen_geliefert": 30,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-09T01:19:52+01:00",
+ "aktualisiert": "2026-12-09T21:45:13+01:00",
  "config_version": 2
 }
