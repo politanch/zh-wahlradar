@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-08",
+ "erstellt": "2026-12-09T01:19:52+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Mario Fehr und der Kantonsrat verhindern Soziallhilfe für ukrainische Geflüchtete - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjhqRjVnek1ub1J4VkN6R0ExcUN2WnoyZDVMZDVpSXppOFdzcnhsWktPT2JyaWlMMnRleGpsUEJDbWJiVFc1WUx5T0l5Vld6cEs5d1hDTmpMejk3ZEROTS1SWXpmaW1fYnhLcDlEYUhNQ19JMTNLNGpJLTZvLV80QVhpRDY5Ry1HbTJBWGFwd2pwcVNscExfd2VrZnJNOU0zb3dxS3lzTQ?oc=5",
+      "publiziert": "2026-12-08T19:19:01+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/schutzstatus-s-kantonsrat-verwehrt-ukrainern-mehr-sozialhilfe1-461616711318",
+      "ausschnitt": "… Kantonsrat. «Nach fünf Jahren in der Schweiz kann man einer Arbeit nachgehen», sagt Mario Fehr. Um diesen Artikel vollständig lesen zu können, benötigen Sie ein Abo. Bei der Anmeldung ist ein Fehler aufgetreten. Bitte versuchen Sie …",
+      "ausschnitt_name": [
+       86,
+       96
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Nach Pyro-Angriff auf Polizei: Zwei ZSC-Anhänger verhaftet, Waffenimitat sichergestellt - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXR0YUNsVmdXV1ppWEc4cDJzR0NueHFFUWROeUwxQ052MmdKM1BUX0k1emFnaFJad0RycDRlNE12Ml9ZaUFTd1ZaTER4ODFQTEtDcDM5NEoxNTRDcFdSbmpHeV91bDl2NkFqRU02UjFwSS1PeElkcDRlRzl0dFpvMDVTSHl1clhFanowMUx5eWFpc0tQcWFpX01lS3ZEaE1wS1VoMllRaFJya3hFeXhkbzNZUGFmZWhON0hv?oc=5",
+      "publiziert": "2026-12-08T13:28:37+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/08/nach-pyro-angriff-auf-polizei-zwei-zsc-anhaenger-verhaftet-waffenimitat-sichergestellt/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 2
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "«Sie dürfen sich freuen»: Rickli verkündet gute Nachricht für Zürcher Spitalpersonal - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2VfY1NqeHhLY2NDNnNLZUk3eXh4T2otWkkwblJpcWk0Y2pfSkYyTHBvZndZWVlycXBKNnc0czRmY09LX2w5VHVaYXZUYWk0Mi1qOTZYRExGRDREcUhzREM1Zkw2UVFwbXNtYUxiZG1Cd3BCZnNuYzZxdWVObW9pN3k1MFpnVUQtY3l3ZXRBZW5lbTFxS21GY25ILXRfNWhtNWc?oc=5",
+      "publiziert": "2026-12-08T13:58:44+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/budget-2027-zuerich-kantonsrat-beraet-21-milliarden-budget-169064153391",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Marco Chiesa, der ideale Aussenseiter für den Bundesrat - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXo3WXJRXzhacjR1VlNRdDdVQVplX3lRcWczYVAyMzVhaHNrNWVLT0pIc0NUMG9CTHB4T0FXODZHWUd4aHJ5ZXBkU0JabVZrdDRYaVN6VXdITFV4ZkJfVnlnNk80UmNQLUZxTHc1NFVNYlkyU3ZHRzRWOEhBd3o2NF9MTlhMYzZheHlHNUtsclNvQQ?oc=5",
+      "publiziert": "2026-12-08T20:56:24+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/marco-chiesa-der-ideale-aussenseiter-fur-den-bundesrat",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 2092.0,
+    "impressionen_min": 193000.0,
+    "impressionen_max": 222992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Ein Budget, mit dem niemand zufrieden ist - WNTI",
+      "quelle": "WNTI",
+      "quelle_url": "https://wnti.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pdE0wRlRoQmxNYXZhZURQaGhiNzZDLUZxQ21SYzFLRkRQR183ZEdiRFFlR0R4b2V2Um1zelhzYWRuaUxmMUdwQXVuY28zOFdzRDdCOHZnMXNDX2lYRUk2T0QtdTI0Y0pkVUE?oc=5",
+      "publiziert": "2026-12-08T10:24:58+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://wnti.ch/a/ein-budget-mit-dem-niemand-zufrieden-ist",
+      "ausschnitt": "… Aufgabenplan für die Stelle besteht. «Das ist wirklich nicht optimal», gestand Stadtrat Nicolas Galladé (SP) ein, doch die Verwaltung wird die Umsetzung im kommenden Jahr aufgleisen müssen. Der Sozialvorsteher erinnerte: Vor vier Jahren …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 700.0,
+    "ausgaben_max": 1294.0,
+    "impressionen_min": 286000.0,
+    "impressionen_max": 326994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6656,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Zürcher SP-Präsident: «Wir dürfen der UBS kein Steuergeschenk machen» - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb05JM05jdWtTem51SGZiTVNpSWFnWWtET0R0bUtJVkxIeDJXczhZU0J4aXVJN1VKOWtCZmxPSFJnaHE4NlRFM2lMdi14RS1LdTRSVWloN0h2WWRzb19wMFhmTEk0NTR5WmV6NVpuYjlSS0xpWGhxY0tacVVnWVA5dUMyVVVUTU5rT3dFLVR6Q3EzSjh4RWREWW9KdWpqTk94Q1E?oc=5",
+      "publiziert": "2026-12-08T15:02:10+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.tagesanzeiger.ch/zuerich-wohnungsnot-sp-co-chef-kritisiert-gruenen-stadtrat-187722939357",
+      "ausschnitt": "Martin Huber ist Redaktor im Ressort Zürich Politik & Wirtschaft und berichtet schwerpunktmässig über die Stadt Zürich.",
+      "ausschnitt_name": [
+       0,
+       12
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Prognose: „Bis Samstag schneit und regnet es sich aus“ - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQWdZakh4cHhUMHhxSVhhNXl2T1E5eDg2OUhUYlkwSVhMVHkzVUZaYTh0Q2FvNy1UdVFWeXktcm1rOTIxc2EybjJyOEwtcldOWDRYVmVxZTZOSWg1WV9TcmVTVlNpMnJyc0VpaHNBXy1kUUJEWVVZNkdJS01SVXhwVFhmeGdOVk9TclpmTW83Um5JTkhLazVYc09TVXMzZw?oc=5",
+      "publiziert": "2026-12-08T12:30:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41532737/prognose-bis-samstag-schneit-und-regnet-es-sich-aus",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9987,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Budget 2027: Kantonsrat Solothurn lehnt Kredite für Volksschule ab - SWI swissinfo.ch",
+      "quelle": "SWI swissinfo.ch",
+      "quelle_url": "https://www.swissinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnNQS2ItR0xIcUZpRUhlTWpHODYxdWxRb0lQOWI1Y3BuWGM2MFQxeG5hS3Bha0ZqMHhGeW50dDhUTGpEaGFoZElpY21tVVpKbFI3UUV6a3RkS0ZIQklWaUtWSjlzYk9OM3N3SWlud1poR0NvbnFvNkRBYURWenBoVFRIQTB4WnAyekoxT1BKSzBGY3RIMGxDOFRkai1GQnZVXzd2YWgzbFpPb1hDblVNTQ?oc=5",
+      "publiziert": "2026-12-08T14:27:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.swissinfo.ch/ger/budget-2027%3A-kantonsrat-solothurn-lehnt-kredite-f%C3%BCr-volksschule-ab/92507680",
+      "ausschnitt": "… bessere Begleitung der Familien ab der Geburt, erklärte Rebekka Matter-Linder (Grüne). Nicole Wyss (SP) sagte, am laufenden Budget könne man nichts ändern. Nach einstündiger Debatte war das Verdikt klar: Mit 57 Ja- zu 24 Nein-Stimmen …",
+      "ausschnitt_name": [
+       89,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8675,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 27,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-09T01:19:52+01:00",
+ "config_version": 2
+}
