@@ -1,0 +1,688 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-09",
+ "erstellt": "2026-12-10T05:37:26+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "«ZH 7»: Erstmals wird ein einstelliges Zürcher Kontrollschild versteigert - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "quelle_url": "https://www.zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdnlWRU5YTGluSklYeVpLN1IwV1ljZEpoa1BCZ1NoX2lnSmxTMVE5cnAyemxmZ2Zaa054QTU0bjZHQVFhQWhEWXNERDItaXpJZ1g4RXpoZkZMN0NIOVJ3bXV2ZkpMZzZOUk1pcm9OREJBTlFhSUNYeTY1alpRTHQ2emZLQVJhdG9hcms0eEF2dGYwUDNWQnIzNEhUTHFod3NONm4zUF9zWmRROGk2ejNXb0F2djVHTC1FZ1FrNEpnR09Ib3VERjJTemdWU0JxaGxRck5Wa0Zjaw?oc=5",
+      "publiziert": "2026-12-09T09:17:49+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/zh-7-erstmals-wird-ein-einstelliges-zuercher-kontrollschild-versteigert.html",
+      "ausschnitt": "… Sieben gilt als Glückszahl. Dieses Jahr kann man Glück verschenken», sagt Regierungsrat Mario Fehr, zu dessen Sicherheitsdirektion das Strassenverkehrsamt gehört. «Ob ‹ZH 7› oder ein Wunschkontrollschild: Wer ein Zürcher Kontrollschild …",
+      "ausschnitt_name": [
+       90,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Bringt es Glück? Kanton Zürich versteigert das Kontrollschild «ZH 7» - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnVrMERlYXJvVVNldkNDdkJnZUZxQzhmS09oTktlbzl3VjJwMXJyc3N5ejA0cFozd2NRM3IzT1lJYkxjdVhDYVNzdFNvaFpPZVh5aVR3WjNzdEdqdEw2d1dIdEhtdk5aeGNOM3h0OXRGYndTN3hNWEFQempCSF9xbW45V0pOVEtRUUJadXlrcW5oSGs3bkFZTHhudGw?oc=5",
+      "publiziert": "2026-12-09T09:52:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/bringt-es-glueck-kanton-zuerich-versteigert-das-kontrollschild-zh-7-mario-fehr",
+      "ausschnitt": "… Franken knackt, wird sich zeigen. Wie viel ist eine Sieben wert? Viel, hofft Regierungsrat Mario Fehr (parteilos). Rechtzeitig zu den Festtagen beginnt die Online-Auktion für das Kontrollschild «ZH 7». Es ist das erste Mal, dass der …",
+      "ausschnitt_name": [
+       93,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Der Kanton Zürich versteigert erstmals ein einstelliges Kontrollschild. Wer sichert sich «ZH 7»? - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHlKdEktSnNBVFhSdk5jZkozdURpOVN3bEJQQkJkeXAxcGJJY0lpVzFDTG5vZ3lIZUpWbkhwV0NyQ1pGQUlqX3hGTVAxUlNmb3NXbmJfcW9EWjJWT0M1YnRTb2xUZ1czZy1kUzFka0hSb1lOTGl5NHJEMzdxSVFoTVNVX0RiR2xZaFlOWg?oc=5",
+      "publiziert": "2026-12-09T11:49:16+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/kanton-zuerich-versteigert-kontrollschild-zh7-ld.10087259",
+      "ausschnitt": "… Sieben gilt als Glückszahl. Dieses Jahr kann man Glück verschenken», wird Regierungsrat Mario Fehr, zu dessen Sicherheitsdirektion das Strassenverkehrsamt gehört, in der Mitteilung zitiert. Gut möglich, dass das Schild mit der Nummer 7 …",
+      "ausschnitt_name": [
+       90,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«ZH 7»: Zürich versteigert erstmals einstelliges Kontrollschild - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGg2Q1JTVXpCc2kzY1M1b0ZoVlJrbk40YmdMY2NVN0pfV1M2N2Q1bkt1c2s3SEdTQnY4ak9SLXdMRDc2elJIeHFYMlM3ZEg4R0FIR0FuSUVFSmY1OElGNk1qb19YaDRxalpuRHJCU3RXMXFsSkZqSnZHdzJxZE1RRHRnVk1YMVVlVFpnQkNWQS1ENFppeHdyM1ZmUkFHRjl5M21hS2VLcHVKSmM?oc=5",
+      "publiziert": "2026-12-09T09:12:34+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/kanton-zurich-versteigert-erstmals-einstelliges-kontrollschild-67213027",
+      "ausschnitt": "… Erlöse von jährlich rund fünf Millionen Franken fliessen in die Staatskasse. Regierungsrat Mario Fehr hob in der Mitteilung den Nutzen für die Allgemeinheit hervor: «Die Sieben gilt als Glückszahl. Dieses Jahr kann man Glück verschenken», …",
+      "ausschnitt_name": [
+       93,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Spital-Bosse verzockten sich: Unter 15 Prozent Zustimmung - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc2J0a0h5RDViZEZLVkxXUzBtbUNRUWRGQmdyMXl1VVVsVDlNX1kySXBlNnFFT3B5ZG5XR0dUdzF4LW51aUNRTWxlOE9yd2dYNnBJTkdqQldmS29mcEhaOTF6ZFYwZFBZeG5acmVHODNhejFIMDdJdHRNNU9mdlY3TlB5Mk9taWFpTzNtUHNFX2R6WkVP?oc=5",
+      "publiziert": "2026-12-09T20:19:57+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/09/spital-bosse-verzockt-unter-15-prozent-zustimmung/",
+      "ausschnitt": "… „aber nur, wenn die Politik mitspielt.“ Allen voran Gesundheitsdirektorin Natalie Rickli. „Sie müsste unter diesen Vorzeichen Hand bieten, Wetzikon auf der kantonalen Spitalliste zu belassen“, so die Quelle. Ein …",
+      "ausschnitt_name": [
+       76,
+       90
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 100.0,
+    "impressionen_max": 999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6999,
+    "anzeigen": [
+     {
+      "id": "1631370774929550",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "www.instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.4636,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1631370774929550"
+     },
+     {
+      "id": "1021226737105269",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9361,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
+     }
+    ]
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "FDP und Mitte zeigen sich zufrieden - zentralplus",
+      "quelle": "zentralplus",
+      "quelle_url": "https://www.zentralplus.ch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVl0b0RtOFJ0SWplQjU0YUhRS0I2Mkk4aTlGbUdZMmluakNNbjRLV1pfbUlqOHRZeWRoQjc3OWt3NGY4SnJ0aHZaQVA0NjdzZU9fUjRTUHNkVUpEc3pobnJGUTYzSlBCWlRiVk5KekRNZWVUWVRacVBOMlA2aDlObUxB?oc=5",
+      "publiziert": "2026-12-09T13:11:46+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zentralplus.ch/news/fdp-und-mitte-zeigen-sich-zufrieden-2917279/",
+      "ausschnitt": "Auch die FDP hat sich zum neuen SVP-Bundesrat Marco Chiesa geäussert. Nationalrat Andri Silberschmidt hält Chiesa für eine gute Wahl. «Die SVP hat am",
+      "ausschnitt_name": [
+       82,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1400.0,
+    "ausgaben_max": 2192.0,
+    "impressionen_min": 204000.0,
+    "impressionen_max": 233992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1594.0,
+    "impressionen_min": 336000.0,
+    "impressionen_max": 421994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6655,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 100.0,
+    "impressionen_max": 999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6999,
+    "anzeigen": [
+     {
+      "id": "1631370774929550",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "www.instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.4636,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1631370774929550"
+     },
+     {
+      "id": "1021226737105269",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9361,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
+     }
+    ]
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Talbachklamm bleibt Naturdenkmal: Was das für Kraftwerkspläne bedeutet - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0tqbnR1TkhCRy0tVi1fSHAwamhZYXZqb2Z5bzl4dlc1b1c2TmdUanJ1RDQwTFJNc1VYMm94YlFZV25OM1NQaktyajhsX29HMTBROUprbjFIMkhoa3Q1MUZVeUphRmdyN1NaU3hyZlRERnBOeHVfd1gxMXdKT2VTTmstaE0yYXRWWWVQUGR1QXItRTV1bjM5cFRaeGc4Rmg0cGk1NVFfcldWaGRFRUQzV2pwc3ZoWHpW?oc=5",
+      "publiziert": "2026-12-09T17:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41533878/talbachklamm-bleibt-naturdenkmal-was-das-fuer-kraftwerksplaene-bedeutet",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Symrise stellt neue Arbeitgebermarke vor - pet-online",
+      "quelle": "pet-online",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWE1YXBDQ2RQZElnUk1CRkVNYnM0Nm5zM291UGpuUkxTMnYzNHgyTDd2dVowWnNRdG0zcDdhMW05NURXYTB2MGNTS0g5ZjlrblUxNkZoZDl0d2U2dFphSEgzR3ZENHY4bG42YzVzaC1zaTlSenpXNjFFd0JUYU44YkYzR3F1RnFrdDJvamRBT0dqb3NfWWFsUXZ6bkl0UQ?oc=5",
+      "publiziert": "2026-12-09T08:49:39+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.petonline.de/daten/news/2026/12/09/plus/symrise-stellt-neue-arbeitgebermarke-vor.html",
+      "ausschnitt": "… tolle Preise namhafter Hersteller und Marken in unserem Adventskalender zu gewinnen. Martin Huber (56) wird zum 1. April 2027 Finanzvorstand der Symrise AG. Er folgt auf Olaf Klinger … Der Duft- und Geschmacksstoffhersteller Symrise …",
+      "ausschnitt_name": [
+       87,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "EU-Jugenddialog HTL Pinkafeld: Schüler diskutieren Zukunft - austria.com",
+      "quelle": "austria.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1FzbHUxQ1lnR05QcWtoY1pFc29YVDFwcUdNU0tiUFo4YnVNRlQ3X091dGFrM0haWEFtX0J0WU45QkNURkJlRU1JYncyX2ozZFlRdTVmMXJzUmw1ajBReUFKZ2VpRVlLemdaN1hqNmJfZE5maUhVVUxaMk1FSmctVHFtVWxRaDZENVVRR1drZUp1ZGVLdDI0SUtNQ2pRT01YUGtVYg?oc=5",
+      "publiziert": "2026-12-09T16:32:52+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.austria.com/artikel/eu-jugenddialog-an-der-htl-pinkafeld-100-schueler-diskutieren/10043828",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Assistenzweihnachtsfeier: Polizei und Bundesheer ziehen erfolgreiche Grenz-Bilanz - MeinBezirk.at",
+      "quelle": "MeinBezirk.at",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2NoMHpYa1FLYTExN01rMks5c2lEYmJNbElNc3JHdlFHWFVlMUxlUF81aXcyMENhZE1CWjhlcnR3cmRwNzkwVXVid2JuRDE1bXhtdHBFVlVhRG5RdHFaT0NCdGpkQU9ybmozYVFRYnAxdENINzBDSUhTUXA2WjZGSWVaM2J3Y3VScXRES1lKYmtsenRvRUc4V1NZanVoeEw1OEVKMElzbDhKTzRDTDJ4MFpQbTJTdDJtdDdYM0pOMA?oc=5",
+      "publiziert": "2026-12-09T16:11:28+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.meinbezirk.at/eisenstadt/c-lokales/polizei-und-bundesheer-ziehen-erfolgreiche-grenz-bilanz_a9061514?ref=curate",
+      "ausschnitt": "… flexibel auf Entwicklungen reagieren zu können\", betonte Landespolizeidirektor Martin Huber. Nahezu zeitgleich drehte sich im Parlament alles um die Verlängerung des Wehrdienstes, weshalb Verteidigungsministerin Klaudia Tanner …",
+      "ausschnitt_name": [
+       81,
+       93
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Über acht Millionen Euro für 65 neue Wohnungen in Altötting und Tyrlaching - Innsalzach24",
+      "quelle": "Innsalzach24",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN2RURlY3b280LTA1RXhfdTVzODRKNmJIMVZDZDlpbTNRaUREelZzTFBvWHdqVGQyQlI0VTlzLTZPTWo0alM2Q3FCQzNZMktoR2NtSzdZU2ZrcEprNm9wajRaUkxxSHI1dGcxbzk1ZkZTTklyVHF4QnB1aWttSXVmclVkc0RKQmtTZlB2MExDODV2UU9hTUstaTJidi1YVDBBcklNSDJqOFV3SXRldnl4YW9YeVFtRTRGR3loOGhKOENjbGZq?oc=5",
+      "publiziert": "2026-12-09T10:43:45+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.innsalzach24.de/innsalzach/region-alt-neuoetting/altoetting-foerdermittel-fuer-65-geplante-wohnungen-94630452.html",
+      "ausschnitt": "… erhielten 167 Vorhaben für bezahlbares Wohnen eine Zusage, wie der Landtagsabgeordnete Martin Huber mitteilte. Altötting – Für 65 geplante Wohnungen in Altötting und Tyrlaching sind Fördermittel von insgesamt 8,3 Millionen Euro …",
+      "ausschnitt_name": [
+       89,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 1,
+    "ausgaben_min": 3100.0,
+    "ausgaben_max": 4490.0,
+    "impressionen_min": 1755100.0,
+    "impressionen_max": 2015990.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.988,
+    "anzeigen": [
+     {
+      "id": "4533862223545761",
+      "page_id": "164288990272811",
+      "page_name": "FDP Region Winterthur in den Zürcher Kantonsrat",
+      "bylines": "FDP Region Winterthur in den Zürcher Kantonsrat",
+      "start": "2026-12-09",
+      "stopp": null,
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "Die Kantonsratsliste der FDP Bezirk Winterthur Land setzt sich wie folgt zusammen:\n\n1. Martin Huber (bisher)\n2. Tobias Mäder\n3. Manfred Leu\n4. Martin Kuhn\n5. Johanna Schuler\n6. Yves Hartmann\n7. Elektra Langerweger\n\nZur ausführlichen Medienmitteilung geht es hier 👉🏻 https://www.fd",
+      "texte": [
+       "Die Kantonsratsliste der FDP Bezirk Winterthur Land setzt sich wie folgt zusammen:\n\n1. Martin Huber (bisher)\n2. Tobias Mäder\n3. Manfred Leu\n4. Martin Kuhn\n5. Johanna Schuler\n6. Yves Hartmann\n7. Elektra Langerweger\n\nZur ausführlichen Medienmitteilung geht es hier 👉🏻 https://www.fdp-bezirkwinterthur.ch/aktuell/news/news-detail/news/erfahrene-lokalpolitiker-auf-der-kandidatenliste-der-fdp-winterthur-land-fuer-die-kantonsratswahlen-2027"
+      ],
+      "link_titel": [
+       "www.fb.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "fb.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8922,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4533862223545761"
+     }
+    ]
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Luxuswohnungen: Was Hochhäuser gegen den Wohnungsmangel bringen - FAZ",
+      "quelle": "FAZ",
+      "quelle_url": "https://www.faz.net",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUVlSUXlrQ0xSNHdSR3BNdmdTdHVDWk1PUkpRZWE3YlpDajc3R19Ic3BvSmZBMG5XelhBaWY1OUZkeC02WnVhTUZfdTY3NWNZVGg2YWVQTmtzRkhBNmtHcnk1bExuZWNqb25zZHZTZHllVzlDUktZaTBYSndQS25Kem1VclZoRmNyWEZra0tYZ0dzdGtpeVZJSk9GWUVPVnBzS1FWWkg1T0s5MDJZbHdhY1dfa0RiamgyYWxUUUhzTEp1TFlUcGJ2TUJMb0hlandUSWotWDRTNVZCeC1DZDd0MEpHQmtnRzhE?oc=5",
+      "publiziert": "2026-12-09T08:09:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/luxuswohnungen-was-hochhaeuser-gegen-den-wohnungsmangel-bringen-accg-201709367.html",
+      "ausschnitt": "… oft luxuriöse, loftartige Wohnungen mit Panoramablick.“ Grundsätzlicher äußert sich Donato Scognamiglio, Mitgründer und Verwaltungsratspräsident des Immobilienunternehmens Iazi AG in Zürich. „Für die breite Wohnraumversorgung bringt …",
+      "ausschnitt_name": [
+       86,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 30,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-10T05:37:26+01:00",
+ "config_version": 2
+}
