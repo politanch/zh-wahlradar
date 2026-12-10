@@ -5,8 +5,8 @@
  "werte": {
   "mario-fehr": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 30,
+    "bots": 11,
     "kein_artikel": false
    },
    "news": {
@@ -96,8 +96,8 @@
   },
   "natalie-rickli": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 200,
+    "bots": 26,
     "kein_artikel": false
    },
    "news": {
@@ -127,10 +127,10 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 100.0,
-    "impressionen_max": 999.0,
+    "impressionen_min": 550.0,
+    "impressionen_max": 1499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6999,
+    "anteil_zh": 0.6977,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -154,7 +154,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4636,
+      "anteil_zh": 0.4325,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -187,14 +187,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9361,
+      "anteil_zh": 0.963,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 100,
-       "max": 999
+       "min": 1000,
+       "max": 1999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -204,8 +204,8 @@
   },
   "priska-seiler-graf": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 11,
+    "bots": 11,
     "kein_artikel": false
    },
    "news": {
@@ -226,8 +226,8 @@
   },
   "martin-neukom": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 9,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -248,8 +248,8 @@
   },
   "andri-silberschmidt": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 118,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -279,8 +279,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1400.0,
     "ausgaben_max": 2192.0,
-    "impressionen_min": 204000.0,
-    "impressionen_max": 233992.0,
+    "impressionen_min": 205000.0,
+    "impressionen_max": 234992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -310,8 +310,8 @@
   },
   "philipp-kutter": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 22,
+    "bots": 8,
     "kein_artikel": false
    },
    "news": {
@@ -323,17 +323,17 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1000.0,
     "ausgaben_max": 1594.0,
-    "impressionen_min": 336000.0,
-    "impressionen_max": 421994.0,
+    "impressionen_min": 411000.0,
+    "impressionen_max": 496994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6655,
+    "anteil_zh": 0.6654,
     "anzeigen": []
    }
   },
   "martin-huebscher": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 12,
+    "bots": 4,
     "kein_artikel": false
    },
    "news": {
@@ -345,10 +345,10 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 100.0,
-    "impressionen_max": 999.0,
+    "impressionen_min": 550.0,
+    "impressionen_max": 1499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6999,
+    "anteil_zh": 0.6977,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -372,7 +372,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4636,
+      "anteil_zh": 0.4325,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -405,14 +405,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9361,
+      "anteil_zh": 0.963,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 100,
-       "max": 999
+       "min": 1000,
+       "max": 1999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -515,7 +515,7 @@
     "impressionen_min": 1755100.0,
     "impressionen_max": 2015990.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.988,
+    "anteil_zh": 0.9868,
     "anzeigen": [
      {
       "id": "4533862223545761",
@@ -523,7 +523,7 @@
       "page_name": "FDP Region Winterthur in den Zürcher Kantonsrat",
       "bylines": "FDP Region Winterthur in den Zürcher Kantonsrat",
       "start": "2026-12-09",
-      "stopp": null,
+      "stopp": "2026-12-09",
       "plattformen": [
        "facebook"
       ],
@@ -541,7 +541,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.8922,
+      "anteil_zh": 0.8803,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -585,7 +585,7 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Luxuswohnungen: Was Hochhäuser gegen den Wohnungsmangel bringen - FAZ",
@@ -596,6 +596,23 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/luxuswohnungen-was-hochhaeuser-gegen-den-wohnungsmangel-bringen-accg-201709367.html",
+      "ausschnitt": "… oft luxuriöse, loftartige Wohnungen mit Panoramablick.“ Grundsätzlicher äußert sich Donato Scognamiglio, Mitgründer und Verwaltungsratspräsident des Immobilienunternehmens Iazi AG in Zürich. „Für die breite Wohnraumversorgung bringt …",
+      "ausschnitt_name": [
+       86,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Helfen Hochhäuser bei Wohnungsnot?: Wenn es in der Höhe teurer wird - FAZ",
+      "quelle": "FAZ",
+      "quelle_url": "https://www.faz.net",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNX1NTb0kwWXRnRFUwQXFHM3JaZGJMUnhxS0ZHU0g4bjlPTGV4Yk9MS1JSUHp6ZWhONXItNTZmYjJQWmhtR25CdjY4TkJ1YlZPZE92ckdkcVNQZDhDZHgxTVZXWS1TZ0d4T2NYZnZoNTdieDlWc3lTaUhoVFVNZzMzZVBmS0wydmM0ZmZhRVFLSGgtTHNkU2V6RFVKTWlULTl4ZW5RZWxiUlRudlBVR2M1QVRwcllYS0xVR3ZDWFNKLUpLQkRPQ0FFNjlyMjBwUmpNeEF4VDZwV0FtZVlrN2tWM1NvMWpReUYzaFJNLVFn?oc=5",
+      "publiziert": "2026-12-09T08:09:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/helfen-hochhaeuser-bei-wohnungsnot-wenn-es-in-der-hoehe-teurer-wird-accg-201709367.html",
       "ausschnitt": "… oft luxuriöse, loftartige Wohnungen mit Panoramablick.“ Grundsätzlicher äußert sich Donato Scognamiglio, Mitgründer und Verwaltungsratspräsident des Immobilienunternehmens Iazi AG in Zürich. „Für die breite Wohnraumversorgung bringt …",
       "ausschnitt_name": [
        86,
@@ -620,8 +637,8 @@
   },
   "nicole-wyss": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 4,
+    "bots": 1,
     "kein_artikel": false
    },
    "news": {
@@ -678,11 +695,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 30,
+   "anzeigen_geliefert": 32,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-10T05:37:26+01:00",
+ "aktualisiert": "2026-12-10T23:30:22+01:00",
  "config_version": 2
 }

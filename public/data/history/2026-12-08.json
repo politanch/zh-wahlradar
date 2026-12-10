@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Mario Fehr und der Kantonsrat verhindern Soziallhilfe für ukrainische Geflüchtete - Tages-Anzeiger",
@@ -42,9 +42,25 @@
       "kreuz_geprueft": 2,
       "zaehlt": false,
       "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Mario Fehr und der Kantonsrat verhindern Sozialhilfe für ukrainische Geflüchtete - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjhqRjVnek1ub1J4VkN6R0ExcUN2WnoyZDVMZDVpSXppOFdzcnhsWktPT2JyaWlMMnRleGpsUEJDbWJiVFc1WUx5T0l5Vld6cEs5d1hDTmpMejk3ZEROTS1SWXpmaW1fYnhLcDlEYUhNQ19JMTNLNGpJLTZvLV80QVhpRDY5Ry1HbTJBWGFwd2pwcVNscExfd2VrZnJNOU0zb3dxS3lzTQ?oc=5",
+      "publiziert": "2026-12-08T19:19:01+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/schutzstatus-s-kantonsrat-verwehrt-ukrainern-mehr-sozialhilfe1-461616711318",
+      "ausschnitt": "… Kantonsrat. «Nach fünf Jahren in der Schweiz kann man einer Arbeit nachgehen», sagt Mario Fehr. Um diesen Artikel vollständig lesen zu können, benötigen Sie ein Abo. Bei der Anmeldung ist ein Fehler aufgetreten. Bitte versuchen Sie …",
+      "ausschnitt_name": [
+       86,
+       96
+      ],
+      "ausschnitt_status": "ok"
      }
     ],
-    "treffer": 2
+    "treffer": 3
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -169,15 +185,33 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [
+     {
+      "titel": "So entsteht ein neues Getränk - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR2VCZEhqOERILXFNT2dnWlB2N3hRb0VxcE1WVERTbGEzRUxaV2hFelRab3pmM1IzRXk1OWYxUzlQZ2FxN2FDcURCRFVVbXF2d2pzT1JlbTBCWHhiTFVsNTFDUHkydFVRc3JLeUFhLUVzUEJZRzZoMTk0NUJYQS1acFlGSDNtcFAxVlBKSFY5MEg3djVuZkU3elZ5a0NwUmVLd1g1SFVmNXhablE2T3dRa2k0ODlXZDYxTGd2Q1FYOVhUZjhWcHdQTW9ycE9BMXd0?oc=5",
+      "publiziert": "2026-12-08T11:18:03+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/studio-404/video/so-entsteht-ein-neues-getraenk?urn=urn%3Asrf%3Avideo%3A256839f9-6298-4db5-8c9b-efd3af3e38f4",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:256839f9-6298-4db5-8c9b-efd3af3e38f4",
+      "untertitel": "keine",
+      "zaehlt": false,
+      "nicht_gezaehlt": "keine_untertitel"
+     }
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
     "ausgaben_min": 1400.0,
     "ausgaben_max": 2192.0,
-    "impressionen_min": 204000.0,
-    "impressionen_max": 233992.0,
+    "impressionen_min": 205000.0,
+    "impressionen_max": 234992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -238,10 +272,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1000.0,
     "ausgaben_max": 1594.0,
-    "impressionen_min": 336000.0,
-    "impressionen_max": 421994.0,
+    "impressionen_min": 411000.0,
+    "impressionen_max": 496994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6655,
+    "anteil_zh": 0.6654,
     "anzeigen": []
    }
   },
@@ -442,11 +476,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 30,
+   "anzeigen_geliefert": 32,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-10T05:37:26+01:00",
+ "aktualisiert": "2026-12-10T23:30:22+01:00",
  "config_version": 2
 }

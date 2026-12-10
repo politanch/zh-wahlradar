@@ -314,15 +314,33 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [
+     {
+      "titel": "Kommt jetzt das Verbot für Weihnachtslieder? - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVlFWanFzd2JuNHNtbXlPdllMb2RyUU9Ja1Zpd2Z5R2Mxd1RYR1Y5b0lYMUNCbF9uS2o0YWF2SUdROEt0ZXNicl9wQnJlVnYyOHdpVG96OFZObVlZY1pybkdnbU5VNVBvOEtTT1JuNUcwSmxsZHVCSkV2Wm40bWt3NC1NeFJROHVSd3dpdDlXM0diWkZDMmdLcUVYMENoUld4ZVB2WGFZYk5PeEhuTkZiMlFaUjVGY1VoanFLYmNkNmtRd2JWdFZJMmUzaGppWGxkdjBxWDF6UjVKMHM?oc=5",
+      "publiziert": "2026-12-07T08:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/studio-404/video/kommt-jetzt-das-verbot-fuer-weihnachtslieder?urn=urn:srf:video:c329b5c1-6c84-49f6-b047-642e57823b3a",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:c329b5c1-6c84-49f6-b047-642e57823b3a",
+      "untertitel": "keine",
+      "zaehlt": false,
+      "nicht_gezaehlt": "keine_untertitel"
+     }
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
     "ausgaben_min": 1400.0,
     "ausgaben_max": 2192.0,
-    "impressionen_min": 204000.0,
-    "impressionen_max": 233992.0,
+    "impressionen_min": 205000.0,
+    "impressionen_max": 234992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": [
@@ -368,8 +386,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 5000,
-       "max": 5999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1696307645235017"
@@ -798,10 +816,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1000.0,
     "ausgaben_max": 1594.0,
-    "impressionen_min": 336000.0,
-    "impressionen_max": 421994.0,
+    "impressionen_min": 411000.0,
+    "impressionen_max": 496994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6655,
+    "anteil_zh": 0.6654,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -830,14 +848,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9964,
+      "anteil_zh": 0.996,
       "ausgaben": {
        "min": 200,
        "max": 299
       },
       "impressionen": {
-       "min": 100000,
-       "max": 124999
+       "min": 125000,
+       "max": 149999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -867,14 +885,14 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9971,
+      "anteil_zh": 0.9969,
       "ausgaben": {
        "min": 200,
        "max": 299
       },
       "impressionen": {
-       "min": 100000,
-       "max": 124999
+       "min": 125000,
+       "max": 149999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
@@ -906,14 +924,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9961,
+      "anteil_zh": 0.9959,
       "ausgaben": {
        "min": 200,
        "max": 299
       },
       "impressionen": {
-       "min": 100000,
-       "max": 124999
+       "min": 125000,
+       "max": 149999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -1680,7 +1698,7 @@
       "page_name": "Denknetz",
       "bylines": "Denknetz",
       "start": "2026-12-01",
-      "stopp": "2026-12-09",
+      "stopp": "2026-12-10",
       "plattformen": [
        "facebook",
        "instagram"
@@ -1730,11 +1748,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 30,
+   "anzeigen_geliefert": 32,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-10T05:37:26+01:00",
+ "aktualisiert": "2026-12-10T23:30:22+01:00",
  "config_version": 2
 }
