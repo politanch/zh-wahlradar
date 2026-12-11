@@ -78,7 +78,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.luzernerzeitung.ch/schweiz/bundesratswahl-wer-das-spiel-dominiert-hat-ld.4281392",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Ricklis Veterinär-Chefs kriminalisieren 40 Uni-Forscher - Inside Paradeplatz",
@@ -136,10 +136,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 550.0,
-    "impressionen_max": 1499.0,
+    "impressionen_min": 1050.0,
+    "impressionen_max": 1999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6956,
+    "anteil_zh": 0.6891,
     "anzeigen": []
    }
   },
@@ -184,7 +184,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/netto-null-in-zuerich-mehr-fluege-bremsen-die-klimaziele-ld.4282903",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -231,10 +231,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1400.0,
-    "ausgaben_max": 2192.0,
-    "impressionen_min": 205000.0,
-    "impressionen_max": 234992.0,
+    "ausgaben_min": 1500.0,
+    "ausgaben_max": 2292.0,
+    "impressionen_min": 207000.0,
+    "impressionen_max": 236992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -293,7 +293,7 @@
     "impressionen_min": 411000.0,
     "impressionen_max": 496994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6653,
+    "anteil_zh": 0.6649,
     "anzeigen": []
    }
   },
@@ -312,10 +312,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 550.0,
-    "impressionen_max": 1499.0,
+    "impressionen_min": 1050.0,
+    "impressionen_max": 1999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6956,
+    "anteil_zh": 0.6891,
     "anzeigen": []
    }
   },
@@ -382,10 +382,10 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 3200.0,
     "ausgaben_max": 4788.0,
-    "impressionen_min": 1815100.0,
-    "impressionen_max": 2090988.0,
+    "impressionen_min": 1850100.0,
+    "impressionen_max": 2125988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8535,
+    "anteil_zh": 0.8542,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -407,14 +407,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.191,
+      "anteil_zh": 0.197,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 10000,
-       "max": 14999
+       "min": 15000,
+       "max": 19999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1044932894549461"
@@ -439,14 +439,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1824,
+      "anteil_zh": 0.1847,
       "ausgaben": {
        "min": 100,
        "max": 199
       },
       "impressionen": {
-       "min": 50000,
-       "max": 59999
+       "min": 80000,
+       "max": 89999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1284092100777240"
@@ -563,6 +563,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-11T07:49:24+01:00",
+ "aktualisiert": "2026-12-12T00:20:00+01:00",
  "config_version": 2
 }

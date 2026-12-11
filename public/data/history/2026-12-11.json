@@ -1,0 +1,500 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-11",
+ "erstellt": "2026-12-12T00:20:00+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "«Unterirdisch»: Parmelin kritisiert SVP wegen Umgang mit Amaudruz - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmZ2dW1DOHdKOVpaWGNYaGw0WEt3SzBXTndRa0NMZGR6NUNOenZBV1pYWlNra1NtX1pINTFPX3FnV0I1VVd2UDVkdjlLVzF3QlRZb3dnemF4bzh6cmp1U2NXczVrRDdQVzY2ZUpKRlkxQ0QxN2FjTFI4WUFEZ0VsamJiN0liQ3NFcGw1MEpqT2ZSMS1kZUxsX2lIZVZsN1RIUXMycVZnaC1qQmdwcDlz?oc=5",
+      "publiziert": "2026-12-11T10:34:29+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/bundesrat/491178228-guy-parmelin-kritisiert-svp-wegen-umgang-mit-celine-amaudruz",
+      "ausschnitt": "… bekannt gab, brachte er selbst drei mögliche Nachfolgerinnen ins Spiel – Esther Friedli, Natalie Rickli und Amaudruz. Vor Parmelin hatte schon Lionel Dugerdil, Präsident der kantonalen Sektion der Genfer SVP, nach Chiesas Wahl wegen dem …",
+      "ausschnitt_name": [
+       91,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«Unterirdisch»: Parmelin kritisiert Umgang der SVP-Spitze mit Céline Amaudruz scharf - Luzerner Zeitung",
+      "quelle": "Luzerner Zeitung",
+      "quelle_url": "http://mobile.luzernerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlRKbk9Rb0F1eV9PMmJkejNtaVZ2bnl5eGNQbUlZQW9lR3NUVEs4M0p1X3dvM0w5UkpkUjEwek9hNDdKUVFjdXZlWGtseS11VkItS1pWV2I1N21INTRYZ2JlR3daUHlZT1ZaWXhvZVpSdVVjMmo2clU1ZFlHN216SVRJeGZ1X0ZYME9rQklnVTEtSnp4U2dvSjRUdE1LYVRfeTZwWnpKRVJ5VVQxQWE0VDZ4VjBFUQ?oc=5",
+      "publiziert": "2026-12-11T10:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "http://mobile.luzernerzeitung.ch/schweiz/parmelin-kritisiert-svp-spitze-wegen-umgang-mit-celine-amaudruz-ld.4283207",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 1050.0,
+    "impressionen_max": 1999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6891,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Solch eine Männermehrheit wäre eine Katastrophe»: Zürich wählt eine neue Regierung - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXg3aFdxZXMwVTlfRnVmQ1hOb0MtMkNCVUFjZEpEeXpzakJrMG5uNWJObC1rV0psTkVHZGw0anlxdVRXalJkQUhZckUyVWp1TVlEZW5XdS01TGtNZnhpa3JFMWt0NF9KQldvY3d3ZllSVVVnWmt3b05UMEtHQ0ttTzYtcUFFYWdGUHRPSWx0YTZqQWNEcjdfNlJCckdQcHc?oc=5",
+      "publiziert": "2026-12-11T17:54:44+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "«Bundesrat, nein danke!» mit Lisa Catena (Folge 8) - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZlBaWUNXd0VpMW11amNEMVJha3EyY1R1cjc3dUxjdzNrNENzc1B0LU1Qc29pVXRBUUJmTnoxazN6N2puS2hpQ0tIUUZ0cWd6ekFxT3d4c053SWd1UEVvSnFETGZiQmYtRGxsRVJOV1BRQTctUTNVcjdVYXByQ0NEcmJrbnU5T3ptRFRjLWJTU1daRk9vMEhncE1GODBRT0FLazBFcUotVnU2YXBQc0R5cG1sV2U4MnItdmZvV1NIUnRsYlBBdVFRV2ZLOHQ?oc=5",
+      "publiziert": "2026-12-11T16:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/play/tv/zytlupe/video/bundesrat-nein-danke-mit-lisa-catena?urn=urn:srf:video:8c435ae7-3079-4c3a-a37a-a750801f0fe8",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:8c435ae7-3079-4c3a-a37a-a750801f0fe8",
+      "untertitel": "nicht_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nicht_in_untertiteln"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1500.0,
+    "ausgaben_max": 2292.0,
+    "impressionen_min": 207000.0,
+    "impressionen_max": 236992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Der Mindestlohn kommt 2027 … oder 2028. - WNTI",
+      "quelle": "WNTI",
+      "quelle_url": "https://wnti.ch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWd6c1d5dzV3bE03c1dtUzJPcFEyTUNmdmIyc3EzTlotOG5yWk13WE05SUFWeUhpNzZya0ZCc2pyU2tYUGx2eWpDemhEUWdpbjY2UGlBVjZOb3B2bFRlS2JMSlpvb1hMQWNPSUZlY0Jxc00?oc=5",
+      "publiziert": "2026-12-11T05:00:56+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://wnti.ch/a/winterthur-der-mindestlohn-kommt-2027-oder-2028",
+      "ausschnitt": "… Umsetzung regelt, erst noch ausarbeiten. Sie sei auf Juni 2027 terminiert, sagt Stadtrat Nicolas Galladé (SP) auf Anfrage. Dazu stehe man im Kontakt mit der Stadt Zürich. Auch dort entschied die Stimmbevölkerung 2023, einen Mindestlohn …",
+      "ausschnitt_name": [
+       91,
+       106
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1594.0,
+    "impressionen_min": 411000.0,
+    "impressionen_max": 496994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6649,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "Die Schweiz hat zu wenig Ackerland zur Ernährung von 9 Millionen Menschen - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd19nUUZCZFJUUERUUnE2Tmh4blVXeEFGLXdXWGhxNnd5MHVpMHpRTHZWVDVCVmVMdERNellWNHRHMk15TDcwcXJzVTFBSUtmNnIzUmRtTHg1ejNFbGpWSlptSTNXSmlveGtJSklqS3VFaWRIcnkteFotZ2psckVzQlROOUNEZmJSSHNoY2EzWHBScENici1fY0FVRFI0bkNydC00VWxEUmtJQnZHWE9QbGdfUQ?oc=5",
+      "publiziert": "2026-12-11T14:35:35+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/schweiz/die-schweiz-hat-zu-wenig-ackerland-zur-ernaehrung-von-9-millionen-menschen-ld.10090019",
+      "ausschnitt": "… der Bundesrat in einem Bericht, den er als Antwort auf ein Postulat von SVP-Nationalrat Martin Hübscher verfasst und am Freitag verabschiedet hat. Im Zentrum des Berichts steht die Frage, wie viel Ackerland die Schweiz im Krisenfall …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Verlust an Kulturland würde in Krisenlagen zu Problem - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmdGSHQwRDA1QVNWdS1pYWxqRlcyY3lvcUxjaW9yUXB3TW4yd09XZEE2dXlYQVJTdHVQMjE0Mm5leFlHd1M4STk4M0ZyNnd4eVRXVXlibGpHUUhVcXlBM3Zia0pIZVB5ZF9UREplWVllVUdLRUlKNWpYTHJwYTQ1VUNFeGZrZXl6WjU1d3N5bTJGTUJ3WkhLdGg0Tjk0dTRJdFE?oc=5",
+      "publiziert": "2026-12-11T13:26:30+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/bundeshaus/verlust-an-kulturland-wurde-in-krisenlagen-zu-problem-67214512",
+      "ausschnitt": "… Dieser hatte Ende 2024 ein entsprechendes Postulat des Zürcher SVP-Nationalrats Martin Hübscher überwiesen. Für den Bericht liess das Bundesamt für Raumentwicklung laut Communiqué berechnen, ob der heute festgelegte Mindestumfang …",
+      "ausschnitt_name": [
+       82,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Tram gut, alles gut? - Steady",
+      "quelle": "Steady",
+      "quelle_url": "https://steady.page",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qRG8xZmoteGxQZmdZN1JoSE1OUFZsNkk5MTh6YjR3RTItdUlMWE9FRUxBMWRibE9SNmQ5ZXhDcnpUMXVib0RMUzBEQlQ4ekNCeFdfbG9oSHhNRENkTEtHem9NS2tLaW9ZVl9vLVA5Z1ZrLXUwTlZzTmJvNlhCUQ?oc=5",
+      "publiziert": "2026-12-11T17:39:41+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://steady.page/de/rathuus/posts/248119ad-7a5c-4ce0-a42c-7c6077019d53",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Bundesrat sucht zusätzliche Landwirtschaftsflächen für Notlagen - imTicker",
+      "quelle": "imTicker",
+      "quelle_url": "https://imticker.ch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmpSeUVwZlFOamZJQTVTclhkenFpTG45RW5FOVgwQXlSNTlKVXpSTmFtaXZkbGx1VTUzeWV1UDB0QUkxdHlsLWxDUUNibFdOOGZzUUxDN3ZZeFpFNGM0LXQ4MjRDQmpMMm1aX1BjMF9hWjh1SERrbUk2QXE3RWdyWmpYNDlxTnR2dF9NdTh0VjM?oc=5",
+      "publiziert": "2026-12-11T16:22:16+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://imticker.ch/bundesrat-sucht-zusaetzliche-landwirtschaftsflaechen-fuer-notlagen/",
+      "ausschnitt": "… festgelegten Flächenkontingent beitragen. In Erfüllung eines Postulats von Nationalrat Martin Hübscher liess das Bundesamt für Raumentwicklung (ARE) untersuchen, ob die vorhandenen Fruchtfolgeflächen für die Versorgung der Bevölkerung …",
+      "ausschnitt_name": [
+       89,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 1050.0,
+    "impressionen_max": 1999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6891,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3200.0,
+    "ausgaben_max": 4788.0,
+    "impressionen_min": 1850100.0,
+    "impressionen_max": 2125988.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8542,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Solch eine Männermehrheit wäre eine Katastrophe»: Zürich wählt eine neue Regierung - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXg3aFdxZXMwVTlfRnVmQ1hOb0MtMkNCVUFjZEpEeXpzakJrMG5uNWJObC1rV0psTkVHZGw0anlxdVRXalJkQUhZckUyVWp1TVlEZW5XdS01TGtNZnhpa3JFMWt0NF9KQldvY3d3ZllSVVVnWmt3b05UMEtHQ0ttTzYtcUFFYWdGUHRPSWx0YTZqQWNEcjdfNlJCckdQcHc?oc=5",
+      "publiziert": "2026-12-11T17:54:44+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
+      "ausschnitt_status": "nicht_im_text"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Drei Fragen an... Donato Scognamiglio - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "quelle_url": "https://www.zhk.ch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWItZzFMVVI4djRPVS1JT2x2NF9ZeTVpMElac3VzNlN4UlNKOXF1YjhmaFJ6Mll1RmZXbW9nUWRNZDRuX1FpRW9RaDJvSUgzMW1vV3B0LWpWQUVzSllmVmdFRHZEOGVmNDBlQWsxdGs3QnFLTjhhcGdnbmNzMGJoQWs3WEU4SVc1R3lqQWUzVHkwWHM?oc=5",
+      "publiziert": "2026-12-11T15:15:36+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/drei-fragen-an-donato-scognamiglio.html",
+      "ausschnitt": "… Home // Politik & Wirtschaft 11. Dezember 2026 Donato Scognamiglio, EVP Prof. Dr. Donato Scognamiglio versteht sich als Unternehmer mit Herz. Er studierte Betriebs- und Volkswirtschaft sowie …",
+      "ausschnitt_name": [
+       49,
+       68
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Solch eine Männermehrheit wäre eine Katastrophe»: Zürich wählt eine neue Regierung - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXg3aFdxZXMwVTlfRnVmQ1hOb0MtMkNCVUFjZEpEeXpzakJrMG5uNWJObC1rV0psTkVHZGw0anlxdVRXalJkQUhZckUyVWp1TVlEZW5XdS01TGtNZnhpa3JFMWt0NF9KQldvY3d3ZllSVVVnWmt3b05UMEtHQ0ttTzYtcUFFYWdGUHRPSWx0YTZqQWNEcjdfNlJCckdQcHc?oc=5",
+      "publiziert": "2026-12-11T17:54:44+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
+      "ausschnitt_status": "nicht_im_text"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-12T00:20:00+01:00",
+ "config_version": 2
+}
