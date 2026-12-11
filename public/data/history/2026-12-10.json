@@ -1,0 +1,568 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-10",
+ "erstellt": "2026-12-11T07:49:24+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 15,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 88,
+    "bots": 13,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 5,
+    "schlagzeilen": [
+     {
+      "titel": "Der Kanton Zürich schränkt das allzu lukrative Geschäft mit pflegenden Angehörigen ein - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTdLQV9SZlhjMV85bnJEV1hzMzNWVlVsLXlQaFpPV0l6Z0V6cG9OUFJXZUZFcU9obnhremFkMGI2Wl9mZ01ZX2hHVUNveFRDMzdwSGVvUzhHQzBSc2gwdkduVTZVRDE5cUM0bncwRHgzQjl2bEo2MkQybnZIZmJXNmRxN0hzWUlZLVVybW8zY2U5bm50N0NMellDX01Qb29WZXhwcjdqU2hTS1NfX0UxZllldzNsTjVQZkE?oc=5",
+      "publiziert": "2026-12-10T08:57:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/zuerich-schraenkt-das-allzu-lukrative-geschaeft-mit-pflegenden-angehoerigen-ein-ld.10087417",
+      "ausschnitt": "… Bitte passen Sie die Einstellungen an. Jetzt kündigt die Gesundheitsdirektion von Natalie Rickli (SVP) neue Regeln an, um die Systemfehler zu beheben. Sie sollen per 1. März in Kraft treten. Der Grundgedanke: Mit Steuergeld soll …",
+      "ausschnitt_name": [
+       84,
+       98
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Neue Regeln für Pflegeheime und Spitex - Zürich24",
+      "quelle": "Zürich24",
+      "quelle_url": "https://zuerich24.ch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3VJNjZYZUZKVmpha1VDTnRqRHlLZjRhdVFFZWwxMkdIVklOb0xUZTdVQ0JiVW5OZVNRZnREQmdKOFlWdEM0VW5MR2FURkN0UTFBVFRqU3hIMXE2ZTZYRHR2WFNWLUl5Tmg4QzFzV1J0Zzh6TDk0ZXBNYWtYdWxhWHN3?oc=5",
+      "publiziert": "2026-12-10T13:48:05+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerich24.ch/articles/425091-neue-regeln-fuer-pflegeheime-und-spitex",
+      "ausschnitt": "… und Spitex-Institutionen werden auf Verordnungsstufe verankert. Gesundheitsdirektorin Natalie Rickli betont, dass Spitex-Organisationen und pflegende Angehörige fair entschädigt werden sollen. Überhöhte Geschäftsleitungslöhne und …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Nach der Bundesratswahl: Die Noten für Aeschi, Blocher & Co. - Luzerner Zeitung",
+      "quelle": "Luzerner Zeitung",
+      "quelle_url": "https://www.luzernerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVdfUWlRaE5BQ21pTTQ3dW4xOHhPOENzSFppVzljRnhmQWQ2TU5PV3BtRU9EQzFSazJHbWdWdE1UNkxoMjJaZHR4eUtudXdvRG9MU05EdlVwUXdINVdzX0JfN0lLNHZxYTFvUjREeXlGQ0UxNTk4bEJaQl9GQ1U3Z2Y0R0luX1hXR2Z0VGFreGlqNFd2UjJ3?oc=5",
+      "publiziert": "2026-12-10T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.luzernerzeitung.ch/schweiz/bundesratswahl-wer-das-spiel-dominiert-hat-ld.4281392",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Ricklis Veterinär-Chefs kriminalisieren 40 Uni-Forscher - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1Z4N0g0Z0wyNUJGQ3lqejlFTTlMMy15OFZ4TEpQQ3BiYmFPenhNSXRjN1c2MG9KUXZic1k2UjVxWWs5Vm9GcnU3Mm9oUkdUd1drT0VaVUl2T05RU0RMMlEtR1VvcFBDUm56WFRHXzRmdzVqclNKTlVmUXBaRlJIZzVTdDU1ZFplY3Y4RDQzSVhVbm9JcTlDdHVsUkNXUQ?oc=5",
+      "publiziert": "2026-12-10T06:39:51+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/10/ricklis-veterinaer-chefs-kriminalisieren-40-uni-forscher/",
+      "ausschnitt": "… heisst es dort. Die Chefin „Versuchstiere“ in der Abteilung „Tierschutz“ bei Natalie Rickli ist die Angreiferin. Sie sorgte dafür, dass mehrere Dutzend Uni-Professoren und -Forschungs-Mitarbeiter bei der Justiz angezeigt …",
+      "ausschnitt_name": [
+       79,
+       93
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Zürich deckelt anrechenbare Spitex-Ausgaben - Medinside",
+      "quelle": "Medinside",
+      "quelle_url": "https://www.medinside.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQXpURkpzSGJhMkJXSFEyaGFQT2d1SEtWMUI3dlMxQThoa1BmZVkxejRBSnBPQVFlODNkQ2lqWW1TaGZZQlJKUVlQTDBXeGRmX0xiZ1JoLWFuejJwT3JCYnhCU0pFMF9LRkJ5QzNYc29qNFVrLXQzWTVhWXZZUGVCRExhUkVxcXJQ?oc=5",
+      "publiziert": "2026-12-10T00:25:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/zuerich-deckelt-anrechenbare-spitex-ausgaben-20261210",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Zürich begrenzt Spitex-Kosten und verschärft Kontrollen - SuaraGarut.ID",
+      "quelle": "SuaraGarut.ID",
+      "quelle_url": "https://suaragarut.id",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9idm54bkV3RmJpdS1MTllBalRvTEU3X0hCeWhCR2NvbFpYNFFEU0g3YjlsXzJHQmtzTEUwZXdaeG5UUThfYmdNQ0ZUZmltTTFQTFJBTmc0UXkySVdqSTlrZWluUlBSZw?oc=5",
+      "publiziert": "2026-12-10T12:23:57+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://suaragarut.id/de/zuerich-begrenzt-spitex-kosten",
+      "ausschnitt": "… Verhältnis zu den erbrachten Pflegeleistungen standen. Gesundheitsdirektorin Natalie Rickli verteidigt die neuen Regeln mit dem Schutz der Prämien- und Steuerzahlenden. Die Arbeit professioneller Spitex-Dienste und pflegender …",
+      "ausschnitt_name": [
+       79,
+       93
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 6
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 550.0,
+    "impressionen_max": 1499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6956,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 12,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürich fliegt mehr, baut Emissionen aber bei Strassenverkehr und Gebäuden ab - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ083aWJBM1diRFZSWTJ6U0J5U0xUUGJTVEViWE1Ndk1VQVJYdE5NckFEMVNPYXU2QlRKNjlnS1dyNmRaYk1PSkh6NlBTQjV1MnRoZXlNMnpnN01FUnRMa05EM0p2VGM1VzFlVlJJNDFCWEZZeWJnVUR3ekZlcXNQRmJEeTRmWjJKTjhTRVVZU1h3SGNsSlhlYUVwQ2xTUDRFbUdJQWJQTUlIa1lncDA5V010eDU1aGl6TzVr?oc=5",
+      "publiziert": "2026-12-10T16:34:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/netto-null-in-zuerich-mehr-fluege-bremsen-die-klimaziele-ld.4282903",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 42,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "FDP-Nationalrat Andri Silberschmidt über die Bundesratswahlen und was er im Zürcher Regierungsrat anpacken will - Die Weltwoche",
+      "quelle": "Die Weltwoche",
+      "quelle_url": "https://weltwoche.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTzZYUEExU0hkSDB6bEpjdWlNaENJd1BfQlNhVFdydlJZWDBGaW5DSlZkYy1IcXZrdkVvRWluRXRMTWxIcURwaF9zUWF3bVcxb25hSm0wYUxieW1DbXZybWlzazlvM1B1azJodGNaNllrS3VoQWVCSDV4bWRCbWU3VlN5LWlnaVQ5Y2hheTgwMjQtck1mTFZJdTNxY2lIajFZUW54Q1d5dDg5U21NRDU5ZVM3a1h4QUZBSlotSnY4Z1ViUld3eEhSdmpjam5PYkVjRk5CaERWdmNFSHN4WTB2Zm9MTFpETVNqSDEzZUZJaWlvTVM5RDRMY25zbmtmbW5HU2V5ZW1oZGM?oc=5",
+      "publiziert": "2026-12-10T09:21:35+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://weltwoche.ch/daily/harmonie-gibt-es-sicher-ausreichend-fdp-nationalrat-andri-silberschmidt-ueber-die-bundesratswahlen-und-was-er-im-zuercher-regierungsrat-anpacken-will/",
+      "ausschnitt": "Video: FDP-Nationalrat Andri Silberschmidt über die Bundesratswahlen und was er im Zürcher Regierungsrat anpacken will",
+      "ausschnitt_name": [
+       23,
+       42
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1400.0,
+    "ausgaben_max": 2192.0,
+    "impressionen_min": 205000.0,
+    "impressionen_max": 234992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Müssen den Willen des Stimmvolks schützen»: Winterthur führt Mindestlohn definitiv ein - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWNFbFEtMFJwajl0VF94NnlZaEhSYVoyZGlMMk5fNUVzSi1vMjhDbzJJTGROd0RpY01VcS1tcy13YUhYN2tNZ2xXTVRROTBscHE0WFVTMmVEdXJzVTdwR3h6MTZLR3pfYm9jem1BQjBRdkhndXZOSFJvR1kxTGVKVjhWUE5GVjBwa0lDNDZpRnpNSFpjSXRXZzRRUnU2ZWFwaWhkUEdUd1ExSlRZUnJGN1NWVk9nc1BpV2tvSXJHczBTYVpkZDhF?oc=5",
+      "publiziert": "2026-12-10T14:02:37+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/winterthur-fuehrt-mindestlohn-ein-tieflohnangestellte-muessen-trotzdem-bis-2028-warten-328759886438",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1000.0,
+    "ausgaben_max": 1594.0,
+    "impressionen_min": 411000.0,
+    "impressionen_max": 496994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6653,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 550.0,
+    "impressionen_max": 1499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6956,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Einsamkeit trotz sozialer Kontakte: Wenn Begegnung keine Nähe schafft - Kreiszeitung Wochenblatt",
+      "quelle": "Kreiszeitung Wochenblatt",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjV6N1ZHWUtmYXhXNzg0QTdTOTBORE5BZThabjFrdGtvYWhrWGFYZlluMG5VREd0aHBwTm5zNTdqUE83eFl2X2NWYmVmY3FoWjExYUtfZW5LYU9uZnVLVkZnOWNKQVpsSmJoay1DNjdLYVNST3BlOVpqWk1PTHI1OEJCT1VQU3FJanFMRzJIYVlCUHM1M0JRNXh4UU5yREo5a2o2aQ?oc=5",
+      "publiziert": "2026-12-10T18:00:11+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kreiszeitung-wochenblatt.de/buxtehude/c-service/wenn-begegnung-keine-naehe-schafft_a409951",
+      "ausschnitt": "… Sozialarbeiterin aus Buxtehude kennt das Gefühl seit ihrer Kindheit. Prof. Dr. med. Martin Huber, Chefarzt der Klinik für Psychiatrie, Psychotherapie und Psychosomatik an den Elbe Kliniken, erklärt, warum man sich auch in vertrauter …",
+      "ausschnitt_name": [
+       86,
+       98
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Ärger um Kita-Reform auch im Raum Mühldorf-Altötting: Warum sich Eltern gedulden müssen - Innsalzach24",
+      "quelle": "Innsalzach24",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaGw1bXRYSkxTYmFEN2J2MndaQmdzRjNEZk53ZkwzLXVCaks5QWx5blV0enVzSVpvMndKQjVmMWhWZEVZNWdJMkpDbHd3ZnRILVNoaFZvRC0xN0g3WV82V25TYlRuRW1Zbm5yWHBtOENfNFRiZms5SF9WV2FMRm5yaTNNU2VPV1VIaGZleEd6MEtPNnZiMTZBWkhUWERPQmRrblRHVVNobzNFS0NTVEVDLWZjQmd3aFEwamo1azFHbjMzT21hcHI2RHozMTlSZXZBdm5raVBwNkRXNmIzMm1SdWZKRVZHZkYzX1Y3ejNSUQ?oc=5",
+      "publiziert": "2026-12-10T10:15:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.innsalzach24.de/innsalzach/region-muehldorf/muehldorf-am-inn-ort29093/kita-reform-im-raum-muehldorf-altoetting-das-sagen-abgeordnete-94631833.html",
+      "ausschnitt": "… und wir die Übermittlung der Evaluierungsdaten abwarten für eine Nachsteuerung.“ Auch Martin Huber, Generalsekretär der CSU und MdL für den Landkreis Altötting, legt auf Anfrage Wert auf die Feststellung: „Es gibt insgesamt nicht …",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Nach VfGH-Aufhebung: In Schladming gelten jetzt wieder 40 km/h - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWDFhckEyTnJvM015bWt5UFhRcU5qOGlXM21GMnhXZnF1QV9jb01vdGZVQTlva3lVdGMyMk9CWlBlajRyamxxVUFNWFMzbDB0Q0NuTTZFdXVHeEc3dWhEWmlQSVdoTzZLSk1sRS1IMmZMa2VkSkdGMzRreHBMOFhrcHZkQThzNVRvWlZ0cm5iLWNTOUUwYkU0WS0yV3QzblYteUc3MS1wNDUwYlk?oc=5",
+      "publiziert": "2026-12-10T14:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41538869/nach-vfgh-aufhebung-in-schladming-gelten-jetzt-wieder-40-km-h",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 3200.0,
+    "ausgaben_max": 4788.0,
+    "impressionen_min": 1815100.0,
+    "impressionen_max": 2090988.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8535,
+    "anzeigen": [
+     {
+      "id": "1044932894549461",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-10",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "Heute nehme ich euch mit auf den Hof. 🌱\n\nAls Landwirt gehören Kühe, Mais und Soja zu meinem Alltag. Dazu kommt unser Recyclinghof: Hier sammeln wir Grüngut von Gemeinden sowie Gärtnern und verarbeiten es zu wertvollem Kompost und Recyclingerde. Diese kommen bei Gärtnern oder auf ",
+      "texte": [
+       "Heute nehme ich euch mit auf den Hof. 🌱\n\nAls Landwirt gehören Kühe, Mais und Soja zu meinem Alltag. Dazu kommt unser Recyclinghof: Hier sammeln wir Grüngut von Gemeinden sowie Gärtnern und verarbeiten es zu wertvollem Kompost und Recyclingerde. Diese kommen bei Gärtnern oder auf unserem eigenen Hof wieder zum Einsatz.\n\n♨️ Als Nebenprodukt entsteht Energieholz für Energieverbünde in Zürich, damit du auch in der kalten Jahreszeit eine warme Stube hast.\n\nEin Blick hinter die Kulissen und in meinen Alltag abseits der Politik."
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.191,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1044932894549461"
+     },
+     {
+      "id": "1284092100777240",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-10",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "Mit viel Rückenwind in den Wahlkampf! 🚀\n\nAm Montag durfte ich gemeinsam mit @andrisilberschmidt im Casino Theater Winterthur unseren Wahlkampfauftakt feiern. Die vielen persönlichen Gespräche und die Unterstützung haben mir Energie für die kommenden Monate gegeben.\n\nDanke an alle",
+      "texte": [
+       "Mit viel Rückenwind in den Wahlkampf! 🚀\n\nAm Montag durfte ich gemeinsam mit @andrisilberschmidt im Casino Theater Winterthur unseren Wahlkampfauftakt feiern. Die vielen persönlichen Gespräche und die Unterstützung haben mir Energie für die kommenden Monate gegeben.\n\nDanke an alle, die dabei waren und diesen Weg mit uns gehen. Wir freuen uns auf den Wahlkampf!\n\n#fdpzh #fdp #zürich"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.1824,
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 50000,
+       "max": 59999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1284092100777240"
+     }
+    ]
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-11T07:49:24+01:00",
+ "config_version": 2
+}
