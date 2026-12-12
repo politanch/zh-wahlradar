@@ -127,10 +127,10 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1500.0,
-    "impressionen_max": 2499.0,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.688,
+    "anteil_zh": 0.684,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -154,7 +154,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4121,
+      "anteil_zh": 0.4018,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -187,14 +187,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9638,
+      "anteil_zh": 0.9662,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -656,7 +656,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9998,
+      "anteil_zh": 0.9997,
       "ausgaben": {
        "min": 900,
        "max": 999
@@ -898,12 +898,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1000.0,
-    "ausgaben_max": 1594.0,
-    "impressionen_min": 436000.0,
-    "impressionen_max": 521994.0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 1894.0,
+    "impressionen_min": 486000.0,
+    "impressionen_max": 571994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6648,
+    "anteil_zh": 0.664,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -932,14 +932,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9948,
+      "anteil_zh": 0.993,
       "ausgaben": {
-       "min": 200,
-       "max": 299
+       "min": 300,
+       "max": 399
       },
       "impressionen": {
-       "min": 125000,
-       "max": 149999
+       "min": 150000,
+       "max": 174999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -969,10 +969,10 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9958,
+      "anteil_zh": 0.9945,
       "ausgaben": {
-       "min": 200,
-       "max": 299
+       "min": 300,
+       "max": 399
       },
       "impressionen": {
        "min": 150000,
@@ -1008,14 +1008,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9946,
+      "anteil_zh": 0.9929,
       "ausgaben": {
-       "min": 200,
-       "max": 299
+       "min": 300,
+       "max": 399
       },
       "impressionen": {
-       "min": 125000,
-       "max": 149999
+       "min": 150000,
+       "max": 174999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -1133,18 +1133,36 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Im Stress ist Gold immer auch „Bancomat“ - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2RYenMxYllqZjkyU3NtLUZOeDdBMkJkQXFURGhXRGctN3VBYWVQc0NLemwxcWE3bTJwMkxmaDhIUnJGRWttdzhrSktyQjVkMjhZS3JJVjhaVkgyWmxGOC1JUjhhcVpOanZnMG1nR0hJaWE5WXEySnp6aWRNdXlEX0Vud1JWdw?oc=5",
+      "publiziert": "2026-12-09T15:32:58+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/09/im-stress-ist-gold-immer-auch-bancomat/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1500.0,
-    "impressionen_max": 2499.0,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.688,
+    "anteil_zh": 0.684,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -1168,7 +1186,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4121,
+      "anteil_zh": 0.4018,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1201,14 +1219,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9638,
+      "anteil_zh": 0.9662,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -2027,6 +2045,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-12T07:46:25+01:00",
+ "aktualisiert": "2026-12-12T22:59:50+01:00",
  "config_version": 2
 }

@@ -70,10 +70,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1500.0,
-    "impressionen_max": 2499.0,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.688,
+    "anteil_zh": 0.684,
     "anzeigen": []
    }
   },
@@ -227,12 +227,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1000.0,
-    "ausgaben_max": 1594.0,
-    "impressionen_min": 436000.0,
-    "impressionen_max": 521994.0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 1894.0,
+    "impressionen_min": 486000.0,
+    "impressionen_max": 571994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6648,
+    "anteil_zh": 0.664,
     "anzeigen": []
    }
   },
@@ -243,7 +243,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 4,
+    "artikel": 9,
     "schlagzeilen": [
      {
       "titel": "Die Schweiz hat zu wenig Ackerland zur Ernährung von 9 Millionen Menschen - NZZ",
@@ -307,6 +307,79 @@
       ],
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Vernissage der Einsamen - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YUWFoRXRNUURWc3RsV2xBV3hlbC1lNy1kQkx5X3JuWnV0aDZIZmRiQkM3NXltdmo0ZVNWWUhDWmhyRjNQX1otWnpPTHlhRFg1MHFKcEhQWmoyOWJpb0tmdFJ4MnZBWXNycVMwWGZkbkRxUQ?oc=5",
+      "publiziert": "2026-12-11T20:24:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/11/vernissage-der-einsamen/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Fertig Champagner und (Pommes-)Chips - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3A0TF9fZndLQWsxOG15clluTV8ydWo1VjJQRHZGRVpITjZrOVlMN3VOVDhWbzNIS0ZOTkFrXzZHbnpRaC1vVWtCVHM0bHQxemhKZXpVWkxEYWhLNlRUaE1fRU1MWlBicVpMWmNqbnNHaGgzby00WkpzcDZaN2dLRQ?oc=5",
+      "publiziert": "2026-12-11T06:02:09+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Zwei Milliarden Dollar für NSA, Krypto im Gross-Umbau - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFZPbWYxSGNMU2xoVzBia3RudVVjYjFUTXI3d0xWc0ZpYmxsaVJ0NEhHMXBOOE1JNkYwdE5FaUtRVV85dzJOU1Y5a05NNnB4TWFjTk0wUzgtRVJlaFpIN3NPSXlXX0dEMDVqVDhtNndDLW93cHJwZWdlbnA5Y1lFUW1SLUcyaDhtS2tV?oc=5",
+      "publiziert": "2026-12-11T10:46:52+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/11/2-milliarden-fuer-nsa-krypto-im-grossumbau/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Kantone kriegen Louis Vuitton-Fahrsimulator - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjdYVXRwZVhaRWpPSU51TTZSNXRSYl9qZkFpSVlVU3d4RU9mQ09NU2ZoVGNQT3VtZmZ5Z2xlWFFsdjI4TGFhWEt0NU9CTmlTSzM0MkJ5SGNGVjVjaUNxLVNXRFdNRFBpOVFDYXU5akYtLWFFdFUzbTJ3S3V5ZDdybzZzR00zLVVWNVNubQ?oc=5",
+      "publiziert": "2026-12-11T06:10:22+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Saxo gibt Gas, Postfinance erhöht Preise - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXM0UVdWX0ExcmRYX1dxbUJIdUREVFBMWUVwbHkyeVNWcmNPOTREUFkzcDdGbm16dE1aVU1qN3VZcnpwUUQ4M0Y2MVpXVTJSeWxCVUQxRWNUYnV4eDAwcnRTUWkxU1B1QUJ3NGF3dnQwVUJZc3d2QXp6VVA5Yi1IRlJoa0hrTU9Y?oc=5",
+      "publiziert": "2026-12-11T06:40:35+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/11/saxo-gibt-gas-postfinance-erhoeht-preise/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -315,10 +388,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1500.0,
-    "impressionen_max": 2499.0,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.688,
+    "anteil_zh": 0.684,
     "anzeigen": []
    }
   },
@@ -349,12 +422,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3200.0,
-    "ausgaben_max": 4788.0,
-    "impressionen_min": 1850100.0,
-    "impressionen_max": 2125988.0,
+    "ausgaben_min": 3300.0,
+    "ausgaben_max": 4888.0,
+    "impressionen_min": 1880100.0,
+    "impressionen_max": 2170988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8543,
+    "anteil_zh": 0.8553,
     "anzeigen": []
    }
   },
@@ -376,7 +449,8 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
-      "ausschnitt_status": "nicht_im_text"
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
      }
     ]
    },
@@ -472,7 +546,8 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
-      "ausschnitt_status": "nicht_im_text"
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
      }
     ]
    },
@@ -509,6 +584,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-12T07:46:25+01:00",
+ "aktualisiert": "2026-12-12T22:59:50+01:00",
  "config_version": 2
 }

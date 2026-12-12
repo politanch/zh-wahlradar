@@ -32,7 +32,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 5,
+    "artikel": 6,
     "schlagzeilen": [
      {
       "titel": "Der Kanton Zürich schränkt das allzu lukrative Geschäft mit pflegenden Angehörigen ein - NZZ",
@@ -127,19 +127,31 @@
       "kreuz_geprueft": 2,
       "zaehlt": false,
       "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "«Inakzeptabel»: Parmelin kritisiert Umgang der SVP mit Amaudruz - Südostschweiz",
+      "quelle": "Südostschweiz",
+      "quelle_url": "https://www.suedostschweiz.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcThpSWN1REczZVUxcEFhWlFhU1JMLUZKajVoVEo0SGxsbTIyMDg2cmZnajNNeTk2d3piekRodk1nUEVmTF9rSkRDcnQ5YzhKUnlReFhaT2RIV21lSDNqVEtOeWZhUUJsUmNxbzJDZVNkSWtYVXRPdEx0OEFWb1diSnZfc1hNTnhGRklBQ1RIZFdIUmlSMkppRnJB?oc=5",
+      "publiziert": "2026-12-10T06:35:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.suedostschweiz.ch/schweiz-und-welt/parmelin-kritisiert-umgang-mit-amaudruz-2266583",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
      }
     ],
-    "treffer": 6
+    "treffer": 7
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1500.0,
-    "impressionen_max": 2499.0,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.688,
+    "anteil_zh": 0.684,
     "anzeigen": []
    }
   },
@@ -288,12 +300,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1000.0,
-    "ausgaben_max": 1594.0,
-    "impressionen_min": 436000.0,
-    "impressionen_max": 521994.0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 1894.0,
+    "impressionen_min": 486000.0,
+    "impressionen_max": 571994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6648,
+    "anteil_zh": 0.664,
     "anzeigen": []
    }
   },
@@ -312,10 +324,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1500.0,
-    "impressionen_max": 2499.0,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.688,
+    "anteil_zh": 0.684,
     "anzeigen": []
    }
   },
@@ -380,12 +392,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 2,
-    "ausgaben_min": 3200.0,
-    "ausgaben_max": 4788.0,
-    "impressionen_min": 1850100.0,
-    "impressionen_max": 2125988.0,
+    "ausgaben_min": 3300.0,
+    "ausgaben_max": 4888.0,
+    "impressionen_min": 1880100.0,
+    "impressionen_max": 2170988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8543,
+    "anteil_zh": 0.8553,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -407,14 +419,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1969,
+      "anteil_zh": 0.2056,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 15000,
-       "max": 19999
+       "min": 25000,
+       "max": 29999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1044932894549461"
@@ -439,14 +451,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1861,
+      "anteil_zh": 0.1903,
       "ausgaben": {
-       "min": 100,
-       "max": 199
+       "min": 200,
+       "max": 299
       },
       "impressionen": {
-       "min": 80000,
-       "max": 89999
+       "min": 100000,
+       "max": 124999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1284092100777240"
@@ -563,6 +575,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-12T07:46:25+01:00",
+ "aktualisiert": "2026-12-12T22:59:50+01:00",
  "config_version": 2
 }
