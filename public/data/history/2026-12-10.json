@@ -136,10 +136,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1050.0,
-    "impressionen_max": 1999.0,
+    "impressionen_min": 1500.0,
+    "impressionen_max": 2499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6891,
+    "anteil_zh": 0.688,
     "anzeigen": []
    }
   },
@@ -233,8 +233,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1500.0,
     "ausgaben_max": 2292.0,
-    "impressionen_min": 207000.0,
-    "impressionen_max": 236992.0,
+    "impressionen_min": 217000.0,
+    "impressionen_max": 261992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -290,10 +290,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1000.0,
     "ausgaben_max": 1594.0,
-    "impressionen_min": 411000.0,
-    "impressionen_max": 496994.0,
+    "impressionen_min": 436000.0,
+    "impressionen_max": 521994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6649,
+    "anteil_zh": 0.6648,
     "anzeigen": []
    }
   },
@@ -312,10 +312,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 1050.0,
-    "impressionen_max": 1999.0,
+    "impressionen_min": 1500.0,
+    "impressionen_max": 2499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6891,
+    "anteil_zh": 0.688,
     "anzeigen": []
    }
   },
@@ -385,7 +385,7 @@
     "impressionen_min": 1850100.0,
     "impressionen_max": 2125988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8542,
+    "anteil_zh": 0.8543,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -407,7 +407,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.197,
+      "anteil_zh": 0.1969,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -439,7 +439,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1847,
+      "anteil_zh": 0.1861,
       "ausgaben": {
        "min": 100,
        "max": 199
@@ -563,6 +563,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-12T00:20:00+01:00",
+ "aktualisiert": "2026-12-12T07:46:25+01:00",
  "config_version": 2
 }
