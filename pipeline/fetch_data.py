@@ -89,6 +89,8 @@ def live_run(cfg, days, snapshots, now, tz):
         if name == "meta_ads" and "anzeigen_geliefert" in status[name]:
             print(f"    {status[name]['anzeigen_geliefert']} Anzeigen von Meta geliefert, "
                   f"{status[name]['anzeigen_aus_frueheren_laeufen']} fehlende aus früheren Läufen übernommen")
+            for seite in status[name].get("seiten_ohne_hinterlegte_id") or []:
+                print(f"    Seite ohne hinterlegte ID: {seite['page_name']} ({seite['page_id']}) → {seite['person']}")
 
     changed = []
     for d in days:
