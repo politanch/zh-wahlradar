@@ -269,12 +269,13 @@ def artikel_pruefen(cfg, snapshots) -> list[str]:
     s = requests.Session()
     s.headers.update({"User-Agent": excerpts.BROWSER_UA, "Accept-Language": "de-CH,de;q=0.9"})
     try:
+        terms = lambda p: p.get("suchbegriffe", []) + [p["name"]]  # noqa: E731
         st = artikel.pruefen(snapshots, {p["id"]: p for p in cfg["kandidierende"]},
-                             artikel.lead_laden(s, lambda p: p.get("suchbegriffe", []) + [p["name"]]))
+                             artikel.lead_laden(s, terms), artikel.ziel_laden(s, terms))
     except Exception as e:  # Zusatzprüfung, der Lauf geht weiter
         print(f"  artikel-pruefung: fehlgeschlagen ({type(e).__name__}: {e})")
         return []
-    print(f"  artikel-pruefung: {st['teaser']} Teaser-Treffer, {st['dubletten']} Dubletten, {st['abgerufen']} Leads abgerufen")
+    print(f"  artikel-pruefung: {st['teaser']} Teaser-Treffer, {st['dubletten']} Dubletten, {st['ziele']} Zielbeiträge von Anrissen nachgetragen, {st['abgerufen']} Abrufe")
     for w in st["warnungen"]:
         print(f"::warning::{w}")
     return st["geaendert"]
