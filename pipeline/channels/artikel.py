@@ -3,7 +3,8 @@
 Teaser: Manche Seiten zeigen neben dem Artikel Anrisse anderer Beiträge (z. B. «neueste Beiträge» unter dem
 Newsletter-Formular). Google findet den Namen dann auch auf Seiten, die die Person gar nicht behandeln. Erkennbar ist
 das daran, dass derselbe Ausschnitt bei mehreren Artikeln derselben Quelle vorkommt. Gezählt wird dann nur der Artikel,
-dessen eigene Beschreibung (Lead, Meta-Beschreibung oder articleBody) den Namen enthält.
+dessen eigener Text den Namen enthält: Lead, Meta-Beschreibung, articleBody oder der per trafilatura
+ermittelte Haupttext (ohne Seitenleisten und Linklisten).
 
 Dublette: Derselbe Artikel (gleiche Domain und Artikelnummer, sonst gleicher Pfad) zählt pro Person nur einmal,
 auch wenn Google ihn unter zwei Adressen oder zwei Titeln liefert.
@@ -47,7 +48,7 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
     """Markiert Teaser-Treffer und Dubletten in allen Snapshots und setzt die Zahlen neu.
 
     persons: id → Person. lead_fn(h, person) → True/False/None (None = Seite nicht lesbar); nur für Treffer ohne
-    gespeichertes name_im_lead. Liefert geänderte Tage, Zähler und Warnungen.
+    gespeichertes name_eigener_text. Liefert geänderte Tage, Zähler und Warnungen.
     """
     from channels.srf_video import zaehle
     vorher = {k: json.dumps(s, sort_keys=True) for k, s in snapshots.items()}
@@ -74,15 +75,15 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
             if len({schluessel(h) for h in hs}) < 2:
                 continue
             for h in hs:
-                if "name_im_lead" not in h and lead_fn:
+                if "name_eigener_text" not in h and lead_fn:
                     res = lead_fn(h, p)
                     st["abgerufen"] += 1
                     if res is not None:
-                        h["name_im_lead"] = res
-            behalten = {schluessel(h) for h in hs if h.get("name_im_lead")}
+                        h["name_eigener_text"] = res
+            behalten = {schluessel(h) for h in hs if h.get("name_eigener_text")}
             if not behalten:
                 st["warnungen"].append(f"{p.get('name', pid)}: gleicher Ausschnitt in {len(hs)} Artikeln von {dom}, "
-                                       "aber kein Artikel mit dem Namen im Lead; nichts gestrichen, bitte prüfen")
+                                       "aber kein Artikel mit dem Namen im eigenen Text; nichts gestrichen, bitte prüfen")
                 continue
             for h in hs:
                 if schluessel(h) not in behalten:
@@ -105,18 +106,20 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
 
 
 def lead_laden(session, terms_fn):
-    """lead_fn für pruefen(): Artikel abrufen und prüfen, ob die eigene Beschreibung den Namen enthält."""
+    """lead_fn für pruefen(): Artikel abrufen und prüfen, ob sein eigener Text (Lead oder Haupttext) den Namen enthält."""
     from channels import excerpts
-    cache: dict[str, list[str] | None] = {}
+    cache: dict[str, tuple[list[str], str | None] | None] = {}
 
     def fn(h, p):
         u = h.get("artikel_url")
         if u not in cache:
             try:
                 r = session.get(u, timeout=20, headers={"Accept": "text/html,application/xhtml+xml"})
-                cache[u] = excerpts.texts(r.text) if r.status_code == 200 else None
+                cache[u] = (excerpts.texts(r.text), excerpts.haupttext(r.text)) if r.status_code == 200 else None
             except Exception:
                 cache[u] = None
-        blocks = cache[u]
-        return None if blocks is None else excerpts.im_lead(blocks, terms_fn(p))
+        if cache[u] is None:
+            return None
+        blocks, body = cache[u]
+        return excerpts.eigener_text(blocks, body, terms_fn(p))
     return fn

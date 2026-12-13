@@ -197,7 +197,7 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots, koerper=None) -> int:
                 continue
             neu = {kk: h[kk] for kk in ("titel", "quelle", "quelle_url", "url", "publiziert", "kanal", "artikel_url") if kk in h}
             neu.update(grund="name_im_artikel", kreuz_geprueft=excerpts.KREUZ_VERSION, ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok",
-                       name_im_lead=excerpts.im_lead(blocks, terms))
+                       name_eigener_text=excerpts.eigener_text(blocks, (koerper or {}).get(h.get("url") or ""), terms))
             if koerper is not None:
                 excerpts.beobachten(neu, koerper.get(h.get("url") or ""), terms)
             if len(nw["schlagzeilen"]) < news.MAX_HEADLINES:
