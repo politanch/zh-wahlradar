@@ -24,7 +24,7 @@ def test_schluessel_artikelnummer():
 
 def test_teaser_nur_artikel_mit_namen_im_lead_zaehlt():
     hs = [_h("https://ip.ch/2026/12/11/saxo/", "Saxo"), _h("https://ip.ch/2026/12/11/vernissage/", "Vernissage"),
-          _h("https://ip.ch/2026/12/11/gold/", "Gold", name_im_lead=False)]
+          _h("https://ip.ch/2026/12/11/gold/", "Gold", name_eigener_text=False)]
     snaps = _snaps(hs)
     st = artikel.pruefen(snaps, P, lambda h, p: "vernissage" in h["artikel_url"])
     assert st["teaser"] == 2 and st["abgerufen"] == 2  # Gold hatte die Lead-Angabe schon
@@ -78,3 +78,10 @@ def test_im_lead_und_haupttext_beobachtung():
     h = {"ausschnitt_status": "ok"}
     excerpts.beobachten(h, excerpts.haupttext(SEITE), terms)
     assert h["haupttext"] == "nur_nebenbei"
+
+
+def test_eigener_text_ueber_haupttext():
+    terms = ["Martin Hübscher"]
+    seite = SEITE.replace("Die Bank Saxo baut aus", "Martin Hübscher baut aus")
+    assert excerpts.eigener_text(excerpts.texts(seite), excerpts.haupttext(seite), terms) is True
+    assert excerpts.eigener_text(excerpts.texts(SEITE), excerpts.haupttext(SEITE), terms) is False

@@ -102,6 +102,11 @@ def im_lead(blocks: list[str], terms: list[str]) -> bool:
     return snippet(blocks[1:], terms) is not None
 
 
+def eigener_text(blocks: list[str], body: str | None, terms: list[str]) -> bool:
+    """Name im Lead/in der Beschreibung oder im Haupttext, also nicht nur in einem Anriss zu einem anderen Beitrag."""
+    return im_lead(blocks, terms) or bool(body and snippet([body], terms))
+
+
 def haupttext(html: str) -> str | None:
     """Nur der eigentliche Artikeltext (ohne Seitenleisten, Teaser, Linklisten), per trafilatura. None, wenn nicht ermittelbar."""
     try:
@@ -228,7 +233,7 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
         h.pop("ausschnitt_versuche", None)
         if sn:
             h.update(ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok",
-                     name_im_lead=im_lead(blocks, terms))
+                     name_eigener_text=eigener_text(blocks, koerper.get(url), terms))
             beobachten(h, koerper.get(url), terms)
             gefunden += 1
         else:
