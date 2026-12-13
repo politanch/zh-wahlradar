@@ -1152,9 +1152,31 @@
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
       "name_im_lead": false,
-      "name_eigener_text": false
+      "name_eigener_text": false,
+      "eigener_text": false,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser",
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+     },
+     {
+      "titel": "„Keine Sau kennt Sie, Herr Hübscher“",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
+      "artikel_url": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
+      "ausschnitt_status": "ok",
+      "anriss_von": "https://insideparadeplatz.ch/2026/12/09/im-stress-ist-gold-immer-auch-bancomat/",
+      "eigener_text": "voll",
+      "ausschnitt": "Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten auf.“ Kaum war neuer SVP-Bundesrats-Darling weg als …",
+      "ausschnitt_name": [
+       39,
+       54
+      ],
+      "publiziert": "2026-12-09T15:32:58+00:00",
+      "grund": "ziel_des_anrisses",
+      "kanal": "google_news"
      }
-    ]
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,

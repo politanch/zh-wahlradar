@@ -179,10 +179,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 2999.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6808,
+    "anteil_zh": 0.6801,
     "anzeigen": []
    }
   },
@@ -276,8 +276,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1500.0,
     "ausgaben_max": 2292.0,
-    "impressionen_min": 217000.0,
-    "impressionen_max": 261992.0,
+    "impressionen_min": 218000.0,
+    "impressionen_max": 262992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -341,7 +341,7 @@
     "impressionen_min": 561000.0,
     "impressionen_max": 646994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6636,
+    "anteil_zh": 0.6632,
     "anzeigen": []
    }
   },
@@ -352,7 +352,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 9,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "Die Schweiz hat zu wenig Ackerland zur Ernährung von 9 Millionen Menschen - NZZ",
@@ -434,7 +434,11 @@
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
       "name_im_lead": false,
-      "name_eigener_text": false
+      "name_eigener_text": false,
+      "eigener_text": false,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser",
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
      },
      {
       "titel": "Fertig Champagner und (Pommes-)Chips - Inside Paradeplatz",
@@ -453,7 +457,11 @@
       ],
       "kreuz_geprueft": 2,
       "name_im_lead": false,
-      "name_eigener_text": false
+      "name_eigener_text": false,
+      "eigener_text": false,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser",
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
      },
      {
       "titel": "Zwei Milliarden Dollar für NSA, Krypto im Gross-Umbau - Inside Paradeplatz",
@@ -472,7 +480,11 @@
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
       "name_im_lead": false,
-      "name_eigener_text": false
+      "name_eigener_text": false,
+      "eigener_text": false,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser",
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
      },
      {
       "titel": "Kantone kriegen Louis Vuitton-Fahrsimulator - Inside Paradeplatz",
@@ -491,7 +503,11 @@
       ],
       "kreuz_geprueft": 2,
       "name_im_lead": false,
-      "name_eigener_text": false
+      "name_eigener_text": false,
+      "eigener_text": false,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser",
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
      },
      {
       "titel": "Saxo gibt Gas, Postfinance erhöht Preise - Inside Paradeplatz",
@@ -510,19 +526,24 @@
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
       "name_im_lead": false,
-      "name_eigener_text": false
+      "name_eigener_text": false,
+      "eigener_text": false,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser",
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
      }
-    ]
+    ],
+    "treffer": 9
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 2999.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6808,
+    "anteil_zh": 0.6801,
     "anzeigen": []
    }
   },
@@ -547,18 +568,49 @@
       "artikel_url": "https://www.kleinezeitung.at/artikel/41534819/weihnachtsbaeckerei-ohne-stress-so-gelingen-brioche-sterne",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Taufkirchener Haushalt hat ein Loch von 400.000 Euro – in zwei Wochen muss es geschlossen sein - Merkur",
+      "quelle": "Merkur",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVlpLVElDczN3VGxwYk90dkkxRTR0OVZMdE8ycHo2RG1Hbi16MlFqYVRzNlpyS1U0Z2pabVN3cXpIQlJ3REt2UEJBTkJkOUhsdXQ0bER2VWJGcTFNWFpmR041cG5CMWF2WlhCWGhZUHItOXNVQVRkOVhqZGNkTWs5aFF1dDJOdDlRdkJIUDdubndYWldzeE1FOUdjVE9yVWNBRks4anhMMVRUM2lwb1YwTXczQUIydkhKV1VDbElNV3lCT2xWM3FfWG1OTVBCbWdlQ0Q2WXU0MnJrOFJHallTdTB6REpzV0Job3dhb3E5d2F5WTduSFM1T0RvbzBxTDg?oc=5",
+      "publiziert": "2026-12-11T14:37:42+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.merkur.de/lokales/erding/taufkirchen-vils-ort486318/taufkirchener-haushalt-hat-ein-loch-von-400-000-euro-in-zwei-wochen-muss-es-geschlossen-sein-94634790.html",
+      "ausschnitt": "… keinen Gemeinderat in Frage, daran ließen auch die schärfsten Sparfüchse keinen Zweifel. Martin Huber (AfD) etwa, der aber laut darüber nachdachte, zum Beispiel andere Gemeinden an den Kosten zu beteiligen. Schließlich nutzten nicht nur …",
+      "ausschnitt_name": [
+       91,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Hochkarätige Stellen im Bezirk Liezen werden neu besetzt: Entscheide bei Geschäftsführern - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1RzQjBueXVjdmZJNzVwS1pkektWMndQX243ZE5hT2dSUFdIZEFYMUZ4LTdqbXZYdDRxMW5NZHF1VUkzWjVyVU1FbXhYa2JHbm5FUkxrTTBEM3I0dGh4c1ppXzM2c1M4aVRZUTNzTjhTc0dxYnhpYnZibC1EY3ZuNnkxcng0d1A2dmk1RUJvQ2RmcWlJZUF2YmhqRERlaDg0R2FDTFlB?oc=5",
+      "publiziert": "2026-12-11T16:58:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41539560/hochkaraetige-stellen-im-bezirk-liezen-werden-neu-besetzt",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
      }
     ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3300.0,
-    "ausgaben_max": 4888.0,
-    "impressionen_min": 1905100.0,
-    "impressionen_max": 2195988.0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 4988.0,
+    "impressionen_min": 1935100.0,
+    "impressionen_max": 2225988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8552,
+    "anteil_zh": 0.8556,
     "anzeigen": []
    }
   },
@@ -713,6 +765,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T15:02:03+01:00",
+ "aktualisiert": "2026-12-13T22:54:09+01:00",
  "config_version": 2
 }

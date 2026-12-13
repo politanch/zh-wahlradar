@@ -78,10 +78,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 2999.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6808,
+    "anteil_zh": 0.6801,
     "anzeigen": []
    }
   },
@@ -162,8 +162,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1500.0,
     "ausgaben_max": 2292.0,
-    "impressionen_min": 217000.0,
-    "impressionen_max": 261992.0,
+    "impressionen_min": 218000.0,
+    "impressionen_max": 262992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -209,7 +209,7 @@
     "impressionen_min": 561000.0,
     "impressionen_max": 646994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6636,
+    "anteil_zh": 0.6632,
     "anzeigen": []
    }
   },
@@ -220,7 +220,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "Hans, der alte Beatnik, vertraut Cash, Tinte und Papier - Inside Paradeplatz",
@@ -240,19 +240,24 @@
       "name_im_lead": false,
       "haupttext": "nur_nebenbei",
       "kreuz_geprueft": 2,
-      "name_eigener_text": false
+      "name_eigener_text": false,
+      "eigener_text": false,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser",
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
      }
-    ]
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 2999.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6808,
+    "anteil_zh": 0.6801,
     "anzeigen": []
    }
   },
@@ -283,12 +288,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3300.0,
-    "ausgaben_max": 4888.0,
-    "impressionen_min": 1905100.0,
-    "impressionen_max": 2195988.0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 4988.0,
+    "impressionen_min": 1935100.0,
+    "impressionen_max": 2225988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8552,
+    "anteil_zh": 0.8556,
     "anzeigen": []
    }
   },
@@ -401,6 +406,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T15:02:03+01:00",
+ "aktualisiert": "2026-12-13T22:54:09+01:00",
  "config_version": 2
 }

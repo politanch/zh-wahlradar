@@ -39,9 +39,23 @@
       "kreuz_geprueft": 2,
       "zaehlt": false,
       "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Vier Radarstandorte der Schweizer Armee modernisiert – Überwachung lief weiter - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMEJxZU1ydnlSUDZZbEVTTG5IdVEwOWdoVnB0b0JNVEI0YkJIYmlMZndTZTJUTFZpOWdfckZ5Q2hLdExseE5mYUpiMVZXMVh6djlETmE4bnZhYkM3c3NLbWJkbWg1QnVCRGYzSVN1ZE5OZWRhd0F5cVZ4OGZBeU1MbGkzM3VURlRhSlNGVGVHa253Z3FtZDRDWjJUY1pNeFBPNnBPZVBUOEFpaXIzd2NR?oc=5",
+      "publiziert": "2026-12-10T18:19:58+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/10/vier-radarstandorte-der-schweizer-armee-modernisiert-ueberwachung-lief-weiter/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      }
     ],
-    "treffer": 2
+    "treffer": 3
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -178,10 +192,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 2999.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6808,
+    "anteil_zh": 0.6801,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -205,7 +219,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.394,
+      "anteil_zh": 0.3923,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -238,14 +252,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9676,
+      "anteil_zh": 0.9679,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 3000,
-       "max": 3999
+       "min": 4000,
+       "max": 4999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -487,8 +501,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1500.0,
     "ausgaben_max": 2292.0,
-    "impressionen_min": 217000.0,
-    "impressionen_max": 261992.0,
+    "impressionen_min": 218000.0,
+    "impressionen_max": 262992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": [
@@ -528,7 +542,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 1.0,
+      "anteil_zh": 0.9998,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -582,8 +596,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2205538780083518"
@@ -720,7 +734,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9997,
+      "anteil_zh": 0.9996,
       "ausgaben": {
        "min": 900,
        "max": 999
@@ -980,7 +994,7 @@
     "impressionen_min": 561000.0,
     "impressionen_max": 646994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6636,
+    "anteil_zh": 0.6632,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -1009,7 +1023,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.992,
+      "anteil_zh": 0.9913,
       "ausgaben": {
        "min": 300,
        "max": 399
@@ -1046,7 +1060,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9939,
+      "anteil_zh": 0.9929,
       "ausgaben": {
        "min": 300,
        "max": 399
@@ -1085,7 +1099,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9922,
+      "anteil_zh": 0.9915,
       "ausgaben": {
        "min": 300,
        "max": 399
@@ -1218,10 +1232,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 2999.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6808,
+    "anteil_zh": 0.6801,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -1245,7 +1259,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.394,
+      "anteil_zh": 0.3923,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1278,14 +1292,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9676,
+      "anteil_zh": 0.9679,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 3000,
-       "max": 3999
+       "min": 4000,
+       "max": 4999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -1348,18 +1362,37 @@
       "artikel_url": "https://www.kleinezeitung.at/artikel/41538869/nach-vfgh-aufhebung-in-schladming-gelten-jetzt-wieder-40-km-h",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«Du stehst da, es kommt nichts»: Darum fallen bei den VBZ derzeit Verbindungen aus - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnNvSHRFcENHNmJHT0l2SHFFOGtObDBCZ0VmUEpVSG1hWWpqME1LNzhlZ2J5T2tRaUpQS0VkaUpsYXdLcGlVTUdkY0pTN3ZuUmx4LWQwSjBxblZBS0tJS2R5cnFyUlBxNTY5WUFYWVp4ZEVySHVpbHJ1RXdKTWt4dGNsOF9ocmpBSExWS05QeXQ4cmY0TFVFQUcyeXlUVDJUeng0?oc=5",
+      "publiziert": "2026-12-10T10:37:18+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.tagesanzeiger.ch/vbz-ausfaelle-auf-linien-2-32-und-80-frustrierte-passagiere-102373930209",
+      "ausschnitt": "Martin Huber ist Redaktor im Ressort Zürich Politik & Wirtschaft und berichtet schwerpunktmässig über die Stadt Zürich.",
+      "ausschnitt_name": [
+       0,
+       12
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
      }
     ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 2,
-    "ausgaben_min": 3300.0,
-    "ausgaben_max": 4888.0,
-    "impressionen_min": 1905100.0,
-    "impressionen_max": 2195988.0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 4988.0,
+    "impressionen_min": 1935100.0,
+    "impressionen_max": 2225988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8552,
+    "anteil_zh": 0.8556,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -1381,14 +1414,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.2067,
+      "anteil_zh": 0.2092,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 25000,
-       "max": 29999
+       "min": 30000,
+       "max": 34999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1044932894549461"
@@ -1413,14 +1446,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1877,
+      "anteil_zh": 0.1891,
       "ausgaben": {
-       "min": 200,
-       "max": 299
+       "min": 300,
+       "max": 399
       },
       "impressionen": {
-       "min": 125000,
-       "max": 149999
+       "min": 150000,
+       "max": 174999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1284092100777240"
@@ -2087,6 +2120,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T15:02:03+01:00",
+ "aktualisiert": "2026-12-13T22:54:09+01:00",
  "config_version": 2
 }
