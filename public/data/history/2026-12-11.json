@@ -73,7 +73,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.684,
+    "anteil_zh": 0.6823,
     "anzeigen": []
    }
   },
@@ -232,7 +232,7 @@
     "impressionen_min": 486000.0,
     "impressionen_max": 571994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.664,
+    "anteil_zh": 0.6638,
     "anzeigen": []
    }
   },
@@ -333,8 +333,14 @@
       "publiziert": "2026-12-11T06:02:09+00:00",
       "grund": "phrasensuche",
       "kanal": "google_news",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/11/fertig-champagner-und-pommes-chips/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "kreuz_geprueft": 2
      },
      {
       "titel": "Zwei Milliarden Dollar für NSA, Krypto im Gross-Umbau - Inside Paradeplatz",
@@ -361,8 +367,14 @@
       "publiziert": "2026-12-11T06:10:22+00:00",
       "grund": "phrasensuche",
       "kanal": "google_news",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/11/kantone-kriegen-louis-vuitton-fahrsimulator/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "kreuz_geprueft": 2
      },
      {
       "titel": "Saxo gibt Gas, Postfinance erhöht Preise - Inside Paradeplatz",
@@ -391,7 +403,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.684,
+    "anteil_zh": 0.6823,
     "anzeigen": []
    }
   },
@@ -424,8 +436,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 3300.0,
     "ausgaben_max": 4888.0,
-    "impressionen_min": 1880100.0,
-    "impressionen_max": 2170988.0,
+    "impressionen_min": 1905100.0,
+    "impressionen_max": 2195988.0,
     "waehrung": "CHF",
     "anteil_zh": 0.8553,
     "anzeigen": []
@@ -449,8 +461,7 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text"
      }
     ]
    },
@@ -546,8 +557,7 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text"
      }
     ]
    },
@@ -584,6 +594,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-12T22:59:50+01:00",
+ "aktualisiert": "2026-12-13T06:23:30+01:00",
  "config_version": 2
 }
