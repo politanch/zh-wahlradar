@@ -61,7 +61,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6823,
+    "anteil_zh": 0.6819,
     "anzeigen": []
    }
   },
@@ -186,10 +186,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 1894.0,
-    "impressionen_min": 486000.0,
-    "impressionen_max": 571994.0,
+    "impressionen_min": 561000.0,
+    "impressionen_max": 646994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6638,
+    "anteil_zh": 0.6636,
     "anzeigen": []
    }
   },
@@ -200,8 +200,28 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Hans, der alte Beatnik, vertraut Cash, Tinte und Papier - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjFWaG8ycXRseGhQSEhqMGtNazJYSkR6VFRsUW10ZkZhM0w0akJuSC0tN0JHTWUydUxWZEZIc2E5V2ppaENoTXY1MnhvRy0ySTB1aHBlaUxsVFlycmpBbldKSXI5SU5CTkltSmVkNVNJMHFycmNsRzJRcV9PNDhUWEE1dTRYUTVzUnMxd0hsN1NpWVNNUGRPOHlR?oc=5",
+      "publiziert": "2026-12-12T11:50:12+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/12/hans-der-alte-beatnik-vertraute-cash-tinte-und-papier/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "name_im_lead": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
@@ -211,7 +231,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6823,
+    "anteil_zh": 0.6819,
     "anzeigen": []
    }
   },
@@ -247,7 +267,7 @@
     "impressionen_min": 1905100.0,
     "impressionen_max": 2195988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8553,
+    "anteil_zh": 0.8552,
     "anzeigen": []
    }
   },
@@ -360,6 +380,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T06:23:30+01:00",
+ "aktualisiert": "2026-12-13T13:53:28+01:00",
  "config_version": 2
 }

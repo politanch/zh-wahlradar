@@ -11,7 +11,37 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [
+     {
+      "titel": "Knapp 500 Meter Schutzgalerie für die BLS – Pläne für Mitholz liegen ab Januar auf - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHdlTU5aMjZGTFBEOGgxb1ZCUkhRZ2hOMlZ3YzlQZkw2ZlJfTXd4a2lPYXViTUJJdjdmdkx2aGNiOVE3UTJFQWp1eDY3VXRYRVZfelRVZzMwYVlTdmpibWJ5V2Ntc05nejYxNWR3dzI1RXc2ZkdEdzFBWVg3M3J3Wm5sTFNLc0YwZXR4QmRIenpQWmtBYVlyN1ptdmR3WnZERTFHYmhzTEJkRkp6VzYzWElQQ2FpVmc?oc=5",
+      "publiziert": "2026-12-10T18:19:58+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/10/knapp-500-meter-schutzgalerie-fuer-die-bls-plaene-fuer-mitholz-liegen-ab-januar-auf/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Nach Monaten als Übergangschef – Sascha Buchmann wird Polizeikommandant - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkxKZjRXRnFkb05meEVDMC1SRWJvVWVMWXI2X0tOYXBEX3NDNGJkNEdHa2FBUjRhOUYxeWxRVlVzcnA1ZFVZZ0FKWUpxaE9YTkJ5eVdrbXU1NEVQNTN4dmplVURBVDZyQkNpdDF6UVVlWW9sbXJGTlVpY2NXYnRMcTF3YzEzZ2Zhc29fOXZsOFpnRzdCenI0SGdESEFUME5BOXVWMVJn?oc=5",
+      "publiziert": "2026-12-10T07:07:10+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/10/nach-monaten-als-uebergangschef-sascha-buchmann-wird-polizeikommandant/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -151,7 +181,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6823,
+    "anteil_zh": 0.6819,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -175,7 +205,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.3979,
+      "anteil_zh": 0.3961,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -208,7 +238,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9668,
+      "anteil_zh": 0.9676,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -947,10 +977,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 1894.0,
-    "impressionen_min": 486000.0,
-    "impressionen_max": 571994.0,
+    "impressionen_min": 561000.0,
+    "impressionen_max": 646994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6638,
+    "anteil_zh": 0.6636,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -979,14 +1009,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9925,
+      "anteil_zh": 0.992,
       "ausgaben": {
        "min": 300,
        "max": 399
       },
       "impressionen": {
-       "min": 150000,
-       "max": 174999
+       "min": 175000,
+       "max": 199999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -1016,14 +1046,14 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9944,
+      "anteil_zh": 0.994,
       "ausgaben": {
        "min": 300,
        "max": 399
       },
       "impressionen": {
-       "min": 150000,
-       "max": 174999
+       "min": 175000,
+       "max": 199999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
@@ -1055,14 +1085,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9926,
+      "anteil_zh": 0.9923,
       "ausgaben": {
        "min": 300,
        "max": 399
       },
       "impressionen": {
-       "min": 150000,
-       "max": 174999
+       "min": 175000,
+       "max": 199999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -1191,7 +1221,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6823,
+    "anteil_zh": 0.6819,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -1215,7 +1245,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.3979,
+      "anteil_zh": 0.3961,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1248,7 +1278,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9668,
+      "anteil_zh": 0.9676,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1329,7 +1359,7 @@
     "impressionen_min": 1905100.0,
     "impressionen_max": 2195988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8553,
+    "anteil_zh": 0.8552,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -1351,7 +1381,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.2051,
+      "anteil_zh": 0.2048,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1383,7 +1413,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1899,
+      "anteil_zh": 0.189,
       "ausgaben": {
        "min": 200,
        "max": 299
@@ -2057,6 +2087,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T06:23:30+01:00",
+ "aktualisiert": "2026-12-13T13:53:28+01:00",
  "config_version": 2
 }

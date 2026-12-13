@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 4,
+    "artikel": 3,
     "schlagzeilen": [
      {
       "titel": "Gaza-Aktivistinnen stören Wahlpodium mit Mario Fehr in Zürich – Polizei rückt aus - Tages-Anzeiger",
@@ -59,9 +59,12 @@
       "kanal": "google_news",
       "artikel_url": "https://www.tagblatt.ch/kultur/film/der-schnellste-journalist-der-schweiz-das-sagen-zehn-weggefahrten-uber-tv-legende-markus-gilli-ld.1224548",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 2
+      "ausschnitt_versuche": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
      }
-    ]
+    ],
+    "treffer": 4
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

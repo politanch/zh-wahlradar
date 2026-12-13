@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "Mario Fehr und der Kantonsrat verhindern Soziallhilfe für ukrainische Geflüchtete - Tages-Anzeiger",
@@ -27,7 +27,9 @@
        96
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
      },
      {
       "titel": "Nach Pyro-Angriff auf Polizei: Zwei ZSC-Anhänger verhaftet, Waffenimitat sichergestellt - Polizei.news",
@@ -57,7 +59,9 @@
        86,
        96
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
      }
     ],
     "treffer": 3

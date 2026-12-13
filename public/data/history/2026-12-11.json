@@ -10,8 +10,117 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 6,
+    "schlagzeilen": [
+     {
+      "titel": "«Solch eine Männermehrheit wäre eine Katastrophe»: Zürich wählt eine neue Regierung - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXg3aFdxZXMwVTlfRnVmQ1hOb0MtMkNCVUFjZEpEeXpzakJrMG5uNWJObC1rV0psTkVHZGw0anlxdVRXalJkQUhZckUyVWp1TVlEZW5XdS01TGtNZnhpa3JFMWt0NF9KQldvY3d3ZllSVVVnWmt3b05UMEtHQ0ttTzYtcUFFYWdGUHRPSWx0YTZqQWNEcjdfNlJCckdQcHc?oc=5",
+      "publiziert": "2026-12-11T17:54:44+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/regierungsrat-zuerich-frauenmehrheit-duerfte-2027-kippen-620888868682",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Nummernschilder: Bald kommt «ZH 1 000 000» - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd25hQWc2eUtZdUNNT0dKQ21wZURHcXJZdEJrRU4tVkd6elRhNS04MVk0ekhLNjBuLXJ4OVB5b2k0MGJEbzV1Nl90UXlEejE2TDA0NDR0Rm9KeG1sRmFsUzZtZllpdDVtMnZDajhsUTNGUWoyVXFYMGpEaXBBNGtsNERoWXhFdzA?oc=5",
+      "publiziert": "2026-12-11T06:14:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/news/schweiz/nummernschilder-bald-kommt-zh-1-000-000-67212858",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Sozialhilfe wird an Teuerung angepasst - Zürich24",
+      "quelle": "Zürich24",
+      "quelle_url": "https://zuerich24.ch",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWG5EcHcyVmduZThGQ2RobzZaUTlpa1pBWWhwQ1JIakdlenB0b1JUX3JsMzdBVGhRanBtMVdzdnhwcWxhNFc1bFlZSnA5VDVrcTZoYVhHLXRBbDAxMDhISjh3Zk9ZRm1NZzRFU05iT0JRaUdHSVF3RFBEYmpnQ3paUA?oc=5",
+      "publiziert": "2026-12-11T14:18:35+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerich24.ch/articles/425105-sozialhilfe-wird-an-teuerung-angepasst",
+      "ausschnitt": "… und -bezieher stark betroffen», sagt Sicherheitsdirektor und Sozialminister Mario Fehr. Angesichts der bereits gestiegenen Preise solle die Erhöhung deshalb so rasch wie möglich erfolgen. Der Regierungsrat hat dafür die …",
+      "ausschnitt_name": [
+       78,
+       88
+      ],
+      "ausschnitt_status": "ok",
+      "name_im_lead": true,
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Schon 193'000 Franken für «ZH 7» geboten – nach nur einem Tag - blue News",
+      "quelle": "blue News",
+      "quelle_url": "https://www.bluewin.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUktSaklzM1NBNW42bE1jY05POXpwTGdOVEZ0WWZxelRVYlJGMlNRS09HOWRrMDhzNHZBYU9OTWJ2dFVfY0VRYko0d3RCV291ZWdvZExnQlJfWC12VHNDMnhQdm9WLUN2U2JYeG1Ud2VrX3BRRmR0X2dHLVVpUmdsSFlSOGVvUWVPbUx0VlBTeHJoQjhZeWoxT29wcy0tRmVOZG9ITmRwTDFSNlkw?oc=5",
+      "publiziert": "2026-12-11T15:08:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.bluewin.ch/de/news/schweiz/schon-193-000-franken-fuer-zh-7-geboten-nach-nur-einem-tag-li.3707434",
+      "ausschnitt": "Fehler gefunden? Regierungsrat Mario Fehr mit dem Kontrollschild \"ZH 7\" Sicherheitsdirektion Das erste einstellige Kontrollschild, das der Kanton Zürich versteigert, sorgt für reges Interesse. Bereits gut einen Tag nach Auktionsbeginn …",
+      "ausschnitt_name": [
+       31,
+       41
+      ],
+      "ausschnitt_status": "ok",
+      "name_im_lead": false,
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Sozialhilfe wird der Teuerung angepasst - Zürioberland24: News vom Zürcher Oberland",
+      "quelle": "Zürioberland24: News vom Zürcher Oberland",
+      "quelle_url": "https://zuerioberland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVhIalVDemMyWUZvWnhTRzUzOXduSEFzc2FsZjZrc1lSTWNDcUl1SjF2Zkg2bFlCWEloTlRyai10WFdRSkJtZHpXck5iaXE3RnpVZm9WNnYyMk5BcDBLMkloODMyZWJTOEYzems2Yi1POUJKZ2gtOHlzbHV1cmZlSlZfY0F2M0FCbmc?oc=5",
+      "publiziert": "2026-12-11T05:49:08+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerioberland24.ch/articles/425097-sozialhilfe-wird-der-teuerung-angepasst",
+      "ausschnitt": "… und -bezieher stark betroffen», hält Sicherheitsdirektor und Sozialminister Mario Fehr fest: «Angesichts der bereits gestiegenen Preise erfolgt die Anpassung des Grundbedarfs so rasch als möglich.» Der Regierungsrat hat die …",
+      "ausschnitt_name": [
+       78,
+       88
+      ],
+      "ausschnitt_status": "ok",
+      "name_im_lead": true,
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Für «VD 7» bietet jemand bereits 462'800 Franken – neuer Schweizer Rekord bei Kontrollschildern - 20 Minuten",
+      "quelle": "20 Minuten",
+      "quelle_url": "https://www.20min.ch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXFfeDZJNWt0NEd2dDlOZTZXNTlsTDFYY3NJcW40VDNXQndHRk40WHFEeVNCOTJYZUVpN25qNjRIdHUyZUtsRlBoWW5KV0hMQnhadHhTTmNCVFoxUDRxSUtIdzB2T2Q0NlR2V0JrVFNGSlpUcTZ6M09kRm5xeDJMUjg2YVlDYzV0cS04Q3RmV2kyN25RTGFHTzRUaU5WWF9sc2xGa0Z5VjBGRFR6UDNRLTB2aVVRcmhp?oc=5",
+      "publiziert": "2026-12-11T15:07:23+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.20min.ch/story/autonummer-auktion-fast-eine-halbe-million-fuer-vd-7-und-der-preis-steigt-weiter-103683452",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Vom Umzug bis zur Ehrensalve: 20 neue Polizeikräfte legen Eid in der Kathedrale ab - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnd6WkJBZllYQk9WaWYwSXRKUl96bHRsY21DcHFtLVFURElLcFFuSzI5Z3JpQkxKYlBtTVpFeWtrR2x3WlNDWHpucnhmeVNUd3lQbGhOZTJxUXo1X1FkdHNKZ1BiaHFEM3M3cnlpenR0S0FNRjF4S3VLVFdBQ2w2Qnk4TmFES3NUNFZ3WjdjMFBBVXkzWVp5THJ4OF9fY2Z5aGRRazFkNkpIbWhsdzNFaVpLNThxZw?oc=5",
+      "publiziert": "2026-12-11T17:54:15+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/11/vom-umzug-bis-zur-ehrensalve-20-neue-polizeikraefte-legen-eid-in-der-kathedrale-ab/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 7
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -73,7 +182,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6823,
+    "anteil_zh": 0.6819,
     "anzeigen": []
    }
   },
@@ -229,10 +338,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1300.0,
     "ausgaben_max": 1894.0,
-    "impressionen_min": 486000.0,
-    "impressionen_max": 571994.0,
+    "impressionen_min": 561000.0,
+    "impressionen_max": 646994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6638,
+    "anteil_zh": 0.6636,
     "anzeigen": []
    }
   },
@@ -323,7 +432,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "name_im_lead": false
      },
      {
       "titel": "Fertig Champagner und (Pommes-)Chips - Inside Paradeplatz",
@@ -340,7 +450,8 @@
        90,
        105
       ],
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "name_im_lead": false
      },
      {
       "titel": "Zwei Milliarden Dollar für NSA, Krypto im Gross-Umbau - Inside Paradeplatz",
@@ -357,7 +468,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "name_im_lead": false
      },
      {
       "titel": "Kantone kriegen Louis Vuitton-Fahrsimulator - Inside Paradeplatz",
@@ -374,7 +486,8 @@
        90,
        105
       ],
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "name_im_lead": false
      },
      {
       "titel": "Saxo gibt Gas, Postfinance erhöht Preise - Inside Paradeplatz",
@@ -391,7 +504,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "name_im_lead": false
      }
     ]
    },
@@ -403,7 +517,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6823,
+    "anteil_zh": 0.6819,
     "anzeigen": []
    }
   },
@@ -439,7 +553,7 @@
     "impressionen_min": 1905100.0,
     "impressionen_max": 2195988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8553,
+    "anteil_zh": 0.8552,
     "anzeigen": []
    }
   },
@@ -594,6 +708,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T06:23:30+01:00",
+ "aktualisiert": "2026-12-13T13:53:28+01:00",
  "config_version": 2
 }

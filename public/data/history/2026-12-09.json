@@ -1150,7 +1150,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "name_im_lead": false
      }
     ]
    },
@@ -1714,7 +1715,7 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 2,
+    "artikel": 1,
     "schlagzeilen": [
      {
       "titel": "Luxuswohnungen: Was Hochhäuser gegen den Wohnungsmangel bringen - FAZ",
@@ -1748,9 +1749,12 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
      }
-    ]
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
