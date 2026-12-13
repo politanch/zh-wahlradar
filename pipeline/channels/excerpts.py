@@ -97,6 +97,27 @@ def texts(html: str) -> list[str]:
     return [" ".join(p.paras)] + _ld_bodies(p.ld) + p.meta
 
 
+def im_lead(blocks: list[str], terms: list[str]) -> bool:
+    """Name in der eigenen Beschreibung des Artikels (JSON-LD, Meta-Beschreibung), nicht nur irgendwo auf der Seite."""
+    return snippet(blocks[1:], terms) is not None
+
+
+def haupttext(html: str) -> str | None:
+    """Nur der eigentliche Artikeltext (ohne Seitenleisten, Teaser, Linklisten), per trafilatura. None, wenn nicht ermittelbar."""
+    try:
+        import trafilatura
+        return trafilatura.extract(html, include_comments=False, include_tables=False) or None
+    except Exception:  # Beobachtung ist Zusatz
+        return None
+
+
+def beobachten(h: dict, body: str | None, terms: list[str]) -> None:
+    """Beobachtungsmodus (seit 13.12.2026): festhalten, ob der Name auch im Haupttext steht. Zählt noch nichts um."""
+    if h.get("ausschnitt_status") != "ok":
+        return
+    h["haupttext"] = "kein_text" if not body else ("name_gefunden" if snippet([body], terms) else "nur_nebenbei")
+
+
 def _pattern(term: str) -> re.Pattern:
     parts = [re.escape(w) for w in term.split()]
     return re.compile(r"(?<!\w)" + r"[\s \-]+".join(parts) + r"(?!\w)", re.IGNORECASE)
@@ -170,6 +191,7 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
     limit = int(cfg.get("max_pro_lauf", 150))
     pause = float(cfg.get("pause_sekunden", 1))
     pages: dict[str, tuple[str | None, list[str] | None]] = {}
+    koerper: dict[str, str | None] = {}
     versucht = gefunden = 0
     for h, p in items:
         # kreuz_geprueft: 2 = auch für Personen mit kontext_pflicht geprüft (seit 06.12.2026); ältere Werte neu prüfen
@@ -180,7 +202,7 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
         url = h.get("url") or ""
         if url not in pages:
             versucht += 1
-            target, blocks = None, None
+            target, blocks, body = None, None, None
             try:
                 target = resolve_google_news(url, s)
                 if target:
@@ -188,9 +210,11 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
                     if r.status_code == 200 and "html" in r.headers.get("Content-Type", "html"):
                         r.encoding = r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else r.apparent_encoding
                         blocks = texts(r.text)
+                        body = haupttext(r.text)
             except requests.RequestException:
                 pass
             pages[url] = (target, blocks)
+            koerper[url] = body
             time.sleep(pause)
         target, blocks = pages[url]
         if target and target != url:
@@ -199,11 +223,14 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
             h["ausschnitt_status"] = "nicht_erreichbar"
             h["ausschnitt_versuche"] = h.get("ausschnitt_versuche", 0) + 1
             continue
-        sn = snippet(blocks, p.get("suchbegriffe", []) + [p["name"]], zeichen)
+        terms = p.get("suchbegriffe", []) + [p["name"]]
+        sn = snippet(blocks, terms, zeichen)
         h.pop("ausschnitt_versuche", None)
         if sn:
-            h.update(ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok")
+            h.update(ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok",
+                     name_im_lead=im_lead(blocks, terms))
+            beobachten(h, koerper.get(url), terms)
             gefunden += 1
         else:
             h["ausschnitt_status"] = "nicht_im_text"
-    return {"versucht": versucht, "gefunden": gefunden, "seiten": pages}
+    return {"versucht": versucht, "gefunden": gefunden, "seiten": pages, "koerper": koerper}
