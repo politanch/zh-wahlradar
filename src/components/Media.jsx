@@ -115,6 +115,8 @@ const NICHT_GEZAEHLT = {
   dublette: 'gleiches Video schon gezählt',
   kein_kontextbegriff: 'kein Kontextbegriff (Namensvetter möglich)',
   quelle_ausgeschlossen: 'Quelle zählt nicht (amtliche Mitteilungen oder Kopierseite)',
+  nur_teaser: 'Name nur im Anriss eines anderen Beitrags',
+  artikel_dublette: 'gleicher Artikel schon gezählt',
 }
 
 // Treffer, die Google gefunden hat, die aber nicht zählen: bleiben mit Link auffindbar

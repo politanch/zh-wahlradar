@@ -24,7 +24,7 @@ import jsonschema  # noqa: E402
 
 import checks  # noqa: E402
 import outputs  # noqa: E402
-from channels import excerpts, meta_ads, news, srf_video, wikipedia  # noqa: E402
+from channels import artikel, excerpts, meta_ads, news, srf_video, wikipedia  # noqa: E402
 
 ROOT = HERE.parent
 PFLICHT = ("wikipedia", "news")
@@ -126,7 +126,8 @@ def live_run(cfg, days, snapshots, now, tz):
         try:
             st = excerpts.enrich([(h, p) for h, p, _ in items + ohne], aus_cfg)
             print(f"  ausschnitte: {st['gefunden']} Ausschnitte aus {st['versucht']} abgerufenen Artikeln")
-            print(f"  im Artikeltext nachgetragen: {kreuz_zuordnen(items, st['seiten'], cfg, snapshots)}")
+            print(f"  im Artikeltext nachgetragen: {kreuz_zuordnen(items, st['seiten'], cfg, snapshots, st.get('koerper'))}")
+            beobachtung_melden(snapshots, changed)
             print(f"  Kontextbegriff im Artikeltext: {kontext_im_artikel(ohne, cfg, snapshots)}")
             for h, _, _ in ohne:  # nicht bei jedem Lauf neu abrufen
                 if h.get("ausschnitt_status") in ("ok", "nicht_im_text"):
@@ -154,7 +155,19 @@ def srf_pruefen(cfg, snapshots, changed) -> list[str]:
     return [k for k, s in snapshots.items() if k not in changed and json.dumps(s, sort_keys=True) != vorher.get(k)]
 
 
-def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
+def beobachtung_melden(snapshots, tage) -> None:
+    """Beobachtungsmodus Haupttext: auflisten, welche gezählten Treffer bei Umstellung wegfallen würden (zählt nichts um)."""
+    n = 0
+    for k in sorted(tage):
+        for pid, row in (snapshots[k].get("werte") or {}).items():
+            for h in (((row or {}).get("news") or {}).get("schlagzeilen", [])):
+                if h.get("haupttext") == "nur_nebenbei" and h.get("zaehlt") is not False:
+                    n += 1
+                    print(f"    Haupttext ohne Namen: {k} {pid} | {h.get('quelle')} | {h['titel'][:70]} | {h.get('artikel_url')}")
+    print(f"  Beobachtung Haupttext: {n} gezählte Treffer nennen die Person nur ausserhalb des Haupttexts")
+
+
+def kreuz_zuordnen(items, seiten, cfg, snapshots, koerper=None) -> int:
     """Ein abgerufener Artikel zählt für alle Kandidierenden, deren vollständiger Name im Artikeltext steht.
 
     Google News liefert pro Namenssuche nur eine Auswahl. Erwähnt ein Artikel, der über die Suche nach Person A
@@ -178,11 +191,15 @@ def kreuz_zuordnen(items, seiten, cfg, snapshots) -> int:
                 continue
             if any(t.lower() in " ".join(blocks).lower() for t in p.get("ausschlussbegriffe", [])):
                 continue
-            sn = excerpts.snippet(blocks, p.get("suchbegriffe", []) + [p["name"]], int(cfg["kanaele"]["news"].get("ausschnitte", {}).get("zeichen", 240)))
+            terms = p.get("suchbegriffe", []) + [p["name"]]
+            sn = excerpts.snippet(blocks, terms, int(cfg["kanaele"]["news"].get("ausschnitte", {}).get("zeichen", 240)))
             if not sn:
                 continue
             neu = {kk: h[kk] for kk in ("titel", "quelle", "quelle_url", "url", "publiziert", "kanal", "artikel_url") if kk in h}
-            neu.update(grund="name_im_artikel", kreuz_geprueft=excerpts.KREUZ_VERSION, ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok")
+            neu.update(grund="name_im_artikel", kreuz_geprueft=excerpts.KREUZ_VERSION, ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok",
+                       name_im_lead=excerpts.im_lead(blocks, terms))
+            if koerper is not None:
+                excerpts.beobachten(neu, koerper.get(h.get("url") or ""), terms)
             if len(nw["schlagzeilen"]) < news.MAX_HEADLINES:
                 nw["schlagzeilen"].append(neu)
             nw["artikel"] = (nw.get("artikel") or 0) + 1
@@ -246,6 +263,23 @@ def kontext_aufgehoben(cfg, snapshots) -> list[str]:
     return sorted(set(changed))
 
 
+def artikel_pruefen(cfg, snapshots) -> list[str]:
+    """Liefert zusätzlich geänderte Tage. Fehlt bei Teaser-Verdacht die Lead-Angabe, wird der Artikel einmal abgerufen."""
+    import requests
+    s = requests.Session()
+    s.headers.update({"User-Agent": excerpts.BROWSER_UA, "Accept-Language": "de-CH,de;q=0.9"})
+    try:
+        st = artikel.pruefen(snapshots, {p["id"]: p for p in cfg["kandidierende"]},
+                             artikel.lead_laden(s, lambda p: p.get("suchbegriffe", []) + [p["name"]]))
+    except Exception as e:  # Zusatzprüfung, der Lauf geht weiter
+        print(f"  artikel-pruefung: fehlgeschlagen ({type(e).__name__}: {e})")
+        return []
+    print(f"  artikel-pruefung: {st['teaser']} Teaser-Treffer, {st['dubletten']} Dubletten, {st['abgerufen']} Leads abgerufen")
+    for w in st["warnungen"]:
+        print(f"::warning::{w}")
+    return st["geaendert"]
+
+
 def kontext_andere_kandidierende(cfg) -> None:
     """Bei kontext_pflicht gilt auch die Nennung einer anderen Kandidatur als Kontext (z. B. «Martin Huber und Andri Silberschmidt»)."""
     for p in cfg["kandidierende"]:
@@ -289,6 +323,9 @@ def main():
     changed += [k for k in kontext_aufgehoben(cfg, snapshots) if k not in changed]
     # Treffer aus ausgeschlossenen Quellen (z. B. polizei.news) zählen nicht, bleiben aber sichtbar
     changed += [k for k in news.quellen_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("quellen_ausschluss", {})) if k not in changed]
+
+    # Teaser-Treffer (Name nur im Anriss eines anderen Beitrags) und derselbe Artikel unter mehreren Adressen zählen nicht
+    changed += [k for k in artikel_pruefen(cfg, snapshots) if k not in changed]
 
     cand, ts, medien = outputs.build(cfg, snapshots, now)
     cand["meta"]["pruefungen"] = checks.pruefen(cfg, snapshots)
