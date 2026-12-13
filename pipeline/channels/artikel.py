@@ -3,7 +3,8 @@
 Teaser: Manche Seiten zeigen neben dem Artikel Anrisse anderer Beiträge (z. B. «neueste Beiträge» unter dem
 Newsletter-Formular). Google findet den Namen dann auch auf Seiten, die die Person gar nicht behandeln. Erkennbar ist
 das daran, dass derselbe Ausschnitt bei mehreren Artikeln derselben Quelle vorkommt. Gezählt wird dann nur der Artikel,
-dessen eigener Text den Namen enthält: Lead, Meta-Beschreibung, articleBody oder der per trafilatura
+dessen eigener Text den Namen enthält (sonst den Nachnamen); nennt ihn keiner, zählt keiner (der Anriss gehört
+dann zu einem Beitrag, den Google nicht geliefert hat). Eigener Text heisst: Lead, Meta-Beschreibung, articleBody oder der per trafilatura
 ermittelte Haupttext (ohne Seitenleisten und Linklisten).
 
 Dublette: Derselbe Artikel (gleiche Domain und Artikelnummer, sonst gleicher Pfad) zählt pro Person nur einmal,
@@ -48,7 +49,7 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
     """Markiert Teaser-Treffer und Dubletten in allen Snapshots und setzt die Zahlen neu.
 
     persons: id → Person. lead_fn(h, person) → True/False/None (None = Seite nicht lesbar); nur für Treffer ohne
-    gespeichertes name_eigener_text. Liefert geänderte Tage, Zähler und Warnungen.
+    gespeichertes eigener_text ("voll", "nachname" oder False). Liefert geänderte Tage, Zähler und Warnungen.
     """
     from channels.srf_video import zaehle
     vorher = {k: json.dumps(s, sort_keys=True) for k, s in snapshots.items()}
@@ -75,15 +76,19 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
             if len({schluessel(h) for h in hs}) < 2:
                 continue
             for h in hs:
-                if "name_eigener_text" not in h and lead_fn:
+                if "eigener_text" not in h and lead_fn:
                     res = lead_fn(h, p)
                     st["abgerufen"] += 1
                     if res is not None:
-                        h["name_eigener_text"] = res
-            behalten = {schluessel(h) for h in hs if h.get("name_eigener_text")}
-            if not behalten:
+                        h["eigener_text"] = res
+            # voller Name im eigenen Text, sonst Nachname; die anderen Seiten zeigen nur den Anriss
+            behalten = {schluessel(h) for h in hs if h.get("eigener_text") == "voll"} or \
+                {schluessel(h) for h in hs if h.get("eigener_text") == "nachname"}
+            # Nennt keine Seite die Person im eigenen Text, ist der Anriss zu einem Beitrag, den Google nicht geliefert
+            # hat (z. B. ein Video): dann zählt keine. Nur wenn alle Seiten lesbar waren, sonst lieber nichts streichen.
+            if not behalten and any("eigener_text" not in h for h in hs):
                 st["warnungen"].append(f"{p.get('name', pid)}: gleicher Ausschnitt in {len(hs)} Artikeln von {dom}, "
-                                       "aber kein Artikel mit dem Namen im eigenen Text; nichts gestrichen, bitte prüfen")
+                                       "nicht alle Seiten lesbar; nichts gestrichen")
                 continue
             for h in hs:
                 if schluessel(h) not in behalten:
