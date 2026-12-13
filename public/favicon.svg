@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <g id="h">
+      <rect x="18" y="8" width="10" height="40" rx="5"/>
+      <rect x="27" y="27" width="8" height="21" rx="4"/>
+      <rect x="35" y="27" width="8" height="21" rx="4"/>
+      <rect x="43" y="27" width="8" height="21" rx="4"/>
+      <path d="M13 37a4 4 0 0 1 4-4h3v13h-7z"/>
+      <path d="M13 40h38v8a6 6 0 0 1-6 6H19a6 6 0 0 1-6-6z"/>
+    </g>
+  </defs>
+  <path d="M32 1 59 16.5v31L32 63 5 47.5v-31z" fill="#ff6b00"/>
+  <path d="M32 8 53 20v24L32 56 11 44V20z" fill="#e65f00"/>
+  <g transform="translate(32 33) scale(.84) translate(-32 -31)">
+  <use href="#h" fill="#212529" stroke="#212529" stroke-width="3.5" stroke-linejoin="round"/>
+  <use href="#h" fill="#fff"/>
+  <path d="M28 31v9M35 31v9M43 31v9" stroke="#212529" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
