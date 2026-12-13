@@ -1151,7 +1151,8 @@
       ],
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
-      "name_im_lead": false
+      "name_im_lead": false,
+      "name_eigener_text": false
      }
     ]
    },

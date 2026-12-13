@@ -10,8 +10,28 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Bereits 193’000 Franken für das Kontrollschild “ZH 7” geboten, nach nur einem Tag - Albinfo",
+      "quelle": "Albinfo",
+      "quelle_url": "https://www.albinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0VDaThuWjhQMEpjZFBNZF8xZkJjdzZNOUUtaWpOSks4bGdCTzB5czVRT0E1alNOcXVlNlFQLUhBaHJXWFhFZS1JOXB0S2NkdmI5T25DMjZ1UmZ2MTE3ZlhUdHoyX0dkeHltYlZnX05BMlRrUlVkaElyc0JJY0pSNFk0Tkc0ektPZWxpbE9BTnpEcW84U1haaUh3?oc=5",
+      "publiziert": "2026-12-12T08:45:55+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.albinfo.ch/de/193000-franga-jane-ofruar-tashme-per-targat-zh-7-vetem-pas-nje-dite/",
+      "ausschnitt": "… Glückszahl. Dieses Jahr kann man Glück verschenken”, wurde der Zürcher Sicherheitsdirektor Mario Fehr im Vorfeld der Auktion zitiert. Den aktuellen Zürcher Rekord hält das Kontrollschild “ZH 24”, das für 299’000 Schweizer Franken …",
+      "ausschnitt_name": [
+       93,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "name_eigener_text": true,
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -61,7 +81,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6819,
+    "anteil_zh": 0.6808,
     "anzeigen": []
    }
   },
@@ -219,7 +239,8 @@
       "ausschnitt_status": "ok",
       "name_im_lead": false,
       "haupttext": "nur_nebenbei",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "name_eigener_text": false
      }
     ]
    },
@@ -231,7 +252,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6819,
+    "anteil_zh": 0.6808,
     "anzeigen": []
    }
   },
@@ -380,6 +401,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T13:53:28+01:00",
+ "aktualisiert": "2026-12-13T15:02:03+01:00",
  "config_version": 2
 }

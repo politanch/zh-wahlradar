@@ -181,7 +181,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6819,
+    "anteil_zh": 0.6808,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -205,7 +205,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.3961,
+      "anteil_zh": 0.394,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1046,7 +1046,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.994,
+      "anteil_zh": 0.9939,
       "ausgaben": {
        "min": 300,
        "max": 399
@@ -1085,7 +1085,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9923,
+      "anteil_zh": 0.9922,
       "ausgaben": {
        "min": 300,
        "max": 399
@@ -1221,7 +1221,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6819,
+    "anteil_zh": 0.6808,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -1245,7 +1245,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.3961,
+      "anteil_zh": 0.394,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1381,7 +1381,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.2048,
+      "anteil_zh": 0.2067,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1413,7 +1413,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.189,
+      "anteil_zh": 0.1877,
       "ausgaben": {
        "min": 200,
        "max": 299
@@ -2087,6 +2087,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T13:53:28+01:00",
+ "aktualisiert": "2026-12-13T15:02:03+01:00",
  "config_version": 2
 }

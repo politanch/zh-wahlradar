@@ -182,7 +182,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6819,
+    "anteil_zh": 0.6808,
     "anzeigen": []
    }
   },
@@ -433,7 +433,8 @@
       ],
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
-      "name_im_lead": false
+      "name_im_lead": false,
+      "name_eigener_text": false
      },
      {
       "titel": "Fertig Champagner und (Pommes-)Chips - Inside Paradeplatz",
@@ -451,7 +452,8 @@
        105
       ],
       "kreuz_geprueft": 2,
-      "name_im_lead": false
+      "name_im_lead": false,
+      "name_eigener_text": false
      },
      {
       "titel": "Zwei Milliarden Dollar für NSA, Krypto im Gross-Umbau - Inside Paradeplatz",
@@ -469,7 +471,8 @@
       ],
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
-      "name_im_lead": false
+      "name_im_lead": false,
+      "name_eigener_text": false
      },
      {
       "titel": "Kantone kriegen Louis Vuitton-Fahrsimulator - Inside Paradeplatz",
@@ -487,7 +490,8 @@
        105
       ],
       "kreuz_geprueft": 2,
-      "name_im_lead": false
+      "name_im_lead": false,
+      "name_eigener_text": false
      },
      {
       "titel": "Saxo gibt Gas, Postfinance erhöht Preise - Inside Paradeplatz",
@@ -505,7 +509,8 @@
       ],
       "ausschnitt_status": "ok",
       "kreuz_geprueft": 2,
-      "name_im_lead": false
+      "name_im_lead": false,
+      "name_eigener_text": false
      }
     ]
    },
@@ -517,7 +522,7 @@
     "impressionen_min": 2000.0,
     "impressionen_max": 2999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6819,
+    "anteil_zh": 0.6808,
     "anzeigen": []
    }
   },
@@ -708,6 +713,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T13:53:28+01:00",
+ "aktualisiert": "2026-12-13T15:02:03+01:00",
  "config_version": 2
 }
