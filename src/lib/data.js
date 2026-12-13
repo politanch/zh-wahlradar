@@ -76,6 +76,7 @@ export const GRUND_LABEL = {
   name_im_anriss: 'Name im Anriss',
   phrasensuche: 'Name im Artikeltext (Google-Phrasensuche)',
   name_im_artikel: 'Name im Artikeltext (beim Abruf gefunden)',
+  ziel_des_anrisses: 'Beitrag, auf den ein Anriss in den Treffern verweist',
   kontext_im_artikel: 'Name mit Kontextbegriff im Artikeltext (Namensvetter möglich)',
 }
 

@@ -17,6 +17,7 @@ from __future__ import annotations
 import json
 import re
 from collections import defaultdict
+from html.parser import HTMLParser
 from urllib.parse import urlsplit
 
 EIGENE = ("nur_teaser", "artikel_dublette")
@@ -45,11 +46,12 @@ def _zaehlt(h: dict) -> bool:
     return h.get("zaehlt") is not False and not h.get("video_urn")
 
 
-def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
+def pruefen(snapshots: dict, persons: dict, lead_fn=None, ziel_fn=None) -> dict:
     """Markiert Teaser-Treffer und Dubletten in allen Snapshots und setzt die Zahlen neu.
 
     persons: id → Person. lead_fn(h, person) → True/False/None (None = Seite nicht lesbar); nur für Treffer ohne
-    gespeichertes eigener_text ("voll", "nachname" oder False). Liefert geänderte Tage, Zähler und Warnungen.
+    gespeichertes eigener_text ("voll", "nachname" oder False). ziel_fn(treffer, person) → neuer Treffer für den
+    Beitrag, zu dem der Anriss führt, oder None. Liefert geänderte Tage, Zähler und Warnungen.
     """
     from channels.srf_video import zaehle
     vorher = {k: json.dumps(s, sort_keys=True) for k, s in snapshots.items()}
@@ -63,7 +65,7 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
                     h.pop("nicht_gezaehlt", None)
                 alle[pid].append((k, h, nw))
 
-    st = {"teaser": 0, "dubletten": 0, "abgerufen": 0, "warnungen": []}
+    st = {"teaser": 0, "dubletten": 0, "abgerufen": 0, "ziele": 0, "warnungen": []}
     for pid, treffer in alle.items():
         p = persons.get(pid) or {"id": pid, "name": pid}
         # 1) Teaser: gleicher Ausschnitt bei verschiedenen Artikeln derselben Quelle
@@ -94,6 +96,8 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
                 if schluessel(h) not in behalten:
                     h["zaehlt"], h["nicht_gezaehlt"] = False, "nur_teaser"
                     st["teaser"] += 1
+            if not behalten:
+                ziel_nachtragen(hs, p, treffer, ziel_fn, st)
         # 2) Dubletten: derselbe Artikel zählt pro Person einmal (frühester Tag gewinnt)
         gesehen = set()
         for _, h, _ in sorted(treffer, key=lambda x: (x[0], x[1].get("publiziert") or "")):
@@ -108,6 +112,139 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
             zaehle(nw)
     st["geaendert"] = [k for k, s in snapshots.items() if json.dumps(s, sort_keys=True) != vorher.get(k)]
     return st
+
+
+def ziel_nachtragen(hs, p, treffer, ziel_fn, st) -> None:
+    """Der Anriss führt zu einem Beitrag, den Google nicht geliefert hat (z. B. ein Video): diesen einmal zählen.
+
+    Der Zielbeitrag wird beim Tag des frühesten Teaser-Treffers eingetragen. Das Ergebnis der Suche steht in
+    anriss_ziel (URL oder None), damit nicht bei jedem Lauf neu gesucht wird.
+    """
+    if not any("anriss_ziel" in h for h in hs):
+        if not ziel_fn:
+            return
+        neu = ziel_fn(hs, p)
+        st["abgerufen"] += 1
+        for h in hs:
+            h["anriss_ziel"] = (neu or {}).get("artikel_url")
+        if not neu:
+            return
+    else:
+        return  # schon gesucht; ein gefundenes Ziel steht bereits in den Treffern
+    key = schluessel(neu)
+    if any(schluessel(x) == key for _, x, _ in treffer):
+        return
+    tag, erster, nw = min(((k, h, n) for k, h, n in treffer if any(h is x for x in hs)), key=lambda t: (t[0], t[1].get("publiziert") or ""))
+    neu.setdefault("publiziert", erster.get("publiziert"))
+    neu.update(grund="ziel_des_anrisses", kanal=erster.get("kanal", "google_news"))
+    nw["schlagzeilen"].append(neu)
+    nw["artikel"] = (nw.get("artikel") or 0) + 1
+    if "treffer" in nw:
+        nw["treffer"] += 1
+    treffer.append((tag, neu, nw))
+    st["ziele"] += 1
+
+
+class _Links(HTMLParser):
+    """Text und Links einer Seite in Reihenfolge, um den Link beim Anriss zu finden."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.folge: list[tuple[str, str]] = []
+        self._skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self._skip += 1
+        elif tag == "a" and dict(attrs).get("href"):
+            self.folge.append(("a", dict(attrs)["href"]))
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript") and self._skip:
+            self._skip -= 1
+
+    def handle_data(self, data):
+        if not self._skip and data.strip():
+            self.folge.append(("t", data))
+
+
+def anriss_links(html: str, seite: str, terms: list[str], fenster: int = 30) -> list[str]:
+    """Links rund um die erste Nennung der Person, nächste zuerst; nur dieselbe Website, ohne Rubriken/Autoren."""
+    from urllib.parse import urljoin
+    from channels import excerpts
+    p = _Links()
+    try:
+        p.feed(html)
+    except Exception:
+        pass
+    pats = [excerpts._pattern(t) for t in terms if t.strip()]
+    pos = next((i for i, (art, v) in enumerate(p.folge) if art == "t" and any(m.search(v) for m in pats)), None)
+    if pos is None:
+        return []
+    host = (schluessel({"artikel_url": seite}) or ("", ""))[0]
+    kand = []
+    for i, (art, v) in enumerate(p.folge):
+        if art != "a" or abs(i - pos) > fenster:
+            continue
+        u = urljoin(seite, v).split("#")[0]
+        k = schluessel({"artikel_url": u})
+        if not k or k[0] != host or k == schluessel({"artikel_url": seite}) or k[1] in ("", "/"):
+            continue
+        if re.search(r"/(category|kategorie|tag|author|autor|page|feed|wp-login|newsletter)(/|$)", urlsplit(u).path):
+            continue
+        kand.append((abs(i - pos) + (0 if i < pos else 0.5), u))
+    out = []
+    for _, u in sorted(kand):
+        if u not in out:
+            out.append(u)
+    return out
+
+
+def _titel(html: str) -> str | None:
+    from html import unescape
+    m = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', html, re.I) or \
+        re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
+    return " ".join(unescape(m.group(1)).split()) if m else None
+
+
+def ziel_laden(session, terms_fn, max_kandidaten: int = 4):
+    """ziel_fn für pruefen(): auf einer Teaser-Seite den Link beim Anriss suchen und den Zielbeitrag prüfen."""
+    from channels import excerpts
+
+    def get(u):
+        try:
+            r = session.get(u, timeout=20, headers={"Accept": "text/html,application/xhtml+xml"})
+            return r.text if r.status_code == 200 else None
+        except Exception:
+            return None
+
+    def fn(hs, p):
+        terms = terms_fn(p)
+        gruppe = {schluessel(h) for h in hs}
+        for h in hs[:2]:  # der Anriss steht auf allen Seiten gleich; zwei Versuche reichen
+            html = get(h.get("artikel_url"))
+            if not html:
+                continue
+            for u in [u for u in anriss_links(html, h["artikel_url"], terms) if schluessel({"artikel_url": u}) not in gruppe][:max_kandidaten]:
+                ziel = get(u)
+                if not ziel:
+                    continue
+                titel = _titel(ziel) or u
+                blocks, body = excerpts.texts(ziel), excerpts.haupttext(ziel)
+                nach = sorted({t.split()[-1] for t in terms if len(t.split()) > 1})
+                eigen = excerpts.eigener_text(blocks, body, terms) or \
+                    ("nachname" if excerpts.snippet([titel], terms + nach) else False)
+                if not eigen:
+                    continue
+                sn = excerpts.snippet(blocks + ([body] if body else []), terms) or excerpts.snippet([titel], terms + nach)
+                neu = {"titel": titel, "quelle": h.get("quelle"), "url": u, "artikel_url": u,
+                       "ausschnitt_status": "ok" if sn else "nicht_im_text", "anriss_von": h.get("artikel_url"),
+                       "eigener_text": eigen}
+                if sn:
+                    neu.update(ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]])
+                return neu
+        return None
+    return fn
 
 
 def lead_laden(session, terms_fn):

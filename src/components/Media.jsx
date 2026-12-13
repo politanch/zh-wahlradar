@@ -2,7 +2,7 @@ import { ExternalLink, Search } from 'lucide-react'
 import { GRUND_LABEL } from '../lib/data.js'
 import { Badge, Excerpt, MeldenLink, Notice, Panel, Section, Warnzeichen } from './ui.jsx'
 
-const GRUND_KURZ = { name_im_titel: 'im Titel', name_im_anriss: 'im Anriss', phrasensuche: 'im Text', name_im_artikel: 'im Text', kontext_im_artikel: 'im Text' }
+const GRUND_KURZ = { name_im_titel: 'im Titel', name_im_anriss: 'im Anriss', phrasensuche: 'im Text', name_im_artikel: 'im Text', kontext_im_artikel: 'im Text', ziel_des_anrisses: 'über Anriss' }
 // Google hängt die Quelle an den Titel («… - NZZ»); sie steht ohnehin darunter
 const ohneQuelle = (t, q) => (q && t.endsWith(` - ${q}`) ? t.slice(0, -(q.length + 3)) : t)
 const fmtTag = (d) => new Date(d + 'T12:00:00').toLocaleDateString('de-CH')

@@ -100,3 +100,49 @@ def test_teaser_nachname_als_rueckfall():
     hs = [_h("https://ip.ch/a/", "A"), _h("https://ip.ch/b/", "B"), _h("https://ip.ch/c/", "C")]
     st = artikel.pruefen(_snaps(hs), P, lambda h, p: "nachname" if h["titel"] == "B" else False)
     assert st["teaser"] == 2 and hs[1].get("zaehlt") is not False
+
+
+TEASER_SEITE = """<html><body><article><h1>Saxo</h1><p>Bankentext ohne Politiker, lang genug für den Haupttext und mit mehreren
+Sätzen, damit die Extraktion greift. Noch ein Satz über Gebühren und Kunden.</p></article>
+<aside><a href="/category/videos/">Videos</a><a href="/videos/keine-sau-kennt-sie-herr-huebscher/">Keine Sau kennt Sie, Herr Hübscher</a>
+<p>Nationalrat, SVP, Bauer – und doch ist Martin Hübscher ein No-Name.</p><a href="https://andere.ch/x">extern</a></aside></body></html>"""
+
+VIDEO = """<html><head><meta property="og:title" content="«Keine Sau kennt Sie, Herr Hübscher»">
+<meta name="description" content="Nationalrat, SVP, Bauer – und doch ist Martin Hübscher ein No-Name."></head><body><p>Video</p></body></html>"""
+
+
+class _Resp:
+    def __init__(self, text):
+        self.text, self.status_code = text, 200
+
+
+class _Sess:
+    def __init__(self):
+        self.abgerufen = []
+
+    def get(self, url, **kw):
+        self.abgerufen.append(url)
+        return _Resp(VIDEO if "/videos/keine-sau" in url else TEASER_SEITE)
+
+
+def test_anriss_links_findet_ziel():
+    links = artikel.anriss_links(TEASER_SEITE, "https://insideparadeplatz.ch/2026/12/11/saxo/", ["Martin Hübscher"])
+    assert links[0] == "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+    assert all("category" not in u and "andere.ch" not in u for u in links)
+
+
+def test_ziel_wird_einmal_nachgetragen():
+    hs = [_h("https://insideparadeplatz.ch/2026/12/11/saxo/", "Saxo"), _h("https://insideparadeplatz.ch/2026/12/11/gold/", "Gold")]
+    snaps = _snaps(hs)
+    s = _Sess()
+    terms = lambda p: p["suchbegriffe"]  # noqa: E731
+    st = artikel.pruefen(snaps, P, artikel.lead_laden(s, terms), artikel.ziel_laden(s, terms))
+    nw = snaps["2026-12-11"]["werte"]["mh"]["news"]
+    assert st["teaser"] == 2 and st["ziele"] == 1
+    neu = nw["schlagzeilen"][-1]
+    assert neu["grund"] == "ziel_des_anrisses" and "keine-sau" in neu["artikel_url"] and "Hübscher" in neu["titel"]
+    assert nw["artikel"] == 1
+    # zweiter Lauf: nichts Neues, kein erneuter Abruf
+    n = len(s.abgerufen)
+    st2 = artikel.pruefen(snaps, P, artikel.lead_laden(s, terms), artikel.ziel_laden(s, terms))
+    assert st2["geaendert"] == [] and len(s.abgerufen) == n and nw["artikel"] == 1
