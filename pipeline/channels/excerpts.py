@@ -102,9 +102,18 @@ def im_lead(blocks: list[str], terms: list[str]) -> bool:
     return snippet(blocks[1:], terms) is not None
 
 
-def eigener_text(blocks: list[str], body: str | None, terms: list[str]) -> bool:
-    """Name im Lead/in der Beschreibung oder im Haupttext, also nicht nur in einem Anriss zu einem anderen Beitrag."""
-    return im_lead(blocks, terms) or bool(body and snippet([body], terms))
+def eigener_text(blocks: list[str], body: str | None, terms: list[str]) -> str | bool:
+    """Steht die Person im eigenen Text (Lead/Beschreibung oder Haupttext), nicht nur in einem Anriss zu einem anderen Beitrag?
+
+    "voll": voller Name; "nachname": nur der Nachname (Artikel nennen die Person nach der ersten Nennung oft so,
+    und der Lead mit dem vollen Namen fehlt im Haupttext); False: weder noch.
+    """
+    if im_lead(blocks, terms) or (body and snippet([body], terms)):
+        return "voll"
+    nach = sorted({t.split()[-1] for t in terms if len(t.split()) > 1})
+    if nach and (im_lead(blocks, nach) or (body and snippet([body], nach))):
+        return "nachname"
+    return False
 
 
 def haupttext(html: str) -> str | None:
@@ -233,7 +242,7 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
         h.pop("ausschnitt_versuche", None)
         if sn:
             h.update(ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok",
-                     name_eigener_text=eigener_text(blocks, koerper.get(url), terms))
+                     eigener_text=eigener_text(blocks, koerper.get(url), terms))
             beobachten(h, koerper.get(url), terms)
             gefunden += 1
         else:
