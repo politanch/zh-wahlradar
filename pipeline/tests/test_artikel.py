@@ -146,3 +146,10 @@ def test_ziel_wird_einmal_nachgetragen():
     n = len(s.abgerufen)
     st2 = artikel.pruefen(snaps, P, artikel.lead_laden(s, terms), artikel.ziel_laden(s, terms))
     assert st2["geaendert"] == [] and len(s.abgerufen) == n and nw["artikel"] == 1
+
+
+def test_schema_kennt_ziel_des_anrisses():
+    import json
+    from pathlib import Path
+    s = json.loads((Path(__file__).parent.parent / "schemas" / "news.schema.json").read_text(encoding="utf-8"))
+    assert "ziel_des_anrisses" in json.dumps(s)
