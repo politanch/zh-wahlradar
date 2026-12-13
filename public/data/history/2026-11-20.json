@@ -6,6 +6,7 @@
   "mario-fehr": {
    "wikipedia": {
     "aufrufe": 26,
+    "bots": 13,
     "kein_artikel": false
    },
    "news": {
@@ -66,6 +67,7 @@
   "natalie-rickli": {
    "wikipedia": {
     "aufrufe": 51,
+    "bots": 19,
     "kein_artikel": false
    },
    "news": {
@@ -87,6 +89,7 @@
   "priska-seiler-graf": {
    "wikipedia": {
     "aufrufe": 10,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -124,18 +127,19 @@
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
   "martin-neukom": {
    "wikipedia": {
     "aufrufe": 11,
+    "bots": 7,
     "kein_artikel": false
    },
    "news": {
@@ -169,6 +173,7 @@
   "andri-silberschmidt": {
    "wikipedia": {
     "aufrufe": 24,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -178,10 +183,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 7,
     "anzeigen_neu": 5,
-    "ausgaben_min": 1000.0,
-    "ausgaben_max": 1792.0,
-    "impressionen_min": 150000.0,
-    "impressionen_max": 174992.0,
+    "ausgaben_min": 1500.0,
+    "ausgaben_max": 2292.0,
+    "impressionen_min": 218000.0,
+    "impressionen_max": 262992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": [
@@ -198,13 +203,37 @@
        "threads"
       ],
       "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9998,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 1000,
-       "max": 1999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1696307645235017"
@@ -222,13 +251,37 @@
        "threads"
       ],
       "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 1000,
-       "max": 1999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2205538780083518"
@@ -246,13 +299,37 @@
        "threads"
       ],
       "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 1000,
-       "max": 1999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=995207860327878"
@@ -270,13 +347,37 @@
        "threads"
       ],
       "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1423932706140942"
@@ -294,13 +395,37 @@
        "threads"
       ],
       "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://www.silberschmidt2027.ch/mitmachen",
+       "https://www.silberschmidt2027.ch/mitmachen",
+       "https://www.silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9996,
       "ausgaben": {
-       "min": 400,
-       "max": 499
+       "min": 900,
+       "max": 999
       },
       "impressionen": {
-       "min": 45000,
-       "max": 49999
+       "min": 100000,
+       "max": 124999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1732523351725566"
@@ -311,6 +436,7 @@
   "nicolas-gallade": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -344,6 +470,7 @@
   "philipp-kutter": {
    "wikipedia": {
     "aufrufe": 5,
+    "bots": 17,
     "kein_artikel": false
    },
    "news": {
@@ -365,6 +492,7 @@
   "martin-huebscher": {
    "wikipedia": {
     "aufrufe": 8,
+    "bots": 7,
     "kein_artikel": false
    },
    "news": {
@@ -386,6 +514,7 @@
   "martin-huber": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -396,9 +525,9 @@
     "anzeigen_aktiv": 9,
     "anzeigen_neu": 0,
     "ausgaben_min": 3100.0,
-    "ausgaben_max": 4490.0,
-    "impressionen_min": 1745000.0,
-    "impressionen_max": 2005090.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9987,
     "anzeigen": []
@@ -406,8 +535,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "kein_artikel": true
+    "aufrufe": 1,
+    "bots": 0,
+    "kein_artikel": false
    },
    "news": {
     "artikel": 0,
@@ -428,6 +558,7 @@
   "donato-scognamiglio": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -461,6 +592,7 @@
   "nicole-wyss": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 2,
     "kein_artikel": false
    },
    "news": {
@@ -482,6 +614,7 @@
   "melanie-berner": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -515,9 +648,12 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

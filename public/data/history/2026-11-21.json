@@ -75,12 +75,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
@@ -147,10 +147,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 7,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1000.0,
-    "ausgaben_max": 1792.0,
-    "impressionen_min": 155000.0,
-    "impressionen_max": 184992.0,
+    "ausgaben_min": 1500.0,
+    "ausgaben_max": 2292.0,
+    "impressionen_min": 218000.0,
+    "impressionen_max": 262992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -208,12 +208,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 1,
-    "ausgaben_min": 300.0,
-    "ausgaben_max": 597.0,
-    "impressionen_min": 26000.0,
-    "impressionen_max": 36997.0,
+    "ausgaben_min": 400.0,
+    "ausgaben_max": 697.0,
+    "impressionen_min": 36000.0,
+    "impressionen_max": 46997.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.337,
+    "anteil_zh": 0.3345,
     "anzeigen": [
      {
       "id": "2056799781559587",
@@ -221,20 +221,32 @@
       "page_name": "Philipp Kutter",
       "bylines": "Philipp Kutter",
       "start": "2026-11-21",
-      "stopp": null,
+      "stopp": "2026-12-06",
       "plattformen": [
        "facebook",
        "instagram",
        "threads"
       ],
       "text_kurz": "Bist du dabei? Ich kandidiere für den Zürcher Regierungsrat und suche Unterstützerinnen und Unterstützer aus allen Lagern. Trag dich jetzt in mein überparteiliches Komitee ein. 🧡\n\n#kutterkanns",
+      "texte": [
+       "Bist du dabei? Ich kandidiere für den Zürcher Regierungsrat und suche Unterstützerinnen und Unterstützer aus allen Lagern. Trag dich jetzt in mein überparteiliches Komitee ein. 🧡\n\n#kutterkanns"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.4991,
       "ausgaben": {
-       "min": 300,
-       "max": 399
+       "min": 400,
+       "max": 499
       },
       "impressionen": {
-       "min": 15000,
-       "max": 19999
+       "min": 25000,
+       "max": 29999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2056799781559587"
@@ -278,9 +290,9 @@
     "anzeigen_aktiv": 9,
     "anzeigen_neu": 0,
     "ausgaben_min": 3100.0,
-    "ausgaben_max": 4490.0,
+    "ausgaben_max": 4391.0,
     "impressionen_min": 1755000.0,
-    "impressionen_max": 2015090.0,
+    "impressionen_max": 2014991.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9987,
     "anzeigen": []
@@ -288,9 +300,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
-    "kein_artikel": true
+    "aufrufe": 4,
+    "bots": 3,
+    "kein_artikel": false
    },
    "news": {
     "artikel": 0,
@@ -389,9 +401,12 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-01T19:58:15+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

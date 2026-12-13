@@ -6,6 +6,7 @@
   "mario-fehr": {
    "wikipedia": {
     "aufrufe": 7,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": null,
@@ -24,6 +25,7 @@
   "natalie-rickli": {
    "wikipedia": {
     "aufrufe": 22,
+    "bots": 12,
     "kein_artikel": false
    },
    "news": null,
@@ -42,24 +44,26 @@
   "priska-seiler-graf": {
    "wikipedia": {
     "aufrufe": 20,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": null,
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
   "martin-neukom": {
    "wikipedia": {
     "aufrufe": 7,
+    "bots": 4,
     "kein_artikel": false
    },
    "news": null,
@@ -78,6 +82,7 @@
   "andri-silberschmidt": {
    "wikipedia": {
     "aufrufe": 66,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": null,
@@ -96,6 +101,7 @@
   "nicolas-gallade": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -114,6 +120,7 @@
   "philipp-kutter": {
    "wikipedia": {
     "aufrufe": 4,
+    "bots": 0,
     "kein_artikel": false
    },
    "news": null,
@@ -140,6 +147,16 @@
        "threads"
       ],
       "text_kurz": "«Wir wollen nicht, dass die Politik nur über uns redet, sondern wir wollen selbst das Wort ergreifen», sagt Philipp Kutter, Nationalrat und Präsident der Kommission «Zugänglichkeit, Information und Mobilität» der Behindertensession 2026. 💚\n\nMenschen mit Behinderungen müssen selbs",
+      "texte": [
+       "«Wir wollen nicht, dass die Politik nur über uns redet, sondern wir wollen selbst das Wort ergreifen», sagt Philipp Kutter, Nationalrat und Präsident der Kommission «Zugänglichkeit, Information und Mobilität» der Behindertensession 2026. 💚\n\nMenschen mit Behinderungen müssen selbstbestimmt am öffentlichen Leben teilhaben können. Dafür braucht es einen barrierefreien öffentlichen Verkehr, zugängliche Gebäude und Plätze sowie einen bedarfsgerechten Zugang zu Hilfsmitteln.\n\nJetzt müssen Taten folgen.\n👉 Alle Petitionen auf: proinfirmis.ch/session\n#Behindertensession2026"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.2221,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -157,6 +174,7 @@
   "martin-huebscher": {
    "wikipedia": {
     "aufrufe": 2,
+    "bots": 4,
     "kein_artikel": false
    },
    "news": null,
@@ -175,6 +193,7 @@
   "martin-huber": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -182,9 +201,9 @@
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
     "ausgaben_min": 3000.0,
-    "ausgaben_max": 4291.0,
+    "ausgaben_max": 4192.0,
     "impressionen_min": 1675000.0,
-    "impressionen_max": 1925091.0,
+    "impressionen_max": 1924992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9985,
     "anzeigen": []
@@ -192,8 +211,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "kein_artikel": true
+    "aufrufe": 1,
+    "bots": 1,
+    "kein_artikel": false
    },
    "news": null,
    "meta_ads": {
@@ -211,6 +231,7 @@
   "donato-scognamiglio": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -229,6 +250,7 @@
   "nicole-wyss": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 2,
     "kein_artikel": false
    },
    "news": null,
@@ -247,6 +269,7 @@
   "melanie-berner": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -275,9 +298,12 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

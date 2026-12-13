@@ -6,6 +6,7 @@
   "mario-fehr": {
    "wikipedia": {
     "aufrufe": 20,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -27,6 +28,7 @@
   "natalie-rickli": {
    "wikipedia": {
     "aufrufe": 10,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -48,6 +50,7 @@
   "priska-seiler-graf": {
    "wikipedia": {
     "aufrufe": 8,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -57,18 +60,19 @@
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
   "martin-neukom": {
    "wikipedia": {
     "aufrufe": 7,
+    "bots": 1,
     "kein_artikel": false
    },
    "news": {
@@ -90,6 +94,7 @@
   "andri-silberschmidt": {
    "wikipedia": {
     "aufrufe": 45,
+    "bots": 7,
     "kein_artikel": false
    },
    "news": {
@@ -111,6 +116,7 @@
   "nicolas-gallade": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -132,6 +138,7 @@
   "philipp-kutter": {
    "wikipedia": {
     "aufrufe": 9,
+    "bots": 6,
     "kein_artikel": false
    },
    "news": {
@@ -153,6 +160,7 @@
   "martin-huebscher": {
    "wikipedia": {
     "aufrufe": 1,
+    "bots": 0,
     "kein_artikel": false
    },
    "news": {
@@ -174,6 +182,7 @@
   "martin-huber": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -184,9 +193,9 @@
     "anzeigen_aktiv": 9,
     "anzeigen_neu": 1,
     "ausgaben_min": 3100.0,
-    "ausgaben_max": 4490.0,
-    "impressionen_min": 1745000.0,
-    "impressionen_max": 2005090.0,
+    "ausgaben_max": 4391.0,
+    "impressionen_min": 1755000.0,
+    "impressionen_max": 2014991.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9987,
     "anzeigen": [
@@ -196,18 +205,28 @@
       "page_name": "Martin Huber in den Regierungsrat",
       "bylines": "Komitee Martin Huber",
       "start": "2026-11-14",
-      "stopp": null,
+      "stopp": "2026-11-30",
       "plattformen": [
        "instagram"
       ],
       "text_kurz": "👔 Eine starke Verwaltung braucht gute Rahmenbedingungen.\n\nRund 600 neue Stellen sollen im Jahr 2027 geschaffen werden. Damit wächst die Verwaltung dreimal so schnell wie die Bevölkerung!😧\n\nDoch Steuergelder fallen nicht einfach vom Himmel.💸\n\nFür jedes Problem einfach mehr Persona",
+      "texte": [
+       "👔 Eine starke Verwaltung braucht gute Rahmenbedingungen.\n\nRund 600 neue Stellen sollen im Jahr 2027 geschaffen werden. Damit wächst die Verwaltung dreimal so schnell wie die Bevölkerung!😧\n\nDoch Steuergelder fallen nicht einfach vom Himmel.💸\n\nFür jedes Problem einfach mehr Personal und mehr Geld zu fordern, kann keine nachhaltige Lösung sein.❌\n\nBevor eine neue Stelle geschaffen wird, will ich drei Dinge wissen:\n\n👉Welche Aufgabe soll sie übernehmen?\n👉Welchen konkreten Mehrwert bringt sie?\n👉Und lässt sich das Problem auch einfacher lösen?\n\n👀 Es geht nicht darum, möglichst viele oder möglichst wenige Stellen zu schaffen. Es geht darum, die richtigen Prioritäten zu setzen.\n\n💡Eine leistungsfähige Verwaltung ist wichtig für unseren Kanton. Gleichzeitig müssen wir verantwortungsvoll mit Steuergeldern umgehen und immer wieder hinterfragen, ob Strukturen und Prozesse noch stimmen.\n\nDenn am Ende zählt nicht die Anzahl der Stellen, sondern was wir damit für die Bevölkerung erreichen.\n\n#fdp #zürich #fdpzh #sp"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
       "ausgaben": {
        "min": 100,
        "max": 199
       },
       "impressionen": {
-       "min": 70000,
-       "max": 79999
+       "min": 80000,
+       "max": 89999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1814513786522870"
@@ -217,8 +236,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "kein_artikel": true
+    "aufrufe": 2,
+    "bots": 2,
+    "kein_artikel": false
    },
    "news": {
     "artikel": 0,
@@ -239,6 +259,7 @@
   "donato-scognamiglio": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -260,6 +281,7 @@
   "nicole-wyss": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": false
    },
    "news": {
@@ -281,6 +303,7 @@
   "melanie-berner": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": {
@@ -314,9 +337,12 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

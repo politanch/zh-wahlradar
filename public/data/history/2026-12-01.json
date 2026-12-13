@@ -133,10 +133,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1200.0,
-    "ausgaben_max": 1992.0,
-    "impressionen_min": 180000.0,
-    "impressionen_max": 209992.0,
+    "ausgaben_min": 1500.0,
+    "ausgaben_max": 2292.0,
+    "impressionen_min": 218000.0,
+    "impressionen_max": 262992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9049,
     "anzeigen": []
@@ -245,7 +245,26 @@
       "grund": "phrasensuche",
       "artikel_url": "https://brutkasten.com/artikel/salzburger-metaroom-schliesst-luecke-zwischen-baustelle-und-software-mit-iphone/2?ref=articletext",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "FDP Schlieren: Otto Ngombi stellt seinen Wecker früh - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle": "FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRTBqUUhxaWRHNlRPNFVvR1lzOUxhOGRYVjBtNFhPZnVHTlNxaXl1QU5sZDI5SnhfLVNLckdyTUxaWlpEY0g3ZDh5S3RBbzFGd05zaXpRdDJycWxOT0trSFNDdTBqb0NCY1BNaThhSmJZdlRCeUZBYnNQREtZalVsYURmQms2UXhhUm5KYVZlSW9Sd2RGNkZXV0lFUDBSbHBVazM0TFNHZHV0UQ?oc=5",
+      "publiziert": "2026-12-01T08:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.fdp-zh.ch/aktuelles/news/news-detail/news/fdp-schlieren-otto-ngombi-stellt-seinen-wecker-frueh",
+      "ausschnitt": "… vom 1. Dezember stellten sich Kantonsratskandidat Otto Ngombi und Regierungsratskandidat Martin Huber den Fragen der Mitglieder. Otto Ngombi kam als Asylbewerber in die Schweiz, bekam eine Chance und packte sie. Heute ist der …",
+      "ausschnitt_name": [
+       91,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -263,9 +282,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
-    "kein_artikel": true
+    "aufrufe": 6,
+    "bots": 6,
+    "kein_artikel": false
    },
    "news": {
     "artikel": 0,
@@ -323,12 +342,14 @@
       "artikel_url": "https://www.telezueri.ch/talktaeglich/handyverbot-an-schulen-schutz-vor-ablenkung-oder-zu-viel-bevormundung-165849402",
       "grund": "name_im_artikel",
       "kreuz_geprueft": true,
-      "ausschnitt": "Gäste: Nicole Wyss, Kantonsrätin AL Kanton Zürich Martin Hübscher, Nationalrat SVP Kanton Zürich Moderation: Patricia Zuber TeleZüri Thurgauerstrasse 80 8050 Zürich © by CH Regionalmedien AG 2026",
+      "ausschnitt": "… Regeln für den ganzen Kanton oder sollen die Schulen selbst entscheiden? Gäste: Nicole Wyss, Kantonsrätin AL Kanton Zürich Martin Hübscher, Nationalrat SVP Kanton Zürich Moderation: Patricia Zuber TeleZüri bringts. TeleZüri …",
       "ausschnitt_name": [
-       7,
-       18
+       82,
+       93
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -355,15 +376,53 @@
     "schlagzeilen": []
    },
    "meta_ads": {
-    "anzeigen_aktiv": 1,
-    "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 39.6,
-    "impressionen_min": 2000.0,
-    "impressionen_max": 3019.6,
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 1,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
     "waehrung": "CHF",
-    "anteil_zh": 0.8526,
-    "anzeigen": []
+    "anteil_zh": 0.8679,
+    "anzeigen": [
+     {
+      "id": "1162003786230480",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-12-01",
+      "stopp": "2026-12-10",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Es eskaliert gerade so einiges. Und jetzt?\n\nKlimakollaps, explodierende Ungleichheit, mächtige Techkonzerne und ein neuer Faschismus, der in vielen Ländern Fuss fasst. Gleichzeitig wächst der Widerstand: auf den Strassen und an den Wahlurnen, von Frankreich über Grossbritannien b",
+      "texte": [
+       "Es eskaliert gerade so einiges. Und jetzt?\n\nKlimakollaps, explodierende Ungleichheit, mächtige Techkonzerne und ein neuer Faschismus, der in vielen Ländern Fuss fasst. Gleichzeitig wächst der Widerstand: auf den Strassen und an den Wahlurnen, von Frankreich über Grossbritannien bis nach Brasilien und in die USA.\n\nWo stehen wir als Linke? Welche Handlungsspielräume haben wir? Wer kann gesellschaftlichen Wandel in Gang setzen – und wie muss dieser Wandel aussehen?\n\nDarüber diskutieren wir mit\n\n💛 Lisa Mazzone (@lisa_mazzone, @gruenech)\n💛 Hayat Erdoğan (@hayat.erdogan)\n💛 Thomas Zimmermann (@jacobinmag_de)\n💛 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nDie Veranstaltung ist auch Vernissage unseres neuen Magazins «Progressive Perspektiven auf eine Welt im Umbruch».\n\n📅 Mittwoch, 9. Dezember 2026, 19.30 Uhr\n📍 Volkshaus Zürich\n🎟 Eintritt frei\n\nKommt vorbei und diskutiert mit!\n\n> Link in Bio\n\n#Denknetz #LinkePolitik #GesellschaftlicherWandel #ProgressivePerspektiven"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8832,
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 15000,
+       "max": 19999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1162003786230480"
+     }
+    ]
    }
   }
  },
@@ -382,11 +441,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 26,
+   "anzeigen_geliefert": 32,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-06T16:38:50+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

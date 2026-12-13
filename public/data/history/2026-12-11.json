@@ -182,7 +182,7 @@
     "impressionen_min": 2500.0,
     "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6801,
+    "anteil_zh": 0.6805,
     "anzeigen": []
    }
   },
@@ -436,9 +436,9 @@
       "name_im_lead": false,
       "name_eigener_text": false,
       "eigener_text": false,
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
       "zaehlt": false,
-      "nicht_gezaehlt": "nur_teaser",
-      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+      "nicht_gezaehlt": "nur_teaser"
      },
      {
       "titel": "Fertig Champagner und (Pommes-)Chips - Inside Paradeplatz",
@@ -459,9 +459,9 @@
       "name_im_lead": false,
       "name_eigener_text": false,
       "eigener_text": false,
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
       "zaehlt": false,
-      "nicht_gezaehlt": "nur_teaser",
-      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+      "nicht_gezaehlt": "nur_teaser"
      },
      {
       "titel": "Zwei Milliarden Dollar für NSA, Krypto im Gross-Umbau - Inside Paradeplatz",
@@ -482,9 +482,9 @@
       "name_im_lead": false,
       "name_eigener_text": false,
       "eigener_text": false,
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
       "zaehlt": false,
-      "nicht_gezaehlt": "nur_teaser",
-      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+      "nicht_gezaehlt": "nur_teaser"
      },
      {
       "titel": "Kantone kriegen Louis Vuitton-Fahrsimulator - Inside Paradeplatz",
@@ -505,9 +505,9 @@
       "name_im_lead": false,
       "name_eigener_text": false,
       "eigener_text": false,
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
       "zaehlt": false,
-      "nicht_gezaehlt": "nur_teaser",
-      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+      "nicht_gezaehlt": "nur_teaser"
      },
      {
       "titel": "Saxo gibt Gas, Postfinance erhöht Preise - Inside Paradeplatz",
@@ -528,9 +528,9 @@
       "name_im_lead": false,
       "name_eigener_text": false,
       "eigener_text": false,
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
       "zaehlt": false,
-      "nicht_gezaehlt": "nur_teaser",
-      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+      "nicht_gezaehlt": "nur_teaser"
      }
     ],
     "treffer": 9
@@ -543,7 +543,7 @@
     "impressionen_min": 2500.0,
     "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6801,
+    "anteil_zh": 0.6805,
     "anzeigen": []
    }
   },
@@ -616,9 +616,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
-    "kein_artikel": true
+    "aufrufe": 6,
+    "bots": 14,
+    "kein_artikel": false
    },
    "news": {
     "artikel": 1,
@@ -765,6 +765,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T22:54:09+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

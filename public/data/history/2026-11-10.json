@@ -6,6 +6,7 @@
   "mario-fehr": {
    "wikipedia": {
     "aufrufe": 18,
+    "bots": 7,
     "kein_artikel": false
    },
    "news": null,
@@ -24,6 +25,7 @@
   "natalie-rickli": {
    "wikipedia": {
     "aufrufe": 24,
+    "bots": 11,
     "kein_artikel": false
    },
    "news": null,
@@ -42,24 +44,26 @@
   "priska-seiler-graf": {
    "wikipedia": {
     "aufrufe": 22,
+    "bots": 10,
     "kein_artikel": false
    },
    "news": null,
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
   "martin-neukom": {
    "wikipedia": {
     "aufrufe": 10,
+    "bots": 3,
     "kein_artikel": false
    },
    "news": null,
@@ -78,6 +82,7 @@
   "andri-silberschmidt": {
    "wikipedia": {
     "aufrufe": 86,
+    "bots": 12,
     "kein_artikel": false
    },
    "news": null,
@@ -102,6 +107,16 @@
        "facebook"
       ],
       "text_kurz": "«Die offene Rechnung: Wer bezahlt die 13. AHV-Rente?»\n\nBestellt ist sie, bezahlt noch nicht: Wer trägt die Kosten der 13. AHV-Rente? Bei Claudia Steinmann diskutieren die beiden Zürcher Nationalräte Mattea Meyer, SP, und Andri Silberschmidt, FDP, über 15 Franken im Monat, die Zuk",
+      "texte": [
+       "«Die offene Rechnung: Wer bezahlt die 13. AHV-Rente?»\n\nBestellt ist sie, bezahlt noch nicht: Wer trägt die Kosten der 13. AHV-Rente? Bei Claudia Steinmann diskutieren die beiden Zürcher Nationalräte Mattea Meyer, SP, und Andri Silberschmidt, FDP, über 15 Franken im Monat, die Zukunft der AHV und die Frage, wer die kleinen Einkommen wirklich schützt. Am 29. November entscheidet die Schweizer Stimmbevölkerung an der Urne.\n\nHier geht's direkt zur Sendung: bit.ly/4eWzh3C\n\nKonkret gibt es auch als Podcast - überall dort wo Sie auch sonst Ihre Podcasts hören! \n\nTele Z empfangen Sie u.a.: \nSwisscom: Kanal 52 \nUPC: Kanal 90 \nSunrise Kanal: 233 \nÜber die Streamingdienste: Zattoo Schweiz und Teleboy oder online über www.telez.ch\n#Konkret, #claudiasteinmann, #talkshow, #information, #MatteaMeyer #AHV #13Rente #Mehrwertsteuer #Finanzierung #Reform #Lebensarbeitszeit"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.2396,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -119,6 +134,7 @@
   "nicolas-gallade": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -137,6 +153,7 @@
   "philipp-kutter": {
    "wikipedia": {
     "aufrufe": 15,
+    "bots": 3,
     "kein_artikel": false
    },
    "news": null,
@@ -155,6 +172,7 @@
   "martin-huebscher": {
    "wikipedia": {
     "aufrufe": 2,
+    "bots": 6,
     "kein_artikel": false
    },
    "news": null,
@@ -173,6 +191,7 @@
   "martin-huber": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -180,9 +199,9 @@
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
     "ausgaben_min": 3000.0,
-    "ausgaben_max": 4291.0,
+    "ausgaben_max": 4192.0,
     "impressionen_min": 1675000.0,
-    "impressionen_max": 1925091.0,
+    "impressionen_max": 1924992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9985,
     "anzeigen": []
@@ -190,8 +209,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "kein_artikel": true
+    "aufrufe": 15,
+    "bots": 3,
+    "kein_artikel": false
    },
    "news": null,
    "meta_ads": {
@@ -209,6 +229,7 @@
   "donato-scognamiglio": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -227,6 +248,7 @@
   "nicole-wyss": {
    "wikipedia": {
     "aufrufe": 1,
+    "bots": 2,
     "kein_artikel": false
    },
    "news": null,
@@ -245,6 +267,7 @@
   "melanie-berner": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -273,9 +296,12 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

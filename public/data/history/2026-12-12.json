@@ -81,7 +81,7 @@
     "impressionen_min": 2500.0,
     "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6801,
+    "anteil_zh": 0.6805,
     "anzeigen": []
    }
   },
@@ -242,9 +242,9 @@
       "kreuz_geprueft": 2,
       "name_eigener_text": false,
       "eigener_text": false,
+      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/",
       "zaehlt": false,
-      "nicht_gezaehlt": "nur_teaser",
-      "anriss_ziel": "https://insideparadeplatz.ch/videos/keine-sau-kennt-sie-herr-huebscher/"
+      "nicht_gezaehlt": "nur_teaser"
      }
     ],
     "treffer": 1
@@ -257,7 +257,7 @@
     "impressionen_min": 2500.0,
     "impressionen_max": 3499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6801,
+    "anteil_zh": 0.6805,
     "anzeigen": []
    }
   },
@@ -299,9 +299,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "bots": 0,
-    "kein_artikel": true
+    "aufrufe": 3,
+    "bots": 23,
+    "kein_artikel": false
    },
    "news": {
     "artikel": 0,
@@ -406,6 +406,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-13T22:54:09+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }

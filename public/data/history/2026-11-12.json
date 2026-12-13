@@ -6,6 +6,7 @@
   "mario-fehr": {
    "wikipedia": {
     "aufrufe": 17,
+    "bots": 3,
     "kein_artikel": false
    },
    "news": null,
@@ -24,6 +25,7 @@
   "natalie-rickli": {
    "wikipedia": {
     "aufrufe": 41,
+    "bots": 12,
     "kein_artikel": false
    },
    "news": null,
@@ -42,24 +44,26 @@
   "priska-seiler-graf": {
    "wikipedia": {
     "aufrufe": 7,
+    "bots": 3,
     "kein_artikel": false
    },
    "news": null,
    "meta_ads": {
     "anzeigen_aktiv": 0,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
     "waehrung": "CHF",
-    "anteil_zh": 0.2326,
+    "anteil_zh": null,
     "anzeigen": []
    }
   },
   "martin-neukom": {
    "wikipedia": {
     "aufrufe": 6,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": null,
@@ -78,6 +82,7 @@
   "andri-silberschmidt": {
    "wikipedia": {
     "aufrufe": 83,
+    "bots": 14,
     "kein_artikel": false
    },
    "news": null,
@@ -96,6 +101,7 @@
   "nicolas-gallade": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -114,6 +120,7 @@
   "philipp-kutter": {
    "wikipedia": {
     "aufrufe": 6,
+    "bots": 7,
     "kein_artikel": false
    },
    "news": null,
@@ -132,6 +139,7 @@
   "martin-huebscher": {
    "wikipedia": {
     "aufrufe": 7,
+    "bots": 1,
     "kein_artikel": false
    },
    "news": null,
@@ -150,6 +158,7 @@
   "martin-huber": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -157,9 +166,9 @@
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
     "ausgaben_min": 3000.0,
-    "ausgaben_max": 4291.0,
+    "ausgaben_max": 4192.0,
     "impressionen_min": 1675000.0,
-    "impressionen_max": 1925091.0,
+    "impressionen_max": 1924992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9985,
     "anzeigen": []
@@ -167,8 +176,9 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": 0,
-    "kein_artikel": true
+    "aufrufe": 5,
+    "bots": 2,
+    "kein_artikel": false
    },
    "news": null,
    "meta_ads": {
@@ -186,6 +196,7 @@
   "donato-scognamiglio": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -204,6 +215,7 @@
   "nicole-wyss": {
    "wikipedia": {
     "aufrufe": 2,
+    "bots": 0,
     "kein_artikel": false
    },
    "news": null,
@@ -222,6 +234,7 @@
   "melanie-berner": {
    "wikipedia": {
     "aufrufe": 0,
+    "bots": 0,
     "kein_artikel": true
    },
    "news": null,
@@ -250,9 +263,12 @@
   "meta_ads": {
    "status": "ok",
    "fehler": null,
-   "token_gueltig": true
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-11-30T19:56:37+01:00",
+ "aktualisiert": "2026-12-13T23:12:31+01:00",
  "config_version": 2
 }
