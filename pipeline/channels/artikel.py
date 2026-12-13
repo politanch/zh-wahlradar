@@ -3,7 +3,8 @@
 Teaser: Manche Seiten zeigen neben dem Artikel Anrisse anderer Beiträge (z. B. «neueste Beiträge» unter dem
 Newsletter-Formular). Google findet den Namen dann auch auf Seiten, die die Person gar nicht behandeln. Erkennbar ist
 das daran, dass derselbe Ausschnitt bei mehreren Artikeln derselben Quelle vorkommt. Gezählt wird dann nur der Artikel,
-dessen eigener Text den Namen enthält (sonst den Nachnamen): Lead, Meta-Beschreibung, articleBody oder der per trafilatura
+dessen eigener Text den Namen enthält (sonst den Nachnamen); nennt ihn keiner, zählt keiner (der Anriss gehört
+dann zu einem Beitrag, den Google nicht geliefert hat). Eigener Text heisst: Lead, Meta-Beschreibung, articleBody oder der per trafilatura
 ermittelte Haupttext (ohne Seitenleisten und Linklisten).
 
 Dublette: Derselbe Artikel (gleiche Domain und Artikelnummer, sonst gleicher Pfad) zählt pro Person nur einmal,
@@ -83,9 +84,11 @@ def pruefen(snapshots: dict, persons: dict, lead_fn=None) -> dict:
             # voller Name im eigenen Text, sonst Nachname; die anderen Seiten zeigen nur den Anriss
             behalten = {schluessel(h) for h in hs if h.get("eigener_text") == "voll"} or \
                 {schluessel(h) for h in hs if h.get("eigener_text") == "nachname"}
-            if not behalten:
+            # Nennt keine Seite die Person im eigenen Text, ist der Anriss zu einem Beitrag, den Google nicht geliefert
+            # hat (z. B. ein Video): dann zählt keine. Nur wenn alle Seiten lesbar waren, sonst lieber nichts streichen.
+            if not behalten and any("eigener_text" not in h for h in hs):
                 st["warnungen"].append(f"{p.get('name', pid)}: gleicher Ausschnitt in {len(hs)} Artikeln von {dom}, "
-                                       "aber kein Artikel mit dem Namen im eigenen Text; nichts gestrichen, bitte prüfen")
+                                       "nicht alle Seiten lesbar; nichts gestrichen")
                 continue
             for h in hs:
                 if schluessel(h) not in behalten:

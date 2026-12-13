@@ -33,10 +33,17 @@ def test_teaser_nur_artikel_mit_namen_im_lead_zaehlt():
     assert artikel.pruefen(snaps, P, None)["geaendert"] == []  # zweiter Lauf ändert nichts
 
 
-def test_teaser_ohne_lead_treffer_streicht_nichts():
+def test_teaser_nicht_lesbar_streicht_nichts():
     hs = [_h("https://ip.ch/a/", "A"), _h("https://ip.ch/b/", "B")]
     st = artikel.pruefen(_snaps(hs), P, lambda h, p: None)
     assert st["teaser"] == 0 and st["warnungen"] and all(h.get("zaehlt") is not False for h in hs)
+
+
+def test_teaser_ohne_eigenen_text_zaehlt_keiner():
+    hs = [_h("https://ip.ch/a/", "A"), _h("https://ip.ch/b/", "B")]
+    snaps = _snaps(hs)
+    st = artikel.pruefen(snaps, P, lambda h, p: False)
+    assert st["teaser"] == 2 and snaps["2026-12-11"]["werte"]["mh"]["news"]["artikel"] == 0
 
 
 def test_verschiedene_ausschnitte_bleiben():
