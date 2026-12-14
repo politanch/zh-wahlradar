@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-13",
+ "erstellt": "2026-12-14T05:36:51+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 19,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "50. Zürcher Silvesterlauf: Sportminister Mario Fehr übergibt Sportpreis - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "quelle_url": "https://www.zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWt0YlN1MUM4XzdUemdxMXNlSXpSZjZnRHpyNjd6bU4ycDl3MUZERXhXWTRlXzhjWEVpQUtja1BXSTQ4SFJhcEZKalJfRFdURUtUVmFHTTJiUDVkSkQ1S2l3Rll2UHhpMkhraC1iU1kzSVg0NTlhU1N6ZXMyVlh4WUx2Z0lRTko4WVZVUW5aX2g4NFJ2WWNoY2hvNnpud0J0NDVYa3NMaHFCZzB0WGRQNF9JdmVRM25MU2I0dnFSVDFhS3dTdFF0bm1KMFk2eHlnVV9xUGxVcw?oc=5",
+      "publiziert": "2026-12-13T22:15:22+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/50-zuercher-silvesterlauf-sportminister-mario-fehr-uebergibt-sportpreis.html",
+      "ausschnitt": "… Versuchen Sie allgemeinere Stichwörter. Medienmitteilung 13.12.2026 Regierungsrat Mario Fehr hat heute am 50. Zürcher Silvesterlauf den Sportpreis des Kantons Zürich 2026 an den «Verein Zürcher Silvesterlauf TV Unterstrass» …",
+      "ausschnitt_name": [
+       84,
+       94
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "50 Jahre Zürcher Silvesterlauf – 20'000 Franken zum Jubiläum - Züriunterland24",
+      "quelle": "Züriunterland24",
+      "quelle_url": "https://zueriunterland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGpMc3RZWUlvZDlTc00wRjVTWDZ2dHZDaFY2SVI2SWRIYTR1M2E3NERpMWV5NzJLV0d1ZnVyYmt6SU95TUJobzFBX2xVX1ZrM0NjVFFERDNjazlNS3oxQV94S2lTTU9zcVhKcGNadzJVeXpRMS1xQXNncktQdnIxSHpLY3J4TnRCN0U2WFd0Q3IxUmdKN1VPZ0RfdFFJekk5U2JZQ1g1MA?oc=5",
+      "publiziert": "2026-12-13T22:06:39+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zueriunterland24.ch/articles/425685-50-jahre-zuercher-silvesterlauf-20-000-franken-zum-jubilaeum",
+      "ausschnitt": "… TV Unterstrass mit dem Sportpreis des Kantons Zürich ausgezeichnet. Regierungsrat Mario Fehr überreichte den mit 20'000 Franken dotierten Preis auf der Bühne am Bürkliplatz an Vereinspräsident Stefan Mühlemann. Damit würdigt der …",
+      "ausschnitt_name": [
+       84,
+       94
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 38,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Spital Wetzikon: Gläubiger bremsen Sanierung (B+) - Blick",
+      "quelle": "Blick",
+      "quelle_url": "https://www.blick.ch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmQtMG1LVHJEM0ltbnltREJnR2hKZ3lEVmtzaDFDV0hoMkcwQVhLcjJRbUtmcUNpaGRXbzRDMmNKd1gySGluTnk2ZkNrWG5pU2tFX3kwQjFNQlFid3RObDVUbkhFWHFrWXNHNk9CT2lNRWtKMFdoRHJwSlkxcE5HS05QZHVVd3dhTG5CSWFzQWFDWklEdUE?oc=5",
+      "publiziert": "2026-12-13T13:21:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.blick.ch/schweiz/spital-wetzikon-vor-konkurs-welche-rolle-spielt-rickli/cw9qe9l",
+      "ausschnitt": "… zu erteilen. Eine Schlüsselrolle kommt damit der Zürcher SVP-Gesundheitsdirektorin Natalie Rickli (50) zu. Auch ihre Haltung verschärfte die Finanzierungskrise des Spitals im Frühjahr 2024. Nachdem sich die frühere Spitalführung mit …",
+      "ausschnitt_name": [
+       85,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6815,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 18,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1500.0,
+    "ausgaben_max": 2292.0,
+    "impressionen_min": 218000.0,
+    "impressionen_max": 262992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9049,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 9,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1300.0,
+    "ausgaben_max": 1894.0,
+    "impressionen_min": 561000.0,
+    "impressionen_max": 646994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6631,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 18,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Bund sucht zusätzliches Ackerland - Der Schweizer Bauer",
+      "quelle": "Der Schweizer Bauer",
+      "quelle_url": "https://www.schweizerbauer.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTRzeTR1WlQ3TEtETTdsckVWZmxfLWFSbm5nSHZUd0w0aUxXSkswQ2VENHZLOGNZTWduWFVRQm9FS05GVk5fNl9Xb250Rm9qb2tZTFc4SXJUOG1DeFoxcy1GRmtfYWJuYl9STF9VS3ZOYnlFMzVyMnBydlQtcDh2QTJ5VDVmX1R6TC1zamptQ3RkZm5ILUNvZzI2QVhWNGpkTmJfTFhVM3Z0Z00?oc=5",
+      "publiziert": "2026-12-13T08:44:10+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/bund-sucht-zusaetzliches-ackerland",
+      "ausschnitt": "… vom 11. Dezember 2026 verabschiedet hat. In Erfüllung eines Postulats von Nationalrat Martin Hübscher hat das Bundesamt für Raumentwicklung (ARE) berechnen lassen, ob diese Flächen für die aktuelle Bevölkerung von rund 9 Millionen …",
+      "ausschnitt_name": [
+       88,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6815,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 4988.0,
+    "impressionen_min": 1940100.0,
+    "impressionen_max": 2230988.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8557,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 14,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-14T05:36:51+01:00",
+ "config_version": 2
+}
