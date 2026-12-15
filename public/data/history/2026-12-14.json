@@ -5,8 +5,8 @@
  "werte": {
   "mario-fehr": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 16,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -78,8 +78,8 @@
   },
   "natalie-rickli": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 35,
+    "bots": 20,
     "kein_artikel": false
    },
    "news": {
@@ -149,8 +149,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2500.0,
-    "impressionen_max": 3499.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6867,
     "anzeigen": []
@@ -158,8 +158,8 @@
   },
   "priska-seiler-graf": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 7,
+    "bots": 4,
     "kein_artikel": false
    },
    "news": {
@@ -193,8 +193,8 @@
   },
   "martin-neukom": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 13,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -210,7 +210,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-kantonsrat-beschliesst-budget-2027-mit-346-millionen-plus-ld.4284247",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Weniger Bürokratie beim Hitzeschutz: Solothurn soll den Einbau von Klimaanlagen erleichtern - Solothurner Zeitung",
@@ -222,7 +222,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.solothurnerzeitung.ch/solothurn/kanton-solothurn/artikel-ld.4284358",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -240,8 +240,8 @@
   },
   "andri-silberschmidt": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 49,
+    "bots": 37,
     "kein_artikel": false
    },
    "news": {
@@ -296,8 +296,8 @@
   },
   "philipp-kutter": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 18,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -324,14 +324,14 @@
     "impressionen_min": 636000.0,
     "impressionen_max": 796994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6626,
+    "anteil_zh": 0.6625,
     "anzeigen": []
    }
   },
   "martin-huebscher": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 16,
+    "bots": 6,
     "kein_artikel": false
    },
    "news": {
@@ -347,7 +347,7 @@
       "kanal": "google_news",
       "artikel_url": "https://walliser-zeitung.ch/bundesrat-sucht-zusaetzliche-landwirtschaftsflaechen-fuer-die-versorgung/",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "30 Mio. vom Auto-Tycoon, 25 Mio. vom Taxpayer - Inside Paradeplatz",
@@ -399,8 +399,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2500.0,
-    "impressionen_max": 3499.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6867,
     "anzeigen": []
@@ -459,6 +459,18 @@
       "artikel_url": "https://www.weekend.at/promitalk/adriana-top-mountains-award-musikvideo",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "phoenix vor ort (Doku) - tvheute.at",
+      "quelle": "tvheute.at",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbURVamVCUVo4YktTcUZYaklDb2FBV19TX2RfYTgzd25pU0RnbThraVl1X1VNRklJN3lSUFdKRTBjc29PeExUbk5IcTh3TnpFblN0N1FUdDVEQVNJeEVSZjdCakxTdUtzWTF1RWVrSG1Hel94RmV2QnlGT1J5ZHNMTQ?oc=5",
+      "publiziert": "2026-12-14T11:48:09+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://tvheute.at/phoenix-programm/sendung/phoenix-vor-ort-doku_-313820028",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -467,17 +479,17 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 3500.0,
     "ausgaben_max": 5088.0,
-    "impressionen_min": 1975100.0,
-    "impressionen_max": 2265988.0,
+    "impressionen_min": 1980100.0,
+    "impressionen_max": 2275988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8553,
+    "anteil_zh": 0.8555,
     "anzeigen": []
    }
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 6,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -520,8 +532,8 @@
   },
   "nicole-wyss": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 1,
+    "bots": 2,
     "kein_artikel": false
    },
    "news": {
@@ -583,6 +595,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-15T02:26:19+01:00",
+ "aktualisiert": "2026-12-15T11:59:20+01:00",
  "config_version": 2
 }

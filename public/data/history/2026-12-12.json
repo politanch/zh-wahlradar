@@ -78,8 +78,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2500.0,
-    "impressionen_max": 3499.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6867,
     "anzeigen": [
@@ -105,7 +105,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4057,
+      "anteil_zh": 0.4052,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -138,14 +138,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9677,
+      "anteil_zh": 0.9682,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -854,7 +854,7 @@
     "impressionen_min": 636000.0,
     "impressionen_max": 796994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6626,
+    "anteil_zh": 0.6625,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -883,7 +883,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9903,
+      "anteil_zh": 0.9902,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -920,7 +920,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9915,
+      "anteil_zh": 0.9914,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -959,7 +959,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9901,
+      "anteil_zh": 0.99,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -1118,8 +1118,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 2500.0,
-    "impressionen_max": 3499.0,
+    "impressionen_min": 3000.0,
+    "impressionen_max": 3999.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6867,
     "anzeigen": [
@@ -1145,7 +1145,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4057,
+      "anteil_zh": 0.4052,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1178,14 +1178,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9677,
+      "anteil_zh": 0.9682,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -1225,7 +1225,7 @@
       "grund": "phrasensuche",
       "artikel_url": "https://www.alpin.de/home/lawinenlage/3015/artikel_die_lawinenlage_in_den_alpen.html",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Alkohol am Steuer: Die Liste der blauen Blauen - Stoppt die Rechten",
@@ -1246,10 +1246,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 3500.0,
     "ausgaben_max": 5088.0,
-    "impressionen_min": 1975100.0,
-    "impressionen_max": 2265988.0,
+    "impressionen_min": 1980100.0,
+    "impressionen_max": 2275988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8553,
+    "anteil_zh": 0.8555,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -1277,8 +1277,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 45000,
-       "max": 49999
+       "min": 50000,
+       "max": 59999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1044932894549461"
@@ -1303,7 +1303,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.188,
+      "anteil_zh": 0.1895,
       "ausgaben": {
        "min": 300,
        "max": 399
@@ -1977,6 +1977,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-15T02:26:19+01:00",
+ "aktualisiert": "2026-12-15T11:59:20+01:00",
  "config_version": 2
 }
