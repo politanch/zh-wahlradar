@@ -1,0 +1,588 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-14",
+ "erstellt": "2026-12-15T02:26:19+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Sportpreis für Zürcher Silvesterlauf - Züriunterland24",
+      "quelle": "Züriunterland24",
+      "quelle_url": "https://zueriunterland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWng1UEJRdk90MHJyb3RDV0JLcWVNRnJUS29USlBPMWlvVTV1eU03bHhaaTZqc0hUOV9PMTJ0YVlzcS1NLWtqZmJNMHdTNE5NeDhyZURPdzBtbk95NWM4dzlENTVPSkl1MHNVRFZLTVZ6T0RUWkMwa3g2VG5pLXpQTmdBNU15SUdmZUE?oc=5",
+      "publiziert": "2026-12-14T15:25:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zueriunterland24.ch/articles/425866-sportpreis-fuer-zuercher-silvesterlauf",
+      "ausschnitt": "Regierungsrat Mario Fehr hat am Sonntag dem Verein Zürcher Silvesterlauf TV Unterstrass den kantonalen Sportpreis 2026 übergeben. Wie die Sicherheitsdirektion mitteilt, würdigt der Kanton damit das langjährige Engagement des Vereins für …",
+      "ausschnitt_name": [
+       14,
+       24
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«ZH 7» ist schon jetzt teuerstes Zürcher Kontrollschild - blue News",
+      "quelle": "blue News",
+      "quelle_url": "https://www.bluewin.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1Z3aUZBbFBZN0N3ZUR3UnVXYlFnQWJseHA1Z3FTWXpkOUZ5UTV0c3oyaVhRXzBCQS1DX291aG9CeGRqRS1RNk11cWJ4RFhUVU1HZWRFNXZSZ3NmMC1BdlZpOW9Xbkdvd0M2VTRaVFE3WVZjYlBReE40cEdoaW44MXd2WHAySmVvWkN5ZU5uR2NONTV0ZHdMTXlRYkc?oc=5",
+      "publiziert": "2026-12-14T14:07:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.bluewin.ch/de/news/zh-7-ist-schon-jetzt-teuerstes-zuercher-kontrollschild-li.3711242",
+      "ausschnitt": "Fehler gefunden? Regierungsrat Mario Fehr (parteilos) kann sich freuen: «ZH 7» wird das bisher teuerste versteigerte Zürcher Kontrollschild. Keystone Das Kontrollschild «ZH 7» hat schon zwei Tage vor Ende der Auktion einen Zürcher …",
+      "ausschnitt_name": [
+       31,
+       41
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "ZH 7: Rapper Malik muss 302'000 Franken zahlen, wenn niemand überbietet - 20 Minuten",
+      "quelle": "20 Minuten",
+      "quelle_url": "https://www.20min.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclBTb3hZVHUzalhaZTBqWHA1ZzF2MDBKMmZxUFdUYmUwSDlFS2Jqdm5pV3IxRm5LeUVEWE1vZUdzR2p3aFpybE1KbDBUd1FDNnFlQlc4ZkU3bTd6ZzVqSEJNQkpNalZiRU81QXBlczBMeWlUUzUzOTZtTTR0VXRVcnlwaVpzUEhFOURSc3prOXpuSVFqYjZFOEYteXVtR2xQNmFFWlZGUUtCSDE3?oc=5",
+      "publiziert": "2026-12-14T20:03:03+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.20min.ch/story/kontrollschild-auktion-ich-idiot-rapper-droht-rekord-rechnung-fuer-zh-7-103685560",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher Kantonsrätinnen verlangen Antworten zur GZO-Zukunft - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzZ3OTJnemVwSjctU0Jua19SLVNUMEhDQ3BaUzBBbGtzczhoYTRwczdjQ3JtQVFwV19sR0dNcmV1eVpDWjRRUnh5TW1iQ3dqajVXWV9BdW5aWDRYSURsaVdSa0ZKbnJkMVpjY0x6c08wYlJBTGdUX3NmSXV5VnBKVDBhV1ZUWnBaWDRKV25wM1RaWFJHbG5ia1VPRUpyOXRfYTFwdWlTYw?oc=5",
+      "publiziert": "2026-12-14T17:13:18+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/zurcher-kantonsratinnen-verlangen-antworten-zur-gzo-zukunft-67215289",
+      "ausschnitt": "… vier Kantonsrätinnen von Grünen, SP, AL und EVP Auskunft von Gesundheitsdirektorin Natalie Rickli (SVP). Sie wollen unter anderem wissen, wie die Gesundheitsversorgung im Bezirk Hinwil im Fall einer Schliessung sichergestellt werden …",
+      "ausschnitt_name": [
+       85,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Dr. Gut: «Die SVP und die Frauen» - Weinfelden24",
+      "quelle": "Weinfelden24",
+      "quelle_url": "https://weinfelden24.ch",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RajdpMjRsWmRZTFlLZnJvUFVfTUt5V2FlU2VUNXhuQWZucUpRcGdnUzJab1lRTnlDVXpBSHNlamlLM0N5MWg3cTFTd3JZTDRmR3Z2dXcydml3NHJMMEpwTFFhbU5QUDI5RGJTVGZ1Z19Ia2NteVZMWg?oc=5",
+      "publiziert": "2026-12-14T17:02:30+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://weinfelden24.ch/articles/425860-dr-gut-die-svp-und-die-frauen",
+      "ausschnitt": "… mehr gehört. Was würden wohl eine Magdalena Martullo-Blocher, eine Esther Friedli, eine Natalie Rickli dazu sagen?Hat die SVP mit Martullo-Blocher nicht die mit Abstand reichste und erfolgreichste Parlamentarierin in ihren …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Krieg der Zürcher Spitäler: Uster will Wetzikon-Kranke - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFI3VjdsSEdCZEx0cGZ0bVRnaERhVEU4ODAydmliR0R4cWE0cF9LbU96Um1sX1I1aUlQcUNUcEhMdmRoYVZfY2tWaWxZUHZLTzJqQ09SdmR6X0xIOWhHZWZrdk01cWMyYi1UNk9nNUJUV055SGJfZnU1bTlYS0toXy1KTV9uTE5RQi10b0dLbXV1bnNodzV4dE0zSWk?oc=5",
+      "publiziert": "2026-12-14T06:41:04+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/14/krieg-der-zuercher-spitaeler-uster-will-wetzikon-kranke/",
+      "ausschnitt": "… nach erster Ablehnung den Segen von der zuständigen Frau. SVP-Gesundheitsdirektorin Natalie Rickli. Sie hatte Uster nach anfänglichem Zögern grünes Licht für eine goldene Zukunft gegegeben. Rückkehr von Uster auf die Kantonalzürcher …",
+      "ausschnitt_name": [
+       86,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6867,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Diffuse Argumente»: Die Zürcher Linke wittert im Ständemehr-Streit Wahlkalkül - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVRKb1FhdVRTek1ralh1ekVLMHJRNVRtdDd6S1RlNzAtVEJwYUFpN2ZUcnNwb2RNUjhoUGZhMFpjNHJGMU1OZlNoUWg2RW9KaHl0ZDhrOThGaUZVQS1TVy1TRUNvcUVaVHJOWWJSSWlKUEVqMTZlblZiQTZwYktDQzVYQVVDYjFpNVR2cXEyY29TTGlhaWpNNy1HR05xQ1RaU2x3Mk9n?oc=5",
+      "publiziert": "2026-12-14T15:08:08+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Kantonsrat Zürich beschliesst Budget 2027 mit 346 Millionen Franken Überschuss - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjhDdExvamd6Tm1VMVd4Znp1Z0Jta2hwNVd5dkxTN1NmZHg1U1lKVG0xQk5QZ3ROY3dkZ3VaY3NYZkx1ejJtcnZRa2RaclJiQ3hsZElpQ1lXZWE0MmJKdUJ2a1kzQVZXWVB5OFAzeEdvaDBuaHh6RExVREwtRlFLdUppZmh5dHlUU2h1T0pBRmRjbXNPYkFWb2FZZVRaR3JYWEdRdzFzZVo5NERrZGd1SFZfWmJNb1pnWW5NN2tPcXZDNjBFcnFkTg?oc=5",
+      "publiziert": "2026-12-14T17:11:34+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuercher-kantonsrat-beschliesst-budget-2027-mit-346-millionen-plus-ld.4284247",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Weniger Bürokratie beim Hitzeschutz: Solothurn soll den Einbau von Klimaanlagen erleichtern - Solothurner Zeitung",
+      "quelle": "Solothurner Zeitung",
+      "quelle_url": "https://www.solothurnerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVJhMnNTN1IyVmZFZ1VXeDY5b0JTV1IxTVAxTVBXdUN3aHRRZm9mSDBuMFViNW1fVy1KR0ZfM2VyZE82eGlyMGd6M3FzbDlCY0xnMEw5ZFBFZVFiQXVNQ2pyaThmejZlZGJiYnhKdEJLdDRIR1BGcm5qMjR3eTFfYWVVZXR2Zw?oc=5",
+      "publiziert": "2026-12-14T15:19:58+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.solothurnerzeitung.ch/solothurn/kanton-solothurn/artikel-ld.4284358",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Diffuse Argumente»: Die Zürcher Linke wittert im Ständemehr-Streit Wahlkalkül - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVRKb1FhdVRTek1ralh1ekVLMHJRNVRtdDd6S1RlNzAtVEJwYUFpN2ZUcnNwb2RNUjhoUGZhMFpjNHJGMU1OZlNoUWg2RW9KaHl0ZDhrOThGaUZVQS1TVy1TRUNvcUVaVHJOWWJSSWlKUEVqMTZlblZiQTZwYktDQzVYQVVDYjFpNVR2cXEyY29TTGlhaWpNNy1HR05xQ1RaU2x3Mk9n?oc=5",
+      "publiziert": "2026-12-14T15:08:08+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
+      "ausschnitt_status": "nicht_im_text"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2792.0,
+    "impressionen_min": 220000.0,
+    "impressionen_max": 264992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9048,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Diffuse Argumente»: Die Zürcher Linke wittert im Ständemehr-Streit Wahlkalkül - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVRKb1FhdVRTek1ralh1ekVLMHJRNVRtdDd6S1RlNzAtVEJwYUFpN2ZUcnNwb2RNUjhoUGZhMFpjNHJGMU1OZlNoUWg2RW9KaHl0ZDhrOThGaUZVQS1TVy1TRUNvcUVaVHJOWWJSSWlKUEVqMTZlblZiQTZwYktDQzVYQVVDYjFpNVR2cXEyY29TTGlhaWpNNy1HR05xQ1RaU2x3Mk9n?oc=5",
+      "publiziert": "2026-12-14T15:08:08+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
+      "ausschnitt_status": "nicht_im_text"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2194.0,
+    "impressionen_min": 636000.0,
+    "impressionen_max": 796994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6626,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Bundesrat sucht zusätzliche Landwirtschaftsflächen für die Versorgung - Walliser Zeitung",
+      "quelle": "Walliser Zeitung",
+      "quelle_url": "https://walliser-zeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmdRYWRRRTMzQ0p1eVAwYVBjb0lzNmg0Mm51RV85TzUyLVJNYnM2R1JwZ01DQWlKNEVXN085MlhfMjNqMUpsQlBNMDFkLTFGMm5KdlVXTm1acDk2eENELWRsV3h4SDFUQ1ZXNlh3WUhIMy1XU1pyTkRMVjh4WGt3a3FSQm9Lc1BxcVR6NGxqNWxvdEhfcDgzbm16WWhDajdwZW5N?oc=5",
+      "publiziert": "2026-12-14T04:57:16+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://walliser-zeitung.ch/bundesrat-sucht-zusaetzliche-landwirtschaftsflaechen-fuer-die-versorgung/",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "30 Mio. vom Auto-Tycoon, 25 Mio. vom Taxpayer - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclBZTDVCdE9GZG9JRTdkVllRZ19ickVYMUhJMmgxRWp5V0QyUHRMNm5XVnpwbExvYTMydnUtX3lEQmROZ1IwbUNmQTVpMXE3ZlExelZoY1d5RzlCM0hwVEVXekVpNjZpV2trQ2p6ZGVjN1BEWHZYZ2JzYU1VX3JSYVdDYy1PS2VhWnNZ?oc=5",
+      "publiziert": "2026-12-14T05:32:59+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/14/30-mio-von-auto-tycoon-25-mio-vom-taxpayer/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "Krieg der Zürcher Spitäler: Uster will Wetzikon-Kranke - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFI3VjdsSEdCZEx0cGZ0bVRnaERhVEU4ODAydmliR0R4cWE0cF9LbU96Um1sX1I1aUlQcUNUcEhMdmRoYVZfY2tWaWxZUHZLTzJqQ09SdmR6X0xIOWhHZWZrdk01cWMyYi1UNk9nNUJUV055SGJfZnU1bTlYS0toXy1KTV9uTE5RQi10b0dLbXV1bnNodzV4dE0zSWk?oc=5",
+      "publiziert": "2026-12-14T06:41:04+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/14/krieg-der-zuercher-spitaeler-uster-will-wetzikon-kranke/",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     }
+    ],
+    "treffer": 3
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 2500.0,
+    "impressionen_max": 3499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6867,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kantonsratswahlen 2027: Martin Huber führt Liste der FDP-Liste Winterthur-Land an - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaXcxekxwZENuLVdZZ2c2YVMtYm1XQ19yRmVRbzlMR0ZDcUJXT2lfbEZvWk9mUnlwako1eUZ6OWRqVjNDTVNudDB0T05kaDhlajhiTkpBYzZwTGVETVkzMFJZeWF5TjBCOVV1UTNOQWFlelJSclozUUY4WUstcDIzdVZoajFkdUlaUmFIUEJtWEZwd3JLN01hU01SNDZCZzJqT1E?oc=5",
+      "publiziert": "2026-12-14T14:19:48+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/fdp-winterthur-land-martin-huber-fuehrt-liste-fuer-2027-an-235548838286",
+      "ausschnitt": "… und Hürden für die Anliegen der Bevölkerung zu senken. Angeführt wird die Liste von Martin Huber aus Neftenbach. Er ist bereits im Kantonsrat und kandidiert gleichzeitig auch für den Regierungsrat. Huber ist Landwirt und vertritt …",
+      "ausschnitt_name": [
+       86,
+       98
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ],
+    "ohne_kontext": [
+     {
+      "titel": "Bedarfsorientierte Dienstplanung für die Polizei: Neue „Dienstzeitregelung-27“ ist einsatzbereit - BKF TV",
+      "quelle": "BKF TV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNnRpYTdvdWZ2cVdZcENrZEhqdl9PdHo5NHBQdy1PVnZEX1BOdHFxR3FvZVNGc04yMTJRMWFjMUFsYUlZbHF6Mm9vMlRPNGYxVnh0QjRjVFI4NXNPS2hvZ2NOWU1qZ1RKMnhPSWtDM2llSE85WjQ5OFMtbk5IcGZKMlRNanhLYk15WmtzRVA0clpaNGRpLU1oc1ZOdFltT0U5TG9sRjRaaXU1WENSS21Hd3UwVk1XV0tvd1dUc2NFT2Y?oc=5",
+      "publiziert": "2026-12-14T13:00:15+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://bkftv.at/2026/12/14/bedarfsorientierte-dienstplanung-fuer-die-polizei-neue-dienstzeitregelung-27-ist-einsatzbereit/",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "\"Schwachsinn!\": Trotz Award kassiert Adriana Kritik - weekend.at",
+      "quelle": "weekend.at",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQeFhRRzJSMXhKeW4yODZ0N20zelBUQ3NKVWo2VWVMV1RQT0h6d1VySE5XTjNxcVdyOFloWm5EYnpuTVNNbkwxUnpybmJmZTh5RUFDdDVSMVVTYkdTbVVfNk0wSlczbFJka2I3Wlp0V1k1S2NRRHhrRTFLcw?oc=5",
+      "publiziert": "2026-12-14T13:33:48+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.weekend.at/promitalk/adriana-top-mountains-award-musikvideo",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3500.0,
+    "ausgaben_max": 5088.0,
+    "impressionen_min": 1975100.0,
+    "impressionen_max": 2265988.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8553,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-15T02:26:19+01:00",
+ "config_version": 2
+}
