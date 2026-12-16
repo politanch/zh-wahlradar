@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 4,
+    "artikel": 5,
     "schlagzeilen": [
      {
       "titel": "Sportpreis für Zürcher Silvesterlauf - Züriunterland24",
@@ -107,9 +107,28 @@
       "eigener_text": "voll",
       "haupttext": "name_gefunden",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "SP nominiert Kandidatinnen für Zürcher Regierungsratswahlen - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUHdzWHVHbWJPZ291MWtNYmZMRmFSZ1kzSXZMQnJZV1lBZFVQblVLaGZJNkJlQi1taE81WU91cWlyYVJGcTEtbU5rbEh6Z2dvTTdRVG5vZklMT3JFMmZ4X2ZqOTIwemY1TXdiWE82Q0FoOG9JcEJ0RWRXRVVaVjRqdXFsb19BZ1QzU1YyM1FUMmx1UUhvTWU5RHNVUS1TaGctOTNxc0lzYw?oc=5",
+      "publiziert": "2026-12-14T08:00:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/sp/870186580-sp-nominiert-kandidatinnen-fuer-zuercher-regierungsratswahlen",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… Graf soll für ihre Partei den Sitz zurückerobern, den die SP durch den Parteiaustritt von Mario Fehr im Juni 2021 verloren hat. Ob Fehr erneut zur Wahl antritt, ist noch nicht bekannt. Die 53-jährige Priska Seiler Graf sitzt seit 2015 …",
+      "ausschnitt_name": [
+       92,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
      }
     ],
-    "treffer": 6
+    "treffer": 7
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -199,7 +218,7 @@
     "impressionen_min": 4000.0,
     "impressionen_max": 4999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6869,
+    "anteil_zh": 0.687,
     "anzeigen": []
    }
   },
@@ -210,7 +229,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "«Diffuse Argumente»: Die Zürcher Linke wittert im Ständemehr-Streit Wahlkalkül - Tages-Anzeiger",
@@ -222,6 +241,25 @@
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
       "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "SP nominiert Kandidatinnen für Zürcher Regierungsratswahlen - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUHdzWHVHbWJPZ291MWtNYmZMRmFSZ1kzSXZMQnJZV1lBZFVQblVLaGZJNkJlQi1taE81WU91cWlyYVJGcTEtbU5rbEh6Z2dvTTdRVG5vZklMT3JFMmZ4X2ZqOTIwemY1TXdiWE82Q0FoOG9JcEJ0RWRXRVVaVjRqdXFsb19BZ1QzU1YyM1FUMmx1UUhvTWU5RHNVUS1TaGctOTNxc0lzYw?oc=5",
+      "publiziert": "2026-12-14T08:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/sp/870186580-sp-nominiert-kandidatinnen-fuer-zuercher-regierungsratswahlen",
+      "ausschnitt": "… Zürich wird mit ihrer bisherigen Regierungsrätin Jacqueline Fehr und Nationalrätin Priska Seiler Graf zu den Regierungsratswahlen 2023 antreten. Seiler Graf soll für die Sozialdemokraten einen zweiten Sitz im Regierungsrat …",
+      "ausschnitt_name": [
+       85,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
       "kreuz_geprueft": 2
      }
     ]
@@ -312,8 +350,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2792.0,
-    "impressionen_min": 220000.0,
-    "impressionen_max": 264992.0,
+    "impressionen_min": 221000.0,
+    "impressionen_max": 265992.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9048,
     "anzeigen": []
@@ -368,10 +406,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1900.0,
     "ausgaben_max": 2494.0,
-    "impressionen_min": 636000.0,
-    "impressionen_max": 796994.0,
+    "impressionen_min": 686000.0,
+    "impressionen_max": 846994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6625,
+    "anteil_zh": 0.6626,
     "anzeigen": []
    }
   },
@@ -460,7 +498,7 @@
     "impressionen_min": 4000.0,
     "impressionen_max": 4999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6869,
+    "anteil_zh": 0.687,
     "anzeigen": []
    }
   },
@@ -540,7 +578,7 @@
       "grund": "phrasensuche",
       "artikel_url": "https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/wahlen-2027-im-kanton-luzern-alle-nominationen-im-ticker-ld.4265208",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Deutsche Wettanbieter mit Sportwetten Lizenz [current-year] - Wettfreunde",
@@ -568,10 +606,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 3600.0,
     "ausgaben_max": 5188.0,
-    "impressionen_min": 2035100.0,
-    "impressionen_max": 2355988.0,
+    "impressionen_min": 2045100.0,
+    "impressionen_max": 2365988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8556,
+    "anteil_zh": 0.8558,
     "anzeigen": []
    }
   },
@@ -684,6 +722,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-16T18:05:51+01:00",
+ "aktualisiert": "2026-12-16T22:55:47+01:00",
  "config_version": 2
 }
