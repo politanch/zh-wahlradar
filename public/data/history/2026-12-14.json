@@ -61,8 +61,22 @@
       "artikel_url": "https://www.20min.ch/story/kontrollschild-auktion-ich-idiot-rapper-droht-rekord-rechnung-fuer-zh-7-103685560",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Rapper Malik bot 302'000 Franken für «ZH 7» – und hoffte, überboten zu werden - 20 Minuten",
+      "quelle": "20 Minuten",
+      "quelle_url": "https://www.20min.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclBTb3hZVHUzalhaZTBqWHA1ZzF2MDBKMmZxUFdUYmUwSDlFS2Jqdm5pV3IxRm5LeUVEWE1vZUdzR2p3aFpybE1KbDBUd1FDNnFlQlc4ZkU3bTd6ZzVqSEJNQkpNalZiRU81QXBlczBMeWlUUzUzOTZtTTR0VXRVcnlwaVpzUEhFOURSc3prOXpuSVFqYjZFOEYteXVtR2xQNmFFWlZGUUtCSDE3?oc=5",
+      "publiziert": "2026-12-14T20:03:03+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.20min.ch/story/kontrollschild-auktion-ich-idiot-rapper-droht-rekord-rechnung-fuer-zh-7-103685560",
+      "ausschnitt_status": "nicht_im_text",
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
      }
-    ]
+    ],
+    "treffer": 4
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -149,10 +163,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "impressionen_min": 3500.0,
+    "impressionen_max": 4499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6867,
+    "anteil_zh": 0.6874,
     "anzeigen": []
    }
   },
@@ -324,7 +338,7 @@
     "impressionen_min": 636000.0,
     "impressionen_max": 796994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6625,
+    "anteil_zh": 0.6623,
     "anzeigen": []
    }
   },
@@ -335,7 +349,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Bundesrat sucht zusätzliche Landwirtschaftsflächen für die Versorgung - Walliser Zeitung",
@@ -390,19 +404,30 @@
       "haupttext": "nur_nebenbei",
       "zaehlt": false,
       "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "«Diffuse Argumente»: Die Zürcher Linke wittert im Ständemehr-Streit Wahlkalkül - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVRKb1FhdVRTek1ralh1ekVLMHJRNVRtdDd6S1RlNzAtVEJwYUFpN2ZUcnNwb2RNUjhoUGZhMFpjNHJGMU1OZlNoUWg2RW9KaHl0ZDhrOThGaUZVQS1TVy1TRUNvcUVaVHJOWWJSSWlKUEVqMTZlblZiQTZwYktDQzVYQVVDYjFpNVR2cXEyY29TTGlhaWpNNy1HR05xQ1RaU2x3Mk9n?oc=5",
+      "publiziert": "2026-12-14T15:08:08+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
+      "ausschnitt_status": "nicht_im_text"
      }
     ],
-    "treffer": 3
+    "treffer": 4
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 3000.0,
-    "impressionen_max": 3999.0,
+    "impressionen_min": 3500.0,
+    "impressionen_max": 4499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6867,
+    "anteil_zh": 0.6874,
     "anzeigen": []
    }
   },
@@ -477,12 +502,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3500.0,
-    "ausgaben_max": 5088.0,
-    "impressionen_min": 1980100.0,
-    "impressionen_max": 2275988.0,
+    "ausgaben_min": 3600.0,
+    "ausgaben_max": 5188.0,
+    "impressionen_min": 2015100.0,
+    "impressionen_max": 2335988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8555,
+    "anteil_zh": 0.8554,
     "anzeigen": []
    }
   },
@@ -595,6 +620,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-15T11:59:20+01:00",
+ "aktualisiert": "2026-12-16T03:14:22+01:00",
  "config_version": 2
 }

@@ -1,0 +1,550 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-15",
+ "erstellt": "2026-12-16T03:14:22+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Islamistischer Terror im Fokus: Mario Fehr über Sicherheit und Religion - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYzRsX2NhaW1nUnJWM1BWVndWT0VaZ3NKektOV3dnaDBXUl81SnhNakx5NWFjY2U4RTF3ZlVJQ194U2l3eFNrRU10LXFZZU9WY1AyWVM5UFgwWlMyU2dIZkxPNnllUlNaQ0hyS1hPemZFY2Q0V2hMV0pSdUdCN0h3V09RVmIyaEVRLWVxV3B3SG5ybXl0RkpLdWVzVVlzWm1BQnZub3V4X1JNUUZZazVFVU9lQzc5TjREWk9IbUI2bm03M25GZTQxUHY4Ym11SUtabTNCRkZBYUtSTERyclozLXliZ3dWRnBFd1hSelJSN3Q0ZENzbEh6eWRIVUlSaFBSaER0b3k4azllUVh1bU12OE5n?oc=5",
+      "publiziert": "2026-12-15T04:00:00+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/mario-fehr-wenn-wir-weihnachtsmaerkte-befestigen-muessen-dann-nicht-wegen-juden-christen-oder-buddhisten-sondern-wegen-islamistischer-terroristen-ld.10088982",
+      "ausschnitt": "Mario Fehr polarisiert. Für die einen ist der Zürcher Sicherheitsdirektor ein Hardliner, für andere der verkörperte gesunde Menschenverstand. Was treibt den Parteilosen nach vierzig Jahren in der Politik noch an? Zusammenfassung Teilen …",
+      "ausschnitt_name": [
+       0,
+       10
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Sportpreis für Zürcher Silvesterlauf - Zürioberland24: News vom Zürcher Oberland",
+      "quelle": "Zürioberland24: News vom Zürcher Oberland",
+      "quelle_url": "https://zuerioberland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2xiYnpFWkxoRU9DV2N5WW01OHNacHFaN0FpS0dnQ1pwS3QyMjAwUTBCNjlVNHRQVEdxUngxRUIxUXpLZFV3Uld4aDFxMzNFZllMQ2xFbzVLcFg0OWFIZ1FEU3hnSDJVR2RRY0Y5YWpfRFZzZ1l0YVhlMlVrZWFWU2pnZXlmS3dj?oc=5",
+      "publiziert": "2026-12-15T03:38:41+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerioberland24.ch/articles/425935-sportpreis-fuer-zuercher-silvesterlauf",
+      "ausschnitt": "Regierungsrat Mario Fehr hat am Sonntag, 13. Dezember, dem Verein Zürcher Silvesterlauf TV Unterstrass den mit 20'000 Franken dotierten Sportpreis des Kantons Zürich überreicht. Wie die kantonale Sicherheitsdirektion mitteilt, würdigt sie …",
+      "ausschnitt_name": [
+       14,
+       24
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "SP-Präsi warnt Vorstands-Kollege: Schweig – 1 Jahr lang - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE5uTWxMQV85ampEZ0ItY01WX2NtWjhITmM0alBMUFFRbW9VWllQekM4aUtDaXd5bklNTDgzWHROb3NadndMXzBoSHozTUVkNUoycXFTWkJCR0d1V2hJTHp4SE1RbWRuT3RCbnFUZHBETE5Rdm9MNEJXaF9zRG40SzMtdVlGRS0wLWEwNw?oc=5",
+      "publiziert": "2026-12-15T20:37:24+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/sp-praesi-warnt-kollege-schweig-1-jahr-lang/",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… Job machen will. Daniel Jositsch erging es vor ein paar Monaten gleich: Weg mit ihm. Mario Fehr, der Regierungsrat, verliess schon vor einiger Zeit die Partei. Ebenso Hartmuth Attenhofer, der einstige Statthalter der Stadt Zürich. …",
+      "ausschnitt_name": [
+       87,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3500.0,
+    "impressionen_max": 4499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6874,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Verschonte Hochschulen, zwei Babys und eine heimliche Siegerin: Zürichs Budget ist unter Dach - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOek43NllMek43UF9vcWlZdDRycHBMTDRXNV9mQXZ0V1RXYkRlTFl5NVQyekpEOEJuZHpPMy1rN3JhQ2JLS2M3cjZQWVFEMlVfRG1rVDFaOXFIdFFXVWtReHgxTGNkQW9rMWRVdlg4dUdaU1Njc09aZUZ6MDdlZHA3Ymxhcm5NalhvcDRDSFJTMk9DT19fX2R6MXRpMF9HUUJFNXJ6UA?oc=5",
+      "publiziert": "2026-12-15T04:49:13+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2792.0,
+    "impressionen_min": 220000.0,
+    "impressionen_max": 264992.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9048,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2194.0,
+    "impressionen_min": 636000.0,
+    "impressionen_max": 796994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6623,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Armee muss sparen, kauft Handlampe für 1’100 Fr. - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZEN6a2dfTmRvUXpxU1N6Tml4RmR3Vkw3WGl0TExfNFJFQVFfakl5dEhfeXJjc2ZyNFhCc0NBMzFBWktkczlrMjF2akNBMkVIUVk3cE0zcVp6RFlmaTNSbEdFd0hQYU04OWUyNGtubFF6bFBEOTBmeklwNGNaX3VlMmpzbkZHOXJzOTJsSzhB?oc=5",
+      "publiziert": "2026-12-15T19:50:05+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/armee-muss-sparen-kauft-handlampen-fuer-1100/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "Zollfrei bestellt, an der Haustür abgezockt - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeThhRWFrbm5faFhPNmRCOHdjbzM5SndSMml1aXRkM2NGWTEwZTNuN1h2YmUyenlRSEVvOHJtVmo2Q2JnTkRRZWZkek9VNkxBSXJodEc0ZmpkNlk1T01hcHA3dmZOOURhSDdsblJ3bVRTTXh6dFNyXy1mSDFHa3JRMS1rSXBERHlwOFd3Zg?oc=5",
+      "publiziert": "2026-12-15T20:09:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/zollfrei-bestellt-an-der-haustuer-abgezockt/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "Not Welcome in Miami - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwQzdjUVpJSEE1M1F5SEp0YThORjNMRUt4cEFUTEJZd2V4STRaYlg1eFYzVzg3MFhoT3BFalhIbXBGRzNQNzRvSTFvTG9RRmVWQVU5ZDRfWXlJQll1NWNWMmVfTFFZZG1xLVpvOFpn?oc=5",
+      "publiziert": "2026-12-15T05:56:51+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/not-welcome-in-miami/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "SP-Präsi warnt Vorstands-Kollege: Schweig – 1 Jahr lang - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE5uTWxMQV85ampEZ0ItY01WX2NtWjhITmM0alBMUFFRbW9VWllQekM4aUtDaXd5bklNTDgzWHROb3NadndMXzBoSHozTUVkNUoycXFTWkJCR0d1V2hJTHp4SE1RbWRuT3RCbnFUZHBETE5Rdm9MNEJXaF9zRG40SzMtdVlGRS0wLWEwNw?oc=5",
+      "publiziert": "2026-12-15T20:37:24+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/sp-praesi-warnt-kollege-schweig-1-jahr-lang/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     }
+    ],
+    "treffer": 5
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 3500.0,
+    "impressionen_max": 4499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6874,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Appenzeller des Jahres: Ein Blick ins Archiv der bisherigen Sieger - Appenzeller Zeitung",
+      "quelle": "Appenzeller Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSW9ORzhsU0h6NTlPakhvb3lmZTMxT1MxdnhESUE3XzIxUDlLT0NsZGpiWjhBel9vNVFybmpHLXYzUmdyZ3BTdm9NbnV5dnhXdjRCSkltYWlta2xzbW1XWVhzQmt0cUhLN25NU2RLclh3aXFhTlBON0otMXB1bW5nQnhndEVVb3ZHcVVjYnlLSThMV1VNMEtHS2lvNUhuRTZpMm1DRGhqNVpTUm5yWHFxQmdkUm1CWWxFYVc5T0p5dTlPdw?oc=5",
+      "publiziert": "2026-12-15T04:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.appenzellerzeitung.ch/ostschweiz/appenzellerland/appenzeller-des-jahres-diese-namen-haben-gute-karten-ld.4282932",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Berichte aus der LPD Burgenland - Polizei.gv.at",
+      "quelle": "Polizei.gv.at",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXprcFpVNmtzWEJ2VkxvWFpqb093aHNBNGIzUm9Sc0U5cnlhQVN0TVpwVzJYNTNTZ1BtcWlTZ094RG5odTJyYmlDdHdaM1BKdERfWV9LZUpuZ2phZ0dySWdtejVzd1pkVkFSV1B1R1V1VmxweUNfVFJXQWlMUF9KYmF0dWJvVWM4ZFpUaU9FLTRDNk5mTi1NSi1DcTdpYzNkNEhFRXRqVV9DWUtsUFFvLQ?oc=5",
+      "publiziert": "2026-12-15T06:39:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.polizei.gv.at/bgld/start8256.html?nwid=7a6d566f44696f565637553d&ctrl=3734335266674d385951343d&nwo=0",
+      "ausschnitt": "… bereits bewährten bedarfsorientierten Dienstplanung\", meinte Landespolizeidirektor Martin Huber.Die intensiven Gespräche liefen auf Basis der laufenden Erkenntnisse aus den fünf Probebezirken – Brigittenau (Wien), Gänserndorf …",
+      "ausschnitt_name": [
+       85,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3600.0,
+    "ausgaben_max": 5188.0,
+    "impressionen_min": 2015100.0,
+    "impressionen_max": 2335988.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8554,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 32,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-16T03:14:22+01:00",
+ "config_version": 2
+}
