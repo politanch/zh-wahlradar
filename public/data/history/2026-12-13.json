@@ -102,7 +102,7 @@
     "impressionen_min": 3500.0,
     "impressionen_max": 4499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6867,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -126,7 +126,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4057,
+      "anteil_zh": 0.4043,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -159,7 +159,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.969,
+      "anteil_zh": 0.9691,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -857,7 +857,7 @@
     "impressionen_min": 636000.0,
     "impressionen_max": 796994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6623,
+    "anteil_zh": 0.6624,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -886,7 +886,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9899,
+      "anteil_zh": 0.99,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -923,7 +923,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9911,
+      "anteil_zh": 0.9913,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -962,7 +962,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9895,
+      "anteil_zh": 0.9896,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -1118,7 +1118,7 @@
     "impressionen_min": 3500.0,
     "impressionen_max": 4499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6867,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -1142,7 +1142,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4057,
+      "anteil_zh": 0.4043,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1175,7 +1175,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.969,
+      "anteil_zh": 0.9691,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1210,7 +1210,7 @@
       "grund": "phrasensuche",
       "artikel_url": "https://www.alpin.de/home/lawinenlage/3015/artikel_die_lawinenlage_in_den_alpen.html",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -1244,7 +1244,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.2067,
+      "anteil_zh": 0.2062,
       "ausgaben": {
        "min": 100,
        "max": 199
@@ -1276,7 +1276,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.19,
+      "anteil_zh": 0.1897,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -1950,6 +1950,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-16T03:14:22+01:00",
+ "aktualisiert": "2026-12-16T07:48:05+01:00",
  "config_version": 2
 }

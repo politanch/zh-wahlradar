@@ -74,9 +74,23 @@
       "ausschnitt_status": "nicht_im_text",
       "zaehlt": false,
       "nicht_gezaehlt": "artikel_dublette"
+     },
+     {
+      "titel": "«ZH 7» knackt Rekord – Rapper Malik wird mit 303’000 Franken überboten - 20 Minuten",
+      "quelle": "20 Minuten",
+      "quelle_url": "https://www.20min.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmRmS2JjSVJwMTdrVjdQM3dyUi1iT3ppSVdIZ2lIRVVFS3J5S0cydDExUDdxRTFucDMwQU5Kb0tQY0dXVDVZSm5HQVJTZmhoTXl3UWY1RlBWRXc3OTNSNkZpOUxGUjlmZXdWX3RXRjZ3YkhhNW96SGVNWjFoU3BobHF6ajBsSVB3YmRRQ3owQnZIaTg4aWFTT0R1RzJ2d2VfUDJCMkNxNHh6c0E?oc=5",
+      "publiziert": "2026-12-14T20:03:03+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.20min.ch/story/zh-7-rapper-malik-muss-302-000-franken-zahlen-wenn-niemand-ueberbietet-103685560",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
      }
     ],
-    "treffer": 4
+    "treffer": 5
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -166,7 +180,7 @@
     "impressionen_min": 3500.0,
     "impressionen_max": 4499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6867,
     "anzeigen": []
    }
   },
@@ -338,7 +352,7 @@
     "impressionen_min": 636000.0,
     "impressionen_max": 796994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6623,
+    "anteil_zh": 0.6624,
     "anzeigen": []
    }
   },
@@ -427,7 +441,7 @@
     "impressionen_min": 3500.0,
     "impressionen_max": 4499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6867,
     "anzeigen": []
    }
   },
@@ -620,6 +634,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-16T03:14:22+01:00",
+ "aktualisiert": "2026-12-16T07:48:05+01:00",
  "config_version": 2
 }
