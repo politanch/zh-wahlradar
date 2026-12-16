@@ -99,10 +99,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 3500.0,
-    "impressionen_max": 4499.0,
+    "impressionen_min": 4000.0,
+    "impressionen_max": 4999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6867,
+    "anteil_zh": 0.6869,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -110,7 +110,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-09",
-      "stopp": null,
+      "stopp": "2026-12-16",
       "plattformen": [
        "instagram"
       ],
@@ -126,7 +126,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4043,
+      "anteil_zh": 0.4048,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -159,14 +159,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9691,
+      "anteil_zh": 0.9689,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 5000,
-       "max": 5999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -610,7 +610,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9993,
+      "anteil_zh": 0.9994,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -852,12 +852,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1600.0,
-    "ausgaben_max": 2194.0,
+    "ausgaben_min": 1900.0,
+    "ausgaben_max": 2494.0,
     "impressionen_min": 636000.0,
     "impressionen_max": 796994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6624,
+    "anteil_zh": 0.6625,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -886,10 +886,10 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.99,
+      "anteil_zh": 0.9902,
       "ausgaben": {
-       "min": 400,
-       "max": 499
+       "min": 500,
+       "max": 599
       },
       "impressionen": {
        "min": 200000,
@@ -923,10 +923,10 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9913,
+      "anteil_zh": 0.9915,
       "ausgaben": {
-       "min": 400,
-       "max": 499
+       "min": 500,
+       "max": 599
       },
       "impressionen": {
        "min": 200000,
@@ -962,10 +962,10 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9896,
+      "anteil_zh": 0.9899,
       "ausgaben": {
-       "min": 400,
-       "max": 499
+       "min": 500,
+       "max": 599
       },
       "impressionen": {
        "min": 200000,
@@ -1115,10 +1115,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 3500.0,
-    "impressionen_max": 4499.0,
+    "impressionen_min": 4000.0,
+    "impressionen_max": 4999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6867,
+    "anteil_zh": 0.6869,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -1126,7 +1126,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-09",
-      "stopp": null,
+      "stopp": "2026-12-16",
       "plattformen": [
        "instagram"
       ],
@@ -1142,7 +1142,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.4043,
+      "anteil_zh": 0.4048,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1175,14 +1175,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9691,
+      "anteil_zh": 0.9689,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 5000,
-       "max": 5999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -1219,10 +1219,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 3600.0,
     "ausgaben_max": 5188.0,
-    "impressionen_min": 2015100.0,
-    "impressionen_max": 2335988.0,
+    "impressionen_min": 2035100.0,
+    "impressionen_max": 2355988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8554,
+    "anteil_zh": 0.8556,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -1244,14 +1244,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.2062,
+      "anteil_zh": 0.2096,
       "ausgaben": {
        "min": 100,
        "max": 199
       },
       "impressionen": {
-       "min": 60000,
-       "max": 69999
+       "min": 80000,
+       "max": 89999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1044932894549461"
@@ -1945,11 +1945,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 32,
+   "anzeigen_geliefert": 35,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-16T07:48:05+01:00",
+ "aktualisiert": "2026-12-16T18:05:51+01:00",
  "config_version": 2
 }

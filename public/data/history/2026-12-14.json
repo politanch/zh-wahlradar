@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "Sportpreis für Zürcher Silvesterlauf - Züriunterland24",
@@ -88,9 +88,28 @@
       "kreuz_geprueft": 2,
       "zaehlt": false,
       "nicht_gezaehlt": "artikel_dublette"
+     },
+     {
+      "titel": "Sportpreis für Zürcher Silvesterlauf - Zürioberland24: News vom Zürcher Oberland",
+      "quelle": "Zürioberland24: News vom Zürcher Oberland",
+      "quelle_url": "https://www.zuerioberland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV05FT2hhcnJVOWVia2wtUEpLOEpla2tJNHF1SFNrLVp0Rk12Q0xFNmRPRV9zNDRyazk3Q052amxLME8wbV9OdW5WM3dGeFI3YklmRW5EdVF5dktBRGlTMEZnUmlINjFCZGc0amU4Nmo2NVF0R1IzQkNqaDVXRTgwbFlVZkU0ajJKM1FKRlZn?oc=5",
+      "publiziert": "2026-12-14T12:30:09+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zuerioberland24.ch/articles/425802-sportpreis-fuer-zuercher-silvesterlauf",
+      "ausschnitt": "Regierungsrat Mario Fehr hat am Sonntag dem Verein Zürcher Silvesterlauf TV Unterstrass den kantonalen Sportpreis 2026 übergeben. Wie die Sicherheitsdirektion mitteilt, würdigt der Kanton damit das langjährige Engagement des Vereins für …",
+      "ausschnitt_name": [
+       14,
+       24
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      }
     ],
-    "treffer": 5
+    "treffer": 6
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -177,10 +196,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 3500.0,
-    "impressionen_max": 4499.0,
+    "impressionen_min": 4000.0,
+    "impressionen_max": 4999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6867,
+    "anteil_zh": 0.6869,
     "anzeigen": []
    }
   },
@@ -347,12 +366,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1600.0,
-    "ausgaben_max": 2194.0,
+    "ausgaben_min": 1900.0,
+    "ausgaben_max": 2494.0,
     "impressionen_min": 636000.0,
     "impressionen_max": 796994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6624,
+    "anteil_zh": 0.6625,
     "anzeigen": []
    }
   },
@@ -438,10 +457,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 3500.0,
-    "impressionen_max": 4499.0,
+    "impressionen_min": 4000.0,
+    "impressionen_max": 4999.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6867,
+    "anteil_zh": 0.6869,
     "anzeigen": []
    }
   },
@@ -510,6 +529,37 @@
       "artikel_url": "https://tvheute.at/phoenix-programm/sendung/phoenix-vor-ort-doku_-313820028",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Junge Mitte Stadt Luzern tritt mit eigener Liste an - Luzerner Zeitung",
+      "quelle": "Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOenZ0ZU9pVm5vVnhCS0RVSmdVTFUwWDFpREc4ZmNCM0JVeC01WnIzdjB4UnRhNXhWOXplY3p3Y1RjOUtEeGU4NGhEQmc5WXlqMVQ4bFFSd3haMTJKRm8tWnY2UC10cmFDNlNFRmt2cFhxNzNXSEFaQkJkamE2Q0k2THBDZ2RxZm4xYWNxcEZEdnN6QU9YakVTRFQydXh2YVdRWVBSUlZtQmZfNFJ0VHhzbm44QjBiWWw5M0xhQVIxVU12bDJoNkE?oc=5",
+      "publiziert": "2026-12-14T07:58:14+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/wahlen-2027-im-kanton-luzern-alle-nominationen-im-ticker-ld.4265208",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Deutsche Wettanbieter mit Sportwetten Lizenz [current-year] - Wettfreunde",
+      "quelle": "Wettfreunde",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hajF5eTVQdXFpdW9ycndSbXhuRW9BMHlYaUJHVVJaM0FZZXNxOFVzTnVOY3hEU29uUE1Qd3NtWDB1cUdkcXRTYVozbldtRjdrbXZhZ0J0SkktU1JpT01n?oc=5",
+      "publiziert": "2026-12-14T08:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.wettfreunde.net/deutsche-wettanbieter/",
+      "ausschnitt": "… 0;\" class=\"mce_SELRES_start\"></span> Aktualisiert am 14.12.2026 - 17:44 Uhr Von Martin Huber Sport & Sportwetten-Experte (© IMAGO / ULMER Pressebildagentur) Zahlreiche Wettanbieter sind in Deutschland aktiv, aber sind alle …",
+      "ausschnitt_name": [
+       82,
+       94
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -518,10 +568,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 3600.0,
     "ausgaben_max": 5188.0,
-    "impressionen_min": 2015100.0,
-    "impressionen_max": 2335988.0,
+    "impressionen_min": 2035100.0,
+    "impressionen_max": 2355988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8554,
+    "anteil_zh": 0.8556,
     "anzeigen": []
    }
   },
@@ -629,11 +679,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 32,
+   "anzeigen_geliefert": 35,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-16T07:48:05+01:00",
+ "aktualisiert": "2026-12-16T18:05:51+01:00",
  "config_version": 2
 }
