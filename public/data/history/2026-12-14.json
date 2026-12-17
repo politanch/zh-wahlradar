@@ -215,10 +215,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 4000.0,
-    "impressionen_max": 4999.0,
+    "impressionen_min": 4500.0,
+    "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6875,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -275,14 +275,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.97,
+      "anteil_zh": 0.9703,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 6000,
-       "max": 6999
+       "min": 7000,
+       "max": 7999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -553,8 +553,7 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text"
      }
     ]
    },
@@ -1011,8 +1010,7 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text"
      }
     ]
    },
@@ -1024,7 +1022,7 @@
     "impressionen_min": 786000.0,
     "impressionen_max": 946994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6626,
+    "anteil_zh": 0.6627,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -1053,7 +1051,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9904,
+      "anteil_zh": 0.9905,
       "ausgaben": {
        "min": 500,
        "max": 599
@@ -1090,7 +1088,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9917,
+      "anteil_zh": 0.9918,
       "ausgaben": {
        "min": 500,
        "max": 599
@@ -1129,7 +1127,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9901,
+      "anteil_zh": 0.9902,
       "ausgaben": {
        "min": 500,
        "max": 599
@@ -1319,8 +1317,7 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.tagesanzeiger.ch/bilaterale-iii-zuercher-buergerliche-beim-staendemehr-geteilt-948082214121",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text"
      }
     ],
     "treffer": 4
@@ -1330,10 +1327,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 4000.0,
-    "impressionen_max": 4999.0,
+    "impressionen_min": 4500.0,
+    "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6875,
     "anzeigen": [
      {
       "id": "1631370774929550",
@@ -1390,14 +1387,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.97,
+      "anteil_zh": 0.9703,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 6000,
-       "max": 6999
+       "min": 7000,
+       "max": 7999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
@@ -1512,7 +1509,7 @@
     "impressionen_min": 2055100.0,
     "impressionen_max": 2390988.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8556,
+    "anteil_zh": 0.8555,
     "anzeigen": [
      {
       "id": "1044932894549461",
@@ -1534,7 +1531,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.2088,
+      "anteil_zh": 0.2081,
       "ausgaben": {
        "min": 200,
        "max": 299
@@ -1566,7 +1563,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1899,
+      "anteil_zh": 0.1894,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -2235,11 +2232,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 37,
+   "anzeigen_geliefert": 39,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-17T13:53:50+01:00",
+ "aktualisiert": "2026-12-17T19:38:56+01:00",
  "config_version": 2
 }

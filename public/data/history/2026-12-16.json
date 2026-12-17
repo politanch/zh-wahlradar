@@ -102,7 +102,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/kopftuchverbot-zuercher-svp-plant-volksinitiative-ld.4286109",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "«Keinen Millimeter Boden preisgeben»: An der Delegiertenversammlung der Zürcher SVP will sich die bürgerliche Allianz vor den Kantonswahlen geschlossen zeigen - Le Temps",
@@ -149,10 +149,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 4000.0,
-    "impressionen_max": 4999.0,
+    "impressionen_min": 4500.0,
+    "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6875,
     "anzeigen": []
    }
   },
@@ -207,7 +207,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "«Keinen Millimeter Boden preisgeben»: An der Delegiertenversammlung der Zürcher SVP will sich die bürgerliche Allianz vor den Kantonswahlen geschlossen zeigen - Le Temps",
@@ -260,6 +260,25 @@
       "ausschnitt_name": [
        87,
        106
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Nationalrat sagt nein zum Ständemehr: FDP und Mitte tief gespalten - Die Weltwoche",
+      "quelle": "Die Weltwoche",
+      "quelle_url": "https://weltwoche.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb05UU0VJZG91ejdOZTFhOFhGV2d4VkZ6Z0stNS1XNkRNRHQtYWpVekdEeVJkZ05kc1Rsc28zYkphWktoay05ZVVWV04tNTlqQURnV241Zi0tQXhjZGtTV0pQU1NuQk1xUW05bWdTbFp0QWhXbEZjS1VSTWU4ZVJERnNiamdtLTV3Vkh5VVFVWnJTLVppeEpwUTJ3?oc=5",
+      "publiziert": "2026-12-16T15:34:23+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://weltwoche.ch/daily/nationalrat-sagt-nein-zum-staendemehr-fdp-und-mitte-tief-gespalten/",
+      "ausschnitt": "… Philipp Matthias Bregy, für das Ständemehr. Auch gewichtige Fraktionsvertreter wie Andri Silberschmidt und Daniela Schneeberger beim Freisinn sowie Bauernpräsident Markus Ritter oder der vormalige Mitte-Präsident Gerhard Pfister waren …",
+      "ausschnitt_name": [
+       85,
+       104
       ],
       "ausschnitt_status": "ok",
       "eigener_text": "voll",
@@ -357,7 +376,7 @@
     "impressionen_min": 786000.0,
     "impressionen_max": 946994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6626,
+    "anteil_zh": 0.6627,
     "anzeigen": []
    }
   },
@@ -453,10 +472,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 99.0,
-    "impressionen_min": 4000.0,
-    "impressionen_max": 4999.0,
+    "impressionen_min": 4500.0,
+    "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6874,
+    "anteil_zh": 0.6875,
     "anzeigen": []
    }
   },
@@ -467,7 +486,7 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Watson",
@@ -483,6 +502,25 @@
       "ausschnitt_name": [
        90,
        102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "«Keinen Millimeter Boden preisgeben»: An der Delegiertenversammlung der Zürcher SVP will sich die bürgerliche Allianz vor den Kantonswahlen geschlossen zeigen - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWURsbjVtT3pVZEVQTEZXX0lPRkFRUDlxa2E5c0lZNmsyMDludWpBMjdJS3hFLU9RUndScEpJZmMtTXk3VzlGd29OMTItZHluR1RUNzZXR0V5QlVBWGlIeUkwUWRMbVVBYnF2X3dUQjgzUnlaZjRmWXBTZ2Nva2lqY0pURjFnci1jVzVHd1U5RmxnUTAwWlUyWkpMY29pdjBZNXpISjFfNC1tNDF1RGJ1VG1OdHRFZ0JqSi1NdEtCTXYzelBLNDhvbU5Xd0R4cEhJbmxOMGJXVnVRRFE5TG1QcU4tbUhqNXVwVURFcGd1WHJ1dHZmaTBTMFh4NGIxdXB4dVlSZTh2dTVOejVYMXJRNmFQcFNLRG5oaFVFODdNS3IycXhKSHlvbzlRTV8?oc=5",
+      "publiziert": "2026-12-16T13:37:39+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/keinen-millimeter-boden-preisgeben-an-der-delegiertenversammlung-der-zurcher-svp-will-sich-die-burgerliche-allianz-vor-den-kantonswahlen-geschlossen-zeigen",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… Kandidaten der bürgerlichen Allianz für die Kantonswahlen, die im Saal anwesend sind: Martin Huber (FDP), Andri Silberschmidt (FDP) und Philipp Kutter (Die Mitte). Die Bühne ist bereitet, der Präsident der Zürcher SVP, Domenik …",
+      "ausschnitt_name": [
+       88,
+       100
       ],
       "ausschnitt_status": "ok",
       "eigener_text": "voll",
@@ -509,10 +547,10 @@
     "anzeigen_neu": 3,
     "ausgaben_min": 3700.0,
     "ausgaben_max": 5585.0,
-    "impressionen_min": 2060200.0,
-    "impressionen_max": 2398985.0,
+    "impressionen_min": 2062200.0,
+    "impressionen_max": 2400985.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8845,
+    "anteil_zh": 0.8844,
     "anzeigen": [
      {
       "id": "1709888400712867",
@@ -578,8 +616,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29582666101365393"
@@ -613,8 +651,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 3000,
-       "max": 3999
+       "min": 4000,
+       "max": 4999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1191545766649055"
@@ -726,11 +764,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 37,
+   "anzeigen_geliefert": 39,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-17T13:53:50+01:00",
+ "aktualisiert": "2026-12-17T19:38:56+01:00",
  "config_version": 2
 }
