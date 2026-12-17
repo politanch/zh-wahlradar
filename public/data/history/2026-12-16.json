@@ -1,0 +1,736 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-16",
+ "erstellt": "2026-12-17T13:53:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 53,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«ZH 7» schlägt alle Rekorde - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "quelle_url": "https://www.zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjdrNXdUeF9WRnFybzBwMUpLSnEwWlEtVEljRFJwWEdaUnJuTFluQWFLZlUyZmxIeFhWR0ZIcWNKbU9lTlNZb2M0NlJJRVBxX1h5RC1RNVczb2RqZ2Uya0VkcVJmODRfMm9NeU45bkw1UVUwRGR2bXVvcC1vWWxndnp2N0F3aDhubEZTMHhVVE5YZzNQUFRJOXhNRQ?oc=5",
+      "publiziert": "2026-12-16T18:38:02+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/zh-7-schlaegt-alle-rekorde.html",
+      "ausschnitt": "… hat sich als Glückszahl für die ganze Zürcher Bevölkerung erwiesen», sagt Regierungsrat Mario Fehr, zu dessen Sicherheitsdirektion das Strassenverkehrsamt gehört. «502’000 Franken fliessen direkt in die Staatskasse. Damit ist ‹ZH 7› …",
+      "ausschnitt_name": [
+       90,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 64,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 5,
+    "schlagzeilen": [
+     {
+      "titel": "«Sie ist hübsch. Ich bin Hübscher»: Zürcher SVP setzt im Wahlkampf auf Altherrenhumor - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFA1Y09nU2Y0TjZSZ0hUQk5wNVJNOGt3VDRhVWZPdDZQYWJra3lrQzA1TjZ3UnpzU3p0WGVadlZiTFRHSkl0MFR0YjREZVRKWmVuOEY4WWdNX3FpMmRkdkx5S2ZERzRFVUVpMllxV2puVzVaVXcwQ1lVYnlUX0lMZWlOM0V3dm1iSi1RNmw5YnN3bEtwMWNISldB?oc=5",
+      "publiziert": "2026-12-16T14:33:41+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/svp-zuerich-plakat-sie-ist-huebsch-ich-bin-huebscher-271788437672",
+      "ausschnitt": "… Problem melden Für die Regierungsratswahl 2027 setzt Martin Hübscher auf ein Plakat mit Natalie Rickli – und auf Altherrenhumor. Ein Seitenblick auf Kurioses und Auffälliges im Wahlkampf. Kalauern mit Namen oder mit dem Aussehen ist …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Ricklis Geheim-Plan: Wetzikon-Patienten notverlegen - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjBIRWw0X2xSb1RjY01qZ2JPNHhCOTVIekxEYXk0QUU0b0hsS0wzUDg4UXNzVHl6d09DbUVPSndOdUk5TlMyd2RzOTR6eGhZbnpEbzFKdjB1bEh6UVNiQkplbFBKWUFOcXl1UkV6ZGVVd1huMldfWUR6LTZJOEJxYVo1UlA3UTRBOGtmeURwUXBuTEJQUkFhOFZJRks?oc=5",
+      "publiziert": "2026-12-16T17:22:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/16/ricklis-geheim-plan-alle-wetzikon-patienten-notverlegen/",
+      "ausschnitt": "… habe. Uster wollte schon lange das Spital Wetzikon beerben. Gesundheits-Direktorin Natalie Rickli hat den Weg dafür geebnet. Die SVP-Spitzenfrau in der Kantonalzürcher Regierung nahm Uster vor vier Jahren nach einem Timeout zurück …",
+      "ausschnitt_name": [
+       85,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "SVP Zürich will Kopftuchverbot an Schulen und bei öffentlichen Aufgaben - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHVqSm9pSjhRTXR5NmYwUDUwR1diUWR0RFNpUkhiYVBfXzFNQWlXdlEtYjRBenN1THVHRkRhWWstM2RteDZIeEpPbXlCSDNuUExBMEwwSXFlcVpKcTdXQkdDaWRuaG9RVmw5UjhmbmI4V0xYYzFjV2FKYTJmaXN2WmtWQlI1cGhwMXJuNGU1c1NHV2xhdTliZWZpX3lXb1QybjdLTV9scXRyZUpUdnJQY2NB?oc=5",
+      "publiziert": "2026-12-16T14:03:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/kopftuchverbot-zuercher-svp-plant-volksinitiative-ld.4286109",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "«Keinen Millimeter Boden preisgeben»: An der Delegiertenversammlung der Zürcher SVP will sich die bürgerliche Allianz vor den Kantonswahlen geschlossen zeigen - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWURsbjVtT3pVZEVQTEZXX0lPRkFRUDlxa2E5c0lZNmsyMDludWpBMjdJS3hFLU9RUndScEpJZmMtTXk3VzlGd29OMTItZHluR1RUNzZXR0V5QlVBWGlIeUkwUWRMbVVBYnF2X3dUQjgzUnlaZjRmWXBTZ2Nva2lqY0pURjFnci1jVzVHd1U5RmxnUTAwWlUyWkpMY29pdjBZNXpISjFfNC1tNDF1RGJ1VG1OdHRFZ0JqSi1NdEtCTXYzelBLNDhvbU5Xd0R4cEhJbmxOMGJXVnVRRFE5TG1QcU4tbUhqNXVwVURFcGd1WHJ1dHZmaTBTMFh4NGIxdXB4dVlSZTh2dTVOejVYMXJRNmFQcFNLRG5oaFVFODdNS3IycXhKSHlvbzlRTV8?oc=5",
+      "publiziert": "2026-12-16T13:37:39+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/keinen-millimeter-boden-preisgeben-an-der-delegiertenversammlung-der-zurcher-svp-will-sich-die-burgerliche-allianz-vor-den-kantonswahlen-geschlossen-zeigen",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… die Bühne, und die Gesichter der beiden Regierungsratskandidaten – der bisherigen Natalie Rickli und ihres Mitkandidaten Martin Hübscher, der sich erst noch einen Namen machen will – prangen am Eingang überall. Auf dem Plakat steht …",
+      "ausschnitt_name": [
+       84,
+       98
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0ZuMTFvMk1vbnJvMk1NMHhDX2dPMVVqRENnZlk4N3ZPTW0xdFVlM241eXB6VlFINXBuTmxEMm0zb0hGdmlWZTJremxkemdGcnhTZjlTdWxjdmZQUEU2WDBaeFRCTzFZakZPQWEteXZFdVQ5WlZWQlRmM05xYzNGQ2J2U3l6LTI1N3NkSHJtOEM2RDNtdFpHaXNsRDIxZVpTd1FmSUJmUkR5NHVuVVJUZnVycXNJcEd3T3ZGWFFNRkg?oc=5",
+      "publiziert": "2026-12-16T06:23:35+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/schule-bildung/295300283-zuercher-svp-will-kopftuchverbot-und-keine-glattalbahn-verlaengerung",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… ab. Für die Regierungsratswahlen vom 4. April 2027 treten die beiden SVP-Kandidierenden Natalie Rickli und Martin Hübscher auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 4000.0,
+    "impressionen_max": 4999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6874,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 42,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "«Keinen Millimeter Boden preisgeben»: An der Delegiertenversammlung der Zürcher SVP will sich die bürgerliche Allianz vor den Kantonswahlen geschlossen zeigen - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWURsbjVtT3pVZEVQTEZXX0lPRkFRUDlxa2E5c0lZNmsyMDludWpBMjdJS3hFLU9RUndScEpJZmMtTXk3VzlGd29OMTItZHluR1RUNzZXR0V5QlVBWGlIeUkwUWRMbVVBYnF2X3dUQjgzUnlaZjRmWXBTZ2Nva2lqY0pURjFnci1jVzVHd1U5RmxnUTAwWlUyWkpMY29pdjBZNXpISjFfNC1tNDF1RGJ1VG1OdHRFZ0JqSi1NdEtCTXYzelBLNDhvbU5Xd0R4cEhJbmxOMGJXVnVRRFE5TG1QcU4tbUhqNXVwVURFcGd1WHJ1dHZmaTBTMFh4NGIxdXB4dVlSZTh2dTVOejVYMXJRNmFQcFNLRG5oaFVFODdNS3IycXhKSHlvbzlRTV8?oc=5",
+      "publiziert": "2026-12-16T13:37:39+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/keinen-millimeter-boden-preisgeben-an-der-delegiertenversammlung-der-zurcher-svp-will-sich-die-burgerliche-allianz-vor-den-kantonswahlen-geschlossen-zeigen",
+      "ausschnitt": "… Allianz für die Kantonswahlen, die im Saal anwesend sind: Martin Huber (FDP), Andri Silberschmidt (FDP) und Philipp Kutter (Die Mitte). Die Bühne ist bereitet, der Präsident der Zürcher SVP, Domenik Ledergerber, ergreift das …",
+      "ausschnitt_name": [
+       80,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0ZuMTFvMk1vbnJvMk1NMHhDX2dPMVVqRENnZlk4N3ZPTW0xdFVlM241eXB6VlFINXBuTmxEMm0zb0hGdmlWZTJremxkemdGcnhTZjlTdWxjdmZQUEU2WDBaeFRCTzFZakZPQWEteXZFdVQ5WlZWQlRmM05xYzNGQ2J2U3l6LTI1N3NkSHJtOEM2RDNtdFpHaXNsRDIxZVpTd1FmSUJmUkR5NHVuVVJUZnVycXNJcEd3T3ZGWFFNRkg?oc=5",
+      "publiziert": "2026-12-16T06:23:35+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/schule-bildung/295300283-zuercher-svp-will-kopftuchverbot-und-keine-glattalbahn-verlaengerung",
+      "ausschnitt": "… auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) an. (sda)",
+      "ausschnitt_name": [
+       86,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Le Conseil national rejette la majorité des cantons: PLR et Centre profondément divisés - weltwoche.ch",
+      "quelle": "weltwoche.ch",
+      "quelle_url": "https://weltwoche.ch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT1h0dEZKRnE3dC1Bb1FOa3daMnE2bG5rQlg0R3d4SjFPV1ZlRUZGR2dPenA0LXdDVlVyRTdyQ3Y4TnpMMUVEa2NtbklLeGJrOUFqSXUyd01Ob2RQOW45MUd6TDRUWUJtV0o5WS1XSC1LRzNDNUtDcFJUUXhMVmVIaDg1a2xIek5CZ1g4eF9wR0J0MXZwajNvRHpGaUVkMlNHVm1EN0NmQ2Vyc1RXcmxsRFExODY4ZUw1?oc=5",
+      "publiziert": "2026-12-16T18:19:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://weltwoche.ch/fr/daily/le-conseil-national-rejette-la-majorite-des-cantons-plr-et-centre-profondement-divises/",
+      "ausschnitt": "… en faveur de la majorité des cantons. Des représentants influents des groupes, comme Andri Silberschmidt et Daniela Schneeberger pour les libéraux-radicaux, ainsi que le président de l’Union suisse des paysans Markus Ritter ou l’ancien …",
+      "ausschnitt_name": [
+       87,
+       106
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2693.0,
+    "impressionen_min": 242000.0,
+    "impressionen_max": 285993.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 17,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "«Keinen Millimeter Boden preisgeben»: An der Delegiertenversammlung der Zürcher SVP will sich die bürgerliche Allianz vor den Kantonswahlen geschlossen zeigen - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWURsbjVtT3pVZEVQTEZXX0lPRkFRUDlxa2E5c0lZNmsyMDludWpBMjdJS3hFLU9RUndScEpJZmMtTXk3VzlGd29OMTItZHluR1RUNzZXR0V5QlVBWGlIeUkwUWRMbVVBYnF2X3dUQjgzUnlaZjRmWXBTZ2Nva2lqY0pURjFnci1jVzVHd1U5RmxnUTAwWlUyWkpMY29pdjBZNXpISjFfNC1tNDF1RGJ1VG1OdHRFZ0JqSi1NdEtCTXYzelBLNDhvbU5Xd0R4cEhJbmxOMGJXVnVRRFE5TG1QcU4tbUhqNXVwVURFcGd1WHJ1dHZmaTBTMFh4NGIxdXB4dVlSZTh2dTVOejVYMXJRNmFQcFNLRG5oaFVFODdNS3IycXhKSHlvbzlRTV8?oc=5",
+      "publiziert": "2026-12-16T13:37:39+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/keinen-millimeter-boden-preisgeben-an-der-delegiertenversammlung-der-zurcher-svp-will-sich-die-burgerliche-allianz-vor-den-kantonswahlen-geschlossen-zeigen",
+      "ausschnitt": "… die im Saal anwesend sind: Martin Huber (FDP), Andri Silberschmidt (FDP) und Philipp Kutter (Die Mitte). Die Bühne ist bereitet, der Präsident der Zürcher SVP, Domenik Ledergerber, ergreift das Wort. Der Abend kann beginnen. …",
+      "ausschnitt_name": [
+       79,
+       93
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0ZuMTFvMk1vbnJvMk1NMHhDX2dPMVVqRENnZlk4N3ZPTW0xdFVlM241eXB6VlFINXBuTmxEMm0zb0hGdmlWZTJremxkemdGcnhTZjlTdWxjdmZQUEU2WDBaeFRCTzFZakZPQWEteXZFdVQ5WlZWQlRmM05xYzNGQ2J2U3l6LTI1N3NkSHJtOEM2RDNtdFpHaXNsRDIxZVpTd1FmSUJmUkR5NHVuVVJUZnVycXNJcEd3T3ZGWFFNRkg?oc=5",
+      "publiziert": "2026-12-16T06:23:35+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/schule-bildung/295300283-zuercher-svp-will-kopftuchverbot-und-keine-glattalbahn-verlaengerung",
+      "ausschnitt": "… Rickli und Martin Hübscher auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) an. (sda)",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1900.0,
+    "ausgaben_max": 2494.0,
+    "impressionen_min": 786000.0,
+    "impressionen_max": 946994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6626,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 24,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "«Sie ist hübsch. Ich bin Hübscher»: Zürcher SVP setzt im Wahlkampf auf Altherrenhumor - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFA1Y09nU2Y0TjZSZ0hUQk5wNVJNOGt3VDRhVWZPdDZQYWJra3lrQzA1TjZ3UnpzU3p0WGVadlZiTFRHSkl0MFR0YjREZVRKWmVuOEY4WWdNX3FpMmRkdkx5S2ZERzRFVUVpMllxV2puVzVaVXcwQ1lVYnlUX0lMZWlOM0V3dm1iSi1RNmw5YnN3bEtwMWNISldB?oc=5",
+      "publiziert": "2026-12-16T14:33:41+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/svp-zuerich-plakat-sie-ist-huebsch-ich-bin-huebscher-271788437672",
+      "ausschnitt": "Technisches Problem melden Für die Regierungsratswahl 2027 setzt Martin Hübscher auf ein Plakat mit Natalie Rickli – und auf Altherrenhumor. Ein Seitenblick auf Kurioses und Auffälliges im Wahlkampf. Kalauern mit Namen oder mit dem …",
+      "ausschnitt_name": [
+       65,
+       80
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "«Keinen Millimeter Boden preisgeben»: An der Delegiertenversammlung der Zürcher SVP will sich die bürgerliche Allianz vor den Kantonswahlen geschlossen zeigen - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWURsbjVtT3pVZEVQTEZXX0lPRkFRUDlxa2E5c0lZNmsyMDludWpBMjdJS3hFLU9RUndScEpJZmMtTXk3VzlGd29OMTItZHluR1RUNzZXR0V5QlVBWGlIeUkwUWRMbVVBYnF2X3dUQjgzUnlaZjRmWXBTZ2Nva2lqY0pURjFnci1jVzVHd1U5RmxnUTAwWlUyWkpMY29pdjBZNXpISjFfNC1tNDF1RGJ1VG1OdHRFZ0JqSi1NdEtCTXYzelBLNDhvbU5Xd0R4cEhJbmxOMGJXVnVRRFE5TG1QcU4tbUhqNXVwVURFcGd1WHJ1dHZmaTBTMFh4NGIxdXB4dVlSZTh2dTVOejVYMXJRNmFQcFNLRG5oaFVFODdNS3IycXhKSHlvbzlRTV8?oc=5",
+      "publiziert": "2026-12-16T13:37:39+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/keinen-millimeter-boden-preisgeben-an-der-delegiertenversammlung-der-zurcher-svp-will-sich-die-burgerliche-allianz-vor-den-kantonswahlen-geschlossen-zeigen",
+      "ausschnitt": "… beiden Regierungsratskandidaten – der bisherigen Natalie Rickli und ihres Mitkandidaten Martin Hübscher, der sich erst noch einen Namen machen will – prangen am Eingang überall. Auf dem Plakat steht in Grossbuchstaben «Sicherheit und …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0ZuMTFvMk1vbnJvMk1NMHhDX2dPMVVqRENnZlk4N3ZPTW0xdFVlM241eXB6VlFINXBuTmxEMm0zb0hGdmlWZTJremxkemdGcnhTZjlTdWxjdmZQUEU2WDBaeFRCTzFZakZPQWEteXZFdVQ5WlZWQlRmM05xYzNGQ2J2U3l6LTI1N3NkSHJtOEM2RDNtdFpHaXNsRDIxZVpTd1FmSUJmUkR5NHVuVVJUZnVycXNJcEd3T3ZGWFFNRkg?oc=5",
+      "publiziert": "2026-12-16T06:23:35+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/schule-bildung/295300283-zuercher-svp-will-kopftuchverbot-und-keine-glattalbahn-verlaengerung",
+      "ausschnitt": "… vom 4. April 2027 treten die beiden SVP-Kandidierenden Natalie Rickli und Martin Hübscher auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) …",
+      "ausschnitt_name": [
+       76,
+       91
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Ricklis Geheim-Plan: Wetzikon-Patienten notverlegen - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjBIRWw0X2xSb1RjY01qZ2JPNHhCOTVIekxEYXk0QUU0b0hsS0wzUDg4UXNzVHl6d09DbUVPSndOdUk5TlMyd2RzOTR6eGhZbnpEbzFKdjB1bEh6UVNiQkplbFBKWUFOcXl1UkV6ZGVVd1huMldfWUR6LTZJOEJxYVo1UlA3UTRBOGtmeURwUXBuTEJQUkFhOFZJRks?oc=5",
+      "publiziert": "2026-12-16T17:22:42+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/16/ricklis-geheim-plan-alle-wetzikon-patienten-notverlegen/",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     }
+    ],
+    "treffer": 4
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 4000.0,
+    "impressionen_max": 4999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6874,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0ZuMTFvMk1vbnJvMk1NMHhDX2dPMVVqRENnZlk4N3ZPTW0xdFVlM241eXB6VlFINXBuTmxEMm0zb0hGdmlWZTJremxkemdGcnhTZjlTdWxjdmZQUEU2WDBaeFRCTzFZakZPQWEteXZFdVQ5WlZWQlRmM05xYzNGQ2J2U3l6LTI1N3NkSHJtOEM2RDNtdFpHaXNsRDIxZVpTd1FmSUJmUkR5NHVuVVJUZnVycXNJcEd3T3ZGWFFNRkg?oc=5",
+      "publiziert": "2026-12-16T06:23:35+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/schule-bildung/295300283-zuercher-svp-will-kopftuchverbot-und-keine-glattalbahn-verlaengerung",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) an. (sda)",
+      "ausschnitt_name": [
+       90,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ],
+    "ohne_kontext": [
+     {
+      "titel": "Zum 100. Geburtstag gab es für Ernst Royer die Ehrenmitgliedschaft - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUtPcE9RdExvYWpESUp6dm9YUDZlMmVZNUQyTGRCdERNaEtGRkJyOFZ6RW40V08yUEV2SVRLbVZVRXlGTGtKVXo4V2M1T3hXZG8zN1VaOFZYckNJZGsxb2ZSR1pjNWhhYTB5ZXhpVENkNENCZmtJYUxLWlpRcTBmQWNLVENnNlp3QndNSnhDUTRINWloMkVSTEhpbnY2RHlIazJ4NkhMaHZ4Q0pwV3c0blBn?oc=5",
+      "publiziert": "2026-12-16T17:09:50+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41554338/zum-100-geburtstag-gab-es-fuer-ernst-royer-die-ehrenmitgliedschaft",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 3,
+    "ausgaben_min": 3700.0,
+    "ausgaben_max": 5585.0,
+    "impressionen_min": 2060200.0,
+    "impressionen_max": 2398985.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8845,
+    "anzeigen": [
+     {
+      "id": "1709888400712867",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-16",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+      "texte": [
+       "Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1709888400712867"
+     },
+     {
+      "id": "29582666101365393",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-16",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+      "texte": [
+       "Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 2000,
+       "max": 2999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29582666101365393"
+     },
+     {
+      "id": "1191545766649055",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-16",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+      "texte": [
+       "Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 3000,
+       "max": 3999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1191545766649055"
+     }
+    ]
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 9,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 37,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-17T13:53:50+01:00",
+ "config_version": 2
+}
