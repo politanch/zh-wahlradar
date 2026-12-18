@@ -1,0 +1,866 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-17",
+ "erstellt": "2026-12-18T13:33:37+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 225,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 9,
+    "schlagzeilen": [
+     {
+      "titel": "Aktuelles aus dem Asyl- und Flüchtlingsbereich - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "quelle_url": "https://www.zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjAzU2hVNXo2dnRCQkV2b3V2ekcySGtvUHZGRUVad0JFMktwaUVQUmhoZ2VyTFhGMUtXT213OE1jaGxxVWxZN0M0UFduVGtrYzZoX3hFSWpiZDlSZjNLQUxDWlNIQkhFemRuWjltREdDeENqNkgtazRFX2Q0WHJrTTFwTTQ4R1o0THM3VmNzQ183bDk0T3YtQzBvVldsbzRMOTI3WENXSEtENFhIcFdlLUpjTjRrdw?oc=5",
+      "publiziert": "2026-12-17T09:18:22+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/aktuelles-aus-dem-asyl-und-fluechtlingsbereich.html",
+      "ausschnitt": "… Versuchen Sie allgemeinere Stichwörter. Medienmitteilung 17.12.2026 Sicherheitsdirektor Mario Fehr hat zusammen mit dem Chef des Migrationsamtes des Kantons Zürich, Michael Schneeberger, und dem Leiter des Kantonalen Sozialamtes, …",
+      "ausschnitt_name": [
+       90,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Zürcher Regierungsrat Fehr rechnet mit Asylminister Jans ab - Blick",
+      "quelle": "Blick",
+      "quelle_url": "https://www.blick.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjkxQmtXYzk4V3c5LWc5aEpBLWVWWmNVS1NUa0ljWDZUdWh6c1NUSWFLdzhJQnh6NF9Sa3BtdnZ3NHhLdF9fNUVCaWxMQlZ1YVlHZUl3NmJKaFUzZ0pCbnVBUG8zbDJ6S3lQVDhEdUcyN2NXMHpSQWNNa1Fzc0ZnQmRMeTBoemE2RUFPSllR?oc=5",
+      "publiziert": "2026-12-17T10:18:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "«Offensichtliche Unlust»: Mario Fehr geht auf Beat Jans los - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGNqSEk0RE0tMXJyOTJKY3RGZDNxQ1pOeHhLZ216dzdiTFhZTlJ5OGlvYkhhWHlhSHBJdm1hbkI3U2ZRQnNmR3Btd2lIamZ2UkJ6VzNDblBubFlvWVVvUjlOR0JobjFLaEViQWFKWmlBYjh2VG9aOTQxczE2NFVUam11dnJvN2pkWHMtcE1xdk5fTTdiN2hTQTV0VC0tSDFTLUVhYW94REFmUQ?oc=5",
+      "publiziert": "2026-12-17T11:06:59+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/bundesrat/705101019-offensichtliche-unlust-mario-fehr-geht-auf-beat-jans-los",
+      "ausschnitt": "Der Zürcher Sicherheitsdirektor Mario Fehr (parteilos) hat Bundesrat Beat Jans «offensichtliche Unlust» beim Asyldossier vorgeworfen. Der Bund müsse jetzt Massnahmen treffen. Die Gemeinden lobte er hingegen. Er habe vor der …",
+      "ausschnitt_name": [
+       32,
+       42
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Mario Fehr greift Bundesrat Beat Jans scharf an: «Offensichtliche Unlust» in der Asylpolitik - TeleZüri",
+      "quelle": "TeleZüri",
+      "quelle_url": "https://www.telezueri.ch",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbG5RVWNwS3NmcmdPM1BPWDJ6SW5nQjRKT3VXa2NFQnF5Nl9IbDBmMmRGbUhnNndVa3NfQUFLZEd6T0p1OWR3M3o3c1g1UV9jSE9XdUh3NTVLdmN0Mzc4WHJmTFFXREFIR1hTem1Wd3d2amN6M1BWUThfNzh0X21icVVnYw?oc=5",
+      "publiziert": "2026-12-17T17:00:00+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.telezueri.ch/sendungen/zuerinews/play/184666073/segment/194118974",
+      "ausschnitt": "… 2026 Beitrag 2 von 4 ZüriNews Do. 17. Dezember 2026 Der Zürcher Sicherheitsdirektor Mario Fehr übt heftige Kritik an Bundesrat Beat Jans. Fehr wirft dem SP-Magistraten vor, sich bei der Departementsverteilung am liebsten aus dem …",
+      "ausschnitt_name": [
+       86,
+       96
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Mario Fehr wirft Bundesrat Jans «offensichtliche Unlust» vor - SWI swissinfo.ch",
+      "quelle": "SWI swissinfo.ch",
+      "quelle_url": "https://www.swissinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTZCZzA3TThYTWJBcmJkQXlIM1kxTmhHRlNEdHdZNklJVG9nRHB1SWhtS0JOQzZHallHTFJPSkFzbVJzQWdSaTBPQk1TS1FoaFEtNl9WOUdEWWVTSDFUQnBrajJ6WVVtVFVZQUkyVGJVTG1SbWxOTzNFdnhabmEzT0U0OE94bWpkaUFPS09rSTBuSHE2am9YLVpBNzMtX0JHVFhOdw?oc=5",
+      "publiziert": "2026-12-17T12:28:47+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.swissinfo.ch/ger/mario-fehr-wirft-bundesrat-jans-%22offensichtliche-unlust%22-vor/92558441",
+      "ausschnitt": "Der Zürcher Sicherheitsdirektor Mario Fehr (parteilos) hat Bundesrat Beat Jans \"offensichtliche Unlust\" beim Asyldossier vorgeworfen. Der Bund müsse jetzt Massnahmen treffen.",
+      "ausschnitt_name": [
+       32,
+       42
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Zürich: Sicherheitsdirektor Mario Fehr teilt gegen Bundesrat Jans aus - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHNLUzlEazE0eUhpS2c5dE9ra3NUWURkTllld01WUkpSZUJjUjVWWjJTalg5Mll5ZXlJLTNld3pHeWQ3ejJONjg2Y1MzVm94Y2RYb3BZSzNWSC1qYWV0aUgzQURqSWpBMHc4d05maEZlZkFDcFlZYjI3cms0QjZFZV9tX0tRU3pranRZaVdBMUlrdDBGSVR4aQ?oc=5",
+      "publiziert": "2026-12-17T14:45:55+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/zuerich-erste-ukrainer-erhalten-aufenthaltsbewilligung-ld.10095188",
+      "ausschnitt": "NZZ Nachrichten In der App weiterlesen Der Sicherheitsdirektor Mario Fehr teilt gegen Bundesrat Jans aus: Dieser müsse endlich seine «Unlust» über das Asyldossier ablegen. Zusammenfassung Teilen Merken Im Frühjahr 2022 kommt es zu einer …",
+      "ausschnitt_name": [
+       63,
+       73
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Asylquote für Gemeinden sinkt weiter - Zürioberland24: News vom Zürcher Oberland",
+      "quelle": "Zürioberland24: News vom Zürcher Oberland",
+      "quelle_url": "https://zuerioberland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVZ0aVZFNVZxNnFtSFVJRWt5UUthOW82UHQtdkNNN3gyVU9TTWxyT3MyRkdfenFhRFd2ekVoQ0pNYXUtUnpONW5ZZk03QzFoSlc4RHVOWVdLbkNvODlWb29MNFNCT1QxZG01Q3RrRlVINDgtRVNfZlpDTmdCZGRmeXg3LUh0N1E?oc=5",
+      "publiziert": "2026-12-17T16:06:17+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Regensdorf: Diverse Projekte sollen Gebiet nördlich des Bahnhofs aufwerten - Kanton Zürich",
+      "quelle": "Kanton Zürich",
+      "quelle_url": "https://www.zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZU0tVTdMaTNMLTRYMnA0VnhDcmVyR1o4NW16UWJkNzQ2LWZha0R4Um1GWFlQTVpmMkhvSFQzeWx2M2ZkT1hTMzlsdTI5Z2lrdTZMVTQwZURyZTZZTkdxdm9SSXFGczhQQU83aHJoNmpiZHBCVHVSTENWMXdBSC1lVXQ1aWY4SFgzb1ZnX0xIaHdBNGlPckJXMVYyYzZCa0wzY3VHMThkZkR1ai1OdTR4SmphNnRtMGhLZUs0WWlmUnRNdkM1RmNZTlZIaTltWGlwaFI4dzZUYnZEenM?oc=5",
+      "publiziert": "2026-12-17T08:33:03+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/regensdorf-diverse-projekte-sollen-gebiet-noerdlich-des-bahnhofs-aufwerten.html",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Mario Fehr rechnet mit Beat Jans ab - Blick",
+      "quelle": "Blick",
+      "quelle_url": "https://www.blick.ch",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Rczh6NlNINFFLOTZUT3lvNGpvdEVrM3FoLWVRSWJvTS1iWlpaTlFZWXkwdEo2YUJFNkdKV2E5TWxjR1dQUVVZMTZMck9udjhzZlh0amxlbmpOZXI0VmVuRmQ2N3diMDFYSUt2azJYTEYtLVRuaTZaa080eUU?oc=5",
+      "publiziert": "2026-12-17T10:10:50+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.blick.ch/politik/mario-fehr-rechnet-mit-beat-jans-ab/5fbbws4",
+      "ausschnitt": "Der Zürcher Sicherheitsdirektor Mario Fehr sieht im Asylwesen dringenden Handlungsbedarf. Er fordert den Bund auf, offene Gesuche abzubauen und fünf weitere Staaten als sichere Herkunftsländer einzustufen.",
+      "ausschnitt_name": [
+       32,
+       42
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 73,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle": "FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle_url": "https://www.fdp-zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0RhOVd1b0tkbGwtaTVUOW9ienkwSGpEWE5oS0J1Y1h1LW90WU1ER1gwdXNDMXBMa1U5MTdLZkhJYkJ5MlFRZElDelpBOTktVkRmWk5GUUk4dk8tWTg3c25VdlQyNGhHc1JoTXZmckRiRksyNTlfaThERnFPYXVySlNTTTdGSTZmSS1HVWllUHRnd0pEQ0tFWVB0Yw?oc=5",
+      "publiziert": "2026-12-17T08:45:26+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.fdp-zh.ch/aktuelles/news/news-detail/news/die-regierung-ist-dagegen-das-volk-dafuer",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… Zugleich unterstützen wir das ganze Fünferticket von FDP, SVP und der Mitte – also auch Natalie Rickli, Martin Hübscher und Philipp Kutter. Eine bürgerliche Regierung braucht zudem ein Parlament, das Reformen mitträgt. Darum kämpfen wir …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 4600.0,
+    "impressionen_max": 6498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8341,
+    "anzeigen": [
+     {
+      "id": "1862560548271545",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-17",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderu",
+      "texte": [
+       "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderung begrenzen, übermässige Bauvorschriften abbauen und Baubewilligungsverfahren vereinfachen, damit mehr Wohnraum entstehen kann. \n\n🗳️ Wähle am 4. April 2027 SVP, Liste 1, für den Kantonsrat und Natalie Rickli und Martin Hübscher für den Regierungsrat.\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "www.instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9854,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862560548271545"
+     },
+     {
+      "id": "1853951672508041",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-17",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderu",
+      "texte": [
+       "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderung begrenzen, übermässige Bauvorschriften abbauen und Baubewilligungsverfahren vereinfachen, damit mehr Wohnraum entstehen kann. \n\n🗳️ Wähle am 4. April 2027 SVP, Liste 1, für den Kantonsrat und Natalie Rickli und Martin Hübscher für den Regierungsrat.\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9747,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1853951672508041"
+     }
+    ]
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 39,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Comedy@SRF - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFh2WENJUHhXWDUwNXBjeDB1YVZYcEczV2hoUUhBT0ZnRWJHei1IVEZaa3Vva1JlTWdBN3BBYkQzUjVYemJXUkhEakNYLWNVaWltaHpoTW9hNDZ1RXFucEw5ZTNIdEZVVDE5d1RuVmlMd1RnVjFPOXhobzBVZXBpZjFOdmR5cGZS?oc=5",
+      "publiziert": "2026-12-17T17:50:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle": "FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle_url": "https://www.fdp-zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0RhOVd1b0tkbGwtaTVUOW9ienkwSGpEWE5oS0J1Y1h1LW90WU1ER1gwdXNDMXBMa1U5MTdLZkhJYkJ5MlFRZElDelpBOTktVkRmWk5GUUk4dk8tWTg3c25VdlQyNGhHc1JoTXZmckRiRksyNTlfaThERnFPYXVySlNTTTdGSTZmSS1HVWllUHRnd0pEQ0tFWVB0Yw?oc=5",
+      "publiziert": "2026-12-17T08:45:26+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.fdp-zh.ch/aktuelles/news/news-detail/news/die-regierung-ist-dagegen-das-volk-dafuer",
+      "ausschnitt": "… von KMU erschweren. Zur Medienmitteilung zur Wahlumfrage Mit Martin Huber und Andri Silberschmidt haben wir ein Power-Duo für die Regierungsratswahlen. Zugleich unterstützen wir das ganze Fünferticket von FDP, SVP und der Mitte – …",
+      "ausschnitt_name": [
+       80,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "EU-Unterwerfungsvertrag: Nationalrat sagt Ja und will die Kantone ausschalten - Schweizerzeit Verlags AG",
+      "quelle": "Schweizerzeit Verlags AG",
+      "quelle_url": "https://schweizerzeit.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWx4M29zOW5EdEUwQlZ4enhjQlppdmNMS29nNDh6RTdrcFdwRkJOdjFaMUdtZ0N1NGZpbmo4d0dxc3NvWTlhWFItQmQ3TDU5NmRONjVyVWc0MEtQQi1ab0Q3TjBQY3dhT0NSeWJHOHFYbTlJOV9ZMjBzTEJVa2hrUWc3SzhSRHlLNU4zMzFaX284eWVQYkhKbm1Vdi1DMFVNWGI5TA?oc=5",
+      "publiziert": "2026-12-17T14:09:01+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://schweizerzeit.ch/eu-unterwerfungsvertrag-nationalrat-sagt-ja-und-will-die-kantone-ausschalten/",
+      "ausschnitt": "… Ja: Bettina Balmer, Alex Farinelli, Sidney Kamerzin, Christian Lohr, Peter Schilliger, Andri Silberschmidt, Susanne Vincenz-Stauffacher und Priska Wismer-Felder. Vier weitere, die das Ständemehr unterstützt hatten, enthielten sich in der …",
+      "ausschnitt_name": [
+       89,
+       108
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2693.0,
+    "impressionen_min": 243000.0,
+    "impressionen_max": 286993.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 15,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle": "FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle_url": "https://www.fdp-zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0RhOVd1b0tkbGwtaTVUOW9ienkwSGpEWE5oS0J1Y1h1LW90WU1ER1gwdXNDMXBMa1U5MTdLZkhJYkJ5MlFRZElDelpBOTktVkRmWk5GUUk4dk8tWTg3c25VdlQyNGhHc1JoTXZmckRiRksyNTlfaThERnFPYXVySlNTTTdGSTZmSS1HVWllUHRnd0pEQ0tFWVB0Yw?oc=5",
+      "publiziert": "2026-12-17T08:45:26+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.fdp-zh.ch/aktuelles/news/news-detail/news/die-regierung-ist-dagegen-das-volk-dafuer",
+      "ausschnitt": "… Fünferticket von FDP, SVP und der Mitte – also auch Natalie Rickli, Martin Hübscher und Philipp Kutter. Eine bürgerliche Regierung braucht zudem ein Parlament, das Reformen mitträgt. Darum kämpfen wir in jedem Bezirk um zusätzliche …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1900.0,
+    "ausgaben_max": 2494.0,
+    "impressionen_min": 786000.0,
+    "impressionen_max": 946994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6628,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 25,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle": "FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle_url": "https://www.fdp-zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0RhOVd1b0tkbGwtaTVUOW9ienkwSGpEWE5oS0J1Y1h1LW90WU1ER1gwdXNDMXBMa1U5MTdLZkhJYkJ5MlFRZElDelpBOTktVkRmWk5GUUk4dk8tWTg3c25VdlQyNGhHc1JoTXZmckRiRksyNTlfaThERnFPYXVySlNTTTdGSTZmSS1HVWllUHRnd0pEQ0tFWVB0Yw?oc=5",
+      "publiziert": "2026-12-17T08:45:26+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.fdp-zh.ch/aktuelles/news/news-detail/news/die-regierung-ist-dagegen-das-volk-dafuer",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… wir das ganze Fünferticket von FDP, SVP und der Mitte – also auch Natalie Rickli, Martin Hübscher und Philipp Kutter. Eine bürgerliche Regierung braucht zudem ein Parlament, das Reformen mitträgt. Darum kämpfen wir in jedem Bezirk …",
+      "ausschnitt_name": [
+       84,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 4600.0,
+    "impressionen_max": 6498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8341,
+    "anzeigen": [
+     {
+      "id": "1862560548271545",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-17",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderu",
+      "texte": [
+       "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderung begrenzen, übermässige Bauvorschriften abbauen und Baubewilligungsverfahren vereinfachen, damit mehr Wohnraum entstehen kann. \n\n🗳️ Wähle am 4. April 2027 SVP, Liste 1, für den Kantonsrat und Natalie Rickli und Martin Hübscher für den Regierungsrat.\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "www.instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9854,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862560548271545"
+     },
+     {
+      "id": "1853951672508041",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-17",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderu",
+      "texte": [
+       "🏠 Ein Zuhause für Jung und Alt!\n\nJunge Menschen suchen ihre erste eigene Wohnung, Familien brauchen mehr Platz und Senioren möchten eine kleinere Wohnung finden. Doch die Suche nach einem passenden Zuhause kann zur grossen Herausforderung werden. 👨‍👩‍👧‍👦\n\nWir wollen die Zuwanderung begrenzen, übermässige Bauvorschriften abbauen und Baubewilligungsverfahren vereinfachen, damit mehr Wohnraum entstehen kann. \n\n🗳️ Wähle am 4. April 2027 SVP, Liste 1, für den Kantonsrat und Natalie Rickli und Martin Hübscher für den Regierungsrat.\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9747,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1853951672508041"
+     }
+    ]
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle": "FDP.Die Liberalen Zürich - Medienmitteilungen detail",
+      "quelle_url": "https://www.fdp-zh.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0RhOVd1b0tkbGwtaTVUOW9ienkwSGpEWE5oS0J1Y1h1LW90WU1ER1gwdXNDMXBMa1U5MTdLZkhJYkJ5MlFRZElDelpBOTktVkRmWk5GUUk4dk8tWTg3c25VdlQyNGhHc1JoTXZmckRiRksyNTlfaThERnFPYXVySlNTTTdGSTZmSS1HVWllUHRnd0pEQ0tFWVB0Yw?oc=5",
+      "publiziert": "2026-12-17T08:45:26+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.fdp-zh.ch/aktuelles/news/news-detail/news/die-regierung-ist-dagegen-das-volk-dafuer",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… und damit Investitionen von KMU erschweren. Zur Medienmitteilung zur Wahlumfrage Mit Martin Huber und Andri Silberschmidt haben wir ein Power-Duo für die Regierungsratswahlen. Zugleich unterstützen wir das ganze Fünferticket von FDP, …",
+      "ausschnitt_name": [
+       87,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ],
+    "ohne_kontext": [
+     {
+      "titel": "Streit um Gutachten: Schladming überlegt, Bauverfahren an BH abzugeben - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdU9KZHVyRDVibnpOUmZrRTNjcnZ2NFVCdmVQd3d3aTZZbld2bHJ1c2dxTnZ1N3dKNVlEZjBHdVllVnNwMG1TNmdrWmFETmdLR0hEOVBadEJnYmcwcEt5WE5DS3dwbEdJRlRYbmNrbkZnYWRPYmw3b3RCbHM3b3FMQlRpeEJaSUpmaks5OG04QTQxSFBxWW5VbE5KdWVGekI5SUxVRnhXVVpkaEJOSVo2RjcxcVNRZw?oc=5",
+      "publiziert": "2026-12-17T17:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41558032/streit-um-gutachten-schladming-ueberlegt-bauverfahren-an-bh-abzugeben",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Bei Tipico anmelden – so funktioniert die Tipico Registrierung - Wettfreunde",
+      "quelle": "Wettfreunde",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85T0xnTUdBNDNBc0t2T1lOM2piTHREME5PQndVVUw5S1F1UlpCV2FEU1d3UU5BeGo4eE1VNG5DUHNTaXEwOEhCVHpIalA4VXV4VXQ5T0psUHJwMlk4?oc=5",
+      "publiziert": "2026-12-17T16:35:03+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.wettfreunde.net/bei-tipico-anmelden/",
+      "ausschnitt": "… 0;\" class=\"mce_SELRES_start\"></span> Aktualisiert am 17.12.2026 - 14:57 Uhr Von Martin Huber Sport & Sportwetten-Experte Der Zulauf zu Top-Wettanbieter Tipico ist nach wie vor groß. Wir zeigen euch in diesem Beitrag, wie ihr das …",
+      "ausschnitt_name": [
+       82,
+       94
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 8,
+    "anzeigen_neu": 3,
+    "ausgaben_min": 4100.0,
+    "ausgaben_max": 6282.0,
+    "impressionen_min": 2238200.0,
+    "impressionen_max": 2611982.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9034,
+    "anzeigen": [
+     {
+      "id": "1027199199844612",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-17",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+      "texte": [
+       "Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Weniger Papierkram mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1027199199844612"
+     },
+     {
+      "id": "1179676671127548",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-17",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+      "texte": [
+       "Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Steuergeld schützen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 200,
+       "max": 299
+      },
+      "impressionen": {
+       "min": 100000,
+       "max": 124999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1179676671127548"
+     },
+     {
+      "id": "1831939504764667",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-17",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+      "texte": [
+       "Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Sicher leben mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 35000,
+       "max": 39999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1831939504764667"
+     }
+    ]
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 10,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 39,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-18T13:33:37+01:00",
+ "config_version": 2
+}

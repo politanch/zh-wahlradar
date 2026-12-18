@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "«ZH 7» schlägt alle Rekorde - Kanton Zürich",
@@ -30,6 +30,18 @@
       "eigener_text": "voll",
       "haupttext": "name_gefunden",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Mehr als eine halbe Million Franken für ein Nummernschild: «ZH 7» schlägt alle Rekorde - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzJjQnVONkNUb0s4a0hVeWVOcVhsUXREd1NqZEhDR1A4UFpPWldlVnR3VlIwdllpTXYtTkpIUHl5SGpLNkZlSXI0b2piMHlHZlJGTXY2dkhaTGVFLXlFbWc3VWJYLW1XUnY2ZE1DMXowaVdVU0xJWkM0WTgwZE9HOGZ0b2dQZHhZM1A4YkwzUURfZjI5QUJNbHd3ZXlLazNsOXlEbjhUVEg4NHExc09n?oc=5",
+      "publiziert": "2026-12-16T18:40:28+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zh-7-erzielt-502000-franken-an-zuercher-auktion-ld.4286364",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
      }
     ]
    },
@@ -152,7 +164,7 @@
     "impressionen_min": 4500.0,
     "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6875,
+    "anteil_zh": 0.6882,
     "anzeigen": []
    }
   },
@@ -292,8 +304,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 242000.0,
-    "impressionen_max": 285993.0,
+    "impressionen_min": 243000.0,
+    "impressionen_max": 286993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -376,7 +388,7 @@
     "impressionen_min": 786000.0,
     "impressionen_max": 946994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6627,
+    "anteil_zh": 0.6628,
     "anzeigen": []
    }
   },
@@ -387,7 +399,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 5,
     "schlagzeilen": [
      {
       "titel": "«Sie ist hübsch. Ich bin Hübscher»: Zürcher SVP setzt im Wahlkampf auf Altherrenhumor - Tages-Anzeiger",
@@ -463,9 +475,47 @@
       "haupttext": "nur_nebenbei",
       "zaehlt": false,
       "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "Nationalrat entscheidet sich gegen radikales Tierversuchsverbot - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQamxVaVkxTFVzMi1EX3VNaUhLMWJwVlNhMFI1SkMtMXY2ckVVR0Zmb2dzUnl3UWprYXNEdS1nUTltTjBwNjU3Tl9ha3dDSFJiSkdKNmdPQ0ZFc2pwdjU0LVlmWkxNSnI0QlpfWkpfV1VHZkxFSHZITmlKTW9DMGFTRmtMYXAwdw?oc=5",
+      "publiziert": "2026-12-16T14:44:15+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/schweiz/kein-verbot-von-tierversuchen-auf-vorrat-ld.10094090",
+      "ausschnitt": "… Tierversuche, wenn es gleichwertige Alternativen gibt», sagte etwa der SVP-Nationalrat Martin Hübscher. Doch die Fronten waren klar: Mit 159 zu 13 Stimmen bei 11 Enthaltungen empfiehlt der Nationalrat die Initiative zur Ablehnung. …",
+      "ausschnitt_name": [
+       89,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Nationalrat will kein starres und pauschales Tierversuchsverbot - Radio BeO",
+      "quelle": "Radio BeO",
+      "quelle_url": "https://www.radiobeo.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONi0wMFB2OVhLRVVQYkEwXzhvUjFwSmFweWVXcHhOQWc3a2VmT0E5ZlVRWG1LcmFfcUNnTjNlM0lubjEyS3hEMjk0c1MzMW1YeEltLVJ2NkdKOVBjdW42WHlIcjFFWkpxV05VajZIWUxyWWdKdm9GRy1EY2d1MUpPNF9aNVJNT29rMWJ5Zk5ka1BkUQ?oc=5",
+      "publiziert": "2026-12-16T13:48:53+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.radiobeo.ch/nationalrat-will-kein-starres-und-pauschales-tierversuchsverbot/",
+      "ausschnitt": "… sowie Tierärzte und Tierärztinnen müssten lernen, mit lebenden Tieren umzugehen, sagte Martin Hübscher (SVP/ZH). Etwa gehe es ums Klauen schneiden, das Beurteilen von Schlachtvieh, aber auch die Erprobung neuer Fütterungsmethoden, um …",
+      "ausschnitt_name": [
+       89,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      }
     ],
-    "treffer": 4
+    "treffer": 6
    },
    "meta_ads": {
     "anzeigen_aktiv": 2,
@@ -475,7 +525,7 @@
     "impressionen_min": 4500.0,
     "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6875,
+    "anteil_zh": 0.6882,
     "anzeigen": []
    }
   },
@@ -545,12 +595,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 3,
-    "ausgaben_min": 3700.0,
-    "ausgaben_max": 5585.0,
-    "impressionen_min": 2062200.0,
-    "impressionen_max": 2400985.0,
+    "ausgaben_min": 3800.0,
+    "ausgaben_max": 5685.0,
+    "impressionen_min": 2093200.0,
+    "impressionen_max": 2431985.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8844,
+    "anteil_zh": 0.884,
     "anzeigen": [
      {
       "id": "1709888400712867",
@@ -616,8 +666,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 3000,
-       "max": 3999
+       "min": 7000,
+       "max": 7999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29582666101365393"
@@ -651,8 +701,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1191545766649055"
@@ -769,6 +819,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-17T19:38:56+01:00",
+ "aktualisiert": "2026-12-18T13:33:37+01:00",
  "config_version": 2
 }
