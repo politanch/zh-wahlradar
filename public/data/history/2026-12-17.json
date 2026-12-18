@@ -39,8 +39,16 @@
       "publiziert": "2026-12-17T10:18:00+00:00",
       "grund": "phrasensuche",
       "kanal": "google_news",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.blick.ch/politik/mario-fehr-rechnet-mit-asylminister-beat-jans-ab/wfwvh2m",
+      "ausschnitt": "Wenn der Advent kommt, kommt auch Mario Fehr (68). Jeden Dezember zieht der parteilose Zürcher Regierungsrat Bilanz zum Asylsystem. Eine Frohbotschaft hat der Ex-SP-Mann trotz Advent allerdings nie. Im Gegenteil. Regelmässig werden …",
+      "ausschnitt_name": [
+       34,
+       44
+      ],
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      },
      {
       "titel": "«Offensichtliche Unlust»: Mario Fehr geht auf Beat Jans los - Watson",
@@ -126,8 +134,16 @@
       "publiziert": "2026-12-17T16:06:17+00:00",
       "grund": "phrasensuche",
       "kanal": "google_news",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://zuerioberland24.ch/articles/426566-asylquote-fuer-gemeinden-sinkt-weiter",
+      "ausschnitt": "Der Zürcher Sicherheitsdirektor Mario Fehr hat am Donnerstag gemeinsam mit Michael Schneeberger, Chef des kantonalen Migrationsamts, und Rainer Linsbauer, Leiter des Kantonalen Sozialamts, über die aktuelle Lage im Asyl- und …",
+      "ausschnitt_name": [
+       32,
+       42
+      ],
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      },
      {
       "titel": "Regensdorf: Diverse Projekte sollen Gebiet nördlich des Bahnhofs aufwerten - Kanton Zürich",
@@ -212,7 +228,7 @@
     "impressionen_min": 4600.0,
     "impressionen_max": 6498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8341,
+    "anteil_zh": 0.835,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -236,7 +252,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9854,
+      "anteil_zh": 0.9895,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -269,7 +285,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9747,
+      "anteil_zh": 0.9742,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -335,7 +351,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Comedy@SRF - SRF",
@@ -345,8 +361,13 @@
       "publiziert": "2026-12-17T17:50:00+00:00",
       "grund": "phrasensuche",
       "kanal": "google_news",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text",
+      "artikel_url": "https://www.srf.ch/play/tv/-/video/apigee?id=738b1eb2-2aad-4b5c-8e6c-818a5d0c3311",
+      "kreuz_geprueft": 2,
+      "video_urn": "urn:srf:video:738b1eb2-2aad-4b5c-8e6c-818a5d0c3311",
+      "untertitel": "keine",
+      "zaehlt": false,
+      "nicht_gezaehlt": "keine_untertitel"
      },
      {
       "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
@@ -386,7 +407,8 @@
       "haupttext": "name_gefunden",
       "kreuz_geprueft": 2
      }
-    ]
+    ],
+    "treffer": 3
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,
@@ -501,7 +523,7 @@
     "impressionen_min": 4600.0,
     "impressionen_max": 6498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8341,
+    "anteil_zh": 0.835,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -525,7 +547,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9854,
+      "anteil_zh": 0.9895,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -558,7 +580,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9747,
+      "anteil_zh": 0.9742,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -633,18 +655,30 @@
       "eigener_text": false,
       "haupttext": "nur_nebenbei",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Christkind als Geschenkbringer: Bub, Mädchen oder doch non-binär? - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXJLLU9SS3Z2YjJYN0RaX3puUFFmLXB1YW9xZVJTalotRGlUM3BvSml4M2d6M1AzOXJTdXItellnU09aQXNJQ2FyS1RDNEFmOVpiTVpyTngxekZFWEJkcmNFczZYRl93T3U0bUk3UkpTelM2b1BWVkJlNmFkeHFDbkx0ZXFmUEZoMjE5cGN4OEF5VEtkMVI2MTRuWEs1ZVlLYl80aXRB?oc=5",
+      "publiziert": "2026-12-17T10:54:09+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41558542/der-die-oder-das-ist-das-christkind-eigentlich-non-binaer",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
      }
     ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 3,
-    "ausgaben_min": 4100.0,
-    "ausgaben_max": 6282.0,
-    "impressionen_min": 2238200.0,
-    "impressionen_max": 2611982.0,
+    "ausgaben_min": 4300.0,
+    "ausgaben_max": 6482.0,
+    "impressionen_min": 2354200.0,
+    "impressionen_max": 2732982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9034,
+    "anteil_zh": 0.9033,
     "anzeigen": [
      {
       "id": "1027199199844612",
@@ -704,12 +738,12 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 200,
-       "max": 299
+       "min": 300,
+       "max": 399
       },
       "impressionen": {
-       "min": 100000,
-       "max": 124999
+       "min": 125000,
+       "max": 149999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1179676671127548"
@@ -743,8 +777,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 35000,
-       "max": 39999
+       "min": 50000,
+       "max": 59999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1831939504764667"
@@ -856,11 +890,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 39,
+   "anzeigen_geliefert": 41,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-18T13:33:37+01:00",
+ "aktualisiert": "2026-12-18T19:23:57+01:00",
  "config_version": 2
 }

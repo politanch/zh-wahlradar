@@ -41,7 +41,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zh-7-erzielt-502000-franken-an-zuercher-auktion-ld.4286364",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -164,7 +164,7 @@
     "impressionen_min": 4500.0,
     "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6882,
+    "anteil_zh": 0.6881,
     "anzeigen": []
    }
   },
@@ -374,9 +374,10 @@
        89,
        103
       ],
-      "ausschnitt_status": "ok",
+      "ausschnitt_status": "nicht_erreichbar",
       "eigener_text": "voll",
-      "haupttext": "name_gefunden"
+      "haupttext": "name_gefunden",
+      "ausschnitt_versuche": 1
      }
     ]
    },
@@ -451,9 +452,10 @@
        76,
        91
       ],
-      "ausschnitt_status": "ok",
+      "ausschnitt_status": "nicht_erreichbar",
       "eigener_text": "voll",
-      "haupttext": "name_gefunden"
+      "haupttext": "name_gefunden",
+      "ausschnitt_versuche": 1
      },
      {
       "titel": "Ricklis Geheim-Plan: Wetzikon-Patienten notverlegen - Inside Paradeplatz",
@@ -525,7 +527,7 @@
     "impressionen_min": 4500.0,
     "impressionen_max": 5499.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6882,
+    "anteil_zh": 0.6881,
     "anzeigen": []
    }
   },
@@ -595,10 +597,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 3,
-    "ausgaben_min": 3800.0,
-    "ausgaben_max": 5685.0,
-    "impressionen_min": 2093200.0,
-    "impressionen_max": 2431985.0,
+    "ausgaben_min": 3900.0,
+    "ausgaben_max": 5785.0,
+    "impressionen_min": 2169200.0,
+    "impressionen_max": 2507985.0,
     "waehrung": "CHF",
     "anteil_zh": 0.884,
     "anzeigen": [
@@ -666,8 +668,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 7000,
-       "max": 7999
+       "min": 8000,
+       "max": 8999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29582666101365393"
@@ -814,11 +816,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 39,
+   "anzeigen_geliefert": 41,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-18T13:33:37+01:00",
+ "aktualisiert": "2026-12-18T19:23:57+01:00",
  "config_version": 2
 }
