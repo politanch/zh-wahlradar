@@ -228,7 +228,7 @@
     "impressionen_min": 5550.0,
     "impressionen_max": 7498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8342,
+    "anteil_zh": 0.8332,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -252,7 +252,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9913,
+      "anteil_zh": 0.9881,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -285,7 +285,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9705,
+      "anteil_zh": 0.9695,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -542,7 +542,7 @@
     "impressionen_min": 5550.0,
     "impressionen_max": 7498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8342,
+    "anteil_zh": 0.8332,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -566,7 +566,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9913,
+      "anteil_zh": 0.9881,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -599,7 +599,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9705,
+      "anteil_zh": 0.9695,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -704,12 +704,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 3,
-    "ausgaben_min": 4500.0,
-    "ausgaben_max": 6682.0,
-    "impressionen_min": 2451200.0,
-    "impressionen_max": 2833982.0,
+    "ausgaben_min": 4600.0,
+    "ausgaben_max": 6782.0,
+    "impressionen_min": 2491200.0,
+    "impressionen_max": 2898982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9033,
+    "anteil_zh": 0.9032,
     "anzeigen": [
      {
       "id": "1027199199844612",
@@ -739,8 +739,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 20000,
-       "max": 24999
+       "min": 25000,
+       "max": 29999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1027199199844612"
@@ -773,8 +773,8 @@
        "max": 599
       },
       "impressionen": {
-       "min": 175000,
-       "max": 199999
+       "min": 200000,
+       "max": 249999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1179676671127548"
@@ -804,12 +804,12 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 100,
-       "max": 199
+       "min": 200,
+       "max": 299
       },
       "impressionen": {
-       "min": 60000,
-       "max": 69999
+       "min": 70000,
+       "max": 79999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1831939504764667"
@@ -926,6 +926,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-19T12:55:24+01:00",
+ "aktualisiert": "2026-12-19T18:54:40+01:00",
  "config_version": 2
 }

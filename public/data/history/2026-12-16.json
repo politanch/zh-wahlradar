@@ -218,7 +218,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-09",
-      "stopp": null,
+      "stopp": "2026-12-19",
       "plattformen": [
        "facebook",
        "instagram"
@@ -1042,7 +1042,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9908,
+      "anteil_zh": 0.9909,
       "ausgaben": {
        "min": 600,
        "max": 699
@@ -1079,7 +1079,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9922,
+      "anteil_zh": 0.9923,
       "ausgaben": {
        "min": 600,
        "max": 699
@@ -1118,7 +1118,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9907,
+      "anteil_zh": 0.9908,
       "ausgaben": {
        "min": 600,
        "max": 699
@@ -1411,7 +1411,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-09",
-      "stopp": null,
+      "stopp": "2026-12-19",
       "plattformen": [
        "facebook",
        "instagram"
@@ -1512,7 +1512,7 @@
     "impressionen_min": 2196200.0,
     "impressionen_max": 2538985.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8839,
+    "anteil_zh": 0.8838,
     "anzeigen": [
      {
       "id": "1709888400712867",
@@ -1639,7 +1639,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.201,
+      "anteil_zh": 0.1988,
       "ausgaben": {
        "min": 300,
        "max": 399
@@ -1671,7 +1671,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1894,
+      "anteil_zh": 0.1902,
       "ausgaben": {
        "min": 500,
        "max": 599
@@ -2345,6 +2345,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-19T12:55:24+01:00",
+ "aktualisiert": "2026-12-19T18:54:40+01:00",
  "config_version": 2
 }
