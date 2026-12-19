@@ -225,10 +225,10 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 4600.0,
-    "impressionen_max": 6498.0,
+    "impressionen_min": 5550.0,
+    "impressionen_max": 7498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.835,
+    "anteil_zh": 0.8342,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -252,7 +252,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9895,
+      "anteil_zh": 0.9913,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -285,14 +285,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9742,
+      "anteil_zh": 0.9705,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 100,
-       "max": 999
+       "min": 1000,
+       "max": 1999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1853951672508041"
@@ -476,12 +476,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1900.0,
-    "ausgaben_max": 2494.0,
-    "impressionen_min": 786000.0,
-    "impressionen_max": 946994.0,
+    "ausgaben_min": 2200.0,
+    "ausgaben_max": 2794.0,
+    "impressionen_min": 936000.0,
+    "impressionen_max": 1096994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6628,
+    "anteil_zh": 0.6629,
     "anzeigen": []
    }
   },
@@ -492,7 +492,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
@@ -512,6 +512,25 @@
       "ausschnitt_status": "ok",
       "eigener_text": "voll",
       "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Nationalrat will kein starres Tierversuchsverbot - Der Schweizer Bauer",
+      "quelle": "Der Schweizer Bauer",
+      "quelle_url": "https://www.schweizerbauer.ch",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2plSkliVk1UV0NSUmFwdGxBMkpEUHYyalJUVGR5MDdEVmJ5UUxwWTNoMm5uUWJlMjJrbEhDeGp0ZC1fVXVMSHBnRHZQT0xEQ3FUUDB3TGY0S2hoUnlBRmE1SUxORklLNGhpazZZYWMwbEtUYjNvQnZraXl4Ym5hY0piUWFTXzJMVjEzTkZLQ0NTUEYyMF9IRW1VbXYtbXE1UzZ1QlppMi1qcnAtQzBvWXhsaG9OTkt5OFE?oc=5",
+      "publiziert": "2026-12-17T08:21:10+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarpolitik/nationalrat-will-kein-starres-tierversuchsverbot",
+      "ausschnitt": "… sowie Tierärzte und Tierärztinnen müssten lernen, mit lebenden Tieren umzugehen, sagte Martin Hübscher (SVP/ZH). Etwa gehe es ums Klauen schneiden, das Beurteilen von Schlachtvieh, aber auch die Erprobung neuer Fütterungsmethoden, um …",
+      "ausschnitt_name": [
+       89,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -520,10 +539,10 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 4600.0,
-    "impressionen_max": 6498.0,
+    "impressionen_min": 5550.0,
+    "impressionen_max": 7498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.835,
+    "anteil_zh": 0.8342,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -547,7 +566,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9895,
+      "anteil_zh": 0.9913,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -580,14 +599,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9742,
+      "anteil_zh": 0.9705,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 100,
-       "max": 999
+       "min": 1000,
+       "max": 1999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1853951672508041"
@@ -667,16 +686,28 @@
       "artikel_url": "https://www.kleinezeitung.at/artikel/41558542/der-die-oder-das-ist-das-christkind-eigentlich-non-binaer",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "„Sie haben Großartiges geleistet“ - Pnp.de",
+      "quelle": "Pnp.de",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWxtQWR4c2FLaUNkVU1QR21Jbmt0My1HUU1uVG5oeVJpTXBPcFRUb2FJNWhwN2hFaHFhRVJKMnZ4NlFUN0ROR0czU2thdXRWVDFEMV9jR2gzRXNha2Z3TUJVSU14M0U0MkJldDNQTEtTVnpRa3FManp4TTF6cF9XVDg3cl9yT0FOMFRWdEh3?oc=5",
+      "publiziert": "2026-12-17T21:24:57+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.pnp.de/lokales/landkreis-passau/sie-haben-grossartiges-geleistet-22654325",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
      }
     ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 3,
-    "ausgaben_min": 4300.0,
-    "ausgaben_max": 6482.0,
-    "impressionen_min": 2354200.0,
-    "impressionen_max": 2732982.0,
+    "ausgaben_min": 4500.0,
+    "ausgaben_max": 6682.0,
+    "impressionen_min": 2451200.0,
+    "impressionen_max": 2833982.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9033,
     "anzeigen": [
@@ -708,8 +739,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 10000,
-       "max": 14999
+       "min": 20000,
+       "max": 24999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1027199199844612"
@@ -738,12 +769,12 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 300,
-       "max": 399
+       "min": 500,
+       "max": 599
       },
       "impressionen": {
-       "min": 125000,
-       "max": 149999
+       "min": 175000,
+       "max": 199999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1179676671127548"
@@ -777,8 +808,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 50000,
-       "max": 59999
+       "min": 60000,
+       "max": 69999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1831939504764667"
@@ -895,6 +926,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-18T19:23:57+01:00",
+ "aktualisiert": "2026-12-19T12:55:24+01:00",
  "config_version": 2
 }

@@ -1,0 +1,470 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-18",
+ "erstellt": "2026-12-19T12:55:24+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 89,
+    "bots": 25,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 79,
+    "bots": 28,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Spital Thurgau holt neuen Chefarzt vom USZ - Medinside",
+      "quelle": "Medinside",
+      "quelle_url": "https://www.medinside.ch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGozcVdobEU1R1psVEl1bmxYRW14NDdtSklNYWZaYXQ4ZUJaenIyQTJxbUxiRUV5Y2hweFlCY252Qm0zQzgyRXhaakcxRHZ4dUVwMm1hM3hlekFnREdja2hMd0FBWnVSaVBiblVnbWtjUHc3V3BoZG1BSS1TV0g4Vl9BUUZZZw?oc=5",
+      "publiziert": "2026-12-17T23:54:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/spital-thurgau-holt-neuen-chefarzt-vom-usz-20261218",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "GZO: Die Frage nach der Verantwortung - Goldküste24",
+      "quelle": "Goldküste24",
+      "quelle_url": "https://goldkueste24.ch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGUzTDZFZTBYNV8wM1psN0lpY1BETlhVQ2NHYUdVVndhSUJwM3JxdEdIQ1dKMGZYd29lLS1aZmpiVmR3bThjMFVuWVM5QTNRNGpCUnNtVDFzWTJBZktwZUswRk9zRUJQWTdnVG5ENVEyZ1YxWkZjODRuUDBlUk5GSzR3?oc=5",
+      "publiziert": "2026-12-18T08:45:45+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://goldkueste24.ch/articles/426763-gzo-die-frage-nach-der-verantwortung",
+      "ausschnitt": "… Während das Finanzportal «Inside Paradeplatz» insbesondere Gesundheitsdirektorin Natalie Rickli ins Visier nimmt, beleuchtet das Branchenportal «Medinside» die wirtschaftlichen Verflechtungen einzelner Beteiligter. Das Schweizer …",
+      "ausschnitt_name": [
+       83,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 5550.0,
+    "impressionen_max": 7498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8342,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 16,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 29,
+    "bots": 14,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2693.0,
+    "impressionen_min": 243000.0,
+    "impressionen_max": 286993.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 17,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "SVP verliert erste EU-Schlacht – so stimmten deine Nationalräte ab - blue News",
+      "quelle": "blue News",
+      "quelle_url": "https://www.bluewin.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOW91Y0ZRZnlDMVozcFVHbzljbU1WcWQzN2hHUi1VUzFFT0NGWE5HVGxya2tPY3ltMFNDRmh5RzRhRkxLc1h3UElJczNNaXNNTmlRanhjX0s2ZDlRV0hOdTBTQlptSFBySE40Q3VZR0hmY3FoVXpmNXRtRktDcks4bzI4MWo5OHdMTC02bDJMVC1kTVdxOG9mdEVnM0g?oc=5",
+      "publiziert": "2026-12-18T03:30:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.bluewin.ch/de/news/politik/bilaterale-iii-nationalrat-so-wurde-abgestimmt-li.3714893",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 2200.0,
+    "ausgaben_max": 2794.0,
+    "impressionen_min": 936000.0,
+    "impressionen_max": 1096994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6629,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 14,
+    "bots": 20,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 5550.0,
+    "impressionen_max": 7498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8342,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Kommunalmonitor: Salzburger Gemeinden: Zwischen Zuversicht und Sparzwang - MeinBezirk.at",
+      "quelle": "MeinBezirk.at",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjgwV0hDcmE0VGxlWV9tQ0gwQnFEbXNPeFBxTVhDdmhrazAxSFgxQ0lqa2U5Qk9fZEJuZ1AwZDZGWmxGd3pJUGZxSm9aN1VPMktCLW8zWlBIandLeEc1em1zTmQzOEdZcmNyeGpUNF9xazJROGVUdlU3NGFxS1Y5cUZVT0I1TzVHb1dsVE8zdGdlUmlTZFUxd3FsQXRUNG12Ui0tRFpPbmtZNkpk?oc=5",
+      "publiziert": "2026-12-18T09:32:46+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.meinbezirk.at/salzburg/c-politik/salzburger-gemeinden-zwischen-zuversicht-und-sparzwang_a9079890",
+      "ausschnitt": "… unterstützen. Weniger optimistisch fällt der Blick auf die Gemeindefinanzen aus. Wie Martin Huber, Landesgeschäftsführer des Salzburger Gemeindeverbandes unter Verweis auf die Analysen des KDZ (Zentrum für Verwaltungsforschung) …",
+      "ausschnitt_name": [
+       87,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 8,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 4500.0,
+    "ausgaben_max": 6682.0,
+    "impressionen_min": 2451200.0,
+    "impressionen_max": 2833982.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9033,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 14,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Drei Fragen an... Nora Ernst - Zürcher Handelskammer",
+      "quelle": "Zürcher Handelskammer",
+      "quelle_url": "https://www.zhk.ch",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRWtkVzlFRW5xanF3UXFJZmQ2LVZSRVFxTXA2MGFPMEZxOG5NYzdRZXlWNnZmM0RNX3BiLWdOSzJERTIwSklIdWhHUXJaYnFuSDRZd0RjbXN0X1RibnEwcEZqd2t4bmxqQ285M0JOdmQ4bkJkX2pYZUhlVzl1aDVUN1dxS29oUEU?oc=5",
+      "publiziert": "2026-12-18T17:09:31+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/drei-fragen-an-nora-ernst.html",
+      "ausschnitt": "… Home // Politik & Wirtschaft 18. Dezember 2026 Nora Ernst, GLP Nora Ernst (40) ist Risikomanagerin bei der Swiss Re, dem grössten Schweizer Rückversicherer, wo sie Natur- und Klimarisiken im …",
+      "ausschnitt_name": [
+       49,
+       59
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 2,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 297.0,
+    "impressionen_min": 9000.0,
+    "impressionen_max": 11997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": [
+     {
+      "id": "1251090194534763",
+      "page_id": "102611492900226",
+      "page_name": "Donato Scognamiglio",
+      "bylines": "Komitee «Donato Scognamiglio in den Nationalrat»",
+      "start": "2026-12-18",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "«Selbstherrliche Truppe.» So nannte ein Ratskollege am Montag die Leitung der Universität Zürich, während der Rektor auf der Tribüne sass.\n\nKritik an mangelnder Transparenz gegenüber der Aufsichtskommission kann ich nachvollziehen. Persönliche Angriffe aber nicht. Den Jahresberic",
+      "texte": [
+       "«Selbstherrliche Truppe.» So nannte ein Ratskollege am Montag die Leitung der Universität Zürich, während der Rektor auf der Tribüne sass.\n\nKritik an mangelnder Transparenz gegenüber der Aufsichtskommission kann ich nachvollziehen. Persönliche Angriffe aber nicht. Den Jahresbericht habe ich genehmigt, wie die grosse Mehrheit des Rats.\n\nBeim zweiten Geschäft ging es um den Lehrermangel. Ich habe in erster Lesung zugestimmt, dass Personen ohne Lehrdiplom bis zu drei Jahre unterrichten dürfen, mit Weiterbildungspflicht. Für Kinder ist eine verlässliche Bezugsperson oft wertvoller als jedes Jahr ein Wechsel. Die Qualität muss trotzdem stimmen.\n\nWas beide Geschäfte verbindet: Vertrauen entsteht durch Transparenz und durch den Willen, Probleme anzupacken. Kritisch in der Sache, respektvoll gegenüber den Menschen. Dafür stehe ich im Kantonsrat ein und dafür möchte ich mich im Regierungsrat einsetzen.\n\nGanzes Video suf LinkedIn-Link in Bio.\n#Kantonsrat #KantonZürich #UZH #Volksschule #Regierungsrat2027"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1251090194534763"
+     },
+     {
+      "id": "1415185393822252",
+      "page_id": "102611492900226",
+      "page_name": "Donato Scognamiglio",
+      "bylines": "Komitee «Donato Scognamiglio in den Nationalrat»",
+      "start": "2026-12-18",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "8 Fragen zum Wohnen. Keine Bedenkzeit.\n\nMit Stefan Braunschweig und Simon Hurst vom CEREF habe ich «This or That» gespielt:\n\n30 Minuten Arbeitsweg oder 30 % mehr Miete?\nPenthouse oder Chalet?\nSARON- oder Festhypothek?\nZürich oder Zug?\nAltbau mit Charme oder Neubau mit Minergie?\nB",
+      "texte": [
+       "8 Fragen zum Wohnen. Keine Bedenkzeit.\n\nMit Stefan Braunschweig und Simon Hurst vom CEREF habe ich «This or That» gespielt:\n\n30 Minuten Arbeitsweg oder 30 % mehr Miete?\nPenthouse oder Chalet?\nSARON- oder Festhypothek?\nZürich oder Zug?\nAltbau mit Charme oder Neubau mit Minergie?\nBürogebäude oder Wohnüberbauung?\nKurzfristig verkaufen oder langfristig halten?\nStadtzentrum oder Agglomeration?\n\nWie hättest du entschieden? Schreib deine Antworten in die Kommentare.\n#Wohnen #Immobilien #Zürich #Hypothek #ThisOrThat #CEREF"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1415185393822252"
+     }
+    ]
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 41,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-19T12:55:24+01:00",
+ "config_version": 2
+}
