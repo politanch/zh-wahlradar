@@ -248,7 +248,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.luzernerzeitung.ch/leben/manfred-hellrigl-im-gespraech-ueber-das-nichtstun-ld.4287812",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -257,8 +257,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 243000.0,
-    "impressionen_max": 286993.0,
+    "impressionen_min": 246000.0,
+    "impressionen_max": 289993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -402,12 +402,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 4900.0,
-    "ausgaben_max": 7082.0,
-    "impressionen_min": 2606200.0,
-    "impressionen_max": 3053982.0,
+    "ausgaben_min": 5100.0,
+    "ausgaben_max": 7282.0,
+    "impressionen_min": 2611200.0,
+    "impressionen_max": 3058982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9031,
+    "anteil_zh": 0.903,
     "anzeigen": []
    }
   },
@@ -448,8 +448,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 297.0,
-    "impressionen_min": 12000.0,
-    "impressionen_max": 14997.0,
+    "impressionen_min": 14000.0,
+    "impressionen_max": 16997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": []
@@ -520,6 +520,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-20T13:01:50+01:00",
+ "aktualisiert": "2026-12-20T18:56:39+01:00",
  "config_version": 2
 }

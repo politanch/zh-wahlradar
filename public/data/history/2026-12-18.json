@@ -138,8 +138,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 243000.0,
-    "impressionen_max": 286993.0,
+    "impressionen_min": 246000.0,
+    "impressionen_max": 289993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -209,7 +209,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Kam schon mal eine gute Rapperin aus Riehen? Und was kann man an Beat Rieder eigentlich verdienen? - Der Bund",
@@ -222,6 +222,17 @@
       "artikel_url": "https://www.derbund.ch/katja-christ-ist-oberste-rapperin-und-beat-rieder-redet-am-laengsten-801878143395",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "SVP verliert erste EU-Schlacht – so stimmten deine Nationalräte ab - blue News",
+      "quelle": "blue News",
+      "quelle_url": "https://www.bluewin.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOW91Y0ZRZnlDMVozcFVHbzljbU1WcWQzN2hHUi1VUzFFT0NGWE5HVGxya2tPY3ltMFNDRmh5RzRhRkxLc1h3UElJczNNaXNNTmlRanhjX0s2ZDlRV0hOdTBTQlptSFBySE40Q3VZR0hmY3FoVXpmNXRtRktDcks4bzI4MWo5OHdMTC02bDJMVC1kTVdxOG9mdEVnM0g?oc=5",
+      "publiziert": "2026-12-18T03:30:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.bluewin.ch/de/news/politik/bilaterale-iii-nationalrat-so-wurde-abgestimmt-li.3714893",
+      "ausschnitt_status": "nicht_im_text"
      }
     ]
    },
@@ -271,12 +282,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 4900.0,
-    "ausgaben_max": 7082.0,
-    "impressionen_min": 2606200.0,
-    "impressionen_max": 3053982.0,
+    "ausgaben_min": 5100.0,
+    "ausgaben_max": 7282.0,
+    "impressionen_min": 2611200.0,
+    "impressionen_max": 3058982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9031,
+    "anteil_zh": 0.903,
     "anzeigen": []
    }
   },
@@ -337,8 +348,8 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 297.0,
-    "impressionen_min": 12000.0,
-    "impressionen_max": 14997.0,
+    "impressionen_min": 14000.0,
+    "impressionen_max": 16997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": [
@@ -370,8 +381,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 3000,
-       "max": 3999
+       "min": 4000,
+       "max": 4999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1251090194534763"
@@ -404,8 +415,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1415185393822252"
@@ -478,6 +489,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-20T13:01:50+01:00",
+ "aktualisiert": "2026-12-20T18:56:39+01:00",
  "config_version": 2
 }

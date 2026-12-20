@@ -252,7 +252,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9905,
+      "anteil_zh": 0.9912,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -285,7 +285,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9695,
+      "anteil_zh": 0.9689,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -626,8 +626,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 243000.0,
-    "impressionen_max": 286993.0,
+    "impressionen_min": 246000.0,
+    "impressionen_max": 289993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": [
@@ -673,8 +673,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 8000,
-       "max": 8999
+       "min": 9000,
+       "max": 9999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1696307645235017"
@@ -769,8 +769,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=995207860327878"
@@ -817,8 +817,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 8000,
-       "max": 8999
+       "min": 9000,
+       "max": 9999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1423932706140942"
@@ -1159,7 +1159,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9925,
+      "anteil_zh": 0.9926,
       "ausgaben": {
        "min": 600,
        "max": 699
@@ -1323,7 +1323,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
@@ -1374,6 +1374,18 @@
       "artikel_url": "https://www.tagesanzeiger.ch/flughafen-zuerich-swiss-flug-landet-wegen-nebel-in-stuttgart-169443321858",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Tödliche Attacke auf Koch in New York: Gericht lässt 15-Jährige frei - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkNWdGxiMS1qVWp2VjQyNXU2c21laGNxbTNVaXMtakhUUkRWS2x0SlJFMTZ6d1JLNWxKRTNZaHROTmlHNDlFM2VBcE1qa3g1cVVNS2dJbUpmUlUxYlZxMGVaejJ5SWY0bF9mUzdITDlFX3VxZEpoZXlZU0hnWkhQRVdycWxJc1dTcWpwLXhiYzhJOGYwRHBBbEx6Zw?oc=5",
+      "publiziert": "2026-12-17T22:52:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/new-york-15-jaehrige-nach-tod-eines-kochs-wieder-frei-824845207513",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -1409,7 +1421,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9905,
+      "anteil_zh": 0.9912,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1442,7 +1454,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9695,
+      "anteil_zh": 0.9689,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1608,18 +1620,37 @@
       "artikel_url": "https://www.pnp.de/lokales/landkreis-passau/sie-haben-grossartiges-geleistet-22654325",
       "ausschnitt_status": "nicht_im_text",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Zwei Tote in fünf Tagen: Wie gefährlich sind Zürichs Trams? - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkM0SW9Xd056ZVlnLU5Sc3VfLWtpTjdrdjlTRG1EdXVIbVpqaWw2X0R5VDc0VWNqd2Y4d1hNREdNQURpZE9DODkzTDJHcFh3T1ZWSEh5VUI0Tm1SRzVGcTdBYXdweHNNZ29DbHBIWmpVZmtvcGhlVFNTRmtaeXVxWXVwb2FPQUxVVVRPc1BINGVmUzRDb2hpSkdvZ3l3T2RpNGc?oc=5",
+      "publiziert": "2026-12-17T10:09:22+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.tagesanzeiger.ch/tramunfall-zuerich-wie-sicher-ist-der-zuercher-tramverkehr-849088466980",
+      "ausschnitt": "Martin Huber ist Redaktor im Ressort Zürich Politik & Wirtschaft und berichtet schwerpunktmässig über die Stadt Zürich.",
+      "ausschnitt_name": [
+       0,
+       12
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
      }
     ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 3,
-    "ausgaben_min": 4900.0,
-    "ausgaben_max": 7082.0,
-    "impressionen_min": 2606200.0,
-    "impressionen_max": 3053982.0,
+    "ausgaben_min": 5100.0,
+    "ausgaben_max": 7282.0,
+    "impressionen_min": 2611200.0,
+    "impressionen_max": 3058982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9031,
+    "anteil_zh": 0.903,
     "anzeigen": [
      {
       "id": "1027199199844612",
@@ -1645,12 +1676,12 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 0,
-       "max": 99
+       "min": 100,
+       "max": 199
       },
       "impressionen": {
-       "min": 30000,
-       "max": 34999
+       "min": 35000,
+       "max": 39999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1027199199844612"
@@ -1714,8 +1745,8 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 200,
-       "max": 299
+       "min": 300,
+       "max": 399
       },
       "impressionen": {
        "min": 100000,
@@ -1849,7 +1880,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1979,
+      "anteil_zh": 0.1971,
       "ausgaben": {
        "min": 400,
        "max": 499
@@ -1881,7 +1912,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1893,
+      "anteil_zh": 0.1894,
       "ausgaben": {
        "min": 500,
        "max": 599
@@ -2555,6 +2586,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-20T13:01:50+01:00",
+ "aktualisiert": "2026-12-20T18:56:39+01:00",
  "config_version": 2
 }
