@@ -72,10 +72,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 5550.0,
-    "impressionen_max": 7498.0,
+    "impressionen_min": 6500.0,
+    "impressionen_max": 8498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.8338,
     "anzeigen": []
    }
   },
@@ -198,7 +198,7 @@
     "impressionen_min": 936000.0,
     "impressionen_max": 1096994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6629,
+    "anteil_zh": 0.663,
     "anzeigen": []
    }
   },
@@ -209,18 +209,31 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kam schon mal eine gute Rapperin aus Riehen? Und was kann man an Beat Rieder eigentlich verdienen? - Der Bund",
+      "quelle": "Der Bund",
+      "quelle_url": "https://www.derbund.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRFVHRk05MU9xdXhiQlNlQm8wRnBiU2FjQ05hNEd0ZkpaMHBhM1VYT040UHFqYlo1eHp4bHBYU1M0U1dyREVXNkpXd1ZPVExDOVBmUDdITEVSWVRrVllGSE43TDY5c1F5RjRNRXNWbFFudi15c1k3WXJBYVlNd2VHQVRTdTd2THVsZEFBR0pRSTA3aTZpeXo2U0ZFS05JZ3h1dVpzTV9DSQ?oc=5",
+      "publiziert": "2026-12-18T10:10:11+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.derbund.ch/katja-christ-ist-oberste-rapperin-und-beat-rieder-redet-am-laengsten-801878143395",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 5550.0,
-    "impressionen_max": 7498.0,
+    "impressionen_min": 6500.0,
+    "impressionen_max": 8498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.8338,
     "anzeigen": []
    }
   },
@@ -258,12 +271,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 4600.0,
-    "ausgaben_max": 6782.0,
-    "impressionen_min": 2491200.0,
-    "impressionen_max": 2898982.0,
+    "ausgaben_min": 4900.0,
+    "ausgaben_max": 7082.0,
+    "impressionen_min": 2606200.0,
+    "impressionen_max": 3053982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9032,
+    "anteil_zh": 0.9031,
     "anzeigen": []
    }
   },
@@ -324,8 +337,8 @@
     "anzeigen_neu": 2,
     "ausgaben_min": 0.0,
     "ausgaben_max": 297.0,
-    "impressionen_min": 10000.0,
-    "impressionen_max": 12997.0,
+    "impressionen_min": 12000.0,
+    "impressionen_max": 14997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": [
@@ -357,8 +370,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1251090194534763"
@@ -391,8 +404,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 1000,
-       "max": 1999
+       "min": 2000,
+       "max": 2999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1415185393822252"
@@ -465,6 +478,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-19T18:54:40+01:00",
+ "aktualisiert": "2026-12-20T13:01:50+01:00",
  "config_version": 2
 }
