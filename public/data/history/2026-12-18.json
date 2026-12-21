@@ -10,8 +10,40 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Mario Fehr kritisiert Beat Jans für Untätigkeit im Asylbereich - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLWVVYmdRdjBuUUVManpmeUt0QUJiSFQwTXVNSjNUREx2VEhxeVIxcGNSX1FDa1dxSFlmZElEcEVoV1dOUDhVRDFVbUlLajNmT0MxS0Jockl5Y0w2N1J3dzdQc3ZpSnl2amw3M0FiYXVubVdJZU14c2dOd1lyNXN3MTVmaHJsVUZpU2I4WXdua1FNelNzaTBOYVJ5UEg4V1pYdGt2NWkwcFVOZlZuZ051Tm9UTWRmcm5Vc00wWnJRT0JVLXhBWmc?oc=5",
+      "publiziert": "2026-12-18T15:07:04+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/mario-fehr-kritisiert-beat-jans-fuer-untaetigkeit-im-asylbereich-ld.4287569",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "«ZH 7» schlägt alle Rekorde - Marchhoefe24",
+      "quelle": "Marchhoefe24",
+      "quelle_url": "https://marchhoefe24.ch",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aekZuUlpQSzFiRUVmMTVrNXV4SHpUZ3AwR3RhY2FxV1VEY2JCTjAxVWJfTXl6Q2tTZXRsNXBxSHZhQjRHSG5vSElyNXJwR0hsb1JHRlQ4OTdaNkQxd01mSURhYlc3LU1xVThidHBVNGZRS0JY?oc=5",
+      "publiziert": "2026-12-18T05:00:11+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://marchhoefe24.ch/articles/426521-zh-7-schlaegt-alle-rekorde",
+      "ausschnitt": "… Mittwoch, 16. Dezember 2026. Das Höchstgebot ist ein Schweizer Rekord. Laut Regierungsrat Mario Fehr fliesst der gesamte Erlös direkt in die Staatskasse. «ZH 7» ist die tiefste Nummer, die der Kanton Zürich je versteigert hat. Den …",
+      "ausschnitt_name": [
+       92,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -79,7 +111,7 @@
     "impressionen_min": 7000.0,
     "impressionen_max": 8998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.833,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -103,7 +135,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9902,
+      "anteil_zh": 0.9889,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -136,7 +168,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9676,
+      "anteil_zh": 0.9681,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -654,7 +686,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9994,
+      "anteil_zh": 0.9995,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -883,8 +915,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 2500.0,
     "ausgaben_max": 3094.0,
-    "impressionen_min": 986000.0,
-    "impressionen_max": 1146994.0,
+    "impressionen_min": 1086000.0,
+    "impressionen_max": 1246994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6631,
     "anzeigen": [
@@ -921,8 +953,8 @@
        "max": 799
       },
       "impressionen": {
-       "min": 300000,
-       "max": 349999
+       "min": 350000,
+       "max": 399999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -991,14 +1023,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9911,
+      "anteil_zh": 0.9912,
       "ausgaben": {
        "min": 700,
        "max": 799
       },
       "impressionen": {
-       "min": 300000,
-       "max": 349999
+       "min": 350000,
+       "max": 399999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
@@ -1159,7 +1191,7 @@
     "impressionen_min": 7000.0,
     "impressionen_max": 8998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.833,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -1183,7 +1215,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9902,
+      "anteil_zh": 0.9889,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1216,7 +1248,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9676,
+      "anteil_zh": 0.9681,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1334,10 +1366,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 5400.0,
     "ausgaben_max": 7582.0,
-    "impressionen_min": 2696200.0,
-    "impressionen_max": 3143982.0,
+    "impressionen_min": 2726200.0,
+    "impressionen_max": 3173982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.903,
+    "anteil_zh": 0.9031,
     "anzeigen": [
      {
       "id": "1027199199844612",
@@ -1367,8 +1399,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 40000,
-       "max": 44999
+       "min": 45000,
+       "max": 49999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1027199199844612"
@@ -1436,8 +1468,8 @@
        "max": 499
       },
       "impressionen": {
-       "min": 125000,
-       "max": 149999
+       "min": 150000,
+       "max": 174999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1831939504764667"
@@ -1567,7 +1599,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1965,
+      "anteil_zh": 0.1976,
       "ausgaben": {
        "min": 500,
        "max": 599
@@ -1599,7 +1631,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1885,
+      "anteil_zh": 0.1893,
       "ausgaben": {
        "min": 500,
        "max": 599
@@ -2361,6 +2393,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-21T11:05:11+01:00",
+ "aktualisiert": "2026-12-21T15:59:17+01:00",
  "config_version": 2
 }

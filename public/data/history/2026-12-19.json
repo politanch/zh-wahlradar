@@ -124,7 +124,7 @@
     "impressionen_min": 7000.0,
     "impressionen_max": 8998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.833,
     "anzeigen": []
    }
   },
@@ -271,8 +271,28 @@
     "kein_artikel": true
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "„Ich habe viel verloren mit Aktien“ - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPUkNWQWwyU2R5ZndJTlMzZWlObmpQTXVuMmFvM211V2x1emoxTDlHcG9wTkJqeWZ0RWN1eVJUY0tZUkxOXzNDaEtwSm9ZRWdYbGZFN21wd080ZnkybXlQTXc0ajZYMVdCMElzblVEMTBzTEhTVU5zLUJR?oc=5",
+      "publiziert": "2026-12-19T06:44:20+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/videos/ich-habe-viel-verloren-mit-aktien/",
+      "ausschnitt": "… Er sei als damals jüngster Kandidat der SP in Winterthurer Exekutive gelangt, sagt Nicolas Galladé. Ein grosser Schritt, den der \"Sozi\" im F… Nur Wunder würde helfen: Minutiös orchestrierte Invasion von EU-Enklave durch zehntausende …",
+      "ausschnitt_name": [
+       85,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -320,8 +340,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 2500.0,
     "ausgaben_max": 3094.0,
-    "impressionen_min": 986000.0,
-    "impressionen_max": 1146994.0,
+    "impressionen_min": 1086000.0,
+    "impressionen_max": 1246994.0,
     "waehrung": "CHF",
     "anteil_zh": 0.6631,
     "anzeigen": []
@@ -364,7 +384,7 @@
     "impressionen_min": 7000.0,
     "impressionen_max": 8998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.833,
     "anzeigen": []
    }
   },
@@ -404,10 +424,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 5400.0,
     "ausgaben_max": 7582.0,
-    "impressionen_min": 2696200.0,
-    "impressionen_max": 3143982.0,
+    "impressionen_min": 2726200.0,
+    "impressionen_max": 3173982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.903,
+    "anteil_zh": 0.9031,
     "anzeigen": []
    }
   },
@@ -520,6 +540,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-21T11:05:11+01:00",
+ "aktualisiert": "2026-12-21T15:59:17+01:00",
  "config_version": 2
 }
