@@ -108,3 +108,16 @@ def test_andere_kandidatur_als_kontext():
     assert h["kontextbegriffe"] == ["FDP", "Andri Silberschmidt"]
     assert assign("Podium mit Martin Huber und Andri Silberschmidt", [h], []) == ["h"]
     assert assign("Martin Huber (CSU) im Interview", [dict(h, ausschlussbegriffe=["CSU"])], []) == []
+
+
+def test_eigenkommunikation():
+    from channels import news
+    mm = {"titel": "Medienmitteilung - FDP Zürich", "quelle": "FDP", "url": "https://news.google.com/rss/articles/z",
+          "artikel_url": "https://www.fdp-zh.ch/medien/x", "publiziert": "2026-12-20T08:00:00+00:00"}
+    kt = {"titel": "Regierungsrat beschliesst - Kanton Zürich", "quelle": "Kanton Zürich", "url": "https://news.google.com/rss/articles/k",
+          "artikel_url": "https://www.zh.ch/de/news-uebersicht/x.html", "publiziert": "2026-12-20T09:00:00+00:00"}
+    zueri = {"titel": "NZZ", "quelle": "NZZ", "url": "u", "artikel_url": "https://www.nzz.ch/zuerich/x", "publiziert": "2026-12-20T10:00:00+00:00"}
+    snaps = {"2026-12-20": {"werte": {"f": {"news": {"artikel": 3, "schlagzeilen": [mm, kt, zueri]}}}}}
+    assert news.quellen_pruefen(snaps, {"_hinweis": "x", "fdp-zh.ch": "FDP", "zh.ch": "Kanton"}, "eigenkommunikation") == ["2026-12-20"]
+    assert mm["nicht_gezaehlt"] == kt["nicht_gezaehlt"] == "eigenkommunikation" and "zaehlt" not in zueri
+    assert snaps["2026-12-20"]["werte"]["f"]["news"]["artikel"] == 1

@@ -48,6 +48,26 @@
         "polizei.news": "Portal für amtliche Mitteilungen, keine eigene Berichterstattung; Name oft nicht im Text",
         "suaragarut.id": "ausländische Kopierseite"
       },
+      "quellen_eigenkommunikation": {
+        "_hinweis": "Medienmitteilungen von Kanton, Städten, Parteien und Kandidierenden zählen nicht, für alle gleich (Entscheid 21.12.2026). Greift ein Medium sie auf, zählt dieser Bericht. Treffer bleiben sichtbar.",
+        "zh.ch": "Kanton Zürich (inkl. Kantonsrat)",
+        "stadt-zuerich.ch": "Stadt Zürich",
+        "stadt.winterthur.ch": "Stadt Winterthur",
+        "svp.ch": "SVP Schweiz",
+        "svp-zuerich.ch": "SVP Kanton Zürich",
+        "fdp.ch": "FDP Schweiz",
+        "fdp-zh.ch": "FDP Kanton Zürich",
+        "sp-ps.ch": "SP Schweiz",
+        "sp-zh.ch": "SP Kanton Zürich",
+        "die-mitte.ch": "Die Mitte Schweiz",
+        "mitte-zh.ch": "Die Mitte Kanton Zürich",
+        "gruene.ch": "Grüne Schweiz",
+        "gruene-zh.ch": "Grüne Kanton Zürich",
+        "grunliberale.ch": "GLP Schweiz und Kantonalparteien",
+        "evppev.ch": "EVP Schweiz",
+        "evp-zh.ch": "EVP Kanton Zürich",
+        "al-zh.ch": "Alternative Liste Zürich"
+      },
       "backfill_tage": 14,
       "ausschnitte": {
         "enabled": true,

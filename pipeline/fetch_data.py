@@ -350,6 +350,8 @@ def main():
     changed += [k for k in kontext_aufgehoben(cfg, snapshots) if k not in changed]
     # Treffer aus ausgeschlossenen Quellen (z. B. polizei.news) zählen nicht, bleiben aber sichtbar
     changed += [k for k in news.quellen_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("quellen_ausschluss", {})) if k not in changed]
+    # Medienmitteilungen von Kanton, Städten, Parteien und Kandidierenden (Eigenkommunikation) zählen nicht
+    changed += [k for k in news.quellen_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("quellen_eigenkommunikation", {}), "eigenkommunikation") if k not in changed]
 
     # Teaser-Treffer (Name nur im Anriss eines anderen Beitrags) und derselbe Artikel unter mehreren Adressen zählen nicht
     changed += [k for k in artikel_pruefen(cfg, snapshots) if k not in changed]

@@ -217,8 +217,11 @@ def ausgeschlossene_quelle(h: dict, domains) -> str | None:
     return None
 
 
-def quellen_pruefen(snapshots: dict, domains) -> list[str]:
-    """Treffer aus ausgeschlossenen Quellen: bleiben sichtbar, zählen aber nicht. Liefert geänderte Tage."""
+def quellen_pruefen(snapshots: dict, domains, code: str = "quelle_ausgeschlossen") -> list[str]:
+    """Treffer aus ausgeschlossenen Quellen: bleiben sichtbar, zählen aber nicht. Liefert geänderte Tage.
+
+    code: Begründung in nicht_gezaehlt (quelle_ausgeschlossen, eigenkommunikation).
+    """
     from channels.srf_video import zaehle
     domains = [d for d in domains if not d.startswith("_")]
     changed = []
@@ -231,7 +234,7 @@ def quellen_pruefen(snapshots: dict, domains) -> list[str]:
             for h in nw.get("schlagzeilen", []):
                 if h.get("zaehlt") is not False and ausgeschlossene_quelle(h, domains):
                     h["zaehlt"] = False
-                    h["nicht_gezaehlt"] = "quelle_ausgeschlossen"
+                    h["nicht_gezaehlt"] = code
                     neu = True
             if neu:
                 zaehle(nw)
