@@ -43,7 +43,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/1000-jugendliche-demonstrieren-in-zuerich-friedlich-ld.4287892",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "«Danke fürs Mansplainen!»: Funiciello verleiht Budget-«Arena» Zunder - Limmattaler Zeitung",
@@ -55,7 +55,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/schweiz/budget-arena-im-srf-parlament-einigt-sich-auf-budget-ld.4287871",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ],
     "treffer": 3
@@ -564,6 +564,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-21T22:39:17+01:00",
+ "aktualisiert": "2026-12-21T22:51:30+01:00",
  "config_version": 2
 }

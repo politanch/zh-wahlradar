@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 5,
+    "artikel": 6,
     "schlagzeilen": [
      {
       "titel": "Mario Fehr kritisiert Beat Jans für Untätigkeit im Asylbereich - Limmattaler Zeitung",
@@ -72,7 +72,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/brand-in-maennedorf-feuerwehr-verhindert-uebergreifen-auf-wohnhaus-ld.4287326",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Uster: 500-PS-Autofahrer wegen Raserverdacht verhaftet - Limmattaler Zeitung",
@@ -83,6 +83,18 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/uster-500-ps-autofahrer-wegen-raserverdacht-verhaftet-ld.4287762",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Transa meldet mutmasslichen Hackerangriff: Kundendaten könnten betroffen sein - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYUN6LVRpZnB3STVIMU9SbXRyejUwb1oyMHh2YjFxd0liWXlKOTFMNG1aaXFhMEdsY2t4M1lYLTRYaUJBOGVpdnpIaThmUzdOS21GSTU1Uno1MHNfSWROWlJMMjZrZjZyXy1ZdlF1MVNpTmVocWcwNGZWWVZXdENVMjV1S3FTSEdwb3pBTUpVdzZaQi13WnFMWUVuZ3hTQlExYjdBbkJIZHl3eGVXX0E5SkQyVQ?oc=5",
+      "publiziert": "2026-12-18T19:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/schweiz/cyberattacke-bei-transa-verdacht-auf-datenabfluss-bei-kunden-ld.4287864",
       "ausschnitt_status": "nicht_erreichbar",
       "ausschnitt_versuche": 1
      }
@@ -1444,8 +1456,12 @@
       "kanal": "google_news",
       "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text",
+      "artikel_url": "https://www.mittelbayerische.de/lokales/stadt-regensburg/roland-schreglmann-singt-im-weihnachtsfestspiel-in-regensburg-22652819",
+      "frei_lesbar": false,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -2481,6 +2497,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-21T22:39:17+01:00",
+ "aktualisiert": "2026-12-21T22:51:30+01:00",
  "config_version": 2
 }
