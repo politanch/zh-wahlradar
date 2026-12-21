@@ -1,0 +1,43 @@
+name: Falschen Treffer melden
+description: Eine Medienmeldung, Anzeige oder ein anderer Eintrag ist falsch zugeordnet, fehlt oder ist fehlerhaft.
+title: "Fehler: "
+labels: ["fehlmeldung"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für den Hinweis! Kommst du über den Link «Fehler melden» im Wahlradar, sind die Angaben unten schon ausgefüllt. Bitte ergänze nur, was falsch ist.
+        Hinweis: Dieses Issue ist öffentlich sichtbar.
+  - type: input
+    id: kandidat
+    attributes:
+      label: Kandidat/in
+      placeholder: z. B. Martin Huber
+  - type: input
+    id: kanal
+    attributes:
+      label: Bereich
+      description: Medienmeldung, nicht gezählte Meldung, Werbeanzeige oder anderes
+      placeholder: z. B. Medienmeldung
+  - type: input
+    id: datum
+    attributes:
+      label: Datum
+      placeholder: TT.MM.JJJJ
+  - type: input
+    id: eintrag
+    attributes:
+      label: Eintrag
+      description: Titel der Meldung oder Seite der Anzeige
+  - type: input
+    id: quelle
+    attributes:
+      label: Link zur Quelle
+      placeholder: https://…
+  - type: textarea
+    id: fehler
+    attributes:
+      label: Was ist falsch?
+      description: z. B. «Gemeint ist ein Namensvetter», «Anzeige gehört nicht zu dieser Person», «Meldung hätte gezählt werden müssen»
+    validations:
+      required: true
