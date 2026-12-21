@@ -101,8 +101,10 @@ def live_run(cfg, days, snapshots, now, tz):
         snap.update(aktualisiert=now.isoformat(timespec="seconds"), config_version=cfg["config_version"])
         for name, st in status.items():
             res = (results.get(name) or {}).get(k)
-            if name == "news" and res is None and old:
-                continue  # Tag ausserhalb des RSS-Fensters: alten Stand behalten
+            if name == "news" and old and (res is None or st["status"] == "failed"):
+                # Tag ausserhalb des RSS-Fensters oder Google News in diesem Lauf nicht erreichbar:
+                # alten Stand behalten, sonst macht ein einziger gesperrter Lauf drei Tage «ausgefallen»
+                continue
             snap["kanal_status"][name] = st if res is not None or st["status"] in ("disabled", "failed") else {"status": "failed", "fehler": "keine Daten für Bezugstag"}
             for p in cfg["kandidierende"]:
                 row = snap["werte"].setdefault(p["id"], {"wikipedia": None, "news": None, "meta_ads": None})

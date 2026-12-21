@@ -77,15 +77,15 @@ def _key(e) -> str:
 UA = "Mozilla/5.0 (compatible; ZH-Wahlradar/1.0; +https://github.com/politanch/zh-wahlradar)"
 
 
-def _download(url: str):
+def _download(url: str, wartezeiten=(0, 30, 90)):
     """Feed mit eigenem User-Agent laden; liefert (geparster Feed, Fehlertext)."""
-    for warte in (0, 30, 90):  # HTTP 429: Google drosselt, mit Pause erneut versuchen
+    for warte in wartezeiten:  # HTTP 429/503: Google drosselt oder sperrt kurz, mit Pause erneut versuchen
         time.sleep(warte)
         try:
             r = requests.get(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.5"}, timeout=30)
         except requests.RequestException as e:
             return None, type(e).__name__
-        if r.status_code != 429:
+        if r.status_code not in (429, 503):
             break
     if r.status_code != 200:
         return None, f"HTTP {r.status_code}"
@@ -109,11 +109,13 @@ def fetch(persons: list[dict], days: list[date], cfg: dict, global_ctx: list[str
         if f.get("url", "").startswith("http"):
             feeds.append((f["name"], f["url"], None))
     fehler = []
+    gesperrt = False  # Google sperrt die Runner-IP meist für alle Abfragen: dann nicht bei jedem Feed erneut warten
     for name, url, only in feeds:
         if parse:
             d, e_txt = parse(url), None
         else:
-            d, e_txt = _download(url)
+            d, e_txt = _download(url, (0,) if gesperrt else (0, 30, 90))
+            gesperrt = gesperrt or e_txt in ("HTTP 429", "HTTP 503")
         if d is None or (getattr(d, "bozo", False) and not d.get("entries")):
             err += 1
             fehler.append(f"{name}: {e_txt or 'kein gültiger Feed'}")
