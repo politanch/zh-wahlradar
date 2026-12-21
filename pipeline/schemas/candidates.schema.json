@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "candidates.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "meta",
+    "wahl",
+    "kandidierende"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "meta": {
+      "type": "object",
+      "required": [
+        "aktualisiert",
+        "letzter_bezugstag",
+        "kanaele_aktiv",
+        "warnungen",
+        "ereignisse"
+      ],
+      "properties": {
+        "letzter_bezugstag": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "warnungen": {
+          "type": "array"
+        },
+        "pruefungen": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["kanal", "art", "tag", "text"],
+            "properties": {"art": {"enum": ["luecke", "null", "ausreisser"]}}
+          }
+        },
+        "ereignisse": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "datum",
+              "text"
+            ]
+          }
+        }
+      }
+    },
+    "wahl": {
+      "type": "object",
+      "required": [
+        "datum",
+        "sitze",
+        "absolutes_mehr"
+      ],
+      "properties": {
+        "absolutes_mehr": {
+          "type": "object",
+          "required": [
+            "wert_prozent",
+            "status",
+            "quelle",
+            "stand"
+          ],
+          "properties": {
+            "wert_prozent": {
+              "type": "number"
+            },
+            "status": {
+              "enum": [
+                "schaetzung",
+                "amtlich"
+              ]
+            },
+            "quelle": {
+              "type": "string"
+            },
+            "stand": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      }
+    },
+    "kandidierende": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "partei",
+          "bisher",
+          "aktiv",
+          "farbe",
+          "werbung"
+        ],
+        "properties": {}
+      }
+    }
+  }
+}

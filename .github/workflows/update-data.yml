@@ -1,0 +1,95 @@
+name: Daten aktualisieren und veröffentlichen
+
+on:
+  schedule:
+    - cron: "15 6 * * *"   # 07:15 Winterzeit, 08:15 Sommerzeit in Zürich
+    - cron: "45 13 * * *"  # Reserve: GitHub verzögert oder überspringt geplante Läufe; ein zweiter Lauf schadet nicht (Treffer werden zusammengeführt)
+  workflow_dispatch:
+    inputs:
+      backfill_ab:
+        description: "Backfill ab Datum (YYYY-MM-DD), leer = normaler Lauf"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  daten:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install -r pipeline/requirements.txt
+      - name: Pipeline ausführen
+        env:
+          WIKIMEDIA_USER_AGENT: ${{ vars.WIKIMEDIA_USER_AGENT }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}   # nur in diesem Schritt
+          BACKFILL: ${{ github.event.inputs.backfill_ab }}
+          PRUEFBERICHT: ${{ runner.temp }}/pruefbericht.md
+        run: |
+          if [ -n "$BACKFILL" ]; then
+            python pipeline/fetch_data.py --backfill "$BACKFILL"
+          else
+            python pipeline/fetch_data.py
+          fi
+      - name: Commit nur bei Änderungen
+        run: |
+          git add public/data
+          if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          TAG=$(python -c "import json;print(json.load(open('public/data/candidates.json'))['meta']['letzter_bezugstag'])")
+          git commit -m "data: Bezugstag $TAG"
+          git push || (git pull --rebase && git push)
+      - name: Issue bei Fehler
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/issue.sh fehler
+      - name: Fehler-Issue schliessen, Warnungs-Issue pflegen
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/issue.sh ok "$RUNNER_TEMP/pruefbericht.md"
+
+  deploy:
+    needs: daten
+    # GitHub Pages: bei privaten Repos nur mit kostenpflichtigem Plan. Einschalten mit Repository-Variable DEPLOY_PAGES=true.
+    if: always() && vars.DEPLOY_PAGES == 'true' && (needs.daten.result == 'success' || needs.daten.result == 'skipped')
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # inklusive Daten-Commit aus dem Job davor
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

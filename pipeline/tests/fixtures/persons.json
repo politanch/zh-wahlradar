@@ -1,0 +1,4 @@
+[
+  {"id": "a", "name": "Anna Müller", "suchbegriffe": ["Anna Müller"], "kontextbegriffe": ["SP"], "kontext_pflicht": true, "ausschlussbegriffe": ["Skirennen"]},
+  {"id": "b", "name": "Beat Keller", "suchbegriffe": ["Beat Keller"], "kontextbegriffe": [], "kontext_pflicht": false, "ausschlussbegriffe": []}
+]

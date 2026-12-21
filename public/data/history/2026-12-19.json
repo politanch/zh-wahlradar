@@ -1,0 +1,525 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-19",
+ "erstellt": "2026-12-20T13:01:50+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 20,
+    "bots": 36,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "\"Auf Sie ist Verlass\": Mario Fehr dankt der Kantonspolizei am Jahresschlussrapport - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHplZllyVVZmME9wV0RXZExBZHlnTHNobGZ1T3E0MExSQnhoSzFJMlpIS29CcHBMNWhlMUdfVkZKYVg1bkhrMFdIdVIwajVnVDJBem9CeWRkNjN5T2tabndSQ3ZWeDloWFlwWnMwV2xxaVhoMjhhUDk2YXFiRE9yUXlhejZxNzgybGlseWE1WTFVd09RaGk1T0FjY2sxeEF4aEpfQm94a3I5bTNZZVdRLXBR?oc=5",
+      "publiziert": "2026-12-19T04:32:44+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/19/auf-sie-ist-verlass-mario-fehr-dankt-der-kantonspolizei-am-jahresschlussrapport/",
+      "ausschnitt": "… zurück. Ein besonderer Moment waren die Worte von Regierungsrat und Sicherheitsdirektor Mario Fehr. Er richtete seinen Dank an alle Mitarbeiterinnen und Mitarbeiter der Kantonspolizei und unterstrich das Vertrauen in ihre Arbeit: «Auf …",
+      "ausschnitt_name": [
+       90,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 61,
+    "bots": 22,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "«Dr. Gut: Gut zugespitzt, fragwürdig interpretiert» - Toggenburg24",
+      "quelle": "Toggenburg24",
+      "quelle_url": "https://toggenburg24.ch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODRDNDcwRzZxWUJPSFZIQk1VcEt6bWt5eWotRVpkVVY1UHRGTjU2cVJoZkNWR2hUWEtDdUNsRGJaSTF5ZnBnRmJuMDNWTzVCOGVhbFVPT3BZbnFXLUd3dGRPR01FV0ZrVEpnYU1PaEZaU2pPWkZPZWNONVU1OGpZUTZxZXBEYlNQN0k3eEpUcDA?oc=5",
+      "publiziert": "2026-12-19T15:36:48+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://toggenburg24.ch/articles/427081-dr-gut-gut-zugespitzt-fragwuerdig-interpretiert",
+      "ausschnitt": "… Hinweis auf erfolgreiche SVP-Frauen wie Magdalena Martullo-Blocher, Esther Friedli oder Natalie Rickli überzeugt nicht. Dass einzelne Frauen Erfolg haben, widerlegt noch keine Kritik an einem konkreten Vorgang. Und schliesslich: Was …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Konkursamt will Spital an Swiss Medical Network und Infracore verkaufen - buebikernews",
+      "quelle": "buebikernews",
+      "quelle_url": "https://www.buebikernews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdCOHFBQ3NUeWxMMUVfM0tkXzMtZGl6VXZGVko3Q2tldlE1c0ZfWTFYODZic0xNY2VFQ0ZGdnpNMTFIZ2lZY2ZOVmlaUFlFaGNEWnFDQlNSSDVMQjV5ckMwSllORHFuRHV1STJBdGtUbk1wNHF6ZE45STNHUXRIVjhYRXRBOC1UTGlNcU16c1d3UDFkMDdnQjFPN2UtNF8zT2FaUXpXZVMtdw?oc=5",
+      "publiziert": "2026-12-19T15:37:02+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.buebikernews.com/2026/12/19/konkursamt-verkauft-spital-an-swiss-medical-network-und-infracore/",
+      "ausschnitt": "… nicht eine neue Spitalfirma die Leistungsaufträge war die Aussage der Regierungsrätin Natalie Rickli. Was stimmt? Werden wir einmal mehr hinters Licht geführt? Klar (Samstag, 19 Dezember 2026 18:18) Das ist doch ein ganz mieses Spiel! …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Silberschmidt und Kutter auf EU-Gratwanderung - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGpZam03VXhMWjBCOHJlRUc5NzZEOUtQajMxLVc5TkVUbTFoOFR3Vm1tOU1ncmNGNWJUSUcwRTFiSG5OckdXbWtyTEplOHRpenFIWFJZYlVzNS1Ea2xiS0xraUtRVWlkVWJqc2xiZGlZeDRVSF9oX0NYbXc3RWV2ZlBRZnFXSTFDRlJhM3RoNA?oc=5",
+      "publiziert": "2026-12-19T05:30:00+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/19/silberschmidt-und-kutter-auf-eu-gratwanderung/",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… der ersten Umfrage zittert die SVP erneut um ihren zweiten Sitz. Damals musste es Natalie Rickli schaffen, nun ist Martin Hübscher gefordert. Wie stark Silberschmidt und Kutter ihre Wählerbasis ausserhalb der eigenen Partei …",
+      "ausschnitt_name": [
+       84,
+       98
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 8998.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8332,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 24,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Silberschmidt und Kutter auf EU-Gratwanderung - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGpZam03VXhMWjBCOHJlRUc5NzZEOUtQajMxLVc5TkVUbTFoOFR3Vm1tOU1ncmNGNWJUSUcwRTFiSG5OckdXbWtyTEplOHRpenFIWFJZYlVzNS1Ea2xiS0xraUtRVWlkVWJqc2xiZGlZeDRVSF9oX0NYbXc3RWV2ZlBRZnFXSTFDRlJhM3RoNA?oc=5",
+      "publiziert": "2026-12-19T05:30:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/19/silberschmidt-und-kutter-auf-eu-gratwanderung/",
+      "ausschnitt": "… des Nationalrats beginnt ein heisser Wahlkampf aber bereits Anfang Jahr. Nationalrätin Priska Seiler-Graf (SP) und die Nationalräte Martin Hübscher (SVP), Andri Silberschmidt (FDP) und Philipp Kutter (Mitte) wollen alle Mitglieder der …",
+      "ausschnitt_name": [
+       89,
+       107
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Im Netz verbreitet: So erkennst du Putin-Propaganda über die Schweiz - Nau.ch",
+      "quelle": "Nau.ch",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenp6cTFhb1ZleFdCOXFtSFFzMWFTUldubUVEZU1ZcUp3ckZ4Y1lwTmIyS2RqWGVZMmowWkk5RGxfMlVQYVd5ZVJIQVBYZVB2VUVQV2Zrb0ZtUU5ockx1SWhVdXU4V2FKZkctcHZnU1hFNGFiSTVsWWpUWU16WnJ6Xy1fOTJiS1luWk5sbDZPUDBZUTdpUVBTZUp5UzlOdGRSck85S1pOQWdCUHI1?oc=5",
+      "publiziert": "2026-12-19T02:16:46+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/news/schweiz/im-netz-verbreitet-so-erkennst-du-putin-propaganda-uber-die-schweiz-67215235",
+      "ausschnitt": "… und spalten», sagt Bentele. Ein Beispiel: 2024 verkündete SP-Nationalrätin Priska Seiler Graf, dass die Sicherheitspolitische Kommission eine Lockerung des Kriegsmaterialgesetzes befürworte. Es ermöglicht unter gewissen …",
+      "ausschnitt_name": [
+       77,
+       95
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 18,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 35,
+    "bots": 27,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Silberschmidt und Kutter auf EU-Gratwanderung - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGpZam03VXhMWjBCOHJlRUc5NzZEOUtQajMxLVc5TkVUbTFoOFR3Vm1tOU1ncmNGNWJUSUcwRTFiSG5OckdXbWtyTEplOHRpenFIWFJZYlVzNS1Ea2xiS0xraUtRVWlkVWJqc2xiZGlZeDRVSF9oX0NYbXc3RWV2ZlBRZnFXSTFDRlJhM3RoNA?oc=5",
+      "publiziert": "2026-12-19T05:30:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/19/silberschmidt-und-kutter-auf-eu-gratwanderung/",
+      "ausschnitt": "… Nationalrätin Priska Seiler-Graf (SP) und die Nationalräte Martin Hübscher (SVP), Andri Silberschmidt (FDP) und Philipp Kutter (Mitte) wollen alle Mitglieder der Zürcher Regierung werden. Liäbi Manne und Frowe (A. Silberschmidt; IP) …",
+      "ausschnitt_name": [
+       84,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Schweigeretreat mit Manfred Hellrigl: Die Kunst des Nichtstuns - Luzerner Zeitung",
+      "quelle": "Luzerner Zeitung",
+      "quelle_url": "https://www.luzernerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXlkdEtfVzVVbG45MlVrMldDeEh0LVpkU1YzYmpQZ3BLWlN1TGFzWVo4MmxCN0d0cndWZmZFaEgxc0lneDJTR29DeWczOWxUY1JkMVVPR2RHZlFRcy1QaDgzMXU1aHZ5TFJuU3VhcHdvUDlpMjVnVjhkSXA2UFNxbnJwSEFtd0tjYkt4RUxmS1lZZ3NaX0pDOXk1X0JlQQ?oc=5",
+      "publiziert": "2026-12-19T02:23:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.luzernerzeitung.ch/leben/manfred-hellrigl-im-gespraech-ueber-das-nichtstun-ld.4287812",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2693.0,
+    "impressionen_min": 247000.0,
+    "impressionen_max": 290993.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 20,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Silberschmidt und Kutter auf EU-Gratwanderung - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGpZam03VXhMWjBCOHJlRUc5NzZEOUtQajMxLVc5TkVUbTFoOFR3Vm1tOU1ncmNGNWJUSUcwRTFiSG5OckdXbWtyTEplOHRpenFIWFJZYlVzNS1Ea2xiS0xraUtRVWlkVWJqc2xiZGlZeDRVSF9oX0NYbXc3RWV2ZlBRZnFXSTFDRlJhM3RoNA?oc=5",
+      "publiziert": "2026-12-19T05:30:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/19/silberschmidt-und-kutter-auf-eu-gratwanderung/",
+      "ausschnitt": "… (SP) und die Nationalräte Martin Hübscher (SVP), Andri Silberschmidt (FDP) und Philipp Kutter (Mitte) wollen alle Mitglieder der Zürcher Regierung werden. Liäbi Manne und Frowe (A. Silberschmidt; IP) Bei den Majorz- …",
+      "ausschnitt_name": [
+       81,
+       95
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 2500.0,
+    "ausgaben_max": 3094.0,
+    "impressionen_min": 986000.0,
+    "impressionen_max": 1146994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6631,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 21,
+    "bots": 17,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Silberschmidt und Kutter auf EU-Gratwanderung - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGpZam03VXhMWjBCOHJlRUc5NzZEOUtQajMxLVc5TkVUbTFoOFR3Vm1tOU1ncmNGNWJUSUcwRTFiSG5OckdXbWtyTEplOHRpenFIWFJZYlVzNS1Ea2xiS0xraUtRVWlkVWJqc2xiZGlZeDRVSF9oX0NYbXc3RWV2ZlBRZnFXSTFDRlJhM3RoNA?oc=5",
+      "publiziert": "2026-12-19T05:30:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/19/silberschmidt-und-kutter-auf-eu-gratwanderung/",
+      "ausschnitt": "… aber bereits Anfang Jahr. Nationalrätin Priska Seiler-Graf (SP) und die Nationalräte Martin Hübscher (SVP), Andri Silberschmidt (FDP) und Philipp Kutter (Mitte) wollen alle Mitglieder der Zürcher Regierung werden. Liäbi Manne und …",
+      "ausschnitt_name": [
+       87,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 8998.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8332,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Silberschmidt und Kutter auf EU-Gratwanderung - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGpZam03VXhMWjBCOHJlRUc5NzZEOUtQajMxLVc5TkVUbTFoOFR3Vm1tOU1ncmNGNWJUSUcwRTFiSG5OckdXbWtyTEplOHRpenFIWFJZYlVzNS1Ea2xiS0xraUtRVWlkVWJqc2xiZGlZeDRVSF9oX0NYbXc3RWV2ZlBRZnFXSTFDRlJhM3RoNA?oc=5",
+      "publiziert": "2026-12-19T05:30:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/19/silberschmidt-und-kutter-auf-eu-gratwanderung/",
+      "ausschnitt": "… Bei der SVP im Kurs gestiegen sein dürfte der zweite freisinnige Kandidat: Kantonsrat Martin Huber, ebenfalls Landwirt und ehemaliger Gemeindepräsident von Neftenbach. Er lehnt das neue EU-Vertragspaket ab und ist für das Ständemehr. …",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 8,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 5400.0,
+    "ausgaben_max": 7582.0,
+    "impressionen_min": 2696200.0,
+    "impressionen_max": 3143982.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.903,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 297.0,
+    "impressionen_min": 16000.0,
+    "impressionen_max": 18997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 41,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-21T11:05:11+01:00",
+ "config_version": 2
+}

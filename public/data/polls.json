@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "wellen": [
+    {
+      "id": "sotomo-2026-11",
+      "institut": "Sotomo",
+      "auftraggeber": "Zürcher Handelskammer (laut TeleZüri gemeinsam mit TeleZüri und NZZ)",
+      "feldzeit_start": "2026-10-06",
+      "feldzeit_ende": "2026-10-24",
+      "publiziert": "2026-11-25",
+      "n": 1640,
+      "fehlerbereich_prozentpunkte": 2.7,
+      "fehlerbereich_hinweis": "95-%-Konfidenzintervall für einen 50-%-Anteil in der Gesamtstichprobe, kein eigener Wert pro Person",
+      "wertart": "Wahlabsicht: «Welche Kandidierenden werden Sie am 4. April 2027 voraussichtlich in den Regierungsrat wählen?» (bis zu 7 Namen)",
+      "methode": "Online-Panel Sotomo und Bilendi, gewichtet",
+      "quelle_url": "https://www.zhk.ch/de/wirtschaft-und-politik/news/sotomo-wahlumfrage-so-praesentiert-sich-die-ausgangslage-fuer-die-zuercher-wahlen-2027.html",
+      "quelle_bericht_url": "https://www.zhk.ch/fileadmin/user_upload/redakteure/PDF/Sotomo_Regierungsratswahlen/Befragung_WahlenZH2027_HK_Kurzversion_191126_ohne_Vertraulich-Text.pdf",
+      "werte": {
+        "mario-fehr": 56,
+        "natalie-rickli": 48,
+        "priska-seiler-graf": 44,
+        "martin-neukom": 41,
+        "andri-silberschmidt": 40,
+        "nicolas-gallade": 38,
+        "philipp-kutter": 38,
+        "martin-huebscher": 30,
+        "martin-huber": 26,
+        "nora-ernst": 22,
+        "donato-scognamiglio": 16,
+        "nicole-wyss": 15,
+        "melanie-berner": 13
+      }
+    }
+  ]
+}

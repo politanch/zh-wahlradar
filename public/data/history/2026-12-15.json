@@ -1,0 +1,2211 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-15",
+ "erstellt": "2026-12-16T03:14:22+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 115,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Islamistischer Terror im Fokus: Mario Fehr über Sicherheit und Religion - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYzRsX2NhaW1nUnJWM1BWVndWT0VaZ3NKektOV3dnaDBXUl81SnhNakx5NWFjY2U4RTF3ZlVJQ194U2l3eFNrRU10LXFZZU9WY1AyWVM5UFgwWlMyU2dIZkxPNnllUlNaQ0hyS1hPemZFY2Q0V2hMV0pSdUdCN0h3V09RVmIyaEVRLWVxV3B3SG5ybXl0RkpLdWVzVVlzWm1BQnZub3V4X1JNUUZZazVFVU9lQzc5TjREWk9IbUI2bm03M25GZTQxUHY4Ym11SUtabTNCRkZBYUtSTERyclozLXliZ3dWRnBFd1hSelJSN3Q0ZENzbEh6eWRIVUlSaFBSaER0b3k4azllUVh1bU12OE5n?oc=5",
+      "publiziert": "2026-12-15T04:00:00+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/mario-fehr-wenn-wir-weihnachtsmaerkte-befestigen-muessen-dann-nicht-wegen-juden-christen-oder-buddhisten-sondern-wegen-islamistischer-terroristen-ld.10088982",
+      "ausschnitt": "Mario Fehr polarisiert. Für die einen ist der Zürcher Sicherheitsdirektor ein Hardliner, für andere der verkörperte gesunde Menschenverstand. Was treibt den Parteilosen nach vierzig Jahren in der Politik noch an? Zusammenfassung Teilen …",
+      "ausschnitt_name": [
+       0,
+       10
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Sportpreis für Zürcher Silvesterlauf - Zürioberland24: News vom Zürcher Oberland",
+      "quelle": "Zürioberland24: News vom Zürcher Oberland",
+      "quelle_url": "https://zuerioberland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2xiYnpFWkxoRU9DV2N5WW01OHNacHFaN0FpS0dnQ1pwS3QyMjAwUTBCNjlVNHRQVEdxUngxRUIxUXpLZFV3Uld4aDFxMzNFZllMQ2xFbzVLcFg0OWFIZ1FEU3hnSDJVR2RRY0Y5YWpfRFZzZ1l0YVhlMlVrZWFWU2pnZXlmS3dj?oc=5",
+      "publiziert": "2026-12-15T03:38:41+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerioberland24.ch/articles/425935-sportpreis-fuer-zuercher-silvesterlauf",
+      "ausschnitt": "Regierungsrat Mario Fehr hat am Sonntag, 13. Dezember, dem Verein Zürcher Silvesterlauf TV Unterstrass den mit 20'000 Franken dotierten Sportpreis des Kantons Zürich überreicht. Wie die kantonale Sicherheitsdirektion mitteilt, würdigt sie …",
+      "ausschnitt_name": [
+       14,
+       24
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "SP-Präsi warnt Vorstands-Kollege: Schweig – 1 Jahr lang - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE5uTWxMQV85ampEZ0ItY01WX2NtWjhITmM0alBMUFFRbW9VWllQekM4aUtDaXd5bklNTDgzWHROb3NadndMXzBoSHozTUVkNUoycXFTWkJCR0d1V2hJTHp4SE1RbWRuT3RCbnFUZHBETE5Rdm9MNEJXaF9zRG40SzMtdVlGRS0wLWEwNw?oc=5",
+      "publiziert": "2026-12-15T20:37:24+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/sp-praesi-warnt-kollege-schweig-1-jahr-lang/",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… Job machen will. Daniel Jositsch erging es vor ein paar Monaten gleich: Weg mit ihm. Mario Fehr, der Regierungsrat, verliess schon vor einiger Zeit die Partei. Ebenso Hartmuth Attenhofer, der einstige Statthalter der Stadt Zürich. …",
+      "ausschnitt_name": [
+       87,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 20,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/zurcher-svp-will-kopftuchverbot-an-schulen-und-bei-behorden-67215750",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… ab. Für die Regierungsratswahlen vom 4. April 2027 treten die beiden SVP-Kandidierenden Natalie Rickli und Martin Hübscher auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "KSW: Führungswechsel und Reorganisation in der Pflege - Medinside",
+      "quelle": "Medinside",
+      "quelle_url": "https://www.medinside.ch",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcE9iYUFTZVQwaDczRnZYa3hGQVdSSXJmVDJYa3NMajV0QWdDNlVNUEVxdkNIcDIwdXZDMzdHNUNLMGo3YkhnRVdnSGsteWNyYjNBWktpZ3hPNk9PZHZVQ2QwNm1QS09JdlcyMklveHZoS0NYM0tBQzRQZ3RrWUlRaTZNOHgxVl9XZE54QjhDekZzQnVL?oc=5",
+      "publiziert": "2026-12-15T20:36:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/ksw-fuehrungswechsel-und-reorganisation-in-der-pflege-20261216",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2,
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 4500.0,
+    "impressionen_max": 5499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6881,
+    "anzeigen": [
+     {
+      "id": "1631370774929550",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": "2026-12-16",
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "www.instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.4048,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 2000,
+       "max": 2999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1631370774929550"
+     },
+     {
+      "id": "1021226737105269",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9715,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 7000,
+       "max": 7999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
+     }
+    ]
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Schweizer Munition landet in Russland: Der Bund gerät unter Druck - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTJHRzZEaXVGSktRT3VWeWdOVGZzX3pDaDdjc1h6S2k4MGp4MkgxMERYU3hxcG5XVmRFbGw4ZXpJSnAzZFoyVnk4NmZmOGItamYxTUtIVDdUQXNtdDl5TlZGQWNyQUgxQ2FPU2dUUURsdHpSVmo4X24tMElQbXI3cWpMTUR2RzhHejBOcGNEMDFzRGZ5VkcwSFpsT21rMkpSejI2Njhndzlod3dQcXpDR2F1RXU?oc=5",
+      "publiziert": "2026-12-15T08:51:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/russland/216321951-schweizer-munition-landet-in-russland-der-bund-geraet-unter-druck",
+      "ausschnitt": "… Der Fall wirft auch politisch Wellen. SP-Nationalrätin und Sicherheitspolitikerin Priska Seiler Graf verlangt, dass die Bundesstaatsanwaltschaft ein Verfahren eröffnet. «Dabei wäre es angebracht, auch die Mitverantwortung des Seco …",
+      "ausschnitt_name": [
+       84,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Verschonte Hochschulen, zwei Babys und eine heimliche Siegerin: Zürichs Budget ist unter Dach - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOek43NllMek43UF9vcWlZdDRycHBMTDRXNV9mQXZ0V1RXYkRlTFl5NVQyekpEOEJuZHpPMy1rN3JhQ2JLS2M3cjZQWVFEMlVfRG1rVDFaOXFIdFFXVWtReHgxTGNkQW9rMWRVdlg4dUdaU1Njc09aZUZ6MDdlZHA3Ymxhcm5NalhvcDRDSFJTMk9DT19fX2R6MXRpMF9HUUJFNXJ6UA?oc=5",
+      "publiziert": "2026-12-15T04:49:13+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.tagesanzeiger.ch/kantonsrat-zuerich-budget-2027-mit-ueberschuss-verabschiedet-875930377915",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2,
+      "ausschnitt": "… nach 21Â Stunden Debatte. Am Ende hatten sie gut lachen: Die Regierungsratsmitglieder Martin Neukom (GrÃ¼ne), Mario Fehr (parteilos), Ernst Stocker (SVP) und Carmen Walker SpÃ¤h (FDP) haben sich grossmehrheitlich durchgesetzt.Foto: Urs …",
+      "ausschnitt_name": [
+       88,
+       101
+      ]
+     },
+     {
+      "titel": "Verschonte Hochschulen, zwei Babys und eine heimliche Siegerin: Zürcher Budget ist unter Dach - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOek43NllMek43UF9vcWlZdDRycHBMTDRXNV9mQXZ0V1RXYkRlTFl5NVQyekpEOEJuZHpPMy1rN3JhQ2JLS2M3cjZQWVFEMlVfRG1rVDFaOXFIdFFXVWtReHgxTGNkQW9rMWRVdlg4dUdaU1Njc09aZUZ6MDdlZHA3Ymxhcm5NalhvcDRDSFJTMk9DT19fX2R6MXRpMF9HUUJFNXJ6UA?oc=5",
+      "publiziert": "2026-12-15T04:49:13+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/kantonsrat-zuerich-budget-2027-mit-ueberschuss-verabschiedet-875930377915",
+      "ausschnitt_status": "nicht_im_text",
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
+     }
+    ],
+    "treffer": 2
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 34,
+    "bots": 14,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.nau.ch/politik/regional/zurcher-svp-will-kopftuchverbot-an-schulen-und-bei-behorden-67215750",
+      "ausschnitt": "… auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) an. User #4382 (nicht angemeldet) Der Islam hat Europa schon erobert. Da gabt ihr nichts mehr zu …",
+      "ausschnitt_name": [
+       86,
+       105
+      ],
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2693.0,
+    "impressionen_min": 243000.0,
+    "impressionen_max": 286993.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": [
+     {
+      "id": "1696307645235017",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9998,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 8000,
+       "max": 8999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1696307645235017"
+     },
+     {
+      "id": "2205538780083518",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 3000,
+       "max": 3999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2205538780083518"
+     },
+     {
+      "id": "995207860327878",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 4000,
+       "max": 4999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=995207860327878"
+     },
+     {
+      "id": "1423932706140942",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen",
+       "https://silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 8000,
+       "max": 8999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1423932706140942"
+     },
+     {
+      "id": "1732523351725566",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-11-20",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen. Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den ",
+      "texte": [
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen.",
+       "Zürich braucht Tatkraft, Verlässlichkeit und den Mut für echte Lösungen. Am 4. April Martin Huber und Andri Silberschmidt in den Regierungsrat wählen."
+      ],
+      "link_titel": [
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat",
+       "Am 4. April in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen",
+       "Jetzt im Komitee mitmachen"
+      ],
+      "link_ziele": [
+       "https://www.silberschmidt2027.ch/mitmachen",
+       "https://www.silberschmidt2027.ch/mitmachen",
+       "https://www.silberschmidt2027.ch/mitmachen"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9994,
+      "ausgaben": {
+       "min": 1000,
+       "max": 1499
+      },
+      "impressionen": {
+       "min": 125000,
+       "max": 149999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1732523351725566"
+     },
+     {
+      "id": "1846574596499955",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-10-18",
+      "stopp": "2026-11-23",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "",
+      "texte": [],
+      "link_titel": [
+       "Kickoff Winterthur, 23. Nov.",
+       "Kickoff Winterthur, 23. Nov.",
+       "Kickoff Winterthur, 23. Nov."
+      ],
+      "link_beschreibungen": [
+       "Jetzt Ticket sichern",
+       "Jetzt Ticket sichern",
+       "Jetzt Ticket sichern"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/auftritte/kickoff-winterthur",
+       "https://silberschmidt2027.ch/auftritte/kickoff-winterthur",
+       "https://silberschmidt2027.ch/auftritte/kickoff-winterthur"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 300,
+       "max": 399
+      },
+      "impressionen": {
+       "min": 35000,
+       "max": 39999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1846574596499955"
+     },
+     {
+      "id": "2000406053958437",
+      "page_id": "2011626645562796",
+      "page_name": "Andri Silberschmidt",
+      "bylines": "Komitee Andri Silberschmidt",
+      "start": "2026-10-17",
+      "stopp": "2026-11-23",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "",
+      "texte": [],
+      "link_titel": [
+       "Kickoff Winterthur, 23. Nov.",
+       "Kickoff Winterthur, 23. Nov.",
+       "Kickoff Winterthur, 23. Nov."
+      ],
+      "link_beschreibungen": [
+       "Jetzt Ticket sichern",
+       "Jetzt Ticket sichern",
+       "Jetzt Ticket sichern"
+      ],
+      "link_ziele": [
+       "https://silberschmidt2027.ch/auftritte/kickoff-winterthur",
+       "https://silberschmidt2027.ch/auftritte/kickoff-winterthur",
+       "https://silberschmidt2027.ch/auftritte/kickoff-winterthur"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 300,
+       "max": 399
+      },
+      "impressionen": {
+       "min": 60000,
+       "max": 69999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2000406053958437"
+     }
+    ]
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.nau.ch/politik/regional/zurcher-svp-will-kopftuchverbot-an-schulen-und-bei-behorden-67215750",
+      "ausschnitt": "… Rickli und Martin Hübscher auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) an. User #4382 (nicht angemeldet) Der Islam hat Europa schon erobert. Da …",
+      "ausschnitt_name": [
+       89,
+       103
+      ],
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1900.0,
+    "ausgaben_max": 2494.0,
+    "impressionen_min": 786000.0,
+    "impressionen_max": 946994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6628,
+    "anzeigen": [
+     {
+      "id": "1153340140832935",
+      "page_id": "141626852595827",
+      "page_name": "Philipp Kutter",
+      "bylines": "Philipp Kutter",
+      "start": "2026-12-02",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Zürich braucht Gehör in Bern. Philipp Kutter verschafft es sich seit 8 Jahren im Nationalrat. #kutterkanns",
+      "texte": [
+       "Zürich braucht Gehör in Bern. Philipp Kutter verschafft es sich seit 8 Jahren im Nationalrat. #kutterkanns"
+      ],
+      "link_titel": [
+       "Philipp Kutter in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Wahl am 4. April 2027"
+      ],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9907,
+      "ausgaben": {
+       "min": 500,
+       "max": 599
+      },
+      "impressionen": {
+       "min": 250000,
+       "max": 299999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
+     },
+     {
+      "id": "4453026955008737",
+      "page_id": "141626852595827",
+      "page_name": "Philipp Kutter",
+      "bylines": "Philipp Kutter",
+      "start": "2026-12-02",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Was braucht deine Gemeinde vom Kanton? Philipp Kutter kennt die Antwort aus 16 Jahren als Stadtpräsident. #kutterkanns",
+      "texte": [
+       "Was braucht deine Gemeinde vom Kanton? Philipp Kutter kennt die Antwort aus 16 Jahren als Stadtpräsident. #kutterkanns"
+      ],
+      "link_titel": [
+       "Philipp Kutter in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Wahl am 4. April 2027"
+      ],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [],
+      "anteil_zh": 0.9921,
+      "ausgaben": {
+       "min": 500,
+       "max": 599
+      },
+      "impressionen": {
+       "min": 250000,
+       "max": 299999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4453026955008737"
+     },
+     {
+      "id": "1476929051248770",
+      "page_id": "141626852595827",
+      "page_name": "Philipp Kutter",
+      "bylines": "Philipp Kutter",
+      "start": "2026-12-02",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Gute Lösungen brauchen Mehrheiten. Philipp Kutter hat sie 10 Jahre lang im Kantonsrat gefunden. #kutterkanns",
+      "texte": [
+       "Gute Lösungen brauchen Mehrheiten. Philipp Kutter hat sie 10 Jahre lang im Kantonsrat gefunden. #kutterkanns"
+      ],
+      "link_titel": [
+       "Philipp Kutter in den Regierungsrat"
+      ],
+      "link_beschreibungen": [
+       "Wahl am 4. April 2027"
+      ],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9905,
+      "ausgaben": {
+       "min": 500,
+       "max": 599
+      },
+      "impressionen": {
+       "min": 250000,
+       "max": 299999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1476929051248770"
+     },
+     {
+      "id": "2056799781559587",
+      "page_id": "141626852595827",
+      "page_name": "Philipp Kutter",
+      "bylines": "Philipp Kutter",
+      "start": "2026-11-21",
+      "stopp": "2026-12-06",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Bist du dabei? Ich kandidiere für den Zürcher Regierungsrat und suche Unterstützerinnen und Unterstützer aus allen Lagern. Trag dich jetzt in mein überparteiliches Komitee ein. 🧡\n\n#kutterkanns",
+      "texte": [
+       "Bist du dabei? Ich kandidiere für den Zürcher Regierungsrat und suche Unterstützerinnen und Unterstützer aus allen Lagern. Trag dich jetzt in mein überparteiliches Komitee ein. 🧡\n\n#kutterkanns"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "philippkutter.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.4991,
+      "ausgaben": {
+       "min": 400,
+       "max": 499
+      },
+      "impressionen": {
+       "min": 25000,
+       "max": 29999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2056799781559587"
+     },
+     {
+      "id": "1697318212008423",
+      "page_id": "324773857561365",
+      "page_name": "Die Mitte Kanton Zürich",
+      "bylines": "Die Mitte Kanton Zürich",
+      "start": "2026-11-19",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Jede Familie ist anders. Fairness steht allen zu. 🧡\n\nFamilien sollen frei entscheiden können, wie sie Erwerbsarbeit, Kinderbetreuung und die Pflege von Angehörigen aufteilen. Ein faires Steuersystem respektiert diese Entscheidungen und die Verantwortung, die Menschen füreinander ",
+      "texte": [
+       "Jede Familie ist anders. Fairness steht allen zu. 🧡\n\nFamilien sollen frei entscheiden können, wie sie Erwerbsarbeit, Kinderbetreuung und die Pflege von Angehörigen aufteilen. Ein faires Steuersystem respektiert diese Entscheidungen und die Verantwortung, die Menschen füreinander übernehmen.\n\nGemeinsam mit unserem Nationalrat und Regierungsratskandidaten Philipp Kutter setzen wir uns für die Abschaffung der Heiratsstrafe ein. Für eine faire Besteuerung von Ehepaaren in jeder Lebensphase – auch im Ruhestand.\n\n🗳️ Am 29. November JA zur Fairness-Initiative!\n👉 ja-zu-fairness.ch"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.2822,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1697318212008423"
+     },
+     {
+      "id": "1443999024603026",
+      "page_id": "191859734164694",
+      "page_name": "Pro Infirmis",
+      "bylines": "Pro Infirmis",
+      "start": "2026-11-11",
+      "stopp": "2026-11-21",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "«Wir wollen nicht, dass die Politik nur über uns redet, sondern wir wollen selbst das Wort ergreifen», sagt Philipp Kutter, Nationalrat und Präsident der Kommission «Zugänglichkeit, Information und Mobilität» der Behindertensession 2026. 💚\n\nMenschen mit Behinderungen müssen selbs",
+      "texte": [
+       "«Wir wollen nicht, dass die Politik nur über uns redet, sondern wir wollen selbst das Wort ergreifen», sagt Philipp Kutter, Nationalrat und Präsident der Kommission «Zugänglichkeit, Information und Mobilität» der Behindertensession 2026. 💚\n\nMenschen mit Behinderungen müssen selbstbestimmt am öffentlichen Leben teilhaben können. Dafür braucht es einen barrierefreien öffentlichen Verkehr, zugängliche Gebäude und Plätze sowie einen bedarfsgerechten Zugang zu Hilfsmitteln.\n\nJetzt müssen Taten folgen.\n👉 Alle Petitionen auf: proinfirmis.ch/session\n#Behindertensession2026"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.2221,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1443999024603026"
+     }
+    ]
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.nau.ch/politik/regional/zurcher-svp-will-kopftuchverbot-an-schulen-und-bei-behorden-67215750",
+      "ausschnitt": "… vom 4. April 2027 treten die beiden SVP-Kandidierenden Natalie Rickli und Martin Hübscher auf dem gemeinsamen bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) …",
+      "ausschnitt_name": [
+       76,
+       91
+      ],
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Armee muss sparen, kauft Handlampe für 1’100 Fr. - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZEN6a2dfTmRvUXpxU1N6Tml4RmR3Vkw3WGl0TExfNFJFQVFfakl5dEhfeXJjc2ZyNFhCc0NBMzFBWktkczlrMjF2akNBMkVIUVk3cE0zcVp6RFlmaTNSbEdFd0hQYU04OWUyNGtubFF6bFBEOTBmeklwNGNaX3VlMmpzbkZHOXJzOTJsSzhB?oc=5",
+      "publiziert": "2026-12-15T19:50:05+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/armee-muss-sparen-kauft-handlampen-fuer-1100/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "Zollfrei bestellt, an der Haustür abgezockt - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeThhRWFrbm5faFhPNmRCOHdjbzM5SndSMml1aXRkM2NGWTEwZTNuN1h2YmUyenlRSEVvOHJtVmo2Q2JnTkRRZWZkek9VNkxBSXJodEc0ZmpkNlk1T01hcHA3dmZOOURhSDdsblJ3bVRTTXh6dFNyXy1mSDFHa3JRMS1rSXBERHlwOFd3Zg?oc=5",
+      "publiziert": "2026-12-15T20:09:42+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/zollfrei-bestellt-an-der-haustuer-abgezockt/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "Not Welcome in Miami - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwQzdjUVpJSEE1M1F5SEp0YThORjNMRUt4cEFUTEJZd2V4STRaYlg1eFYzVzg3MFhoT3BFalhIbXBGRzNQNzRvSTFvTG9RRmVWQVU5ZDRfWXlJQll1NWNWMmVfTFFZZG1xLVpvOFpn?oc=5",
+      "publiziert": "2026-12-15T05:56:51+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/not-welcome-in-miami/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "SP-Präsi warnt Vorstands-Kollege: Schweig – 1 Jahr lang - Inside Paradeplatz",
+      "quelle": "Inside Paradeplatz",
+      "quelle_url": "https://insideparadeplatz.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE5uTWxMQV85ampEZ0ItY01WX2NtWjhITmM0alBMUFFRbW9VWllQekM4aUtDaXd5bklNTDgzWHROb3NadndMXzBoSHozTUVkNUoycXFTWkJCR0d1V2hJTHp4SE1RbWRuT3RCbnFUZHBETE5Rdm9MNEJXaF9zRG40SzMtdVlGRS0wLWEwNw?oc=5",
+      "publiziert": "2026-12-15T20:37:24+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://insideparadeplatz.ch/2026/12/15/sp-praesi-warnt-kollege-schweig-1-jahr-lang/",
+      "ausschnitt": "… per E-Mail zugestellt. E-Mail * Vorname Nachname Nationalrat, SVP, Bauer – und doch ist Martin Hübscher vier Monate vor Zürcher Regierungsrats-Wahlen ein No-Name. Er suche nicht den Skandal, so der Antretende. „Rolle das Feld von hinten …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "nur_teaser"
+     },
+     {
+      "titel": "Folge 48: Arbeit ist das halbe Podcast-Leben - Steady",
+      "quelle": "Steady",
+      "quelle_url": "https://steady.page",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BaHpodEFBSVBiQ3J2V29DbzNwZHpvV0JickN4ZE05R1pDWUxFVmt6Rnl4SVdwdWdzRXlpS3BhTng0dVMxQzRWVzFTZWZQSEctVWZIbkcyellZdmo1SWItSVFCbUpGQXlReXJiRlg4OXBTWWczejZhTk9VWU1UZw?oc=5",
+      "publiziert": "2026-12-15T08:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://steady.page/de/rathuus/posts/f44040b9-a220-4d62-8b22-1f061c8b2d24",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Die Zürcher SVP geht mitten in Turbulenzen in die Kantonswahlen 2027 - Le Temps",
+      "quelle": "Le Temps",
+      "quelle_url": "https://www.letemps.ch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFNmemo1LUotV3VwUFozZXRkTU1CbEVyX2VOZnl2M3MwQlNHTTdlSTFXNUljZXBDR2FwY0dEUjhOYkFCYjdVY3VkWGEyQWM2RUQwdzZDNjNqZWt0bko1Umpld0l4bTdyaFhHZ0NnR0F2T3dXdzlzUldlMk0wTWNlcFNjel9lSWJRVC1xRTlQSWV2THNydEwzLThLT3pnQVJNRzBWcXppU19QRlJtdUplQ1lRS1RqcFNQ?oc=5",
+      "publiziert": "2026-12-15T09:20:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.letemps.ch/de/schweiz/deutschschweiz/die-zurcher-svp-geht-mitten-in-turbulenzen-in-die-kantonswahlen-2027",
+      "ausschnitt_status": "nicht_im_text",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
+     }
+    ],
+    "treffer": 7
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 4500.0,
+    "impressionen_max": 5499.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6881,
+    "anzeigen": [
+     {
+      "id": "1631370774929550",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": "2026-12-16",
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "www.instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.4048,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 2000,
+       "max": 2999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1631370774929550"
+     },
+     {
+      "id": "1021226737105269",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-09",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerisc",
+      "texte": [
+       "💡 Lösungen statt Ideologie!\n\nIm Kanton Zürich müssen Entscheidungen wieder stärker nach ihrem konkreten Nutzen für die Bevölkerung getroffen werden.\n\n👷‍♂️ Wir setzen uns für eine starke Wirtschaft, tiefere Steuern und weniger Bürokratie ein. Unternehmen sollen mehr unternehmerische Freiheit haben und die Bevölkerung soll mehr von ihrem selbst verdienten Geld behalten können. 💰\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9715,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 7000,
+       "max": 7999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1021226737105269"
+     }
+    ]
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Zürcher SVP will Kopftuchverbot an Schulen und bei Behörden - Nau",
+      "quelle": "Nau",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXk5Y2stanR0Tk1iRHMyY2JjTkVCaHM5cTB2YUw3NGREQ1V6dDRHLTNudnB5T3djLWx0LUNmY2E4dmlJWWFxakRZQUZVdHdMX3hNTFktNDZYVEVuNTBFYUduZWhtcUVpa05hdlRXNENxYmRCb1ppenhpS1pOSkNvMHY2QzBFLVFTQ2wxQk5YbVk1ZmpEUDhfb3l1TDBseThDTnY3d0N5cw?oc=5",
+      "publiziert": "2026-12-15T22:45:21+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/politik/regional/zurcher-svp-will-kopftuchverbot-an-schulen-und-bei-behorden-67215750",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… bürgerlichen Ticket «Zäme für Züri» mit Philipp Kutter (Mitte), Andri Silberschmidt und Martin Huber (beide FDP) an. User #4382 (nicht angemeldet) Der Islam hat Europa schon erobert. Da gabt ihr nichts mehr zu verbieten! User #4259 …",
+      "ausschnitt_name": [
+       90,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ],
+    "ohne_kontext": [
+     {
+      "titel": "Appenzeller des Jahres: Ein Blick ins Archiv der bisherigen Sieger - Appenzeller Zeitung",
+      "quelle": "Appenzeller Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSW9ORzhsU0h6NTlPakhvb3lmZTMxT1MxdnhESUE3XzIxUDlLT0NsZGpiWjhBel9vNVFybmpHLXYzUmdyZ3BTdm9NbnV5dnhXdjRCSkltYWlta2xzbW1XWVhzQmt0cUhLN25NU2RLclh3aXFhTlBON0otMXB1bW5nQnhndEVVb3ZHcVVjYnlLSThMV1VNMEtHS2lvNUhuRTZpMm1DRGhqNVpTUm5yWHFxQmdkUm1CWWxFYVc5T0p5dTlPdw?oc=5",
+      "publiziert": "2026-12-15T04:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.appenzellerzeitung.ch/ostschweiz/appenzellerland/appenzeller-des-jahres-diese-namen-haben-gute-karten-ld.4282932",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Berichte aus der LPD Burgenland - Polizei.gv.at",
+      "quelle": "Polizei.gv.at",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXprcFpVNmtzWEJ2VkxvWFpqb093aHNBNGIzUm9Sc0U5cnlhQVN0TVpwVzJYNTNTZ1BtcWlTZ094RG5odTJyYmlDdHdaM1BKdERfWV9LZUpuZ2phZ0dySWdtejVzd1pkVkFSV1B1R1V1VmxweUNfVFJXQWlMUF9KYmF0dWJvVWM4ZFpUaU9FLTRDNk5mTi1NSi1DcTdpYzNkNEhFRXRqVV9DWUtsUFFvLQ?oc=5",
+      "publiziert": "2026-12-15T06:39:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.polizei.gv.at/bgld/start8256.html?nwid=7a6d566f44696f565637553d&ctrl=3734335266674d385951343d&nwo=0",
+      "ausschnitt": "… bereits bewährten bedarfsorientierten Dienstplanung\", meinte Landespolizeidirektor Martin Huber.Die intensiven Gespräche liefen auf Basis der laufenden Erkenntnisse aus den fünf Probebezirken – Brigittenau (Wien), Gänserndorf …",
+      "ausschnitt_name": [
+       85,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Folge 48: Arbeit ist das halbe Podcast-Leben - Steady",
+      "quelle": "Steady",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BaHpodEFBSVBiQ3J2V29DbzNwZHpvV0JickN4ZE05R1pDWUxFVmt6Rnl4SVdwdWdzRXlpS3BhTng0dVMxQzRWVzFTZWZQSEctVWZIbkcyellZdmo1SWItSVFCbUpGQXlReXJiRlg4OXBTWWczejZhTk9VWU1UZw?oc=5",
+      "publiziert": "2026-12-15T08:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://steady.page/de/rathuus/posts/f44040b9-a220-4d62-8b22-1f061c8b2d24",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3900.0,
+    "ausgaben_max": 5488.0,
+    "impressionen_min": 2155100.0,
+    "impressionen_max": 2490988.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.855,
+    "anzeigen": [
+     {
+      "id": "1044932894549461",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-10",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "Heute nehme ich euch mit auf den Hof. 🌱\n\nAls Landwirt gehören Kühe, Mais und Soja zu meinem Alltag. Dazu kommt unser Recyclinghof: Hier sammeln wir Grüngut von Gemeinden sowie Gärtnern und verarbeiten es zu wertvollem Kompost und Recyclingerde. Diese kommen bei Gärtnern oder auf ",
+      "texte": [
+       "Heute nehme ich euch mit auf den Hof. 🌱\n\nAls Landwirt gehören Kühe, Mais und Soja zu meinem Alltag. Dazu kommt unser Recyclinghof: Hier sammeln wir Grüngut von Gemeinden sowie Gärtnern und verarbeiten es zu wertvollem Kompost und Recyclingerde. Diese kommen bei Gärtnern oder auf unserem eigenen Hof wieder zum Einsatz.\n\n♨️ Als Nebenprodukt entsteht Energieholz für Energieverbünde in Zürich, damit du auch in der kalten Jahreszeit eine warme Stube hast.\n\nEin Blick hinter die Kulissen und in meinen Alltag abseits der Politik."
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.2029,
+      "ausgaben": {
+       "min": 300,
+       "max": 399
+      },
+      "impressionen": {
+       "min": 150000,
+       "max": 174999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1044932894549461"
+     },
+     {
+      "id": "1284092100777240",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-10",
+      "stopp": null,
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "Mit viel Rückenwind in den Wahlkampf! 🚀\n\nAm Montag durfte ich gemeinsam mit @andrisilberschmidt im Casino Theater Winterthur unseren Wahlkampfauftakt feiern. Die vielen persönlichen Gespräche und die Unterstützung haben mir Energie für die kommenden Monate gegeben.\n\nDanke an alle",
+      "texte": [
+       "Mit viel Rückenwind in den Wahlkampf! 🚀\n\nAm Montag durfte ich gemeinsam mit @andrisilberschmidt im Casino Theater Winterthur unseren Wahlkampfauftakt feiern. Die vielen persönlichen Gespräche und die Unterstützung haben mir Energie für die kommenden Monate gegeben.\n\nDanke an alle, die dabei waren und diesen Weg mit uns gehen. Wir freuen uns auf den Wahlkampf!\n\n#fdpzh #fdp #zürich"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.1887,
+      "ausgaben": {
+       "min": 500,
+       "max": 599
+      },
+      "impressionen": {
+       "min": 250000,
+       "max": 299999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1284092100777240"
+     },
+     {
+      "id": "1814513786522870",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-14",
+      "stopp": "2026-11-30",
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "👔 Eine starke Verwaltung braucht gute Rahmenbedingungen.\n\nRund 600 neue Stellen sollen im Jahr 2027 geschaffen werden. Damit wächst die Verwaltung dreimal so schnell wie die Bevölkerung!😧\n\nDoch Steuergelder fallen nicht einfach vom Himmel.💸\n\nFür jedes Problem einfach mehr Persona",
+      "texte": [
+       "👔 Eine starke Verwaltung braucht gute Rahmenbedingungen.\n\nRund 600 neue Stellen sollen im Jahr 2027 geschaffen werden. Damit wächst die Verwaltung dreimal so schnell wie die Bevölkerung!😧\n\nDoch Steuergelder fallen nicht einfach vom Himmel.💸\n\nFür jedes Problem einfach mehr Personal und mehr Geld zu fordern, kann keine nachhaltige Lösung sein.❌\n\nBevor eine neue Stelle geschaffen wird, will ich drei Dinge wissen:\n\n👉Welche Aufgabe soll sie übernehmen?\n👉Welchen konkreten Mehrwert bringt sie?\n👉Und lässt sich das Problem auch einfacher lösen?\n\n👀 Es geht nicht darum, möglichst viele oder möglichst wenige Stellen zu schaffen. Es geht darum, die richtigen Prioritäten zu setzen.\n\n💡Eine leistungsfähige Verwaltung ist wichtig für unseren Kanton. Gleichzeitig müssen wir verantwortungsvoll mit Steuergeldern umgehen und immer wieder hinterfragen, ob Strukturen und Prozesse noch stimmen.\n\nDenn am Ende zählt nicht die Anzahl der Stellen, sondern was wir damit für die Bevölkerung erreichen.\n\n#fdp #zürich #fdpzh #sp"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 80000,
+       "max": 89999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1814513786522870"
+     },
+     {
+      "id": "885189164619165",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-11-30",
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "🤝 Wer entscheidet, muss auch geradestehen, wenn es unbequem wird.\n\nAls Gemeindepräsident von Neftenbach habe ich eine Verwaltung geführt, schwierige Entscheide getroffen und gelernt, Verantwortung zu übernehmen.\n\n👉 Genau diese Erfahrung möchte ich in den Regierungsrat einbringen.",
+      "texte": [
+       "🤝 Wer entscheidet, muss auch geradestehen, wenn es unbequem wird.\n\nAls Gemeindepräsident von Neftenbach habe ich eine Verwaltung geführt, schwierige Entscheide getroffen und gelernt, Verantwortung zu übernehmen.\n\n👉 Genau diese Erfahrung möchte ich in den Regierungsrat einbringen.\n\nGute Führung bedeutet für mich nicht, es allen recht zu machen, sondern klare Entscheide zu treffen, sie zu begründen und die Verantwortung dafür zu tragen."
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 400,
+       "max": 499
+      },
+      "impressionen": {
+       "min": 150000,
+       "max": 174999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=885189164619165"
+     },
+     {
+      "id": "978903395296665",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-12-01",
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "Was gehört eigentlich alles zu einem Wahlkampf? 🚀\n\nIn den nächsten Monaten nehme ich euch mit hinter die Kulissen meiner Regierungsratskandidatur. Ich zeige euch, was mich beschäftigt, wo ich unterwegs bin und was ein Wahlkampf neben Podien und Plakaten alles mit sich bringt.\n\nVo",
+      "texte": [
+       "Was gehört eigentlich alles zu einem Wahlkampf? 🚀\n\nIn den nächsten Monaten nehme ich euch mit hinter die Kulissen meiner Regierungsratskandidatur. Ich zeige euch, was mich beschäftigt, wo ich unterwegs bin und was ein Wahlkampf neben Podien und Plakaten alles mit sich bringt.\n\nVor allem aber möchte ich zeigen, wofür ich stehe, welche Ideen ich für den Kanton Zürich habe und auch eure Meinungen dazu hören. 💡\n\nDafür brauche ich eure Unterstützung: Folgt mir, kommentiert, stellt kritische Fragen und teilt meine Beiträge. So erreichen wir auch Menschen ausserhalb der eigenen politischen Kreise.\n\nAuf geht's! 🙌\n\nP.S. Es sind natürlich nicht mehr ganz 237 Tage 😉"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9979,
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 90000,
+       "max": 99999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=978903395296665"
+     },
+     {
+      "id": "1492641427255876",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-12-01",
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "👔 Wer bin ich überhaupt?\n\nChemielaborant, Betriebsökonom, Gemeindepräsident, Kantonsrat und Unternehmer. Ich bringe vielfältige Erfahrungen mit und kenne unterschiedliche Perspektiven aus der Praxis.\n\n💡 Ob in der Gemeinde, in der Wirtschaft oder in der Politik: Ich weiss, wie wic",
+      "texte": [
+       "👔 Wer bin ich überhaupt?\n\nChemielaborant, Betriebsökonom, Gemeindepräsident, Kantonsrat und Unternehmer. Ich bringe vielfältige Erfahrungen mit und kenne unterschiedliche Perspektiven aus der Praxis.\n\n💡 Ob in der Gemeinde, in der Wirtschaft oder in der Politik: Ich weiss, wie wichtig es ist, Verantwortung zu übernehmen, die Finanzen im Griff zu haben und die Auswirkungen von Entscheiden auf die Menschen im Blick zu behalten.\n\n🤝 Genau diese Erfahrungen möchte ich in den Regierungsrat einbringen. Mit Weitsicht und einem Verständnis dafür, was es braucht, damit unser Kanton auch in Zukunft gut aufgestellt ist."
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9987,
+      "ausgaben": {
+       "min": 1000,
+       "max": 1499
+      },
+      "impressionen": {
+       "min": 700000,
+       "max": 799999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1492641427255876"
+     },
+     {
+      "id": "1771905814097791",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-12-01",
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "Was gehört eigentlich alles zu einem Wahlkampf? 🚀\n\nIn den nächsten Monaten nehme ich euch mit hinter die Kulissen meiner Regierungsratskandidatur. Ich zeige euch, was mich beschäftigt, wo ich unterwegs bin und was ein Wahlkampf neben Podien und Plakaten alles mit sich bringt.\n\nVo",
+      "texte": [
+       "Was gehört eigentlich alles zu einem Wahlkampf? 🚀\n\nIn den nächsten Monaten nehme ich euch mit hinter die Kulissen meiner Regierungsratskandidatur. Ich zeige euch, was mich beschäftigt, wo ich unterwegs bin und was ein Wahlkampf neben Podien und Plakaten alles mit sich bringt.\n\nVor allem aber möchte ich zeigen, wofür ich stehe, welche Ideen ich für den Kanton Zürich habe und auch eure Meinungen dazu hören. 💡\n\nDafür brauche ich eure Unterstützung: Folgt mir, kommentiert, stellt kritische Fragen und teilt meine Beiträge. So erreichen wir auch Menschen ausserhalb der eigenen politischen Kreise.\n\nAuf geht’s! 🙌\n\nP.S. Es sind natürlich nicht mehr ganz 237 Tage 😉\n\n#zürich #fdp #fdpzürich"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 300,
+       "max": 399
+      },
+      "impressionen": {
+       "min": 150000,
+       "max": 174999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1771905814097791"
+     },
+     {
+      "id": "1805664587151190",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-11-30",
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "",
+      "texte": [],
+      "link_titel": [
+       "Martin Huber in den Regierungsrat",
+       "Martin Huber in den Regierungsrat",
+       "Martin Huber in den Regierungsrat",
+       "Martin Huber in den Regierungsrat",
+       "Martin Huber in den Regierungsrat"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "martin-huber-zh.ch",
+       "martin-huber-zh.ch",
+       "martin-huber-zh.ch",
+       "martin-huber-zh.ch",
+       "martin-huber-zh.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 900,
+       "max": 999
+      },
+      "impressionen": {
+       "min": 350000,
+       "max": 399999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1805664587151190"
+     },
+     {
+      "id": "2189703561931065",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-12-01",
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "🤝 Wer entscheidet, muss auch geradestehen, wenn es unbequem wird.\n\nAls Gemeindepräsident von Neftenbach habe ich eine Verwaltung geführt, schwierige Entscheide getroffen und gelernt, Verantwortung zu übernehmen. \n\n👉 Genau diese Erfahrung möchte ich in den Regierungsrat einbringen",
+      "texte": [
+       "🤝 Wer entscheidet, muss auch geradestehen, wenn es unbequem wird.\n\nAls Gemeindepräsident von Neftenbach habe ich eine Verwaltung geführt, schwierige Entscheide getroffen und gelernt, Verantwortung zu übernehmen. \n\n👉 Genau diese Erfahrung möchte ich in den Regierungsrat einbringen. \n\nGute Führung bedeutet für mich nicht, es allen recht zu machen, sondern klare Entscheide zu treffen, sie zu begründen und die Verantwortung dafür zu tragen."
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9944,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 45000,
+       "max": 49999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2189703561931065"
+     },
+     {
+      "id": "2378822282950142",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-12-01",
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "🎬 Was passiert eigentlich an einem Studiotag?\n\nEin Wahlkampf besteht nicht nur aus Podien, Plakaten und Terminen. Auch vor der Kamera gibt es einiges zu tun: Ideen sammeln, Inhalte vorbereiten, verschiedene Formate umsetzen und Botschaften auf den Punkt bringen.\n\nDabei nehme ich ",
+      "texte": [
+       "🎬 Was passiert eigentlich an einem Studiotag?\n\nEin Wahlkampf besteht nicht nur aus Podien, Plakaten und Terminen. Auch vor der Kamera gibt es einiges zu tun: Ideen sammeln, Inhalte vorbereiten, verschiedene Formate umsetzen und Botschaften auf den Punkt bringen.\n\nDabei nehme ich euch mit hinter die Kulissen.💡\n\nMir ist wichtig, nicht nur zu zeigen, wofür ich stehe, sondern auch, was dahintersteckt. Und natürlich interessiert mich: Welche Themen und Fragen möchtet ihr von mir hören? 👀\n\nP.S. Es sind natürlich nicht mehr ganz 193 Tage 😉"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9971,
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 90000,
+       "max": 99999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2378822282950142"
+     },
+     {
+      "id": "29542159655471351",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-11-04",
+      "stopp": "2026-11-30",
+      "plattformen": [
+       "instagram"
+      ],
+      "text_kurz": "🎬 Was passiert eigentlich an einem Studiotag?\n\nEin Wahlkampf besteht nicht nur aus Podien, Plakaten und Terminen. Auch vor der Kamera gibt es einiges zu tun: Ideen sammeln, Inhalte vorbereiten, verschiedene Formate umsetzen und Botschaften auf den Punkt bringen.\n\nDabei nehme ich ",
+      "texte": [
+       "🎬 Was passiert eigentlich an einem Studiotag?\n\nEin Wahlkampf besteht nicht nur aus Podien, Plakaten und Terminen. Auch vor der Kamera gibt es einiges zu tun: Ideen sammeln, Inhalte vorbereiten, verschiedene Formate umsetzen und Botschaften auf den Punkt bringen.\n\nDabei nehme ich euch mit hinter die Kulissen.💡\n\nMir ist wichtig, nicht nur zu zeigen, wofür ich stehe, sondern auch, was dahintersteckt. Und natürlich interessiert mich: Welche Themen und Fragen möchtet ihr von mir hören? 👀\n\nP.S. Es sind natürlich nicht mehr ganz 193 Tage 😉"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 200,
+       "max": 299
+      },
+      "impressionen": {
+       "min": 100000,
+       "max": 124999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29542159655471351"
+     },
+     {
+      "id": "4533862223545761",
+      "page_id": "164288990272811",
+      "page_name": "FDP Region Winterthur in den Zürcher Kantonsrat",
+      "bylines": "FDP Region Winterthur in den Zürcher Kantonsrat",
+      "start": "2026-12-09",
+      "stopp": "2026-12-09",
+      "plattformen": [
+       "facebook"
+      ],
+      "text_kurz": "Die Kantonsratsliste der FDP Bezirk Winterthur Land setzt sich wie folgt zusammen:\n\n1. Martin Huber (bisher)\n2. Tobias Mäder\n3. Manfred Leu\n4. Martin Kuhn\n5. Johanna Schuler\n6. Yves Hartmann\n7. Elektra Langerweger\n\nZur ausführlichen Medienmitteilung geht es hier 👉🏻 https://www.fd",
+      "texte": [
+       "Die Kantonsratsliste der FDP Bezirk Winterthur Land setzt sich wie folgt zusammen:\n\n1. Martin Huber (bisher)\n2. Tobias Mäder\n3. Manfred Leu\n4. Martin Kuhn\n5. Johanna Schuler\n6. Yves Hartmann\n7. Elektra Langerweger\n\nZur ausführlichen Medienmitteilung geht es hier 👉🏻 https://www.fdp-bezirkwinterthur.ch/aktuell/news/news-detail/news/erfahrene-lokalpolitiker-auf-der-kandidatenliste-der-fdp-winterthur-land-fuer-die-kantonsratswahlen-2027"
+      ],
+      "link_titel": [
+       "www.fb.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "fb.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8803,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=4533862223545761"
+     }
+    ]
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 10,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 99.0,
+    "impressionen_min": 7000.0,
+    "impressionen_max": 7999.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": [
+     {
+      "id": "1604110404734061",
+      "page_id": "252652524823017",
+      "page_name": "EVP Kanton Zürich",
+      "bylines": "EVP Kanton Zürich",
+      "start": "2026-12-02",
+      "stopp": "2026-12-04",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Wie wohnen und altern wir morgen in den Kreisen 7 und 8? 🏘️\n\nDer Wohnungsmarkt im Zürcher Wahlkreis 7/8 steht unter enormem Druck. Steigende Immobilienwerte und energetische Sanierungen stellen Mieterinnen und Mieter genauso wie Hausbesitzende vor grosse Fragen:\n👉 Wie lässt sich ",
+      "texte": [
+       "Wie wohnen und altern wir morgen in den Kreisen 7 und 8? 🏘️\n\nDer Wohnungsmarkt im Zürcher Wahlkreis 7/8 steht unter enormem Druck. Steigende Immobilienwerte und energetische Sanierungen stellen Mieterinnen und Mieter genauso wie Hausbesitzende vor grosse Fragen:\n👉 Wie lässt sich bezahlbarer Wohnraum erhalten, ohne die wirtschaftliche Realität zu ignorieren?\n👉 Und wie sichern wir ein würdevolles Altern im vertrauten Umfeld?\n\nDarüber sprechen Sozialethikerin und Theologin Esther Gisler Fischer und Immobilienexperte Prof. Dr. Donato Scognamiglio, ein Gespräch zwischen Sozialethik und Ökonomie.\n\n📅 Donnerstag, 3. Dezember 2026\n🕖 19.00 Uhr Türöffnung, 19.30 Uhr Podium\n🥂 ca. 20.30 Uhr Apéro, Zeit für Gespräche und Vernetzung\n📍 GZ Hottingen, Blauer Saal, Gemeindestrasse 54, 8032 Zürich (mit Rollstuhllift)\n🎟️ Eintritt frei (Kollekte), keine Anmeldung nötig\n\nKommen Sie vorbei und nehmen Sie teil am Dialog!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 7000,
+       "max": 7999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1604110404734061"
+     }
+    ]
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     }
+    ]
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": [
+     {
+      "id": "1743984140646836",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-12-02",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8526,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1743984140646836"
+     },
+     {
+      "id": "1862131301873991",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-11-27",
+      "stopp": "2026-11-27",
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die li",
+      "texte": [
+       "Welches Zürich wollen wir? Und wie machen wir es möglich? 🔥\n\nWie viel Veränderung ist auf kantonaler Ebene in Zürich überhaupt möglich? Wo kann linke Politik ansetzen, was braucht es dafür – und wie sieht unsere gemeinsame Vision für Zürich aus?\n\nAm 2. Dezember treffen wir die linken Kandidat:innen für den Zürcher Regierungsrat und diskutieren gemeinsam über politische Handlungsspielräume, konkrete Projekte und gesellschaftliche Alternativen.\n\nMit dabei:\n\n🔥 Priska Seiler Graf (@seilergraf, @spzuerich)\n🔥 Nicolas Galladé (@nicolas_gallade, @spzuerich)\n🔥 Martin Neukom (@martinneukom, @gruenezh)\n🔥 Nicole Wyss (@nicolewyss8, @alternativelinkezh)\n🔥 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nWohnen, Bildung, Klima, Arbeit, Steuern, Europa: Wir wollen gemeinsam darüber diskutieren, wie ein Zürich aussehen kann, das sozialer, ökologischer und demokratischer ist. Und darüber, was es braucht, um diesem Zürich näherzukommen.\n\nUtopie Zürich ist der Auftakt für einen gemeinsamen progressiven Wahlkampf. Wir wollen Ideen, Perspektiven und Kräfte zusammenbringen – und Lust auf Veränderung machen.\n\n📅 Mittwoch, 2. Dezember 2026, 19.30 Uhr\n📍 Photobastei, Zürich\n🎟 Eintritt frei, Kollekte\n\nKommt vorbei, diskutiert mit und bringt eure Ideen mit!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 5,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1862131301873991"
+     },
+     {
+      "id": "1162003786230480",
+      "page_id": "321203657964929",
+      "page_name": "Denknetz",
+      "bylines": "Denknetz",
+      "start": "2026-12-01",
+      "stopp": "2026-12-10",
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Es eskaliert gerade so einiges. Und jetzt?\n\nKlimakollaps, explodierende Ungleichheit, mächtige Techkonzerne und ein neuer Faschismus, der in vielen Ländern Fuss fasst. Gleichzeitig wächst der Widerstand: auf den Strassen und an den Wahlurnen, von Frankreich über Grossbritannien b",
+      "texte": [
+       "Es eskaliert gerade so einiges. Und jetzt?\n\nKlimakollaps, explodierende Ungleichheit, mächtige Techkonzerne und ein neuer Faschismus, der in vielen Ländern Fuss fasst. Gleichzeitig wächst der Widerstand: auf den Strassen und an den Wahlurnen, von Frankreich über Grossbritannien bis nach Brasilien und in die USA.\n\nWo stehen wir als Linke? Welche Handlungsspielräume haben wir? Wer kann gesellschaftlichen Wandel in Gang setzen – und wie muss dieser Wandel aussehen?\n\nDarüber diskutieren wir mit\n\n💛 Lisa Mazzone (@lisa_mazzone, @gruenech)\n💛 Hayat Erdoğan (@hayat.erdogan)\n💛 Thomas Zimmermann (@jacobinmag_de)\n💛 Melanie Berner (@mel_berner, @alternativelinkezh)\n\nDie Veranstaltung ist auch Vernissage unseres neuen Magazins «Progressive Perspektiven auf eine Welt im Umbruch».\n\n📅 Mittwoch, 9. Dezember 2026, 19.30 Uhr\n📍 Volkshaus Zürich\n🎟 Eintritt frei\n\nKommt vorbei und diskutiert mit!\n\n> Link in Bio\n\n#Denknetz #LinkePolitik #GesellschaftlicherWandel #ProgressivePerspektiven"
+      ],
+      "link_titel": [
+       "instagram.com"
+      ],
+      "link_beschreibungen": [],
+      "link_ziele": [
+       "instagram.com"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.8832,
+      "ausgaben": {
+       "min": 100,
+       "max": 199
+      },
+      "impressionen": {
+       "min": 15000,
+       "max": 19999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1162003786230480"
+     }
+    ]
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 41,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-18T19:23:57+01:00",
+ "config_version": 2
+}
