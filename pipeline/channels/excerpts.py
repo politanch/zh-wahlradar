@@ -156,17 +156,25 @@ def name_im_html(html: str, terms: list[str]) -> bool:
 
 def beleg_beobachten(h: dict, html: str | None, blocks: list[str] | None, muster: list[str],
                      terms: list[str] | None = None) -> None:
-    """Beobachtung (seit 21.12.2026) für Treffer ohne Namen im lesbaren Text. Zählt nichts um.
+    """Prüfung (seit 21.12.2026) für Treffer ohne Namen im lesbaren Text.
 
-    beleg: frei_ohne_namen (Regel 1: frei lesbar und der Name fehlt im ganzen Quelltext → zählt nicht),
-    ohne_bezug (Regel 2: Paywall oder keine Angabe, kein politischer Begriff → würde nicht zählen),
-    mit_bezug (zählt weiter).
+    Steht der Name doch im Artikel (z. B. Bildlegende), wird der Ausschnitt nachgetragen. Steht er irgendwo im
+    Quelltext (Alt-Text, Daten), zählt der Treffer weiter (beleg name_im_quelltext). Sonst:
+    frei_ohne_namen (Regel 1, gilt: frei lesbar → zählt nicht), ohne_bezug (Regel 2, nur Beobachtung), mit_bezug.
     """
     if blocks is None:
         return
+    if terms:
+        sn = snippet(blocks, terms)
+        if sn:
+            h.update(ausschnitt=sn["text"], ausschnitt_name=[sn["name_von"], sn["name_bis"]], ausschnitt_status="ok")
+            for k in ("beleg", "frei_lesbar", "bezugsbegriff"):
+                h.pop(k, None)
+            return
+        if name_im_html(html or "", terms):
+            h.update(beleg="name_im_quelltext", frei_lesbar=frei_lesbar(html or ""), bezugsbegriff=None)
+            return
     frei = frei_lesbar(html or "")
-    if frei and terms and name_im_html(html or "", terms):
-        frei = None  # Name steht irgendwo auf der Seite (z. B. Bildlegende): Regel 1 greift nicht
     bezug = politischer_bezug([h.get("titel", "")] + blocks, muster)
     h["frei_lesbar"] = frei
     h["bezugsbegriff"] = bezug

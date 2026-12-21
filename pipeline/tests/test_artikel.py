@@ -192,7 +192,7 @@ def test_regel1_nicht_bei_namen_in_bildlegende():
     html = FREI.replace("<p>Der Tod", "<figure><img alt=''><figcaption>Sicherheitsdirektor Mario Fehr</figcaption></figure><p>Der Tod")
     h = {"titel": "ZH 1 000 000"}
     excerpts.beleg_beobachten(h, html, excerpts.texts(html), [], ["Mario Fehr"])
-    assert h["beleg"] != "frei_ohne_namen"
+    assert h.get("beleg") != "frei_ohne_namen"
     assert excerpts.snippet(excerpts.texts(html), ["Mario Fehr"]) is not None  # Legende zählt als Artikeltext
 
 
@@ -200,4 +200,18 @@ def test_regel1_name_nur_im_alt_text():
     html = FREI.replace("<p>Der Tod", "<img alt='Mario Fehr am Pult'><p>Der Tod")
     h = {"titel": "X"}
     excerpts.beleg_beobachten(h, html, excerpts.texts(html), [], ["Mario Fehr"])
-    assert h["beleg"] != "frei_ohne_namen"
+    assert h.get("beleg") != "frei_ohne_namen"
+
+
+def test_bildlegende_traegt_ausschnitt_nach():
+    html = PAY.replace("<p>Nebel", "<figure><figcaption>Stadtpräsident Nicolas Galladé</figcaption></figure><p>Nebel")
+    h = {"titel": "Krankenkassenprämien", "ausschnitt_status": "nicht_im_text"}
+    excerpts.beleg_beobachten(h, html, excerpts.texts(html), [], ["Nicolas Galladé"])
+    assert h["ausschnitt_status"] == "ok" and "beleg" not in h
+
+
+def test_name_nur_im_quelltext_zaehlt_weiter():
+    html = PAY.replace("<p>Nebel", "<img alt='Nicolas Galladé'><p>Nebel")
+    h = {"titel": "X", "ausschnitt_status": "nicht_im_text"}
+    excerpts.beleg_beobachten(h, html, excerpts.texts(html), [], ["Nicolas Galladé"])
+    assert h["beleg"] == "name_im_quelltext"

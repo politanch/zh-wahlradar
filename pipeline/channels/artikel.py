@@ -21,6 +21,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 
 EIGENE = ("nur_teaser", "artikel_dublette")
+BELEG_VERSION = 2  # 2: Bildlegenden und Quelltext berücksichtigt (21.12.2026)
 
 
 def schluessel(h: dict) -> tuple[str, str] | None:
@@ -289,7 +290,7 @@ def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 15
                 if h.get("zaehlt") is False or h.get("grund") != "phrasensuche" or h.get("ausschnitt_status") != "nicht_im_text":
                     continue
                 u = h.get("artikel_url")
-                if "beleg" not in h and u and (u in cache or st["abgerufen"] < limit):
+                if u and h.get("beleg_version") != BELEG_VERSION and (u in cache or st["abgerufen"] < limit):
                     if u not in cache:
                         st["abgerufen"] += 1
                         try:
@@ -298,6 +299,7 @@ def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 15
                         except Exception:
                             cache[u] = None
                     if cache[u]:
+                        h["beleg_version"] = BELEG_VERSION
                         p = (persons or {}).get(pid) or {}
                         excerpts.beleg_beobachten(h, *cache[u], muster, p.get("suchbegriffe", []) + ([p["name"]] if p.get("name") else []))
                 if h.get("beleg") == "frei_ohne_namen":
