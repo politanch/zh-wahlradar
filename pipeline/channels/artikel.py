@@ -267,7 +267,7 @@ def lead_laden(session, terms_fn):
     return fn
 
 
-def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 150) -> dict:
+def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 150, persons: dict | None = None) -> dict:
     """Unbelegte Treffer (Namenssuche, Name nicht im lesbaren Text) einmal abrufen und prüfen.
 
     Regel 1 gilt (seit 21.12.2026): Ist der Artikel laut Seite frei lesbar und fehlt der Name, zählt er nicht
@@ -298,7 +298,8 @@ def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 15
                         except Exception:
                             cache[u] = None
                     if cache[u]:
-                        excerpts.beleg_beobachten(h, *cache[u], muster)
+                        p = (persons or {}).get(pid) or {}
+                        excerpts.beleg_beobachten(h, *cache[u], muster, p.get("suchbegriffe", []) + ([p["name"]] if p.get("name") else []))
                 if h.get("beleg") == "frei_ohne_namen":
                     h["zaehlt"], h["nicht_gezaehlt"] = False, "frei_ohne_namen"
                     zaehle(nw)

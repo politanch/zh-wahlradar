@@ -186,3 +186,18 @@ def test_beleg_regel1_gilt_regel2_beobachtet():
     n = S.n
     st2 = artikel.beleg_nachholen(snaps, muster, S())
     assert S.n == n and st2["geaendert"] == [] and len(st2["frei"]) == 1
+
+
+def test_regel1_nicht_bei_namen_in_bildlegende():
+    html = FREI.replace("<p>Der Tod", "<figure><img alt=''><figcaption>Sicherheitsdirektor Mario Fehr</figcaption></figure><p>Der Tod")
+    h = {"titel": "ZH 1 000 000"}
+    excerpts.beleg_beobachten(h, html, excerpts.texts(html), [], ["Mario Fehr"])
+    assert h["beleg"] != "frei_ohne_namen"
+    assert excerpts.snippet(excerpts.texts(html), ["Mario Fehr"]) is not None  # Legende zählt als Artikeltext
+
+
+def test_regel1_name_nur_im_alt_text():
+    html = FREI.replace("<p>Der Tod", "<img alt='Mario Fehr am Pult'><p>Der Tod")
+    h = {"titel": "X"}
+    excerpts.beleg_beobachten(h, html, excerpts.texts(html), [], ["Mario Fehr"])
+    assert h["beleg"] != "frei_ohne_namen"

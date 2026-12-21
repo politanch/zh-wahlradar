@@ -292,7 +292,8 @@ def beleg_pruefen(cfg, snapshots) -> list[str]:
     s = requests.Session()
     s.headers.update({"User-Agent": excerpts.BROWSER_UA, "Accept-Language": "de-CH,de;q=0.9"})
     try:
-        st = artikel.beleg_nachholen(snapshots, muster, s, int(aus.get("max_pro_lauf", 150)))
+        st = artikel.beleg_nachholen(snapshots, muster, s, int(aus.get("max_pro_lauf", 150)),
+                                     {p["id"]: p for p in cfg["kandidierende"]})
     except Exception as e:  # Beobachtung ist Zusatz
         print(f"  beleg-beobachtung: fehlgeschlagen ({type(e).__name__}: {e})")
         return []

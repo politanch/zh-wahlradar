@@ -37,7 +37,7 @@ class _Text(HTMLParser):
                 self._ld = True
             else:
                 self._skip += 1
-        elif tag == "p":
+        elif tag in ("p", "figcaption"):  # Bildlegenden gehören zum Artikel (z. B. «Sicherheitsdirektor Mario Fehr»)
             self._p += 1
             self._buf = []
         elif tag == "meta" and (a.get("name") or a.get("property") or "").lower() in ("description", "og:description"):
@@ -50,7 +50,7 @@ class _Text(HTMLParser):
                 self._ld = False
             elif self._skip:
                 self._skip -= 1
-        elif tag == "p" and self._p:
+        elif tag in ("p", "figcaption") and self._p:
             self._p -= 1
             t = " ".join("".join(self._buf).split())
             if t:
@@ -148,16 +148,25 @@ def politischer_bezug(texte: list[str], muster: list[str]) -> str | None:
     return None
 
 
-def beleg_beobachten(h: dict, html: str | None, blocks: list[str] | None, muster: list[str]) -> None:
+def name_im_html(html: str, terms: list[str]) -> bool:
+    """Name irgendwo im Seitenquelltext (Bildlegende, Alt-Text, Daten), nicht nur im Fliesstext."""
+    t = unescape(html or "")
+    return any(_pattern(x).search(t) for x in terms if x.strip())
+
+
+def beleg_beobachten(h: dict, html: str | None, blocks: list[str] | None, muster: list[str],
+                     terms: list[str] | None = None) -> None:
     """Beobachtung (seit 21.12.2026) für Treffer ohne Namen im lesbaren Text. Zählt nichts um.
 
-    beleg: frei_ohne_namen (Regel 1: frei lesbar, Name fehlt → würde nicht zählen),
+    beleg: frei_ohne_namen (Regel 1: frei lesbar und der Name fehlt im ganzen Quelltext → zählt nicht),
     ohne_bezug (Regel 2: Paywall oder keine Angabe, kein politischer Begriff → würde nicht zählen),
     mit_bezug (zählt weiter).
     """
     if blocks is None:
         return
     frei = frei_lesbar(html or "")
+    if frei and terms and name_im_html(html or "", terms):
+        frei = None  # Name steht irgendwo auf der Seite (z. B. Bildlegende): Regel 1 greift nicht
     bezug = politischer_bezug([h.get("titel", "")] + blocks, muster)
     h["frei_lesbar"] = frei
     h["bezugsbegriff"] = bezug
@@ -282,5 +291,5 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
             gefunden += 1
         else:
             h["ausschnitt_status"] = "nicht_im_text"
-            beleg_beobachten(h, roh.get(url), blocks, muster)
+            beleg_beobachten(h, roh.get(url), blocks, muster, terms)
     return {"versucht": versucht, "gefunden": gefunden, "seiten": pages, "koerper": koerper}
