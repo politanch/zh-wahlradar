@@ -53,7 +53,19 @@
         "enabled": true,
         "zeichen": 240,
         "max_pro_lauf": 150,
-        "pause_sekunden": 1
+        "pause_sekunden": 1,
+        "_bezugsbegriffe": "Beobachtung seit 21.12.2026: Treffer ohne Namen im lesbaren Text brauchen im frei lesbaren Teil einen dieser Begriffe (Regex) oder einen Kandidierendennamen. Kanton/Gemeinde allein und Nachnamen bewusst nicht.",
+        "bezugsbegriffe": [
+          "(?<!\\w)(SVP|FDP|SP|Grüne|Grünen|GLP|Grünliberale|EVP|AL|Die Mitte|Mitte-Partei|\\(Mitte\\))(?!\\w)",
+          "(?<!\\w)(Regierungs|Kantons|National|Stände|Stadt|Gemeinde)r(at|ätin|äte|ätinnen)",
+          "(?<!\\w)Kanton Zürich(?!\\w)",
+          "(?<!\\w)(?![Aa]us[wW]ahl)\\w*[Ww]ahl(en|kampf|podium|plakat|umfrage|sonntag|gang)?(?!\\w)",
+          "(?i)(?<!\\w)kandid(at|atin|aten|atinnen|ierende|ierenden|iert|ieren|atur)",
+          "(?i)(?<!\\w)(parlament|regierung|bundesrat|bundesrät)",
+          "(?i)(?<!\\w)politi(k|ker|kerin|sch)",
+          "(?i)(?<!\\w)(abstimmung|initiative|stimmvolk|referendum)",
+          "(?i)(sicherheits|gesundheits|bau|bildungs|finanz|volkswirtschafts|justiz)?direkt(or|orin|ion)(?!\\w)"
+        ]
       },
       "srf_videos": {
         "enabled": true,

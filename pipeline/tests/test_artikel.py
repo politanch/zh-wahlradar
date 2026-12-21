@@ -153,3 +153,36 @@ def test_schema_kennt_ziel_des_anrisses():
     from pathlib import Path
     s = json.loads((Path(__file__).parent.parent / "schemas" / "news.schema.json").read_text(encoding="utf-8"))
     assert "ziel_des_anrisses" in json.dumps(s)
+
+
+FREI = """<html><head><script type="application/ld+json">{"@type":"NewsArticle","isAccessibleForFree":true}</script>
+<meta name="description" content="Ein 15-jähriges Mädchen kommt frei."></head><body><p>Der Tod des Kochs löste eine Debatte aus.</p></body></html>"""
+PAY = """<html><head><script type="application/ld+json">{"@type":"NewsArticle","isAccessibleForFree":"False"}</script></head>
+<body><p>Nebel über dem Flughafen Zürich.</p></body></html>"""
+PAY_POL = PAY.replace("Nebel über dem Flughafen Zürich.", "Der Kantonsrat streitet.")
+
+
+def test_beleg_regel1_gilt_regel2_beobachtet():
+    import json as _j
+    from pathlib import Path
+    muster = _j.loads((Path(__file__).parent.parent / "config.json").read_text(encoding="utf-8"))["kanaele"]["news"]["ausschnitte"]["bezugsbegriffe"]
+    seiten = {"https://ta.ch/koch-1": FREI, "https://ta.ch/nebel-2": PAY, "https://ta.ch/rat-3": PAY_POL}
+
+    class S:
+        n = 0
+
+        def get(self, u, **kw):
+            S.n += 1
+            return _Resp(seiten[u])
+    hs = [dict(titel=t, quelle="TA", url="g/" + t, publiziert="2026-12-17T06:00:00+00:00", artikel_url=u,
+               grund="phrasensuche", ausschnitt_status="nicht_im_text") for t, u in
+          (("Koch", "https://ta.ch/koch-1"), ("Nebel-Chaos", "https://ta.ch/nebel-2"), ("Budget", "https://ta.ch/rat-3"))]
+    snaps = _snaps(hs)
+    st = artikel.beleg_nachholen(snaps, muster, S())
+    assert [h.get("beleg") for h in hs] == ["frei_ohne_namen", "ohne_bezug", "mit_bezug"]
+    assert hs[0]["nicht_gezaehlt"] == "frei_ohne_namen" and hs[1].get("zaehlt") is not False
+    assert snaps["2026-12-11"]["werte"]["mh"]["news"]["artikel"] == 2
+    assert len(st["frei"]) == 1 and len(st["ohne"]) == 1
+    n = S.n
+    st2 = artikel.beleg_nachholen(snaps, muster, S())
+    assert S.n == n and st2["geaendert"] == [] and len(st2["frei"]) == 1

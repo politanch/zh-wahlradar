@@ -265,3 +265,45 @@ def lead_laden(session, terms_fn):
         blocks, body = cache[u]
         return excerpts.eigener_text(blocks, body, terms_fn(p))
     return fn
+
+
+def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 150) -> dict:
+    """Unbelegte Treffer (Namenssuche, Name nicht im lesbaren Text) einmal abrufen und prüfen.
+
+    Regel 1 gilt (seit 21.12.2026): Ist der Artikel laut Seite frei lesbar und fehlt der Name, zählt er nicht
+    (frei_ohne_namen). Regel 2 (kein politischer Bezug im freien Teil) wird nur beobachtet.
+    Liefert geänderte Tage und die betroffenen Treffer.
+    """
+    from channels.srf_video import zaehle
+    from channels import excerpts
+    vorher = {k: json.dumps(s, sort_keys=True) for k, s in snapshots.items()}
+    cache: dict[str, tuple[str, list[str]] | None] = {}
+    st = {"abgerufen": 0, "frei": [], "ohne": []}
+    for k in sorted(snapshots):
+        for pid, row in (snapshots[k].get("werte") or {}).items():
+            nw = (row or {}).get("news") or {}
+            for h in nw.get("schlagzeilen", []):
+                if h.get("nicht_gezaehlt") == "frei_ohne_namen":
+                    st["frei"].append((k, pid, h))
+                    continue
+                if h.get("zaehlt") is False or h.get("grund") != "phrasensuche" or h.get("ausschnitt_status") != "nicht_im_text":
+                    continue
+                u = h.get("artikel_url")
+                if "beleg" not in h and u and (u in cache or st["abgerufen"] < limit):
+                    if u not in cache:
+                        st["abgerufen"] += 1
+                        try:
+                            r = session.get(u, timeout=20, headers={"Accept": "text/html,application/xhtml+xml"})
+                            cache[u] = (r.text, excerpts.texts(r.text)) if r.status_code == 200 else None
+                        except Exception:
+                            cache[u] = None
+                    if cache[u]:
+                        excerpts.beleg_beobachten(h, *cache[u], muster)
+                if h.get("beleg") == "frei_ohne_namen":
+                    h["zaehlt"], h["nicht_gezaehlt"] = False, "frei_ohne_namen"
+                    zaehle(nw)
+                    st["frei"].append((k, pid, h))
+                elif h.get("beleg") == "ohne_bezug":
+                    st["ohne"].append((k, pid, h))
+    st["geaendert"] = [k for k, s in snapshots.items() if json.dumps(s, sort_keys=True) != vorher.get(k)]
+    return st

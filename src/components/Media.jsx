@@ -117,6 +117,7 @@ const NICHT_GEZAEHLT = {
   quelle_ausgeschlossen: 'Quelle zählt nicht (amtliche Mitteilungen oder Kopierseite)',
   nur_teaser: 'Name nur im Anriss eines anderen Beitrags',
   artikel_dublette: 'gleicher Artikel schon gezählt',
+  frei_ohne_namen: 'Artikel frei lesbar, Name kommt nicht vor',
 }
 
 // Treffer, die Google gefunden hat, die aber nicht zählen: bleiben mit Link auffindbar
