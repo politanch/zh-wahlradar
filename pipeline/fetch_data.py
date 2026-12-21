@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -113,7 +114,7 @@ def live_run(cfg, days, snapshots, now, tz):
         snapshots[k] = snap
         changed.append(k)
     # Textausschnitte für die Meldungen im News-Fenster (Stelle mit dem Namen, kurz)
-    aus_cfg = kan.get("news", {}).get("ausschnitte", {})
+    aus_cfg = dict(kan.get("news", {}).get("ausschnitte", {}), _namen=[p["name"] for p in cfg["kandidierende"]])
     if status.get("news", {}).get("status") in ("ok", "partial") and aus_cfg.get("enabled", True):
         byid = {p["id"]: p for p in cfg["kandidierende"]}
         items, ohne = [], []
@@ -283,6 +284,26 @@ def artikel_pruefen(cfg, snapshots) -> list[str]:
     return st["geaendert"]
 
 
+def beleg_pruefen(cfg, snapshots) -> list[str]:
+    """Unbelegte Treffer einmal nachprüfen (seit 21.12.2026). Regel 1 gilt, Regel 2 wird nur beobachtet."""
+    import requests
+    aus = cfg["kanaele"].get("news", {}).get("ausschnitte", {})
+    muster = list(aus.get("bezugsbegriffe", [])) + [re.escape(p["name"]) for p in cfg["kandidierende"]]
+    s = requests.Session()
+    s.headers.update({"User-Agent": excerpts.BROWSER_UA, "Accept-Language": "de-CH,de;q=0.9"})
+    try:
+        st = artikel.beleg_nachholen(snapshots, muster, s, int(aus.get("max_pro_lauf", 150)))
+    except Exception as e:  # Beobachtung ist Zusatz
+        print(f"  beleg-beobachtung: fehlgeschlagen ({type(e).__name__}: {e})")
+        return []
+    print(f"  Beleg: {st['abgerufen']} Seiten nachgeprüft; {len(st['frei'])} frei lesbar ohne Namen zählen nicht (Regel 1); "
+          f"Beobachtung: {len(st['ohne'])} ohne politischen Bezug fielen bei Regel 2 weg")
+    for regel, liste in (("Regel 1 (gilt)", st["frei"]), ("Regel 2 (Beobachtung)", st["ohne"])):
+        for k, pid, h in liste:
+            print(f"    {regel}: {k} {pid} | {h.get('quelle')} | {h['titel'][:70]} | {h.get('artikel_url')}")
+    return st["geaendert"]
+
+
 def kontext_andere_kandidierende(cfg) -> None:
     """Bei kontext_pflicht gilt auch die Nennung einer anderen Kandidatur als Kontext (z. B. «Martin Huber und Andri Silberschmidt»)."""
     for p in cfg["kandidierende"]:
@@ -329,6 +350,7 @@ def main():
 
     # Teaser-Treffer (Name nur im Anriss eines anderen Beitrags) und derselbe Artikel unter mehreren Adressen zählen nicht
     changed += [k for k in artikel_pruefen(cfg, snapshots) if k not in changed]
+    changed += [k for k in beleg_pruefen(cfg, snapshots) if k not in changed]
 
     cand, ts, medien = outputs.build(cfg, snapshots, now)
     cand["meta"]["pruefungen"] = checks.pruefen(cfg, snapshots)

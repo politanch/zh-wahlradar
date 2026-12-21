@@ -132,6 +132,38 @@ def beobachten(h: dict, body: str | None, terms: list[str]) -> None:
     h["haupttext"] = "kein_text" if not body else ("name_gefunden" if snippet([body], terms) else "nur_nebenbei")
 
 
+def frei_lesbar(html: str) -> bool | None:
+    """schema.org isAccessibleForFree der Seite: True = ganzer Text frei, False = Paywall, None = keine Angabe."""
+    m = re.findall(r'"isAccessibleForFree"\s*:\s*"?(true|false|True|False)', html or "")
+    return None if not m else m[0].lower() == "true"
+
+
+def politischer_bezug(texte: list[str], muster: list[str]) -> str | None:
+    """Erster Bezugsbegriff im frei lesbaren Teil (Titel, Lead, Beschreibung, Textanfang), sonst None."""
+    t = " ".join(x for x in texte if x)
+    for m in muster:
+        f = re.search(m, t)
+        if f:
+            return f.group(0)
+    return None
+
+
+def beleg_beobachten(h: dict, html: str | None, blocks: list[str] | None, muster: list[str]) -> None:
+    """Beobachtung (seit 21.12.2026) für Treffer ohne Namen im lesbaren Text. Zählt nichts um.
+
+    beleg: frei_ohne_namen (Regel 1: frei lesbar, Name fehlt → würde nicht zählen),
+    ohne_bezug (Regel 2: Paywall oder keine Angabe, kein politischer Begriff → würde nicht zählen),
+    mit_bezug (zählt weiter).
+    """
+    if blocks is None:
+        return
+    frei = frei_lesbar(html or "")
+    bezug = politischer_bezug([h.get("titel", "")] + blocks, muster)
+    h["frei_lesbar"] = frei
+    h["bezugsbegriff"] = bezug
+    h["beleg"] = "frei_ohne_namen" if frei else ("mit_bezug" if bezug else "ohne_bezug")
+
+
 def _pattern(term: str) -> re.Pattern:
     parts = [re.escape(w) for w in term.split()]
     return re.compile(r"(?<!\w)" + r"[\s \-]+".join(parts) + r"(?!\w)", re.IGNORECASE)
@@ -206,6 +238,8 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
     pause = float(cfg.get("pause_sekunden", 1))
     pages: dict[str, tuple[str | None, list[str] | None]] = {}
     koerper: dict[str, str | None] = {}
+    roh: dict[str, str | None] = {}
+    muster = list(cfg.get("bezugsbegriffe", [])) + [re.escape(n) for n in cfg.get("_namen", [])]
     versucht = gefunden = 0
     for h, p in items:
         # kreuz_geprueft: 2 = auch für Personen mit kontext_pflicht geprüft (seit 06.12.2026); ältere Werte neu prüfen
@@ -225,6 +259,7 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
                         r.encoding = r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else r.apparent_encoding
                         blocks = texts(r.text)
                         body = haupttext(r.text)
+                        roh[url] = r.text
             except requests.RequestException:
                 pass
             pages[url] = (target, blocks)
@@ -247,4 +282,5 @@ def enrich(items: list[tuple[dict, dict]], cfg: dict, session: requests.Session 
             gefunden += 1
         else:
             h["ausschnitt_status"] = "nicht_im_text"
+            beleg_beobachten(h, roh.get(url), blocks, muster)
     return {"versucht": versucht, "gefunden": gefunden, "seiten": pages, "koerper": koerper}
