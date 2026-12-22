@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-21",
+ "erstellt": "2026-12-22T14:52:59+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 13,
+    "bots": 15,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kantonale Leitsätze für gutes Altern - Seniorweb Schweiz",
+      "quelle": "Seniorweb Schweiz",
+      "quelle_url": "https://seniorweb.ch",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LVzVEd28xQ3hjQVhZMUkwWW1kZGFrTDlrS2c5eHc0RWsyeGQyOHpUNk1DZ3l5c0lqcUFqTk5DNksxOGdhYVpoT1RZWnNYZDJqNXdseFFVMGQ4UGZ4VG1CT3ExN1dCZmh3d1hUWnBIcVBxM2V1cDZuejFHaw?oc=5",
+      "publiziert": "2026-12-21T11:00:11+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://seniorweb.ch/2026/12/21/kantonale-leitsaetze-fuer-gutes-altern/",
+      "ausschnitt": "… mit einigen Leitsätzen. Wie stehen Sie dazu? Im Vorwort erinnert Regierungsrat Mario Fehr daran, dass die Lebensrealität von Menschen über 65 sehr vielfältig ist mit unterschiedlichen Voraussetzungen, Bedürfnissen und …",
+      "ausschnitt_name": [
+       81,
+       91
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 47,
+    "bots": 23,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Dr. Gut: Gut zugespitzt, fragwürdig interpretiert» - Zürich24",
+      "quelle": "Zürich24",
+      "quelle_url": "https://zuerich24.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSlRNVENzZ3FYdVlHMFVBSXpPOFNRcXowSklzVmdUb0h3MllVclBvaUp2Sjg2d1ZOUHE1SFRTaTBnOVRhRHl1aDF3R0dtcENkaGJfQVlab2lzRndBLV91ZS1VSkdUcVczVUtIQ3BFMWVYRlFMMVlTa0p0ZF80bmkwQjZhdmNqZEIxeURHTg?oc=5",
+      "publiziert": "2026-12-21T04:38:48+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zuerich24.ch/articles/427106-dr-gut-gut-zugespitzt-fragwuerdig-interpretiert",
+      "ausschnitt": "… Hinweis auf erfolgreiche SVP-Frauen wie Magdalena Martullo-Blocher, Esther Friedli oder Natalie Rickli überzeugt nicht. Dass einzelne Frauen Erfolg haben, widerlegt noch keine Kritik an einem konkreten Vorgang. Und schliesslich: Was …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 7500.0,
+    "impressionen_max": 9498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8327,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 21,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 30,
+    "bots": 22,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2693.0,
+    "impressionen_min": 273000.0,
+    "impressionen_max": 316993.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "«Als ich Drögeler wegscheuchen wollte, drohten sie mit Anwalt» - Nau.ch",
+      "quelle": "Nau.ch",
+      "quelle_url": "https://www.nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEFVZUxBUFVnVHRRQXZCem4zN0JBXzgyY3V4X2tubVJlOVlWNkZOV2VBRnVjYVNKdGhPeHJKeEVHXzBFcUg0aUxjbmIwS3NMejg4Sy05SUd3MXVCTzRQdnk1M2M4ME1lbm1zSXpOb1NoRjY0VDlJSjNIRjhjR0tTSWNQTkYxdG5HaWNpcQ?oc=5",
+      "publiziert": "2026-12-21T03:07:01+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nau.ch/news/schweiz/drogeler-wegscheuchen-sie-drohen-mit-anwalt-67217340",
+      "ausschnitt": "… auf die Aussage des mit der aktuellen Situation konfrontierten, zuständigen Stadtrats: «Nicolas Galladé hatte zuvor betont, die angemessene Reaktion auf eskalierende Immissionen sei der Einsatz ‹polizeilicher und sozialarbeiterischer …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 8,
+    "bots": 22,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 2500.0,
+    "ausgaben_max": 3094.0,
+    "impressionen_min": 1086000.0,
+    "impressionen_max": 1246994.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.6633,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 13,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 7500.0,
+    "impressionen_max": 9498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8327,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Neuer Tiefbahnhof am Zürcher HB kommt gut an – doch Pendler vermissen die Bänkli - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUTU1bnkzYVRWNWdBNHJic1hDUkxEaGdEZjRtSWZfQmFBVGUxNS05a3RaVGdfT20xVWktQTA1N2JHQkN5S2RsMENsWGJtUlZzcHpzbjU5emFqbS0yWnJ6cmEycld5VmZBN1Q0aGhjVkRFWjg3azBDLXBJUUhFLXFkbFdieFQxeGFFSGRJYmhJclA5bWNhZHQzd01pblduQQ?oc=5",
+      "publiziert": "2026-12-21T04:48:19+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Kürzester Tag des Jahres - Rituale zur Wintersonnenwende beginnen auf Nordhalbkugel - Deutschlandfunk",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlZuODJBbHNOc244eDFoejdQM2tVbVpnVUN1V05CUG9PVDd6dHVpSE9rSzFaZ00tYURQXzQ5MklBQ2E3LVlGVmlYRHdndmhxRnZyLXRtQUVFSXhFOUZzQVBVZm9WRi11RFlzZEZBeUtBX2UwWmxabVl2ODI2Mm9mbHU2Zjc1TDg4MVhoVmhxUDg5Q2k3bTUzazJyT1g?oc=5",
+      "publiziert": "2026-12-21T22:51:30+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.deutschlandfunk.de/rituale-zur-wintersonnenwende-beginnen-auf-nordhalbkugel-100.html",
+      "ausschnitt": "… der astronomische Winter auf der Nordhalbkugel. (picture alliance / picturedesk.com | Martin Huber)",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Wintersonnenwende - Ab heute werden die Tage wieder länger - Deutschlandfunk",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUmROWWZGQ2ZwbHBoQVRwaUJWLUY3cHdtc1Fpbl9OS2xhZGVqVVlpMUExamN3SVpzLW15QTZ4ckhZNzR5cXRLU0VBRXVvM0RMd1ZHLURqbUs3bjBGZXl2NzFjVUFmZWhVVGF1WXhtVmlWOVRaRF9yLU9ydmc3dzVaUEk3bXhTQQ?oc=5",
+      "publiziert": "2026-12-21T18:31:39+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.deutschlandfunk.de/ab-heute-werden-die-tage-wieder-laenger-100.html",
+      "ausschnitt": "… der astronomische Winter auf der Nordhalbkugel. (picture alliance / picturedesk.com | Martin Huber)",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Altöttings Altbürgermeister Herbert Hofauer ist 70 - Pnp.de",
+      "quelle": "Pnp.de",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamVvZ09EZ2VVaU9KLXNKeUd0NmtReks4aEpEajhBS0xMOUQydnFjSlE1SkxXeUU4d3pKR21GRVh6dE81dEszSWNjTFRkaU5vczk1b3FkZFpEc2pKbkVIY1VwSUV0dHVORU9PVUc1cEFzVGUyZ1Z2OXpKeGZnaTdkTnMyVnl1VFo1MENWYlVRUE5NZ0RDb09VNHFoUmxZZ3JqRTlpay1kTDIyOWNlSVE?oc=5",
+      "publiziert": "2026-12-21T08:03:54+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.pnp.de/lokales/landkreis-altoetting/altoettings-altbuergermeister-herbert-hofauer-ist-70-22669565",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": false,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Tipico Bonus Code TIPICODE5: Exklusiver Promo Code für 5€ Freebet Gutschein + 100€ Bonus im [current-month] - Wettfreunde",
+      "quelle": "Wettfreunde",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54MGI1aG1DbEdDVFlaRUhDcnFvUE4tVWpjYnBRZkpOYS03TjlhT29jdG9CWTJyelZzbkM0ZE01OU9xTFJodG1VQ2hMOUp1ajI1U2JZcF9WVHE?oc=5",
+      "publiziert": "2026-12-21T20:03:35+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 8,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 5900.0,
+    "ausgaben_max": 8482.0,
+    "impressionen_min": 2836200.0,
+    "impressionen_max": 3288982.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9031,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 297.0,
+    "impressionen_min": 19000.0,
+    "impressionen_max": 21997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 41,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-22T14:52:59+01:00",
+ "config_version": 2
+}

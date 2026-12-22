@@ -40,10 +40,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 7000.0,
-    "impressionen_max": 8998.0,
+    "impressionen_min": 7500.0,
+    "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8328,
+    "anteil_zh": 0.8327,
     "anzeigen": []
    }
   },
@@ -106,8 +106,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 272000.0,
-    "impressionen_max": 315993.0,
+    "impressionen_min": 273000.0,
+    "impressionen_max": 316993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -153,7 +153,7 @@
     "impressionen_min": 1086000.0,
     "impressionen_max": 1246994.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6632,
+    "anteil_zh": 0.6633,
     "anzeigen": []
    }
   },
@@ -172,10 +172,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 7000.0,
-    "impressionen_max": 8998.0,
+    "impressionen_min": 7500.0,
+    "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8328,
+    "anteil_zh": 0.8327,
     "anzeigen": []
    }
   },
@@ -192,12 +192,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 5700.0,
-    "ausgaben_max": 7882.0,
-    "impressionen_min": 2831200.0,
-    "impressionen_max": 3278982.0,
+    "ausgaben_min": 5900.0,
+    "ausgaben_max": 8482.0,
+    "impressionen_min": 2836200.0,
+    "impressionen_max": 3288982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9029,
+    "anteil_zh": 0.9031,
     "anzeigen": []
    }
   },
@@ -238,8 +238,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 297.0,
-    "impressionen_min": 18000.0,
-    "impressionen_max": 20997.0,
+    "impressionen_min": 19000.0,
+    "impressionen_max": 21997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": []
@@ -310,6 +310,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-21T22:51:30+01:00",
+ "aktualisiert": "2026-12-22T14:52:59+01:00",
  "config_version": 2
 }
