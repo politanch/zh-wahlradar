@@ -52,7 +52,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "«Dr. Gut: Gut zugespitzt, fragwürdig interpretiert» - Zürich24",
@@ -72,6 +72,25 @@
       "eigener_text": "voll",
       "haupttext": "name_gefunden",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "«Auf das Zürcher Gesundheitswesen ist Verlass» - buebikernews",
+      "quelle": "buebikernews",
+      "quelle_url": "https://www.buebikernews.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJfeS10U0x1VEx5WjBhWHBndEF0WEhURjN5eXp2SXRfNXhvMHh5UnoycldCSHc1aXRhMk55d1c3aHhYcHNqTlRPMm1yZ0I1RGRmaDFQVmFwUjZwSEVrdTBlTnRyWElPQmZZOXV0OGR0WVFub25ydms0ZXgxTzNFbUU4TjBERXVRWGhfRlpDUFZLX2tT?oc=5",
+      "publiziert": "2026-12-21T08:57:32+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.buebikernews.com/2026/12/21/auf-das-z%C3%BCrcher-gesundheitswesen-ist-verlass/",
+      "ausschnitt": "… dass sie ihre Bereitschaft per sofort wieder reduzieren können.» Regierungsrätin Natalie Rickli: «Ich danke allen Spitälern, Akteuren und Gesundheitsinstitutionen, die sich über eine lange Zeit gemeinsam mit den Mitarbeitenden …",
+      "ausschnitt_name": [
+       83,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -83,7 +102,7 @@
     "impressionen_min": 7500.0,
     "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.833,
     "anzeigen": []
    }
   },
@@ -116,8 +135,25 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Diese Schweizer Kultprodukte werden heute teilweise im Ausland hergestellt - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2l2M1hPWnlWZTdPVkFHaDlSazkxYU9QX21iN0RNVGFEOGh0cWNtZzdoZUNjNlF6djJwZEttU01RRW1LdjBDUV96SnBtcVNWU2s0ZGgxVDJQcDQwcFdHT3BmZi13NFUxNEVYeHVWSW0yakl2dXFmdFM4cm1aXy14M0syVDQxNl9sMUdTbG1RVEtoVERFR3R6c0d3S0NSR0hhVER1ZTdTN1pOdkpOVUVaMzNydw?oc=5",
+      "publiziert": "2026-12-21T18:45:24+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/food/615856413-findus-und-co-diese-schweizer-produkte-werden-im-ausland-hergestellt",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": "Direktor",
+      "beleg": "mit_bezug",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -146,8 +182,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 273000.0,
-    "impressionen_max": 316993.0,
+    "impressionen_min": 275000.0,
+    "impressionen_max": 322993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -235,7 +271,7 @@
     "impressionen_min": 7500.0,
     "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.833,
     "anzeigen": []
    }
   },
@@ -257,8 +293,16 @@
       "kanal": "google_news",
       "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.tagesanzeiger.ch/szu-tiefbahnhof-zuerich-fahrgaeste-vermissen-sitzbaenke-153715353867",
+      "ausschnitt": "Martin Huber ist Redaktor im Ressort Zürich Politik & Wirtschaft und berichtet schwerpunktmässig über die Stadt Zürich.",
+      "ausschnitt_name": [
+       0,
+       12
+      ],
+      "eigener_text": "voll",
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
      },
      {
       "titel": "Kürzester Tag des Jahres - Rituale zur Wintersonnenwende beginnen auf Nordhalbkugel - Deutschlandfunk",
@@ -321,20 +365,28 @@
       "kanal": "google_news",
       "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "artikel_url": "https://www.wettfreunde.net/tipico-wettbonus/",
+      "ausschnitt": "… 0;\" class=\"mce_SELRES_start\"></span> Aktualisiert am 22.12.2026 - 9:30 Uhr Von Martin Huber Sport & Sportwetten-Experte Tipico auswählen Registrierung starten Bonuscode suchen Code kopieren Bonus sichern Die Tipico Bonus …",
+      "ausschnitt_name": [
+       81,
+       93
+      ],
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
      }
     ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 5900.0,
-    "ausgaben_max": 8482.0,
-    "impressionen_min": 2836200.0,
-    "impressionen_max": 3288982.0,
+    "ausgaben_min": 6100.0,
+    "ausgaben_max": 8682.0,
+    "impressionen_min": 2966200.0,
+    "impressionen_max": 3418982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9031,
+    "anteil_zh": 0.903,
     "anzeigen": []
    }
   },
@@ -375,8 +427,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 297.0,
-    "impressionen_min": 19000.0,
-    "impressionen_max": 21997.0,
+    "impressionen_min": 20000.0,
+    "impressionen_max": 22997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": []
@@ -447,6 +499,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-22T14:52:59+01:00",
+ "aktualisiert": "2026-12-22T21:01:40+01:00",
  "config_version": 2
 }

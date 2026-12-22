@@ -10,8 +10,33 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Netanyahus gefährliches Spiel mit dem Bürgerkrieg in Israel - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmNYbWRCRmRIMVdDY3hqNUR4WDViTUswTkhwaWVtSXNJQ1pvTnNhRUUzX1BacTVzcHNYcF9TdUJTb1QzYl96WE0tdnQ5VWMza0loMGtfZEpWT0xRUzhyMUFETk9kT0I4ejFOVzcyVHpkYUpOWXczbmhNNTgyTnltVUtjcDN5TnJaYy1tMXdKWFVkUUxral9SVV9xcWQwYjdCY19GUXpHUWdRQ3dxWXROSjM2VQ?oc=5",
+      "publiziert": "2026-12-20T17:02:47+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/international/israels-regierung-unter-druck-sicherheitsapparat-warnt-ld.4287999",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Starker Jahresabschluss: Unihockey Limmattal gewinnt in Lausanne mit 5:4 - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaHE2bmxPemE5NmZZVE9CUHBPeHl0bkhYLUFpLWxJRWJYQ1F2VDMwdDRTOVVoakp5d0hsWWo3TEFTMzg4MHNnYkpOODIteWRoUEMtNjVFYm1lZ3lHMGV0ZjA1TWlpbnRPTG1PNmR6aHk0WWVfNHpNNWdjYnJDQWpKUzlOaW5oYlYtejdXWEx0UE8tNkJUODJSY2xLUXVjTEg3d3ptRERPZzdkTTNOLW5QbmV4b3p1NVBVZUQ4aFJSQzlBQzhBWElVdEpvSnJhTHhEeGF1THBYYlk1VlUwdnNB?oc=5",
+      "publiziert": "2026-12-20T10:30:53+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/region-limmattal/mit-einem-sieg-in-die-pause-unihockey-limmattal-gewinnt-in-lausanne-mit-54-ld.4287133",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -43,7 +68,7 @@
     "impressionen_min": 7500.0,
     "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.833,
     "anzeigen": []
    }
   },
@@ -76,8 +101,25 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Diese Geschenke liegen 2026 in der Schweiz im Trend - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN1VxTWZ2STNiMTRXQ01kNHRzakp2QjktZjJHay1vX0l2Ri02V2wyQUhjWDVydGhsbEl3Y05pbERoejlTY2hxQS1NU3VZNGpYaDRyNnpqNnBlVk5ORmZqeGVPS0JqQS05MVVxMFRzdHRoQnBCbnVXYkFRNnA3Rm1aYWRiVXhldFM0UDJjMmZ0R2lFZHBPaEpPeTNqMU5GM0U?oc=5",
+      "publiziert": "2026-12-20T15:21:39+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/konsum/923724167-diese-geschenke-liegen-2026-in-der-schweiz-im-trend",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -106,8 +148,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 273000.0,
-    "impressionen_max": 316993.0,
+    "impressionen_min": 275000.0,
+    "impressionen_max": 322993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -175,7 +217,7 @@
     "impressionen_min": 7500.0,
     "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.833,
     "anzeigen": []
    }
   },
@@ -192,12 +234,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 5900.0,
-    "ausgaben_max": 8482.0,
-    "impressionen_min": 2836200.0,
-    "impressionen_max": 3288982.0,
+    "ausgaben_min": 6100.0,
+    "ausgaben_max": 8682.0,
+    "impressionen_min": 2966200.0,
+    "impressionen_max": 3418982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9031,
+    "anteil_zh": 0.903,
     "anzeigen": []
    }
   },
@@ -238,8 +280,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 297.0,
-    "impressionen_min": 19000.0,
-    "impressionen_max": 21997.0,
+    "impressionen_min": 20000.0,
+    "impressionen_max": 22997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": []
@@ -310,6 +352,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-22T14:52:59+01:00",
+ "aktualisiert": "2026-12-22T21:01:40+01:00",
  "config_version": 2
 }

@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 7,
     "schlagzeilen": [
      {
       "titel": "\"Auf Sie ist Verlass\": Mario Fehr dankt der Kantonspolizei am Jahresschlussrapport - Polizei.news",
@@ -67,10 +67,58 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/sport/ski-live-wer-gewinnt-den-zweiten-super-g-der-frauen-in-st-moritz-ld.4286882",
       "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Lauteste Hauskatze: Donut hat damit zwei Zertifikate von «Guinness World Records» inne - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3AyZEtDZFhJczFSUkMzZW9VYUlQdWJFc2Myb2FjbElFWE9hV1gyc01HTVF4cWxXTGkyWFRTZmg4ZzJhR2ZPWkVOVlEtV0VveWUtbXZ3MlJjYzA5MG42aHpiSEx5UzFIRE5nUzk4NlpqUTF6TUE3eEh6TkQySy1PUGEwbzJQQ1MwLWFxdU9DMTZVR3ExNzZ3OV90aklEN1k?oc=5",
+      "publiziert": "2026-12-19T14:35:27+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/international/das-ist-die-lauteste-hauskatze-der-welt-ld.4287899",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Johan Manzambi statt Xherdan Shaqiri: Warum die Romands so wichtig sind in der Nati - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pkc0xBSWU0cDNEa1o3c3dDVWlHQWRIZ0lNQ241RWRUdHFnRFUyN09kc2tLQm9EVGlobFFPQTlxN2txMGM1djBwVDM0b0l6WHFDWGJHNlkxdS1iUjg5SUdLd1E3eENfMDB0Smh3U1hyYU5oNHNubjJRMFRJSkxtaElQeHh0RXRZSzcxOUNKQlAxamFPcVVSckk4UkNHalUtZFBRazJjOFJVa3NPTE9KQ0Juam50ZjJtaTBjZ1BaRW1CMXd6?oc=5",
+      "publiziert": "2026-12-19T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/sport/johan-manzambi-statt-xherdan-shaqiri-warum-die-nati-romands-so-wichtig-sind-ld.4287316",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Was Weihnachten bedeuten kann, zeigt ein Dezemberabend im Zug nach Zürich - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcV9xV3dqTGgzV3U5dWIxTVhlRW1MQlFsaEFmRTdteE9UTVB2djlmX1k5OXIzU0VFczBIMHR4dDRkTTQ3alhiSlo2UHFraUZPOU1RUjBlbzBUNkhhcXpkZk53UWlmNDNsYmNpelJablJKSEMxZ0xWZ1RLZ3NxdlIzanRmMEE4ODd3TWFTZXpia3ZmMExTQ3ZEMmpyUERvNndvUEhOaFJFeWh1U0tQTGlveGJwTQ?oc=5",
+      "publiziert": "2026-12-19T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/schweiz/was-weihnachten-bedeuten-kann-zeigt-ein-dezemberabend-im-zug-ld.4287328",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
+     },
+     {
+      "titel": "Zurückhaltender Chic zu Weihnachten: Der A-Linien-Rock liegt wieder vorn - Limmattaler Zeitung",
+      "quelle": "Limmattaler Zeitung",
+      "quelle_url": "https://www.limmattalerzeitung.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pCQ2UyN3l6RnZ0bmEyVm9JYkRXWmZaWEI1aE5WV0c2cnpOcXNBWjJWclhfZmVuUG1PY2VyWE5keWh5d3daLUZxY2k2Z3lRQVRKaUZKQ1RxdUNsMXY1c2FIdDZGaUlkbXFRbVRYUTJlYThsa1ZXTHdkbGV6UlpHVVk2X2Zxc3dWdXZBZ1VhUktYdDlaZnhCSlVrQ0wtT3lBWVA3NnZsRlVBVXU4VktlaDZvZ1lFa0ljaTFCSXpXNGFwdG8?oc=5",
+      "publiziert": "2026-12-19T04:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.limmattalerzeitung.ch/leben/stilratgeber-fuer-die-festtage-zurueckhaltender-chic-mit-dem-a-linien-rock-ld.4284951",
+      "ausschnitt_status": "nicht_erreichbar",
       "ausschnitt_versuche": 1
      }
     ],
-    "treffer": 4
+    "treffer": 8
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -182,7 +230,7 @@
     "impressionen_min": 7500.0,
     "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.833,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -206,7 +254,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9868,
+      "anteil_zh": 0.9878,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -239,7 +287,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9688,
+      "anteil_zh": 0.969,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -594,8 +642,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 273000.0,
-    "impressionen_max": 316993.0,
+    "impressionen_min": 275000.0,
+    "impressionen_max": 322993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": [
@@ -689,8 +737,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2205538780083518"
@@ -785,8 +833,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 9000,
-       "max": 9999
+       "min": 10000,
+       "max": 14999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1423932706140942"
@@ -1147,7 +1195,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9928,
+      "anteil_zh": 0.9929,
       "ausgaben": {
        "min": 700,
        "max": 799
@@ -1341,7 +1389,7 @@
     "impressionen_min": 7500.0,
     "impressionen_max": 9498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.833,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -1365,7 +1413,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9868,
+      "anteil_zh": 0.9878,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1398,7 +1446,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9688,
+      "anteil_zh": 0.969,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1514,12 +1562,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 5900.0,
-    "ausgaben_max": 8482.0,
-    "impressionen_min": 2836200.0,
-    "impressionen_max": 3288982.0,
+    "ausgaben_min": 6100.0,
+    "ausgaben_max": 8682.0,
+    "impressionen_min": 2966200.0,
+    "impressionen_max": 3418982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9031,
+    "anteil_zh": 0.903,
     "anzeigen": [
      {
       "id": "1027199199844612",
@@ -1583,8 +1631,8 @@
        "max": 1499
       },
       "impressionen": {
-       "min": 300000,
-       "max": 349999
+       "min": 350000,
+       "max": 399999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1179676671127548"
@@ -1618,8 +1666,8 @@
        "max": 599
       },
       "impressionen": {
-       "min": 150000,
-       "max": 174999
+       "min": 175000,
+       "max": 199999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1831939504764667"
@@ -1684,12 +1732,12 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 0,
-       "max": 99
+       "min": 100,
+       "max": 199
       },
       "impressionen": {
-       "min": 25000,
-       "max": 29999
+       "min": 30000,
+       "max": 34999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29582666101365393"
@@ -1749,10 +1797,10 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1985,
+      "anteil_zh": 0.1984,
       "ausgaben": {
-       "min": 600,
-       "max": 699
+       "min": 700,
+       "max": 799
       },
       "impressionen": {
        "min": 300000,
@@ -1781,14 +1829,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1883,
+      "anteil_zh": 0.1878,
       "ausgaben": {
        "min": 600,
        "max": 699
       },
       "impressionen": {
-       "min": 250000,
-       "max": 299999
+       "min": 300000,
+       "max": 349999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1284092100777240"
@@ -2167,8 +2215,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 297.0,
-    "impressionen_min": 19000.0,
-    "impressionen_max": 21997.0,
+    "impressionen_min": 20000.0,
+    "impressionen_max": 22997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": [
@@ -2234,8 +2282,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 5000,
-       "max": 5999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1415185393822252"
@@ -2523,6 +2571,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-22T14:52:59+01:00",
+ "aktualisiert": "2026-12-22T21:01:40+01:00",
  "config_version": 2
 }
