@@ -68,7 +68,7 @@
     "impressionen_min": 8500.0,
     "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8331,
+    "anteil_zh": 0.8333,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -92,7 +92,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9864,
+      "anteil_zh": 0.9871,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -125,7 +125,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9708,
+      "anteil_zh": 0.9709,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -427,8 +427,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 276000.0,
-    "impressionen_max": 323993.0,
+    "impressionen_min": 277000.0,
+    "impressionen_max": 324993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": [
@@ -522,8 +522,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 5000,
-       "max": 5999
+       "min": 6000,
+       "max": 6999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2205538780083518"
@@ -872,8 +872,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 2800.0,
     "ausgaben_max": 3295.0,
-    "impressionen_min": 1176000.0,
-    "impressionen_max": 1331995.0,
+    "impressionen_min": 1226000.0,
+    "impressionen_max": 1381995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.7516,
     "anzeigen": [
@@ -904,14 +904,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9919,
+      "anteil_zh": 0.992,
       "ausgaben": {
        "min": 800,
        "max": 899
       },
       "impressionen": {
-       "min": 350000,
-       "max": 399999
+       "min": 400000,
+       "max": 449999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1153340140832935"
@@ -941,7 +941,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.993,
+      "anteil_zh": 0.9931,
       "ausgaben": {
        "min": 800,
        "max": 899
@@ -1082,7 +1082,7 @@
     "impressionen_min": 8500.0,
     "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8331,
+    "anteil_zh": 0.8333,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -1106,7 +1106,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9864,
+      "anteil_zh": 0.9871,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1139,7 +1139,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9708,
+      "anteil_zh": 0.9709,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1234,10 +1234,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 6100.0,
-    "ausgaben_max": 8682.0,
-    "impressionen_min": 3016200.0,
-    "impressionen_max": 3468982.0,
+    "ausgaben_min": 6200.0,
+    "ausgaben_max": 8782.0,
+    "impressionen_min": 3031200.0,
+    "impressionen_max": 3483982.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9031,
     "anzeigen": [
@@ -1269,8 +1269,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 50000,
-       "max": 59999
+       "min": 60000,
+       "max": 69999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1027199199844612"
@@ -1408,8 +1408,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 30000,
-       "max": 34999
+       "min": 35000,
+       "max": 39999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=29582666101365393"
@@ -1469,10 +1469,10 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1988,
+      "anteil_zh": 0.1994,
       "ausgaben": {
-       "min": 700,
-       "max": 799
+       "min": 800,
+       "max": 899
       },
       "impressionen": {
        "min": 350000,
@@ -1501,7 +1501,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.1882,
+      "anteil_zh": 0.1878,
       "ausgaben": {
        "min": 600,
        "max": 699
@@ -2238,11 +2238,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 40,
+   "anzeigen_geliefert": 44,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-23T14:37:52+01:00",
+ "aktualisiert": "2026-12-23T20:42:49+01:00",
  "config_version": 2
 }

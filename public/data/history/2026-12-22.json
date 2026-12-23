@@ -49,7 +49,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Doppelrücktritt: Die FDP präsentiert bereits eine Nachfolgekandidatin - Schweiz heute",
@@ -61,7 +61,26 @@
       "kanal": "google_news",
       "artikel_url": "https://www.schweizheute.ch/verschiedenes/doppelrucktritt-die-fdp-prasentiert-bereits-eine-nachfolgekandidatin-ld.1886592",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
+     },
+     {
+      "titel": "Wetziker Spital-Debakel: SVP fordert lückenlose Aufarbeitung - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTVJUZHd2X3JUOFZsWTB2am5IWjlBczdYZ25NTnN3bDB3dzZjYlNHTDctQVA5eXktVHdDbUN5bFJlcHYzemRIMld2RWN1YWFYaEFoalI3b1R4ZVRmOENrRkg0X0x5cGFDb05XUnl0QXZTWXU0eENaOV9iQzhvQWJJSGlUd0taMzZLTzBGQ21aSXkzTkFRQTFrbDFoQnVmOThkMmpESHF0LVExbkgtOFhSekttTjFSak9vSlNZbjBSNmpJRXBKd2pqVy1Fc0tPd2JYcFlrTnFtcFRva1Y1dlZCaGdBZEtPalVUQzZ1X1djTklNcm1sNlhFckt5WUJHdFNH?oc=5",
+      "publiziert": "2026-12-22T14:40:55+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/fehlentscheidungen-ueberrissene-bauprojekte-und-eine-verfehlte-finanzpolitik-svp-will-ursachen-des-wetziker-spitaldramas-aufarbeiten-ld.10099542",
+      "ausschnitt": "… Forderungen der Hinwiler SVP richten sich zum Teil an die eigene Gesundheitsdirektorin, Natalie Rickli. Diese vertritt schon lange die Ansicht, dass es im Zürcher Oberland mit Uster und Wetzikon ein Spital zu viel gebe. Und an ihrer …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -73,7 +92,7 @@
     "impressionen_min": 8500.0,
     "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8331,
+    "anteil_zh": 0.8333,
     "anzeigen": []
    }
   },
@@ -106,7 +125,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "Martin Neukom wollte seine Portraits nicht – jetzt kannst du eines kaufen - Watson",
@@ -161,6 +180,22 @@
       "beleg": "ohne_bezug",
       "kreuz_geprueft": 2,
       "beleg_version": 2
+     },
+     {
+      "titel": "Masern: 73 Personen in beiden Basel in Quarantäne - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmpKR2R2X0xYUWhuRWRnN1p6bFB3N1V2T09TT2UtMjZwMExHUDlnNmVfU0VyUk5DSnh4YjV2TjVHdjVUX2VQQ0FINVNKM3N5d0JGaXN6alM1aEdrcHoxZEc0Q2hCZlQ0bklHRTRYQ0xoZmJiMXR1cmJ1eXNtZlV3QWU3RGhDT0dCVUw1cVdlekdrSTFkTThHLURXUQ?oc=5",
+      "publiziert": "2026-12-22T08:24:40+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/basel/617289612-masern-73-personen-in-beiden-basel-in-quarantaene",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": "Gesundheitsdirektion",
+      "beleg": "mit_bezug",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
      }
     ]
    },
@@ -191,8 +226,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 276000.0,
-    "impressionen_max": 323993.0,
+    "impressionen_min": 277000.0,
+    "impressionen_max": 324993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -236,7 +271,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.schweizheute.ch/verschiedenes/doppelrucktritt-die-fdp-prasentiert-bereits-eine-nachfolgekandidatin-ld.1886592",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -267,8 +302,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 2800.0,
     "ausgaben_max": 3295.0,
-    "impressionen_min": 1176000.0,
-    "impressionen_max": 1331995.0,
+    "impressionen_min": 1226000.0,
+    "impressionen_max": 1381995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.7516,
     "anzeigen": []
@@ -292,7 +327,7 @@
     "impressionen_min": 8500.0,
     "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8331,
+    "anteil_zh": 0.8333,
     "anzeigen": []
    }
   },
@@ -383,10 +418,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 8,
     "anzeigen_neu": 0,
-    "ausgaben_min": 6100.0,
-    "ausgaben_max": 8682.0,
-    "impressionen_min": 3016200.0,
-    "impressionen_max": 3468982.0,
+    "ausgaben_min": 6200.0,
+    "ausgaben_max": 8782.0,
+    "impressionen_min": 3031200.0,
+    "impressionen_max": 3483982.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9031,
     "anzeigen": []
@@ -496,11 +531,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 40,
+   "anzeigen_geliefert": 44,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-23T14:37:52+01:00",
+ "aktualisiert": "2026-12-23T20:42:49+01:00",
  "config_version": 2
 }
