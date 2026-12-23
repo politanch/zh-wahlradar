@@ -48,6 +48,13 @@
         "polizei.news": "Portal für amtliche Mitteilungen, keine eigene Berichterstattung; Name oft nicht im Text",
         "suaragarut.id": "ausländische Kopierseite"
       },
+      "treffer_ausschluss": {
+        "_hinweis": "Einzelne Treffer, die nach Prüfung nicht zählen; bleiben sichtbar. Nur auf ausdrücklichen Entscheid.",
+        "https://www.tagesanzeiger.ch/flughafen-zuerich-swiss-flug-landet-wegen-nebel-in-stuttgart-169443321858": {
+          "person": "martin-huebscher",
+          "grund": "Google liefert den Treffer nicht mehr; Name weder im frei lesbaren Teil noch im Quelltext (Entscheid 23.12.2026)"
+        }
+      },
       "quellen_eigenkommunikation": {
         "_hinweis": "Medienmitteilungen von Kanton, Städten, Parteien und Kandidierenden zählen nicht, für alle gleich (Entscheid 21.12.2026). Greift ein Medium sie auf, zählt dieser Bericht. Treffer bleiben sichtbar.",
         "zh.ch": "Kanton Zürich (inkl. Kantonsrat)",
