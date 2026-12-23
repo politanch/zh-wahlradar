@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 3,
     "schlagzeilen": [
      {
       "titel": "Kantonale Leitsätze für gutes Altern - Seniorweb Schweiz",
@@ -30,6 +30,38 @@
       "eigener_text": "voll",
       "haupttext": "name_gefunden",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Laubbläser-Verbot Zürich: Stadtpolizei erhält rund 20 Meldungen - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGZkb2g0RnBzM0hmNy1NRGwxVlRId0p6Tjd5djZGaHB4Rm9PZXFXNVZSamVtOXFEdHVXekp4dDc5Njh5bFU4T3N1TG1ubDI1bW0xV1hJckR1MDJtaXBkOWVYbXJfZ01fMk1MU3llNXFhbm1mOVA5Y1ZjYjMtZ0tVSjZuZTlxY3VySW40?oc=5",
+      "publiziert": "2026-12-21T12:56:02+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/laubblaeser-verbot-zuerich-stadtpolizei-erhaelt-rund-20-meldungen",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     },
+     {
+      "titel": "Weihnachten in Zürich: Hier musst du nicht alleine feiern - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdW9MSE40MVppbEJieFVUMnlWVDNJUlBPVTU1eHhvdVFtV2ZvSHE1Z0tQWWVrbmFHajhMZUcyMmV0S0VwT3J2NUd0b1hIUEpTU0VzV0R3VmJXOVoxV2pPX2hoa3JkYWFvQi1DOF9oX0YzTlR6Q0hXbXcwSGtfMEstdg?oc=5",
+      "publiziert": "2026-12-21T05:00:45+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/weihnachten-in-zuerich-hier-musst-du-nicht-alleine-feiern",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
      }
     ]
    },
@@ -52,7 +84,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 3,
     "schlagzeilen": [
      {
       "titel": "«Dr. Gut: Gut zugespitzt, fragwürdig interpretiert» - Zürich24",
@@ -91,6 +123,25 @@
       "eigener_text": "voll",
       "haupttext": "name_gefunden",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "GZO: EVP fordert Taten - Zürioberland24: News vom Zürcher Oberland",
+      "quelle": "Zürioberland24: News vom Zürcher Oberland",
+      "quelle_url": "https://www.zuerioberland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LWHhEVUR4cEI0UzlzRlJrR3RsREYwMVY1RzZzcmk0VlNBb1Z0TEpvU0RPa1F4LXBfUlVRVVZPaHBCZy1nMmdiQ2lsU25RT0l5d094UmtRMUJDRl9mTHZxUUJUMjdJMUFHNEoxeTlQZlE1Y3k0dUhz?oc=5",
+      "publiziert": "2026-12-21T13:48:54+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.zuerioberland24.ch/articles/427391-gzo-evp-fordert-taten",
+      "ausschnitt": "… unerlässlich. Auch vom Zürcher Regierungsrat und insbesondere von Gesundheitsdirektorin Natalie Rickli erwartet die EVP ein aktives Engagement. Nachdem der Kanton nicht bereit gewesen sei, die Sanierung mit einer finanziellen Garantie zu …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -99,10 +150,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 7500.0,
-    "impressionen_max": 9498.0,
+    "impressionen_min": 8500.0,
+    "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.833,
+    "anteil_zh": 0.8331,
     "anzeigen": []
    }
   },
@@ -135,7 +186,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 3,
     "schlagzeilen": [
      {
       "titel": "Diese Schweizer Kultprodukte werden heute teilweise im Ausland hergestellt - Watson",
@@ -150,6 +201,38 @@
       "frei_lesbar": null,
       "bezugsbegriff": "Direktor",
       "beleg": "mit_bezug",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     },
+     {
+      "titel": "Kleinkind schilderte Missbrauch durch Kita-Betreuer – trotzdem durfte er weiterarbeiten - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWkg5SHhpWTlUVS1uRkVpT2Ezazh2QkxmR21nMVNrWmQydkcwZ0JRMVNkNTVSdEc0TG94RHJJZVZMREJGNFhCdHU4RFNOck5BY1RDdU0wejhCV0FYbUliLTRpdkh3dERYTmsya0RLa0ZwckR5ZnVLbktmVkQ1SThwMEMwU0dOR1J5dlFwYkw2NGs5WGNtOWpTclQ1Sm1ESW1KNXFTT0U2SGxKc3BoQ0Y4?oc=5",
+      "publiziert": "2026-12-21T07:16:10+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/zuerich/643836873-missbrauch-durch-kita-betreuer-kind-schilderte-vorfaelle-frueh",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     },
+     {
+      "titel": "Tesla erhält in der Schweiz Zulassung für Fahrassistenten - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNGM0UXVBWUNxVFlKbFF3amdYMnh5YkhLVGJDU1ZCOWllN1ZkVmlxcUQ2VFAyRDRpMUVPN0ZzQWJOVDZfcWhLVmh3ZzZRX1FCV0lzRE1OYzJNc3AxM1NfNWJibDVyQXBsN3RtRHVXT3Y3REpGWWZrY3I3Tng1Y1hFMnVHNl81R1N1dUpfOURRcGlHRmljQk1OSDFfN3hqMDhOSENFUVUySjdPWVE?oc=5",
+      "publiziert": "2026-12-21T12:22:38+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/digital/930533533-tesla-erhaelt-in-der-schweiz-zulassung-fuer-fahrassistenten",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
       "kreuz_geprueft": 2,
       "beleg_version": 2
      }
@@ -182,8 +265,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 275000.0,
-    "impressionen_max": 322993.0,
+    "impressionen_min": 276000.0,
+    "impressionen_max": 323993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -244,12 +327,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 2500.0,
-    "ausgaben_max": 3094.0,
-    "impressionen_min": 1086000.0,
-    "impressionen_max": 1246994.0,
+    "ausgaben_min": 2800.0,
+    "ausgaben_max": 3295.0,
+    "impressionen_min": 1176000.0,
+    "impressionen_max": 1331995.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.6633,
+    "anteil_zh": 0.7516,
     "anzeigen": []
    }
   },
@@ -268,10 +351,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 7500.0,
-    "impressionen_max": 9498.0,
+    "impressionen_min": 8500.0,
+    "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.833,
+    "anteil_zh": 0.8331,
     "anzeigen": []
    }
   },
@@ -383,10 +466,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 6100.0,
     "ausgaben_max": 8682.0,
-    "impressionen_min": 2966200.0,
-    "impressionen_max": 3418982.0,
+    "impressionen_min": 3016200.0,
+    "impressionen_max": 3468982.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.903,
+    "anteil_zh": 0.9031,
     "anzeigen": []
    }
   },
@@ -425,10 +508,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 2,
     "anzeigen_neu": 0,
-    "ausgaben_min": 0.0,
-    "ausgaben_max": 297.0,
-    "impressionen_min": 20000.0,
-    "impressionen_max": 22997.0,
+    "ausgaben_min": 200.0,
+    "ausgaben_max": 497.0,
+    "impressionen_min": 23000.0,
+    "impressionen_max": 25997.0,
     "waehrung": "CHF",
     "anteil_zh": 1.0,
     "anzeigen": []
@@ -494,11 +577,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 41,
+   "anzeigen_geliefert": 40,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-22T21:01:40+01:00",
+ "aktualisiert": "2026-12-23T14:37:52+01:00",
  "config_version": 2
 }
