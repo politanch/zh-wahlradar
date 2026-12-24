@@ -1,0 +1,739 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-23",
+ "erstellt": "2026-12-24T14:43:24+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 19,
+    "bots": 16,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Ali Abunimah gegen Mario Fehr: warum es nicht zu einem Strafverfahren kommt - NZZ",
+      "quelle": "NZZ",
+      "quelle_url": "https://www.nzz.ch",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS3Y3RmpHMFZVVzFCVWJZRGc4c3B6Tkpra1VjTW5uZzZVcmplZ1U3RzdOa0ZHNUoyN1hFUDZwUVlRVGFMYXpQQ2lhSW8wZUhQZzE4Si1XNWRaTmFoVFR0b002NFRSYWtYdTlTMnhZNGZqRXB0WlgtSUFkQmI1Q3J4ZUVYWkppcXFra0tKUGxNYnI3M29vNnV2eHhyZ0lXMHEwcHhxNTRkZ1h3d1pIRUFmWUlnejhqUWNYZVJjTHEzQWNUTk80a1BsSE1OSXlremhiZ2ZBenBjN1lzdEowWFRmQU1FazF2SjdVTzNtVWxJVEtqc2dEb2J1R3BQSTYydDlqRWdCU2hlcw?oc=5",
+      "publiziert": "2026-12-23T15:00:00+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.nzz.ch/zuerich/mario-fehr-sprach-von-einem-islamistischen-judenhasser-aber-er-hatte-seine-gruende-darum-kommt-es-nicht-zu-einem-strafverfahren-gegen-ihn-ld.10100336",
+      "ausschnitt": "… vom Palästina-Aktivisten Ali Abunimah. Zusammenfassung Teilen Merken Sicherheitsdirektor Mario Fehr machte sich im Winter 2025 für ein Einreiseverbot stark – der Betroffene reagierte mit einer Reihe juristischer Verfahren.Michael Schmid …",
+      "ausschnitt_name": [
+       91,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Weihnachtsgrüsse in vier Sprachen: Stadtpolizei wünscht besinnliche Feiertage - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWJwczBXYThpWDJ6cHpjczNIQWhfY1JtbkFTRmJqRjNhZkpsRU1TTW04empKQkNETEpGbWg2OW9MN1MxVURJSFkxaXZYeDRITDRtQlZKdzV2ODRIUHNld2pkX0x2MTNPa051R0FEVWF4VkhXcG9xbjhKRlNHQmIyYjlRa1lIMjhxM3lIZkdtOS1YNTdXZ1QtT0lIbGZIR0ZsemFUdkl2RUxncHlzVEpqdA?oc=5",
+      "publiziert": "2026-12-23T13:54:57+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/23/weihnachtsgruesse-in-vier-sprachen-stadtpolizei-wuenscht-besinnliche-feiertage/",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Vom Flughafen bis zum Gefangenentransport: 35 neue Sicherheitskräfte starten durch - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEthOTVYVXVDZ2lHcG5ydklGWlNfUW9QNWJkdUtXM1hLZnBzZG44enV5ZTNmT1ZOUHBkNmVKQ1NYN3pwWXdPa3VjVnZNQ213U19OVXlvckxIbi1mVjd5WGthUW83cVkyOERLNmpmbHFHZjNOTWZfbXc3dk5LbkZHNnB0OHZRcFIzeFN2SlUwSUp1SDVDM1NIOVNhMXFRMVVsa01peW5udVYzZmxaLWN2Q2k1MzFLQQ?oc=5",
+      "publiziert": "2026-12-23T07:29:45+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/23/vom-flughafen-bis-zum-gefangenentransport-35-neue-sicherheitskraefte-starten-durch/",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": "Kanton Zürich",
+      "beleg": "mit_bezug",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 3
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 31,
+    "bots": 19,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "«Sie ist hübsch. Ich bin Hübscher»: Zürcher SVP setzt im Wahlkampf auf Altherrenhumor - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1pkdU9RV0xFYjRzUHh0Um1wSUdOVXdJcnRWN0hkaFo0NjJsQzJXakdDaEFYTXk0TkdVQ3VXQXFZbGMzRlhGaG1oLTNIWmx1QjBrOHFPTFh1MHNTcXowVWp6YUtyRE5zVnRCelBVU3VQSnI5WUREaXprZWZOaEwybVZyV2R0YTVnU3gyUHRCdGlxMXEtMkhMNVR3Yw?oc=5",
+      "publiziert": "2026-12-23T18:36:33+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/svp-zuerich-plakat-sie-ist-huebsch-ich-bin-huebscher1-271788437672",
+      "ausschnitt": "… Problem melden Für die Regierungsratswahl 2027 setzt Martin Hübscher auf ein Plakat mit Natalie Rickli – und auf Altherrenhumor. Ein Seitenblick auf Kurioses und Auffälliges im Wahlkampf. Das Plakat der SVP schreit förmlich: Achtung, …",
+      "ausschnitt_name": [
+       90,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 8500.0,
+    "impressionen_max": 10498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8331,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 62,
+    "bots": 16,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Austausch mit der Nato - Bundesrat will vor anfliegenden Raketen warnen können - SRF",
+      "quelle": "SRF",
+      "quelle_url": "https://www.srf.ch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWp4TVhIUVdmOGZ2cGxzWkhraWhhVkx6ZmEycTlqVU50LXAwNVpiNDlzUi1zT2prT3k2cGpwOUg5SUMxWWhCZTZtZ1lhQ1U4SUtCYjN2OEkwWUV5T1lFUUxiZmsxQ01jQV9IbDNNX2otT1F4SDFzVW45SFVmWXFnNzFfUmxNa2JCbWNiTEJJT2NkZmhvaGtkZzdseE1PZm1jQ0hkUnJiVUJhOEVEN1E?oc=5",
+      "publiziert": "2026-12-23T15:55:02+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen",
+      "ausschnitt": "… einzuleiten. Für die Zürcher SP-Nationalrätin und Sicherheitspolitikerin Priska Seiler Graf zeigt die geplante Zusammenarbeit, wie stark die Schweiz bei der Verteidigung ihres Luftraums auf andere Staaten angewiesen ist. Der …",
+      "ausschnitt_name": [
+       75,
+       93
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 19,
+    "bots": 14,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 43,
+    "bots": 26,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1600.0,
+    "ausgaben_max": 2693.0,
+    "impressionen_min": 277000.0,
+    "impressionen_max": 324993.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 16,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 2800.0,
+    "ausgaben_max": 3295.0,
+    "impressionen_min": 1226000.0,
+    "impressionen_max": 1381995.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.7517,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 23,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "«Sie ist hübsch. Ich bin Hübscher»: Zürcher SVP setzt im Wahlkampf auf Altherrenhumor - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1pkdU9RV0xFYjRzUHh0Um1wSUdOVXdJcnRWN0hkaFo0NjJsQzJXakdDaEFYTXk0TkdVQ3VXQXFZbGMzRlhGaG1oLTNIWmx1QjBrOHFPTFh1MHNTcXowVWp6YUtyRE5zVnRCelBVU3VQSnI5WUREaXprZWZOaEwybVZyV2R0YTVnU3gyUHRCdGlxMXEtMkhMNVR3Yw?oc=5",
+      "publiziert": "2026-12-23T18:36:33+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/svp-zuerich-plakat-sie-ist-huebsch-ich-bin-huebscher1-271788437672",
+      "ausschnitt": "Technisches Problem melden Für die Regierungsratswahl 2027 setzt Martin Hübscher auf ein Plakat mit Natalie Rickli – und auf Altherrenhumor. Ein Seitenblick auf Kurioses und Auffälliges im Wahlkampf. Das Plakat der SVP schreit förmlich: …",
+      "ausschnitt_name": [
+       65,
+       80
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 8500.0,
+    "impressionen_max": 10498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8331,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "null - austria.com",
+      "quelle": "austria.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVVI0LVJtSFpaRHlQbGJubk9xdE9QaGZNbEpkdk8zVzBQWTlhSjc2NFBON2NFdDg0eTByMWZJUWlQYkhMVWVHZTJkSUY0WVMtaDZMbEpweHBPZERCZ0NhWG16ZEhxbGJUT0hsSm9xRm9aRG1oeFplWWhNMWlVWnJIUm9lUjJob21zTkRPUjk3ZkF4Mk9OLW9DNnpBX3k4eGM?oc=5",
+      "publiziert": "2026-12-23T07:08:46+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.austria.com/artikel/tcu-obervellach-zehn-sieger-beim-jugend-weihnachtsturnier/10046430",
+      "ausschnitt": "… hatten das Turnier vorbereitet und vor Ort ruhig und reibungslos geleitet. Martin Huber begleitete den Turniertag über weite Strecken mit der Kamera, auch dafür bedankt sich der TCU Obervellach. Alle Resultate sind online …",
+      "ausschnitt_name": [
+       77,
+       89
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 16,
+    "anzeigen_neu": 8,
+    "ausgaben_min": 6200.0,
+    "ausgaben_max": 9574.0,
+    "impressionen_min": 3102400.0,
+    "impressionen_max": 3566074.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9302,
+    "anzeigen": [
+     {
+      "id": "1692069715939881",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in de",
+      "texte": [
+       "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": null,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 0,
+       "max": 99
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1692069715939881"
+     },
+     {
+      "id": "1187196270370837",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in de",
+      "texte": [
+       "Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1187196270370837"
+     },
+     {
+      "id": "1594200979253624",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in de",
+      "texte": [
+       "Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 100,
+       "max": 999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1594200979253624"
+     },
+     {
+      "id": "3859723354176167",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen! Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat ",
+      "texte": [
+       "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!",
+       "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Kantons- & Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 3000,
+       "max": 3999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=3859723354176167"
+     },
+     {
+      "id": "1181731414604597",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+      "texte": [
+       "Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Die Berufslehre stärken mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 3000,
+       "max": 3999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1181731414604597"
+     },
+     {
+      "id": "1879581473188937",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen",
+      "texte": [
+       "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Stromversorgung sichern mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 4000,
+       "max": 4999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1879581473188937"
+     },
+     {
+      "id": "1508979294490843",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+      "texte": [
+       "Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Integration durchsetzen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1508979294490843"
+     },
+     {
+      "id": "1895900528259944",
+      "page_id": "155659847849677",
+      "page_name": "Martin Huber in den Regierungsrat",
+      "bylines": "Komitee Martin Huber",
+      "start": "2026-12-23",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen! Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+      "texte": [
+       "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!",
+       "Mehr Wohnungen mit Huber. Martin Huber am 4. April 2027 in den Regierungsrat wählen!"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 1.0,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 10000,
+       "max": 14999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1895900528259944"
+     }
+    ]
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 7,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 2,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 200.0,
+    "ausgaben_max": 497.0,
+    "impressionen_min": 25000.0,
+    "impressionen_max": 31997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 39.6,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 3019.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 238.6,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 23018.6,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 48,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-24T14:43:24+01:00",
+ "config_version": 2
+}
