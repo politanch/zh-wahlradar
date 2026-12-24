@@ -64,9 +64,26 @@
       "kreuz_geprueft": 2,
       "zaehlt": false,
       "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Knall in Verkaufsgeschäft: Brand richtet Schaden von mehreren hunderttausend Fr. an - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0VhWG5LMjRYaDdqZzg3bGxIRTlIZEFQd2NZNEhoWXJmakwtaUtRQ0JudVVobVNNbzFYaFpuXzQzeGVPdDNCZ1B4QWI2b2F5TkR5Zk5fYkRLUzYwUUhPb05oQVhub1lxX1E4ZmcxeDcyMnlYaS1QdGFSZlFjX1U2amt1Y1NCUlNlajBCQlFSOE1WUF9jMnhMZThLeVpJdUlNb3ZGTWRtMHJMTGdEUHdPOEp0anRudw?oc=5",
+      "publiziert": "2026-12-23T13:24:56+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/23/knall-in-verkaufsgeschaeft-brand-richtet-schaden-von-mehreren-hunderttausend-fr-an/",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": "Kanton Zürich",
+      "beleg": "mit_bezug",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      }
     ],
-    "treffer": 3
+    "treffer": 4
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -121,7 +138,7 @@
     "impressionen_min": 8500.0,
     "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8331,
+    "anteil_zh": 0.8332,
     "anzeigen": []
    }
   },
@@ -204,8 +221,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1600.0,
     "ausgaben_max": 2693.0,
-    "impressionen_min": 277000.0,
-    "impressionen_max": 324993.0,
+    "impressionen_min": 278000.0,
+    "impressionen_max": 325993.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -295,7 +312,7 @@
     "impressionen_min": 8500.0,
     "impressionen_max": 10498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8331,
+    "anteil_zh": 0.8332,
     "anzeigen": []
    }
   },
@@ -335,10 +352,10 @@
     "anzeigen_neu": 8,
     "ausgaben_min": 6200.0,
     "ausgaben_max": 9574.0,
-    "impressionen_min": 3102400.0,
-    "impressionen_max": 3566074.0,
+    "impressionen_min": 3140500.0,
+    "impressionen_max": 3629974.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9302,
+    "anteil_zh": 0.9329,
     "anzeigen": [
      {
       "id": "1692069715939881",
@@ -364,14 +381,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": null,
+      "anteil_zh": 1.0,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 0,
-       "max": 99
+       "min": 100,
+       "max": 999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1692069715939881"
@@ -478,8 +495,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 3000,
-       "max": 3999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=3859723354176167"
@@ -512,8 +529,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 3000,
-       "max": 3999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1181731414604597"
@@ -547,8 +564,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 8000,
+       "max": 8999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1879581473188937"
@@ -616,8 +633,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 10000,
-       "max": 14999
+       "min": 15000,
+       "max": 19999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1895900528259944"
@@ -734,6 +751,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-24T14:43:24+01:00",
+ "aktualisiert": "2026-12-24T20:40:13+01:00",
  "config_version": 2
 }
