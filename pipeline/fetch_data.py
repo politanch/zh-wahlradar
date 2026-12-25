@@ -352,6 +352,8 @@ def main():
     changed += [k for k in news.quellen_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("quellen_ausschluss", {})) if k not in changed]
     # Medienmitteilungen von Kanton, Städten, Parteien und Kandidierenden (Eigenkommunikation) zählen nicht
     changed += [k for k in news.quellen_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("quellen_eigenkommunikation", {}), "eigenkommunikation") if k not in changed]
+    # Einzelne Treffer, die nach Prüfung von Hand nicht zählen
+    changed += [k for k in news.treffer_pruefen(snapshots, cfg["kanaele"].get("news", {}).get("treffer_ausschluss", {})) if k not in changed]
 
     # Teaser-Treffer (Name nur im Anriss eines anderen Beitrags) und derselbe Artikel unter mehreren Adressen zählen nicht
     changed += [k for k in artikel_pruefen(cfg, snapshots) if k not in changed]

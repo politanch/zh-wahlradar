@@ -121,3 +121,16 @@ def test_eigenkommunikation():
     assert news.quellen_pruefen(snaps, {"_hinweis": "x", "fdp-zh.ch": "FDP", "zh.ch": "Kanton"}, "eigenkommunikation") == ["2026-12-20"]
     assert mm["nicht_gezaehlt"] == kt["nicht_gezaehlt"] == "eigenkommunikation" and "zaehlt" not in zueri
     assert snaps["2026-12-20"]["werte"]["f"]["news"]["artikel"] == 1
+
+
+def test_treffer_ausschluss():
+    from channels import news
+    a = {"titel": "Nebel", "quelle": "TA", "url": "g", "artikel_url": "https://ta.ch/nebel-1", "publiziert": "2026-12-17T11:00:00+00:00"}
+    b = dict(a)
+    snaps = {"2026-12-17": {"werte": {"mh": {"news": {"artikel": 1, "schlagzeilen": [a]}},
+                                      "x": {"news": {"artikel": 1, "schlagzeilen": [b]}}}}}
+    eintr = {"_hinweis": "x", "https://ta.ch/nebel-1": {"person": "mh", "grund": "weg"}}
+    assert news.treffer_pruefen(snaps, eintr) == ["2026-12-17"]
+    assert a["nicht_gezaehlt"] == "von_hand_entfernt" and a["entfernt_grund"] == "weg" and "zaehlt" not in b
+    assert snaps["2026-12-17"]["werte"]["mh"]["news"]["artikel"] == 0
+    assert news.treffer_pruefen(snaps, eintr) == []

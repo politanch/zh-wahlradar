@@ -207,6 +207,33 @@ def _domain(u: str | None) -> str:
     return host[4:] if host.startswith("www.") else host
 
 
+def treffer_pruefen(snapshots: dict, eintraege: dict) -> list[str]:
+    """Einzelne Treffer, die nach Prüfung von Hand nicht zählen (Artikel-URL -> {person, grund}).
+
+    Sie bleiben sichtbar (nicht_gezaehlt von_hand_entfernt, Begründung in entfernt_grund). Liefert geänderte Tage.
+    """
+    from channels.srf_video import zaehle
+    eintraege = {u: e for u, e in eintraege.items() if not u.startswith("_")}
+    changed = []
+    for k, snap in snapshots.items():
+        for pid, row in (snap.get("werte") or {}).items():
+            nw = (row or {}).get("news")
+            if not nw:
+                continue
+            neu = False
+            for h in nw.get("schlagzeilen", []):
+                e = eintraege.get(h.get("artikel_url") or "")
+                if e and e.get("person") in (None, pid) and h.get("nicht_gezaehlt") != "von_hand_entfernt":
+                    h["zaehlt"] = False
+                    h["nicht_gezaehlt"] = "von_hand_entfernt"
+                    h["entfernt_grund"] = e.get("grund", "")
+                    neu = True
+            if neu:
+                zaehle(nw)
+                changed.append(k)
+    return sorted(set(changed))
+
+
 def ausgeschlossene_quelle(h: dict, domains) -> str | None:
     """Domain aus der Ausschlussliste, wenn der Artikel (Original-URL oder Quellen-URL) von dort stammt."""
     for u in (h.get("artikel_url"), h.get("quelle_url"), h.get("url")):
