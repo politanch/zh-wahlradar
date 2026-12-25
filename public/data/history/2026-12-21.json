@@ -430,7 +430,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 4,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "Diese Schweizer Kultprodukte werden heute teilweise im Ausland hergestellt - Watson",
@@ -444,9 +444,11 @@
       "ausschnitt_status": "nicht_im_text",
       "frei_lesbar": null,
       "bezugsbegriff": "Direktor",
-      "beleg": "mit_bezug",
+      "beleg": "frei_ohne_namen",
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "frei_ohne_namen"
      },
      {
       "titel": "Kleinkind schilderte Missbrauch durch Kita-Betreuer – trotzdem durfte er weiterarbeiten - Watson",
@@ -460,9 +462,11 @@
       "ausschnitt_status": "nicht_im_text",
       "frei_lesbar": null,
       "bezugsbegriff": null,
-      "beleg": "ohne_bezug",
+      "beleg": "frei_ohne_namen",
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "frei_ohne_namen"
      },
      {
       "titel": "Tesla erhält in der Schweiz Zulassung für Fahrassistenten - Watson",
@@ -476,9 +480,11 @@
       "ausschnitt_status": "nicht_im_text",
       "frei_lesbar": null,
       "bezugsbegriff": null,
-      "beleg": "ohne_bezug",
+      "beleg": "frei_ohne_namen",
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "frei_ohne_namen"
      },
      {
       "titel": "Schnee statt Strand: Das ist die beliebteste Festtagsdestination der Schweizer - Watson",
@@ -492,11 +498,14 @@
       "ausschnitt_status": "nicht_im_text",
       "frei_lesbar": null,
       "bezugsbegriff": null,
-      "beleg": "ohne_bezug",
+      "beleg": "frei_ohne_namen",
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "frei_ohne_namen"
      }
-    ]
+    ],
+    "treffer": 4
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

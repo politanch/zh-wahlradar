@@ -81,9 +81,26 @@
       "kreuz_geprueft": 2,
       "zaehlt": false,
       "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Weihnachten in Zürich: Hier musst du nicht alleine feiern - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdW9MSE40MVppbEJieFVUMnlWVDNJUlBPVTU1eHhvdVFtV2ZvSHE1Z0tQWWVrbmFHajhMZUcyMmV0S0VwT3J2NUd0b1hIUEpTU0VzV0R3VmJXOVoxV2pPX2hoa3JkYWFvQi1DOF9oX0YzTlR6Q0hXbXcwSGtfMEstdg?oc=5",
+      "publiziert": "2026-12-23T05:00:43+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/a/weihnachten-in-zuerich-hier-musst-du-nicht-alleine-feiern",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "artikel_dublette"
      }
     ],
-    "treffer": 4
+    "treffer": 5
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -221,8 +238,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1000.0,
     "ausgaben_max": 1895.0,
-    "impressionen_min": 185000.0,
-    "impressionen_max": 221995.0,
+    "impressionen_min": 186000.0,
+    "impressionen_max": 222995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -751,6 +768,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-25T16:30:24+01:00",
+ "aktualisiert": "2026-12-25T16:58:54+01:00",
  "config_version": 2
 }

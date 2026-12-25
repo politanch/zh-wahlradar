@@ -308,7 +308,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "Diese Geschenke liegen 2026 in der Schweiz im Trend - Watson",
@@ -322,11 +322,14 @@
       "ausschnitt_status": "nicht_im_text",
       "frei_lesbar": null,
       "bezugsbegriff": null,
-      "beleg": "ohne_bezug",
+      "beleg": "frei_ohne_namen",
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "frei_ohne_namen"
      }
-    ]
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,

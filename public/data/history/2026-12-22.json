@@ -332,7 +332,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 4,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Martin Neukom wollte seine Portraits nicht – jetzt kannst du eines kaufen - Watson",
@@ -384,9 +384,11 @@
       "ausschnitt_status": "nicht_im_text",
       "frei_lesbar": null,
       "bezugsbegriff": null,
-      "beleg": "ohne_bezug",
+      "beleg": "frei_ohne_namen",
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "frei_ohne_namen"
      },
      {
       "titel": "Masern: 73 Personen in beiden Basel in Quarantäne - Watson",
@@ -400,11 +402,14 @@
       "ausschnitt_status": "nicht_im_text",
       "frei_lesbar": null,
       "bezugsbegriff": "Gesundheitsdirektion",
-      "beleg": "mit_bezug",
+      "beleg": "frei_ohne_namen",
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "frei_ohne_namen"
      }
-    ]
+    ],
+    "treffer": 4
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -505,8 +510,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1000.0,
     "ausgaben_max": 1895.0,
-    "impressionen_min": 185000.0,
-    "impressionen_max": 221995.0,
+    "impressionen_min": 186000.0,
+    "impressionen_max": 222995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": [
@@ -600,8 +605,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 7000,
-       "max": 7999
+       "min": 8000,
+       "max": 8999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=2205538780083518"
@@ -2339,6 +2344,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-25T16:30:24+01:00",
+ "aktualisiert": "2026-12-25T16:58:54+01:00",
  "config_version": 2
 }
