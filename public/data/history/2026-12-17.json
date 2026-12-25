@@ -1340,7 +1340,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 2,
+    "artikel": 1,
     "schlagzeilen": [
      {
       "titel": "Die Regierung ist dagegen – das Volk dafür - FDP.Die Liberalen Zürich - Medienmitteilungen detail",
@@ -1396,7 +1396,10 @@
       "beleg_version": 2,
       "frei_lesbar": false,
       "bezugsbegriff": null,
-      "beleg": "ohne_bezug"
+      "beleg": "ohne_bezug",
+      "zaehlt": false,
+      "nicht_gezaehlt": "von_hand_entfernt",
+      "entfernt_grund": "Google liefert den Treffer nicht mehr; Name weder im frei lesbaren Teil noch im Quelltext (Entscheid 23.12.2026)"
      },
      {
       "titel": "Tödliche Attacke auf Koch in New York: Gericht lässt 15-Jährige frei - Tages-Anzeiger",

@@ -268,7 +268,7 @@
     "impressionen_min": 1376000.0,
     "impressionen_max": 1531995.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.7518,
+    "anteil_zh": 0.7519,
     "anzeigen": []
    }
   },
@@ -350,10 +350,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 16,
     "anzeigen_neu": 8,
-    "ausgaben_min": 6200.0,
-    "ausgaben_max": 9574.0,
-    "impressionen_min": 3172500.0,
-    "impressionen_max": 3669974.0,
+    "ausgaben_min": 6300.0,
+    "ausgaben_max": 9674.0,
+    "impressionen_min": 3184500.0,
+    "impressionen_max": 3685974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": [
@@ -529,8 +529,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 9000,
-       "max": 9999
+       "min": 10000,
+       "max": 14999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1181731414604597"
@@ -564,8 +564,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 15000,
-       "max": 19999
+       "min": 20000,
+       "max": 24999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1879581473188937"
@@ -598,8 +598,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1508979294490843"
@@ -629,12 +629,12 @@
       ],
       "anteil_zh": 1.0,
       "ausgaben": {
-       "min": 0,
-       "max": 99
+       "min": 100,
+       "max": 199
       },
       "impressionen": {
-       "min": 30000,
-       "max": 34999
+       "min": 35000,
+       "max": 39999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1895900528259944"
@@ -751,6 +751,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-25T14:36:23+01:00",
+ "aktualisiert": "2026-12-25T16:30:24+01:00",
  "config_version": 2
 }
