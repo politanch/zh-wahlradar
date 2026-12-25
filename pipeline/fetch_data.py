@@ -307,6 +307,28 @@ def beleg_pruefen(cfg, snapshots) -> list[str]:
     return st["geaendert"]
 
 
+def fundstellen_pruefen(cfg, snapshots) -> list[str]:
+    """Beobachtung (seit 25.12.2026): wo steht der Name, wenn er nicht im Artikeltext steht? Zählt nichts um."""
+    import requests
+    vorher = {k: json.dumps(v, sort_keys=True) for k, v in snapshots.items()}
+    s = requests.Session()
+    s.headers.update({"User-Agent": excerpts.BROWSER_UA, "Accept-Language": "de-CH,de;q=0.9"})
+    try:
+        st = artikel.fundstellen_nachholen(snapshots, s, int(cfg["kanaele"].get("news", {}).get("ausschnitte", {}).get("max_fundstellen_pro_lauf", 120)),
+                                           {p["id"]: p for p in cfg["kandidierende"]})
+    except Exception as e:  # Beobachtung ist Zusatz
+        print(f"  fundstellen-beobachtung: fehlgeschlagen ({type(e).__name__}: {e})")
+        return []
+    print(f"  Fundstellen: {st['abgerufen']} Seiten abgerufen, Haupttext bei {st['haupttext_nachgeholt']} Treffern nachgeprüft; "
+          f"{len(st['faelle'])} gezählte Treffer nennen die Person nicht im Artikeltext")
+    for k, pid, h in st["faelle"]:
+        orte = ", ".join(sorted({f["ort"] for f in h["fundorte"]})) or "nicht gefunden"
+        print(f"    Fundstelle: {k} {pid} | {h.get('quelle')} | {h['titel'][:60]} | {h.get('artikel_url')} | {orte}")
+        for f in h["fundorte"]:
+            print(f"      [{f['ort']}] {f['text']}")
+    return [k for k, v in snapshots.items() if json.dumps(v, sort_keys=True) != vorher.get(k)]
+
+
 def kontext_andere_kandidierende(cfg) -> None:
     """Bei kontext_pflicht gilt auch die Nennung einer anderen Kandidatur als Kontext (z. B. «Martin Huber und Andri Silberschmidt»)."""
     for p in cfg["kandidierende"]:
@@ -358,6 +380,7 @@ def main():
     # Teaser-Treffer (Name nur im Anriss eines anderen Beitrags) und derselbe Artikel unter mehreren Adressen zählen nicht
     changed += [k for k in artikel_pruefen(cfg, snapshots) if k not in changed]
     changed += [k for k in beleg_pruefen(cfg, snapshots) if k not in changed]
+    changed += [k for k in fundstellen_pruefen(cfg, snapshots) if k not in changed]
 
     cand, ts, medien = outputs.build(cfg, snapshots, now)
     cand["meta"]["pruefungen"] = checks.pruefen(cfg, snapshots)
