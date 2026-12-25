@@ -271,8 +271,8 @@ def lead_laden(session, terms_fn):
 def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 150, persons: dict | None = None) -> dict:
     """Unbelegte Treffer (Namenssuche, Name nicht im lesbaren Text) einmal abrufen und prüfen.
 
-    Regel 1 gilt (seit 21.12.2026): Ist der Artikel laut Seite frei lesbar und fehlt der Name, zählt er nicht
-    (frei_ohne_namen). Regel 2 (kein politischer Bezug im freien Teil) wird nur beobachtet.
+    Regel 1 gilt (seit 21.12.2026, umgekehrt seit 25.12.2026): Fehlt der Name, zählt der Artikel nur, wenn die
+    Seite ausdrücklich eine Paywall angibt (isAccessibleForFree false); sonst frei_ohne_namen. Regel 2 (kein politischer Bezug im freien Teil) wird nur beobachtet.
     Liefert geänderte Tage und die betroffenen Treffer.
     """
     from channels.srf_video import zaehle
@@ -302,6 +302,8 @@ def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 15
                         h["beleg_version"] = BELEG_VERSION
                         p = (persons or {}).get(pid) or {}
                         excerpts.beleg_beobachten(h, *cache[u], muster, p.get("suchbegriffe", []) + ([p["name"]] if p.get("name") else []))
+                if h.get("beleg") in ("mit_bezug", "ohne_bezug") and h.get("frei_lesbar") is None:
+                    h["beleg"] = "frei_ohne_namen"  # Regel 1 umgekehrt (25.12.2026): keine Paywall-Angabe
                 if h.get("beleg") == "frei_ohne_namen":
                     h["zaehlt"], h["nicht_gezaehlt"] = False, "frei_ohne_namen"
                     zaehle(nw)

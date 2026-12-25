@@ -215,3 +215,26 @@ def test_name_nur_im_quelltext_zaehlt_weiter():
     h = {"titel": "X", "ausschnitt_status": "nicht_im_text"}
     excerpts.beleg_beobachten(h, html, excerpts.texts(html), [], ["Nicolas Galladé"])
     assert h["beleg"] == "name_im_quelltext"
+
+
+OHNE_ANGABE = """<html><head><meta name="description" content="Geschenktrends 2026."></head><body><p>Die Schweizer schenken Bücher.</p></body></html>"""
+
+
+def test_regel1_ohne_paywall_angabe():
+    h = {"titel": "Diese Geschenke liegen im Trend"}
+    excerpts.beleg_beobachten(h, OHNE_ANGABE, excerpts.texts(OHNE_ANGABE), [], ["Martin Neukom"])
+    assert h["frei_lesbar"] is None and h["beleg"] == "frei_ohne_namen"
+
+
+def test_regel1_rueckwirkend_ohne_abruf():
+    hs = [dict(titel=t, quelle="Watson", url="g/" + t, publiziert="2026-12-17T06:00:00+00:00", artikel_url="https://w.ch/" + t,
+               grund="phrasensuche", ausschnitt_status="nicht_im_text", beleg_version=artikel.BELEG_VERSION,
+               beleg=b, frei_lesbar=f) for t, b, f in (("a", "ohne_bezug", None), ("b", "mit_bezug", None), ("c", "ohne_bezug", False))]
+    snaps = _snaps(hs)
+
+    class S:
+        def get(self, u, **kw):
+            raise AssertionError("kein Abruf nötig")
+    st = artikel.beleg_nachholen(snaps, [], S())
+    assert [h.get("nicht_gezaehlt") for h in hs] == ["frei_ohne_namen", "frei_ohne_namen", None]
+    assert snaps["2026-12-11"]["werte"]["mh"]["news"]["artikel"] == 1 and len(st["frei"]) == 2
