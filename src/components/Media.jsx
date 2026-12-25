@@ -119,7 +119,7 @@ const NICHT_GEZAEHLT = {
   artikel_dublette: 'gleicher Artikel schon gezählt',
   von_hand_entfernt: 'Nach Prüfung entfernt (Name nicht im Artikel)',
   eigenkommunikation: 'Medienmitteilung von Kanton, Stadt, Partei oder Kandidierenden',
-  frei_ohne_namen: 'Artikel frei lesbar, Name kommt nicht vor',
+  frei_ohne_namen: 'Name kommt nicht vor, Artikel ohne Paywall',
 }
 
 // Treffer, die Google gefunden hat, die aber nicht zählen: bleiben mit Link auffindbar

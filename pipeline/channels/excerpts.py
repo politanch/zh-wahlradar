@@ -160,7 +160,7 @@ def beleg_beobachten(h: dict, html: str | None, blocks: list[str] | None, muster
 
     Steht der Name doch im Artikel (z. B. Bildlegende), wird der Ausschnitt nachgetragen. Steht er irgendwo im
     Quelltext (Alt-Text, Daten), zählt der Treffer weiter (beleg name_im_quelltext). Sonst:
-    frei_ohne_namen (Regel 1, gilt: frei lesbar → zählt nicht), ohne_bezug (Regel 2, nur Beobachtung), mit_bezug.
+    frei_ohne_namen (Regel 1, gilt: frei lesbar oder ohne Paywall-Angabe → zählt nicht), ohne_bezug (Regel 2, nur Beobachtung), mit_bezug.
     """
     if blocks is None:
         return
@@ -178,7 +178,8 @@ def beleg_beobachten(h: dict, html: str | None, blocks: list[str] | None, muster
     bezug = politischer_bezug([h.get("titel", "")] + blocks, muster)
     h["frei_lesbar"] = frei
     h["bezugsbegriff"] = bezug
-    h["beleg"] = "frei_ohne_namen" if frei else ("mit_bezug" if bezug else "ohne_bezug")
+    # Regel 1 (seit 25.12.2026 umgekehrt): ohne Namen zählt nur, wer ausdrücklich eine Paywall angibt
+    h["beleg"] = "frei_ohne_namen" if frei is not False else ("mit_bezug" if bezug else "ohne_bezug")
 
 
 def _pattern(term: str) -> re.Pattern:
