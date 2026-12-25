@@ -155,7 +155,7 @@
     "impressionen_min": 9000.0,
     "impressionen_max": 10998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.8333,
     "anzeigen": []
    }
   },
@@ -329,7 +329,7 @@
     "impressionen_min": 9000.0,
     "impressionen_max": 10998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.8333,
     "anzeigen": []
    }
   },
@@ -369,8 +369,8 @@
     "anzeigen_neu": 8,
     "ausgaben_min": 6300.0,
     "ausgaben_max": 9674.0,
-    "impressionen_min": 3184500.0,
-    "impressionen_max": 3685974.0,
+    "impressionen_min": 3189500.0,
+    "impressionen_max": 3690974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": [
@@ -650,8 +650,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 35000,
-       "max": 39999
+       "min": 40000,
+       "max": 44999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1895900528259944"
@@ -768,6 +768,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-25T16:58:54+01:00",
+ "aktualisiert": "2026-12-25T20:28:02+01:00",
  "config_version": 2
 }
