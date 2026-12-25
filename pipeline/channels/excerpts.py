@@ -154,6 +154,77 @@ def name_im_html(html: str, terms: list[str]) -> bool:
     return any(_pattern(x).search(t) for x in terms if x.strip())
 
 
+_RAND = re.compile(r"comment|kommentar|disqus|teaser|related|recommend|empfehl|sidebar|aside|more|weitere|meistgelesen|most-?read|trending|popular|newsletter|footer|nav|menu|ticker|box", re.I)
+_KOMMENTAR = re.compile(r"comment|kommentar|disqus", re.I)
+_LEER = {"br", "img", "hr", "meta", "link", "input", "source", "wbr", "col", "area", "base", "embed", "param", "track"}
+
+
+class _Fund(HTMLParser):
+    """Sucht den Namen im Quelltext und hält fest, in welchem Umfeld er steht (Beobachtung seit 25.12.2026)."""
+
+    def __init__(self, pats):
+        super().__init__(convert_charrefs=True)
+        self.pats, self.stack, self.funde = pats, [], []
+
+    def _treffer(self, text, ort):
+        for p in self.pats:
+            m = p.search(text)
+            if m:
+                a, b = max(0, m.start() - 70), m.end() + 70
+                self.funde.append((ort, re.sub(r"\s+", " ", text[a:b]).strip()))
+                return
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        for k in ("alt", "title", "content", "aria-label"):
+            if a.get(k):
+                self._treffer(a[k], "meta" if tag == "meta" else ("alt_text" if k == "alt" else "attribut"))
+        if tag not in _LEER:
+            self.stack.append((tag, f"{a.get('class') or ''} {a.get('id') or ''}"))
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                del self.stack[i:]
+                break
+
+    def handle_data(self, data):
+        if not data.strip():
+            return
+        tags = [t for t, _ in self.stack]
+        cls = " ".join(c for _, c in self.stack)
+        if "script" in tags or "noscript" in tags or "style" in tags:
+            ort = "seitendaten"
+        elif "figcaption" in tags or "figure" in tags:
+            ort = "bildlegende"
+        elif _KOMMENTAR.search(cls):
+            ort = "kommentar"
+        elif any(t in tags for t in ("aside", "nav", "footer", "header")) or _RAND.search(cls):
+            ort = "randspalte"
+        elif "title" in tags:
+            ort = "seitentitel"
+        else:
+            ort = "text_sonst"
+        self._treffer(data, ort)
+
+
+def fundorte(html: str, terms: list[str]) -> list[dict]:
+    """Wo steht der Name im Quelltext? Liste von {ort, text} (Umfeld je ~70 Zeichen), höchstens 5."""
+    pats = [_pattern(x) for x in terms if x.strip()]
+    f = _Fund(pats)
+    try:
+        f.feed(html or "")
+        f.close()
+    except Exception:
+        pass
+    out, gesehen = [], set()
+    for ort, text in f.funde:
+        if (ort, text) not in gesehen:
+            gesehen.add((ort, text))
+            out.append({"ort": ort, "text": text[:200]})
+    return out[:5]
+
+
 def beleg_beobachten(h: dict, html: str | None, blocks: list[str] | None, muster: list[str],
                      terms: list[str] | None = None) -> None:
     """Prüfung (seit 21.12.2026) für Treffer ohne Namen im lesbaren Text.
