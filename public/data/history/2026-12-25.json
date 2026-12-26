@@ -22,7 +22,7 @@
       "kanal": "google_news",
       "artikel_url": "https://steady.page/de/rathuus/posts/5469c80b-3e1e-440c-aef1-a476e0e3166f",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Recyclingweltmeister Mario Fehr - Klein Report",
@@ -75,8 +75,12 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.blick.ch/politik/badran-und-huebscher-freundschaft-zwischen-sp-und-svp/nkff4mk",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": true,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
      }
     ]
    },
@@ -88,7 +92,7 @@
     "impressionen_min": 10000.0,
     "impressionen_max": 11998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.8325,
     "anzeigen": []
    }
   },
@@ -240,8 +244,14 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.blick.ch/politik/badran-und-huebscher-freundschaft-zwischen-sp-und-svp/nkff4mk",
-      "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_status": "ok",
+      "ausschnitt": "… im Weg stehen. Das beweisen SP-Nationalrätin Jacqueline Badran (65) und SVP-Nationalrat Martin Hübscher (57). Blick: Die Festtage stehen bevor. Am Familientisch treffen oft unterschiedliche politische Meinungen aufeinander. Wie lässt …",
+      "ausschnitt_name": [
+       90,
+       105
+      ],
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "«So sollte Politik funktionieren!» - Blick",
@@ -253,7 +263,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.blick.ch/politik/die-blick-community-findet-so-sollte-politik-funktionieren/skh9qh7",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -265,7 +275,7 @@
     "impressionen_min": 10000.0,
     "impressionen_max": 11998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8327,
+    "anteil_zh": 0.8325,
     "anzeigen": []
    }
   },
@@ -356,10 +366,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 14,
     "anzeigen_neu": 0,
-    "ausgaben_min": 6400.0,
-    "ausgaben_max": 9774.0,
-    "impressionen_min": 3230500.0,
-    "impressionen_max": 3736974.0,
+    "ausgaben_min": 6600.0,
+    "ausgaben_max": 9974.0,
+    "impressionen_min": 3256500.0,
+    "impressionen_max": 3762974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": []
@@ -474,6 +484,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-26T13:53:33+01:00",
+ "aktualisiert": "2026-12-26T19:24:13+01:00",
  "config_version": 2
 }
