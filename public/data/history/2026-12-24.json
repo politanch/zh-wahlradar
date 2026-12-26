@@ -60,10 +60,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 9000.0,
-    "impressionen_max": 10998.0,
+    "impressionen_min": 10000.0,
+    "impressionen_max": 11998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8333,
+    "anteil_zh": 0.8327,
     "anzeigen": []
    }
   },
@@ -166,8 +166,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1000.0,
     "ausgaben_max": 1895.0,
-    "impressionen_min": 186000.0,
-    "impressionen_max": 222995.0,
+    "impressionen_min": 187000.0,
+    "impressionen_max": 223995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -213,7 +213,7 @@
     "impressionen_min": 1376000.0,
     "impressionen_max": 1531995.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.7519,
+    "anteil_zh": 0.752,
     "anzeigen": []
    }
   },
@@ -232,10 +232,10 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 198.0,
-    "impressionen_min": 9000.0,
-    "impressionen_max": 10998.0,
+    "impressionen_min": 10000.0,
+    "impressionen_max": 11998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8333,
+    "anteil_zh": 0.8327,
     "anzeigen": []
    }
   },
@@ -303,10 +303,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 16,
     "anzeigen_neu": 0,
-    "ausgaben_min": 6300.0,
-    "ausgaben_max": 9674.0,
-    "impressionen_min": 3189500.0,
-    "impressionen_max": 3690974.0,
+    "ausgaben_min": 6400.0,
+    "ausgaben_max": 9774.0,
+    "impressionen_min": 3230500.0,
+    "impressionen_max": 3736974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": []
@@ -421,6 +421,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-25T20:28:02+01:00",
+ "aktualisiert": "2026-12-26T13:53:33+01:00",
  "config_version": 2
 }
