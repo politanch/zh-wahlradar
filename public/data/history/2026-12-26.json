@@ -22,7 +22,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuerich-2026-rueckblick-auf-die-wichtigsten-ereignisse-ld.4276580",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Diese Ereignisse sorgen 2026 im Kanton Zürich für Schlagzeilen - Nau.ch",
@@ -61,8 +61,26 @@
       "eigener_text": false,
       "haupttext": "nur_nebenbei",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Wohnung in Flammen: Rund 20 Bewohner verlassen Haus – mehrere 100'000 Fr. Schaden - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGVxZzhjRzFwYV9YMDVySmtqcVpGRWR1Uzl2WUJGTUhSNm5iVVVlRzJrSzR2VWgwZkE5N2VIQ3RMbGd2ZUhEXzd5V3hTYVM5XzN1M1BCRmxHN3VkMlVvQTI4TDd6bDJwRXNsbGp5bkdpRk1pNmVBV3k1QUIwbnBPVVM2clAxaTk4bEtyeGtHYmp0ZHVNM0x1dWhiVkZhdEc0cUc1dkNJUUY2THdONHc?oc=5",
+      "publiziert": "2026-12-26T16:43:31+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/26/wohnung-in-flammen-rund-20-bewohner-verlassen-haus-mehrere-100000-fr-schaden/",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "beleg": "frei_ohne_namen",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
      }
-    ]
+    ],
+    "treffer": 4
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -95,7 +113,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuerich-2026-rueckblick-auf-die-wichtigsten-ereignisse-ld.4276580",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      },
      {
       "titel": "Andri in der Kronenhalle, Hübscher mit Badran im Blick - Inside Paradeplatz",
@@ -125,7 +143,7 @@
     "impressionen_min": 10500.0,
     "impressionen_max": 12498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8319,
+    "anteil_zh": 0.8318,
     "anzeigen": []
    }
   },
@@ -190,7 +208,7 @@
       "kanal": "google_news",
       "artikel_url": "https://www.limmattalerzeitung.ch/limmattal/zuerich/zuerich-2026-rueckblick-auf-die-wichtigsten-ereignisse-ld.4276580",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2
      }
     ]
    },
@@ -282,12 +300,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3300.0,
-    "ausgaben_max": 4595.0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 5095.0,
     "impressionen_min": 1526000.0,
     "impressionen_max": 1831995.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.7521,
+    "anteil_zh": 0.7522,
     "anzeigen": []
    }
   },
@@ -328,7 +346,7 @@
     "impressionen_min": 10500.0,
     "impressionen_max": 12498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8319,
+    "anteil_zh": 0.8318,
     "anzeigen": []
    }
   },
@@ -368,8 +386,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 6600.0,
     "ausgaben_max": 9974.0,
-    "impressionen_min": 3335400.0,
-    "impressionen_max": 3846974.0,
+    "impressionen_min": 3352400.0,
+    "impressionen_max": 3863974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": []
@@ -484,6 +502,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-27T14:03:53+01:00",
+ "aktualisiert": "2026-12-27T19:35:54+01:00",
  "config_version": 2
 }

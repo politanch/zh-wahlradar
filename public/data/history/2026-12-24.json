@@ -63,7 +63,7 @@
     "impressionen_min": 10500.0,
     "impressionen_max": 12498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8319,
+    "anteil_zh": 0.8318,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -71,7 +71,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-17",
-      "stopp": null,
+      "stopp": "2026-12-27",
       "plattformen": [
        "instagram"
       ],
@@ -87,7 +87,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9823,
+      "anteil_zh": 0.9816,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -105,7 +105,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-17",
-      "stopp": null,
+      "stopp": "2026-12-27",
       "plattformen": [
        "facebook",
        "instagram"
@@ -120,7 +120,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9702,
+      "anteil_zh": 0.9704,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -800,12 +800,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3300.0,
-    "ausgaben_max": 4595.0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 5095.0,
     "impressionen_min": 1526000.0,
     "impressionen_max": 1831995.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.7521,
+    "anteil_zh": 0.7522,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -834,7 +834,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9929,
+      "anteil_zh": 0.993,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -910,10 +910,10 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9926,
+      "anteil_zh": 0.9927,
       "ausgaben": {
-       "min": 900,
-       "max": 999
+       "min": 1000,
+       "max": 1499
       },
       "impressionen": {
        "min": 500000,
@@ -1012,7 +1012,7 @@
     "impressionen_min": 10500.0,
     "impressionen_max": 12498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8319,
+    "anteil_zh": 0.8318,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -1020,7 +1020,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-17",
-      "stopp": null,
+      "stopp": "2026-12-27",
       "plattformen": [
        "instagram"
       ],
@@ -1036,7 +1036,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9823,
+      "anteil_zh": 0.9816,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1054,7 +1054,7 @@
       "page_name": "SVP Bezirk Uster",
       "bylines": "SVP Bezirk Uster",
       "start": "2026-12-17",
-      "stopp": null,
+      "stopp": "2026-12-27",
       "plattformen": [
        "facebook",
        "instagram"
@@ -1069,7 +1069,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9702,
+      "anteil_zh": 0.9704,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1219,7 +1219,8 @@
       "nicht_gezaehlt": "kein_kontextbegriff",
       "grund": "phrasensuche",
       "ausschnitt_status": "nicht_erreichbar",
-      "ausschnitt_versuche": 1
+      "ausschnitt_versuche": 2,
+      "artikel_url": "https://www.alpin.de/home/lawinenlage/3015/artikel_taeglich-aktuell-lawinenlage-in-den-bayerischen-alpen.html"
      }
     ]
    },
@@ -1228,8 +1229,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 6600.0,
     "ausgaben_max": 9974.0,
-    "impressionen_min": 3335400.0,
-    "impressionen_max": 3846974.0,
+    "impressionen_min": 3352400.0,
+    "impressionen_max": 3863974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": [
@@ -1299,8 +1300,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 1000,
-       "max": 1999
+       "min": 2000,
+       "max": 2999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1187196270370837"
@@ -1405,8 +1406,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 20000,
-       "max": 24999
+       "min": 25000,
+       "max": 29999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1181731414604597"
@@ -1440,8 +1441,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 50000,
-       "max": 59999
+       "min": 60000,
+       "max": 69999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1879581473188937"
@@ -1474,8 +1475,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 8000,
-       "max": 8999
+       "min": 9000,
+       "max": 9999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1508979294490843"
@@ -2517,6 +2518,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-27T14:03:53+01:00",
+ "aktualisiert": "2026-12-27T19:35:54+01:00",
  "config_version": 2
 }

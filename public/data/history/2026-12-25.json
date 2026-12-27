@@ -92,7 +92,7 @@
     "impressionen_min": 10500.0,
     "impressionen_max": 12498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8319,
+    "anteil_zh": 0.8318,
     "anzeigen": []
    }
   },
@@ -217,12 +217,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 3,
     "anzeigen_neu": 0,
-    "ausgaben_min": 3300.0,
-    "ausgaben_max": 4595.0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 5095.0,
     "impressionen_min": 1526000.0,
     "impressionen_max": 1831995.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.7521,
+    "anteil_zh": 0.7522,
     "anzeigen": []
    }
   },
@@ -244,15 +244,14 @@
       "grund": "phrasensuche",
       "kanal": "google_news",
       "artikel_url": "https://www.blick.ch/politik/badran-und-huebscher-freundschaft-zwischen-sp-und-svp/nkff4mk",
-      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_status": "ok",
       "ausschnitt": "… im Weg stehen. Das beweisen SP-Nationalrätin Jacqueline Badran (65) und SVP-Nationalrat Martin Hübscher (57). Blick: Die Festtage stehen bevor. Am Familientisch treffen oft unterschiedliche politische Meinungen aufeinander. Wie lässt …",
       "ausschnitt_name": [
        90,
        105
       ],
       "eigener_text": "voll",
-      "haupttext": "name_gefunden",
-      "ausschnitt_versuche": 1
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "«So sollte Politik funktionieren!» - Blick",
@@ -276,7 +275,7 @@
     "impressionen_min": 10500.0,
     "impressionen_max": 12498.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8319,
+    "anteil_zh": 0.8318,
     "anzeigen": []
    }
   },
@@ -369,8 +368,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 6600.0,
     "ausgaben_max": 9974.0,
-    "impressionen_min": 3335400.0,
-    "impressionen_max": 3846974.0,
+    "impressionen_min": 3352400.0,
+    "impressionen_max": 3863974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": []
@@ -485,6 +484,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-27T14:03:53+01:00",
+ "aktualisiert": "2026-12-27T19:35:54+01:00",
  "config_version": 2
 }
