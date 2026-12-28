@@ -10,7 +10,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 3,
+    "artikel": 4,
     "schlagzeilen": [
      {
       "titel": "Neuer Stapi, Eishockey-WM und Wohnvorlagen: Das bewegte Zürich 2026 - Limmattaler Zeitung",
@@ -78,9 +78,21 @@
       "kreuz_geprueft": 2,
       "zaehlt": false,
       "nicht_gezaehlt": "quelle_ausgeschlossen"
+     },
+     {
+      "titel": "Diese 20 Ereignisse sorgen 2026 im Kanton Zürich für Schlagzeilen - Watson",
+      "quelle": "Watson",
+      "quelle_url": "https://www.watson.ch",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTk5GYmRMcUpNMmFnbGRucjFiY2VwaHg1RC1OTmVFeVk5Wmhwa19XNUVKeEd4TkxfNHNHRDRRSjByNTJFVkdoUVFHMUY4NEJDbi1kOUpmcTFoS0VqbXBncV9XcFByR2IwSXpiMUF3c1RKUHBHRmgzbElvcjZ1VjlRMnFsZzlNSkEtZFlkcFFEYk1USi1YYkg3U0ppNExCNXRVOV9wbEEydFJuZ3NVZEtPWE9fNjk?oc=5",
+      "publiziert": "2026-12-26T11:09:24+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.watson.ch/schweiz/gesellschaft-politik/249416853-jahresrueckblick-zuerich-2026-20-ereignisse-im-kanton",
+      "ausschnitt_status": "nicht_erreichbar",
+      "ausschnitt_versuche": 1
      }
     ],
-    "treffer": 4
+    "treffer": 5
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -256,8 +268,8 @@
    "meta_ads": {
     "anzeigen_aktiv": 5,
     "anzeigen_neu": 0,
-    "ausgaben_min": 1100.0,
-    "ausgaben_max": 1995.0,
+    "ausgaben_min": 1700.0,
+    "ausgaben_max": 2595.0,
     "impressionen_min": 214000.0,
     "impressionen_max": 254995.0,
     "waehrung": "CHF",
@@ -305,7 +317,7 @@
     "impressionen_min": 1526000.0,
     "impressionen_max": 1831995.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.7522,
+    "anteil_zh": 0.7523,
     "anzeigen": []
    }
   },
@@ -384,10 +396,10 @@
    "meta_ads": {
     "anzeigen_aktiv": 14,
     "anzeigen_neu": 0,
-    "ausgaben_min": 6600.0,
-    "ausgaben_max": 9974.0,
-    "impressionen_min": 3352400.0,
-    "impressionen_max": 3863974.0,
+    "ausgaben_min": 6700.0,
+    "ausgaben_max": 10074.0,
+    "impressionen_min": 3393400.0,
+    "impressionen_max": 3923974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": []
@@ -502,6 +514,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-27T19:35:54+01:00",
+ "aktualisiert": "2026-12-28T17:26:02+01:00",
  "config_version": 2
 }
