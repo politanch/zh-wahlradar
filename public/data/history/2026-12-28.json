@@ -1,0 +1,673 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-28",
+ "erstellt": "2026-12-29T00:31:27+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 4,
+    "schlagzeilen": [
+     {
+      "titel": "Wahlkampf in St. Moritz: Mario Fehr wirbt im Engadin um Zürcher Stimmen - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkZGaV9pVllNenBGSHhjY0ZXMUVfU2JzTEc2Zm4zeTBMbFcxdlBvb2dBMklzWW16X0xvajU0aXRkQVRHdUpZcERXbU1zdzJkSk9FNGhGX28xYVZ6SEVIaFpUVE40UHRIdUFpOWh3WXVMRGRXQ2M2dVJseE1wYm9fUWUydFcxQTRoUWJGZVRPYTdjWjBoWWNDUFJJV3IyN0ZvVk9R?oc=5",
+      "publiziert": "2026-12-28T17:58:01+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/mario-fehr-wahlplakat-in-st-moritz-wirbt-fuer-regierungsrat-464435393541",
+      "ausschnitt": "… der Parteilosen. Hängt bis Ende Jahr an einer Stützmauer in St. Moritz: Wahlplakat für Mario Fehr.Foto: PD St. Moritz hat ein Wahljahr hinter sich. Von Juni bis November wurden die Gemeindebehörden neu gewählt. Doch schon wieder hängt …",
+      "ausschnitt_name": [
+       89,
+       99
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Warum Zürich mit der Verhaftung eines israelfeindlichen Hassredners richtig gehandelt hat - Jüdische Allgemeine",
+      "quelle": "Jüdische Allgemeine",
+      "quelle_url": "https://www.juedische-allgemeine.de",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblJQVTJaNjlrOU13TDY1YjcxQlVySHo0UmVRUURua1VreEdYRzA2TmtXRWpiRVp3dU5rdVU4RGdrcnVYWlNhMWpIQlJzRTg2UU5PeFJtWE84QjJFOHhQQ0pLRTUwZnVFTzhYMDZFOWFucGUyV24yMnBfWXJpbjBwSUtaR1NFYjhxbVZLd180VUFsejdZUERXaW01MkZKRkJuM3EzOTdIMDZwOEJxM1lSaV9JUUVZVTJoM3RldmdOTUdZYUFVQ0tZNnlSa2RPUXBr?oc=5",
+      "publiziert": "2026-12-28T14:19:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.juedische-allgemeine.de/meinung/warum-zuerich-mit-der-verhaftung-eines-israelfeindlichen-hassredners-richtig-gehandelt-hat/",
+      "ausschnitt": "29. Dezember 2026 – 18. Tewet 5787 Abo Abo Meinung Mario Fehr, Vorsteher der Sicherheitsdirektion Kanton Zürich Foto: picture alliance/KEYSTONE von Jessie Katz 28.12.2026 15:19 Uhr Die Auseinandersetzung um Ali Abunimah ist weit mehr als …",
+      "ausschnitt_name": [
+       51,
+       61
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… Abend der Saal per Abstimmung, wer überzeugt hat. Kandidierende die am Event dabei sind: ​Mario Fehr Parteilos ​Natalie Rickli SVP ​Martin Neukom Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP …",
+      "ausschnitt_name": [
+       92,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Entscheidung nach Streit über die Bezeichnung »islamistischer Judenhasser« - Jüdische Allgemeine",
+      "quelle": "Jüdische Allgemeine",
+      "quelle_url": "https://www.juedische-allgemeine.de",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRFkyOHFmR3NEM3o0MFc4c3NFTFFUSFpQUVQzRm1tUEFSWGRJaDBBRkJpckhfR25ZZ05SRGNyVWk5Q3VJa3NYM0RvQUtoUW84VklpTlZma2RhamVuVzg4Sk45N3JTYmFGcnZNdmF5VjlhSVNMRFlFS0pPY3d1MFJ2c3RudlBkNWdfcGZOZjVtOUVsY3RwNGJqOVQ2TWRHRXJPSDNLNVRJREN4dFVHWjNoMEJTaGhLOXBxQlJLX09nNDNCZEE?oc=5",
+      "publiziert": "2026-12-28T15:01:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.juedische-allgemeine.de/juedische-welt/entscheidung-nach-streit-ueber-die-bezeichnung-islamistischer-judenhasser/",
+      "ausschnitt": "… 28.12.2026 16:01 Uhr Ein Verfahren gegen den Züricher Sicherheitsdirektor Mario Fehr ist eingestellt worden. Das berichtet die »Neue Zürcher Zeitung« (NZZ). Demnach ging es um die Aufhebung der Immunität Fehrs. Der …",
+      "ausschnitt_name": [
+       76,
+       86
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… wer überzeugt hat. Kandidierende die am Event dabei sind: ​Mario Fehr Parteilos ​Natalie Rickli SVP ​Martin Neukom Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte …",
+      "ausschnitt_name": [
+       83,
+       97
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 10500.0,
+    "impressionen_max": 12498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8318,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… am Event dabei sind: ​Mario Fehr Parteilos ​Natalie Rickli SVP ​Martin Neukom Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP …",
+      "ausschnitt_name": [
+       87,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… hat. Kandidierende die am Event dabei sind: ​Mario Fehr Parteilos ​Natalie Rickli SVP ​Martin Neukom Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP …",
+      "ausschnitt_name": [
+       89,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1800.0,
+    "ausgaben_max": 2695.0,
+    "impressionen_min": 214000.0,
+    "impressionen_max": 254995.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… ​Mario Fehr Parteilos ​Natalie Rickli SVP ​Martin Neukom Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie …",
+      "ausschnitt_name": [
+       89,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 3,
+    "schlagzeilen": [
+     {
+      "titel": "Philipp Kutter will in den Zürcher Regierungsrat: «Hauptsache, ich sitze mit am Tisch» - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmY3eFlnWjU1cGRrUlowWUxtQU5fcGx4N1pObzNnVVpMS2M0VExxd3Z4ZWJxc3lDNlV2cGFWY1F1d21iUXBYcW8wc2QxcXZpcHM0TnhWTVlqOGc3V0VjYUtLcmxjQld4cGZCaGRRSkJWNVZTWDlMS1A2QkdCbTRBclZQMTR3UjFGU0RmS2lZU1hVNGEtcmZGSEkzWQ?oc=5",
+      "publiziert": "2026-12-28T10:15:43+00:00",
+      "grund": "name_im_titel",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/philipp-kutter-warum-er-den-rollstuhl-zum-thema-macht-273398138957",
+      "ausschnitt": "… Paraplegiker im Zürcher Regierungsrat. Das spielt der Mitte-Politiker geschickt aus. Philipp Kutter an der Europaallee in Zürich: «Ich hatte keine Ahnung, wie viele Hindernisse es gibt.»Foto: Christian Merz Um diesen Artikel …",
+      "ausschnitt_name": [
+       87,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie Berner AL Zu den Tickets! Tsüri ist ein unabhängiges Medium …",
+      "ausschnitt_name": [
+       91,
+       105
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "KI soll künftig Schiffe auf dem Walensee steuern - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPalU1N0VHa1JrMXJXUTI1MW1RbzNzeWEzZWtqb0VZWkVhbUVhVDJoa1pGSWFFRkdqRmlreUp2MkF1Vlpuazc5STdYX1JnUHJPV1VCeDFseTcxcE02X1NXRVdMblpzbXlRcUhPZjE0TWx6UWo0MHcwc01SRjh2QURQY1F2d0tZZw?oc=5",
+      "publiziert": "2026-12-28T10:29:31+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/ki-fahrassistenten-auf-dem-zuerichsee-754416074923",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": false,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 4996.0,
+    "impressionen_min": 1525000.0,
+    "impressionen_max": 1829996.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8698,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… ​Natalie Rickli SVP ​Martin Neukom Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie Berner AL Zu den …",
+      "ausschnitt_name": [
+       87,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 198.0,
+    "impressionen_min": 10500.0,
+    "impressionen_max": 12498.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8318,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "grund": "name_im_artikel",
+      "kreuz_geprueft": 2,
+      "ausschnitt": "… SVP ​Martin Neukom Grüne ​Priska Seiler Graf SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie Berner AL Zu den Tickets! Tsüri ist ein …",
+      "ausschnitt_name": [
+       92,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ],
+    "ohne_kontext": [
+     {
+      "titel": "Verein HerzWerk in Ternitz: Neuer Dartclub für Jung und Alt startet - MeinBezirk.at",
+      "quelle": "MeinBezirk.at",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVJveUh2MmlyaFd1Tk9GUUVTM3RkVmpxS2RVLVpSUGYxOWtfSVRqVVFLaEVOYW0ydXdLMUpDUDc3UE1rVm1RMnR2NnVtR0pzMkJnYklNY3lZcGpFNVotbmpxeFZ6dnVCTktiZzhiVGJMWEN6V0E5RGlINjBLZmF4TmN3QXFWYlVIMXJpb202TU5PclhVYVV0cVkwRGhVQ3huUGEyT2xEdE5VajRiT1djSQ?oc=5",
+      "publiziert": "2026-12-28T21:10:33+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.meinbezirk.at/neunkirchen/c-regionauten-community/neuer-dartclub-fuer-jung-und-alt-startet_a9092169",
+      "ausschnitt": "… Miteinander und offenen Türen“, kündigt das Team rund um Obfrau Lyn Huber und Kassier Martin Huber an. Mit der Gründung des DC HerzWerk Ternitz schafft der gemeinnützige Verein im „Haus voller Leben“ in der Döpplingerstraße 14 nun ein …",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Tradition hoch zu Ross: Stephani-Umritt lockt mehr als 1000 Besucher nach Altötting - Pnp.de",
+      "quelle": "Pnp.de",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORUNCNGJNR2F6YlY1a1psQWQ5LUp0ZXJZQWhaYWlPUDZRU1AwLUQ3S1FpcGpjQ19CYkg3eS1kWFRpMlBKT0o1U0M1V1JjVEI3aUtsUHdDNDZzVHFmbUJ0cUU3M3dnLWYxNjhKWnhCWXJYMHdlckdjVjhlZzB5dG9GdG1FUXdwN0oyTUViWjRLTk5tTFludE9zRF9pY3NqUzNFSjdkNEFoTXAzbmRCdXZ0M09GVTVRcUV3Nkx3Vktac2xEUlVFRGZjbGZOWUNQRG5hc0NveTZSaw?oc=5",
+      "publiziert": "2026-12-28T08:10:01+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.pnp.de/lokales/landkreis-altoetting/tradition-hoch-zu-ross-stephani-umritt-lockt-mehr-als-1000-besucher-nach-altoetting-22705085",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": false,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 14,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 6800.0,
+    "ausgaben_max": 10174.0,
+    "impressionen_min": 3406400.0,
+    "impressionen_max": 3940974.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9329,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… SP ​Nicolas Galladé SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie Berner AL Zu den Tickets! Tsüri ist ein unabhängiges Medium für unsere Stadt. Wir …",
+      "ausschnitt_name": [
+       91,
+       101
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… SP ​Martin Hübscher SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie Berner AL Zu den Tickets! Tsüri ist ein unabhängiges Medium für unsere Stadt. Wir stehen für …",
+      "ausschnitt_name": [
+       87,
+       106
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 200.0,
+    "ausgaben_max": 497.0,
+    "impressionen_min": 25000.0,
+    "impressionen_max": 31997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": null,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… SVP ​Martin Huber FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie Berner AL Zu den Tickets! Tsüri ist ein unabhängiges Medium für unsere Stadt. Wir stehen für vertrauenswürdigen und kritischen …",
+      "ausschnitt_name": [
+       92,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
+      "quelle": "Tsüri",
+      "quelle_url": "https://tsri.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS0ZfRWFJeXRRaExVcDM2Y0Y5N2RuVUJFMi1hclRvLTVfZG5VZjM4OFp1ODdLTnRJUnpmQVdYWFFQR0pMNHhhZ3U4QVZYUHk0UWFtczR6MDl1dmV4ZUc3a3gxSFZBSHF3TEE?oc=5",
+      "publiziert": "2026-12-28T09:06:06+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://tsri.ch/event/01a29ddf-159c-7184-8d37-98a4a22ef4f7",
+      "ausschnitt": "… FDP ​Philipp Kutter Die Mitte ​Nora Ernst GLP ​Donato Scognamiglio EVP ​Nicole Wyss & Melanie Berner AL Zu den Tickets! Tsüri ist ein unabhängiges Medium für unsere Stadt. Wir stehen für vertrauenswürdigen und kritischen …",
+      "ausschnitt_name": [
+       88,
+       102
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden"
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 218.8,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 22998.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 44,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-29T00:31:27+01:00",
+ "config_version": 2
+}
