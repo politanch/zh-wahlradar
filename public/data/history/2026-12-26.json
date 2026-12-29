@@ -814,7 +814,7 @@
     "impressionen_min": 1525000.0,
     "impressionen_max": 1829996.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8698,
+    "anteil_zh": 0.8699,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -843,7 +843,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9932,
+      "anteil_zh": 0.9933,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -919,7 +919,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.993,
+      "anteil_zh": 0.9931,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -2403,6 +2403,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-29T15:55:36+01:00",
+ "aktualisiert": "2026-12-29T21:57:43+01:00",
  "config_version": 2
 }
