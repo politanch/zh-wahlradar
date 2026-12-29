@@ -488,8 +488,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1800.0,
     "ausgaben_max": 2695.0,
-    "impressionen_min": 214000.0,
-    "impressionen_max": 254995.0,
+    "impressionen_min": 215000.0,
+    "impressionen_max": 259995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": [
@@ -631,8 +631,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 9000,
-       "max": 9999
+       "min": 10000,
+       "max": 14999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=995207860327878"
@@ -843,7 +843,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9931,
+      "anteil_zh": 0.9932,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -880,7 +880,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.994,
+      "anteil_zh": 0.9941,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -1182,8 +1182,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 6800.0,
     "ausgaben_max": 10174.0,
-    "impressionen_min": 3406400.0,
-    "impressionen_max": 3940974.0,
+    "impressionen_min": 3417400.0,
+    "impressionen_max": 3951974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": [
@@ -1394,8 +1394,8 @@
        "max": 299
       },
       "impressionen": {
-       "min": 80000,
-       "max": 89999
+       "min": 90000,
+       "max": 99999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1879581473188937"
@@ -1671,8 +1671,8 @@
        "max": 99
       },
       "impressionen": {
-       "min": 6000,
-       "max": 6999
+       "min": 7000,
+       "max": 7999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1191545766649055"
@@ -2403,6 +2403,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-29T00:31:27+01:00",
+ "aktualisiert": "2026-12-29T15:55:36+01:00",
  "config_version": 2
 }

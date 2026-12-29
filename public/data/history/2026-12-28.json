@@ -5,8 +5,8 @@
  "werte": {
   "mario-fehr": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 28,
+    "bots": 8,
     "kein_artikel": false
    },
    "news": {
@@ -104,12 +104,12 @@
   },
   "natalie-rickli": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 34,
+    "bots": 15,
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 2,
     "schlagzeilen": [
      {
       "titel": "Kosmopolitics × Tsüri: Wer kommt in den Regierungsrat? - Tsüri",
@@ -128,6 +128,22 @@
       "ausschnitt_status": "ok",
       "eigener_text": "voll",
       "haupttext": "name_gefunden"
+     },
+     {
+      "titel": "Vor 80 Jahren im Einwohnerspital Winterthur - Medinside",
+      "quelle": "Medinside",
+      "quelle_url": "https://www.medinside.ch",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDFMZ1I5UmpnejVIeGQ4OFdTeDRrVVZabWdVa2Frajg0S096R09KaXYwUnVHQ1B0NGxsQ1ZJaHZ5MHRpTVlWc2ZYS2g2TW8zQ3lBc1FDY3VEdzU4MFZyUXdwWUFuNUJJVDFFRnpRQWtoMWdTa2ZfWWtlZUZxWlNMVFdrMUJ5eW8?oc=5",
+      "publiziert": "2026-12-28T20:55:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/vor-80-jahren-im-einwohnerspital-winterthur-20261229",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
      }
     ]
    },
@@ -145,8 +161,8 @@
   },
   "priska-seiler-graf": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 5,
+    "bots": 10,
     "kein_artikel": false
    },
    "news": {
@@ -186,8 +202,8 @@
   },
   "martin-neukom": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 3,
+    "bots": 9,
     "kein_artikel": false
    },
    "news": {
@@ -227,8 +243,8 @@
   },
   "andri-silberschmidt": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 28,
+    "bots": 10,
     "kein_artikel": false
    },
    "news": {
@@ -240,8 +256,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1800.0,
     "ausgaben_max": 2695.0,
-    "impressionen_min": 214000.0,
-    "impressionen_max": 254995.0,
+    "impressionen_min": 215000.0,
+    "impressionen_max": 259995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -290,8 +306,8 @@
   },
   "philipp-kutter": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 40,
+    "bots": 10,
     "kein_artikel": false
    },
    "news": {
@@ -366,8 +382,8 @@
   },
   "martin-huebscher": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 11,
+    "bots": 5,
     "kein_artikel": false
    },
    "news": {
@@ -476,8 +492,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 6800.0,
     "ausgaben_max": 10174.0,
-    "impressionen_min": 3406400.0,
-    "impressionen_max": 3940974.0,
+    "impressionen_min": 3417400.0,
+    "impressionen_max": 3951974.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9329,
     "anzeigen": []
@@ -485,8 +501,8 @@
   },
   "nora-ernst": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 6,
+    "bots": 3,
     "kein_artikel": false
    },
    "news": {
@@ -567,8 +583,8 @@
   },
   "nicole-wyss": {
    "wikipedia": {
-    "aufrufe": null,
-    "bots": 0,
+    "aufrufe": 3,
+    "bots": 1,
     "kein_artikel": false
    },
    "news": {
@@ -668,6 +684,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-29T00:31:27+01:00",
+ "aktualisiert": "2026-12-29T15:55:36+01:00",
  "config_version": 2
 }
