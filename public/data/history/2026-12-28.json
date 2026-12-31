@@ -866,7 +866,7 @@
     "impressionen_min": 1825000.0,
     "impressionen_max": 2129996.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8701,
+    "anteil_zh": 0.8702,
     "anzeigen": [
      {
       "id": "1153340140832935",
@@ -895,7 +895,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9937,
+      "anteil_zh": 0.9938,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -932,7 +932,7 @@
        "philippkutter.ch"
       ],
       "sprachen": [],
-      "anteil_zh": 0.9943,
+      "anteil_zh": 0.9944,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -971,7 +971,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9933,
+      "anteil_zh": 0.9934,
       "ausgaben": {
        "min": 1000,
        "max": 1499
@@ -2588,6 +2588,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-31T15:22:56+01:00",
+ "aktualisiert": "2026-12-31T21:41:37+01:00",
  "config_version": 2
 }

@@ -231,7 +231,7 @@
     "impressionen_min": 1825000.0,
     "impressionen_max": 2129996.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8701,
+    "anteil_zh": 0.8702,
     "anzeigen": []
    }
   },
@@ -424,6 +424,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-31T15:22:56+01:00",
+ "aktualisiert": "2026-12-31T21:41:37+01:00",
  "config_version": 2
 }
