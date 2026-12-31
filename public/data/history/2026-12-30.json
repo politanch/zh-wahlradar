@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2026-12-30",
+ "erstellt": "2026-12-31T15:22:56+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 21,
+    "bots": 7,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 23,
+    "bots": 11,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 2,
+    "schlagzeilen": [
+     {
+      "titel": "Vor 70 Jahren im USZ: Tischdecken für die Chefärzte - Medinside",
+      "quelle": "Medinside",
+      "quelle_url": "https://www.medinside.ch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcGNjYVNwaFM4TGN0Y05iS2ozWHhaWWFfbXVDQk5BU01jTmxZa0hyaVVLREpTaXBqQmRGeTdIM2VFSzRXNDFVS0FFLWRyUkVRaExkVUhOS1NJLUpZbmtILWNnRmdYcFFMRWJPd0ZoY2EyTmJWOHJqQ3kzbDlmN19ad1ZTNjBJV3U5MUU1S05SMG1UQ2c?oc=5",
+      "publiziert": "2026-12-30T22:36:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/vor-70-jahren-im-usz-tischdecken-fuer-die-chefaerzte-20261231",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     },
+     {
+      "titel": "Neue Tarife könnten Defizit für Kispi und USZ bei Brandopferbehandlungen senken - Medinside",
+      "quelle": "Medinside",
+      "quelle_url": "https://www.medinside.ch",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0MwUGdtWV9oam5jeTE0Wm9ySGZFUEVoWGp0YkZkRjBWZzNES05WTnh5dHZEVGluWVFFMWEzcjNPd29PZnBqWWpRQjNVOW9kLXdraFQ2R19kTXJRa0N6X0pncFFBaVpVZTJtakIxZjkweEJqUTNJRnAwVFUwYk5tVnI4OEVJWWFQVXc3dXhQdS1ycDFUUFBIWmhaT1RaakN3OExSeFNTQkZycEFxVW5jajh6U3NTYUtlNHc?oc=5",
+      "publiziert": "2026-12-30T04:01:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.medinside.ch/de/neue-tarife-koennten-defizit-fuer-kispi-und-usz-bei-brandopferbehandlungen-senken-20261230",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 1,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 247.5,
+    "impressionen_min": 11000.0,
+    "impressionen_max": 13497.5,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8593,
+    "anzeigen": [
+     {
+      "id": "1240124708341020",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-30",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "💰 Verantwortungsvoller Umgang mit deinem Steuergeld!\n\nOb auf der Baustelle, im Büro oder im Verkauf: Die Menschen arbeiten täglich hart für ihr Geld. 👷‍♂️👩‍💼 \nEntsprechend verantwortungsvoll muss der Staat mit den Steuergeldern umgehen.\n\nWir setzen uns dafür ein, dass das hart er",
+      "texte": [
+       "💰 Verantwortungsvoller Umgang mit deinem Steuergeld!\n\nOb auf der Baustelle, im Büro oder im Verkauf: Die Menschen arbeiten täglich hart für ihr Geld. 👷‍♂️👩‍💼 \nEntsprechend verantwortungsvoll muss der Staat mit den Steuergeldern umgehen.\n\nWir setzen uns dafür ein, dass das hart erarbeitete Geld der Bevölkerung sinnvoll eingesetzt und nicht verpulvert wird. Wir wollen unnötige Staatsausgaben reduzieren und die Bevölkerung von Steuern und Abgaben entlasten.\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9695,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1240124708341020"
+     }
+    ]
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 2,
+    "bots": 5,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 24,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1900.0,
+    "ausgaben_max": 2795.0,
+    "impressionen_min": 245000.0,
+    "impressionen_max": 314995.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 14,
+    "bots": 8,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 3,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 4996.0,
+    "impressionen_min": 1825000.0,
+    "impressionen_max": 2129996.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8701,
+    "anzeigen": []
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 12,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Fünffachmord: Reiseführer Marco Polo verwechselt Seewen - Blick",
+      "quelle": "Blick",
+      "quelle_url": "https://www.blick.ch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUG5RRWV4ZFZxNFVkcUpQNlRqTzZtNDNBZWRRdjBRSnFtRHNxeFFOT3RnVkdXQ2FpOXdCOWNPdHoxeXRGWWxqRi1WcHNpMk14eHRaZ1NsN0FkUndfMEFobEI4VVpjSk5uS3phLUI5VnFpbGR3Q0JGV0hwazE2WkNUWFJETjExbjVwN1VvVXBWTDdvWnRXY0t3?oc=5",
+      "publiziert": "2026-12-30T17:21:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.blick.ch/politik/deutsche-verlegen-solothurner-fuenffachmord-nach-schwyz/k0wpzzx",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": true,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 1,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 247.5,
+    "impressionen_min": 11000.0,
+    "impressionen_max": 13497.5,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8593,
+    "anzeigen": [
+     {
+      "id": "1240124708341020",
+      "page_id": "1464661227009326",
+      "page_name": "SVP Bezirk Uster",
+      "bylines": "SVP Bezirk Uster",
+      "start": "2026-12-30",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram"
+      ],
+      "text_kurz": "💰 Verantwortungsvoller Umgang mit deinem Steuergeld!\n\nOb auf der Baustelle, im Büro oder im Verkauf: Die Menschen arbeiten täglich hart für ihr Geld. 👷‍♂️👩‍💼 \nEntsprechend verantwortungsvoll muss der Staat mit den Steuergeldern umgehen.\n\nWir setzen uns dafür ein, dass das hart er",
+      "texte": [
+       "💰 Verantwortungsvoller Umgang mit deinem Steuergeld!\n\nOb auf der Baustelle, im Büro oder im Verkauf: Die Menschen arbeiten täglich hart für ihr Geld. 👷‍♂️👩‍💼 \nEntsprechend verantwortungsvoll muss der Staat mit den Steuergeldern umgehen.\n\nWir setzen uns dafür ein, dass das hart erarbeitete Geld der Bevölkerung sinnvoll eingesetzt und nicht verpulvert wird. Wir wollen unnötige Staatsausgaben reduzieren und die Bevölkerung von Steuern und Abgaben entlasten.\n\n🗳️ Sind dir diese Themen auch wichtig? Dann wähle am 4. April 2027 für den Kantonsrat Liste 1 (SVP) und für den Regierungsrat Natalie Rickli und Martin Hübscher. 💪🇨🇭\n\n👉 Erfahre mehr über unsere Kandidaten und Kandidatinnen: www.svpbezirkuster.ch\n\n#SVP #BezirkUster #Kantonsratswahlen2027 #KantonZürich #FürEusiLüüt"
+      ],
+      "link_titel": [],
+      "link_beschreibungen": [],
+      "link_ziele": [],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.9695,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 2,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1240124708341020"
+     }
+    ]
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Abfallverwertungsanlage Aich: Gefährliche Fehlwürfe im Müll - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2RwMVVOTk5pNlVXR3Ixbjl3ZXNNdFpNNmt1RkYtNFJTQ0pGZElWVVNQdHM3WE5vSC0zYkgwS0xVUzBjQmFGSDY0MWVJOGlxMnRaMlRFSllJSXR6Qzl1RXh4Vl9yRW1LcVh1aVdsblV5cWJyYmlIYzRha256VW5Ca0NhOXB0NmQ4LURHcjBWUUE3WTBVbnM3cndwN2ZDOU9rVENLTVNNeEZxQ0lOdnJFU0l3?oc=5",
+      "publiziert": "2026-12-30T19:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41582097/anlage-in-aich-irrlaeufer-und-brandgefaehrliche-funde-im-restmuell",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": false,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Kaugummiteppich vor Zürcher Club: Warum die Stadt die Flecken nicht entfernt - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmdpdjcyampybGViY3hIRzIzNHJxeml5UENUeXUtaHRianc1cjd1OFo5U2hIeHB3dk9TX2k5VlhUZUZvTE1nd1lORHBMNTA0UVd0a0JfMU9FTGhTUHJ6VFFhSk1WZGlXVzVncFh3bmxsUGtCRzZ5YzZVNWdzZENDVnc2b2Y4cTQ3dmFqQ3JfRUJ0ZmNVdC1vSzdPM0p0d0pV?oc=5",
+      "publiziert": "2026-12-30T10:43:18+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.tagesanzeiger.ch/kaugummis-in-zuerich-stadt-entfernt-flecken-bewusst-nicht-304652262262",
+      "ausschnitt": "Martin Huber ist Redaktor im Ressort Zürich Politik & Wirtschaft und berichtet schwerpunktmässig über die Stadt Zürich.",
+      "ausschnitt_name": [
+       0,
+       12
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 14,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 7100.0,
+    "ausgaben_max": 10474.0,
+    "impressionen_min": 3523300.0,
+    "impressionen_max": 4072974.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9329,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 4,
+    "bots": 14,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 200.0,
+    "ausgaben_max": 497.0,
+    "impressionen_min": 25000.0,
+    "impressionen_max": 31997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 1,
+    "bots": 0,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 218.8,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 22998.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 45,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2026-12-31T15:22:56+01:00",
+ "config_version": 2
+}
