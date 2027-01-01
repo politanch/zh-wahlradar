@@ -26,7 +26,8 @@
        93,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
@@ -99,7 +100,8 @@
        102
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
@@ -182,7 +184,8 @@
        89,
        107
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
@@ -299,7 +302,8 @@
        88,
        101
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
@@ -372,7 +376,8 @@
        88,
        107
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
@@ -490,7 +495,8 @@
        85,
        100
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
@@ -561,7 +567,8 @@
        90,
        104
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wahlumfrage: SVP dürfte im Zürcher Kantonsrat zulegen – im Regierungsrat droht ein Sitzverlust - TeleZüri",
@@ -706,7 +713,8 @@
        90,
        105
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Gemäss erster Umfrage verliert SVP zweiten Zürcher Regierungssitz - Nau",
@@ -796,7 +804,8 @@
        92,
        104
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -868,7 +877,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "er.png\\\\\\\",\\\\\\\"width\\\\\\\":1254,\\\\\\\"height\\\\\\\":1254}},{\\\\\\\"name\\\\\\\":\\\\\\\"Nora Ernst\\\\\\\",\\\\\\\"party\\\\\\\":\\\\\\\"GLP\\\\\\\",\\\\\\\"votes\\\\\\\":22,\\\\\\\"color\\\\\\\":{\\\\\\\"col"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -905,7 +921,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "1).png\\\\\\\",\\\\\\\"width\\\\\\\":1024,\\\\\\\"height\\\\\\\":1024}},{\\\\\\\"name\\\\\\\":\\\\\\\"Donato Scognamiglio\\\\\\\",\\\\\\\"party\\\\\\\":\\\\\\\"EVP\\\\\\\",\\\\\\\"votes\\\\\\\":16,\\\\\\\"color\\\\\\\":{\\\\\\\"col"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Gemäss erster Wahlumfrage könnte die SVP Zürich ihren zweiten Regierungssitz verlieren - Watson",
@@ -1038,7 +1061,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "glio.png\\\\\\\",\\\\\\\"width\\\\\\\":865,\\\\\\\"height\\\\\\\":865}},{\\\\\\\"name\\\\\\\":\\\\\\\"Nicole Wyss\\\\\\\",\\\\\\\"party\\\\\\\":\\\\\\\"AL\\\\\\\",\\\\\\\"votes\\\\\\\":15,\\\\\\\"color\\\\\\\":{\\\\\\\"colo"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -1127,7 +1157,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "at.png\\\\\\\",\\\\\\\"width\\\\\\\":1024,\\\\\\\"height\\\\\\\":1024}},{\\\\\\\"name\\\\\\\":\\\\\\\"Melanie Berner\\\\\\\",\\\\\\\"party\\\\\\\":\\\\\\\"AL\\\\\\\",\\\\\\\"votes\\\\\\\":13,\\\\\\\"color\\\\\\\":{\\\\\\\"colo"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },

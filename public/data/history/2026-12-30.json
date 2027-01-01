@@ -374,8 +374,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 5700.0,
     "ausgaben_max": 8678.0,
-    "impressionen_min": 2848300.0,
-    "impressionen_max": 3287978.0,
+    "impressionen_min": 2873300.0,
+    "impressionen_max": 3312978.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9207,
     "anzeigen": []
@@ -490,6 +490,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2027-01-01T12:35:51+01:00",
+ "aktualisiert": "2027-01-01T15:52:43+01:00",
  "config_version": 2
 }

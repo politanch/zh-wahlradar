@@ -10,8 +10,46 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Diese Ereignisse sorgen 2026 im Kanton Zürich für Schlagzeilen - Züriunterland24",
+      "quelle": "Züriunterland24",
+      "quelle_url": "https://zueriunterland24.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXltZThLajdzci1CRDJpOXBTcWdydVpROTh1RTlxOXZTLXlSRFM3NEVjeHhEd1pQOVJkTnZVeS1CQVRFN3prVGZnbzFEbTRXWVU4OHNXVmFpVjF1a2UtQnplNzZwM1lRSWh0cGVFekVHOUgzTEFrRkxhcjZSLWUybXBRc2c0WWtwenNxN0VrUlhrUl96NVdZaGpScnZjYVQ3M1kzWGpLR3BFV1I1?oc=5",
+      "publiziert": "2026-12-31T11:01:19+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://zueriunterland24.ch/articles/428133-diese-ereignisse-sorgen-2026-im-kanton-zuerich-fuer-schlagzeilen",
+      "ausschnitt": "… Islamisten auf drei Passanten am Bahnhof Winterthur am 28. Mai spricht Sicherheitsdirektor Mario Fehr (parteilos) bei einer Medienkonferenz von einem \"Terrorakt\". Für diese Einstufung und weil er den Namen des Täters nennt, muss er einmal …",
+      "ausschnitt_name": [
+       93,
+       103
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Mit 153 statt 80 km/h durch den Tunnel – Polizei verhaftet 44-Jährigen wegen Raserdelikts - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEZOblNkQ0R0MmZYbnFkaVhJQ25Pb1BfWUxoSHMzMDI3ZVhXWjBKMWJnS3JjVVluVkR5ZlRBMlRaMlBZVGo5Q3pnVXZnOGV3cWNmOEVxcUsteld4d053aW5hZHBucHljU0JKRnpWNFk3TGNubHJJeS1TbV9LdkFCRTNDU29STDhKWE9OdWNWcUtKSGgtT2N3d0RBekdrSHdYWkl0bXpWMURoSEh4YjdVQVVWT1lNV1FTdXFHRHhB?oc=5",
+      "publiziert": "2026-12-31T16:12:18+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2026/12/31/mit-153-statt-80-km-h-durch-den-tunnel-polizei-verhaftet-44-jaehrigen-wegen-raserdelikts/",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": "Kanton Zürich",
+      "beleg": "frei_ohne_namen",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 2
    },
    "meta_ads": {
     "anzeigen_aktiv": 0,
@@ -164,8 +202,28 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Jositsch und Gugger über Streit und Freundschaft - Blick",
+      "quelle": "Blick",
+      "quelle_url": "https://www.blick.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkl6dE5UTFJfRlV4dFpsd3NaSEdsZnJXNlcyd1JscnRSY0JtXzZXcy1mTzFTMnJjcVZDNmU3NWlKWFpESGtOOGRMYnpDd3o3NXBpb3ROZWxyV2wxaEFsQUZBYXJCT1pGN0pMeVQ1RWZpamtYSjlZZ1ZTUkc5LW9CbnRtT29XcHVoNXJwbkNqTU5TeGhzZkFRTWRB?oc=5",
+      "publiziert": "2026-12-31T11:31:11+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.blick.ch/politik/daniel-jositsch-und-nik-gugger-freundschaft-im-bundeshaus/h7ynvn3",
+      "ausschnitt": "… sind – zuvor kamen bereits SP-Nationalrätin Jacqueline Badran (65) und SVP-Nationalrat Martin Hübscher (57) zu Wort. In der politischen Arena stehen Sie nicht immer auf der gleichen Seite. Warum verstehen Sie sich trotzdem gut? Daniel …",
+      "ausschnitt_name": [
+       89,
+       104
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 1,
@@ -187,15 +245,32 @@
    },
    "news": {
     "artikel": 0,
-    "schlagzeilen": []
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Welshly Arms und ClockClock – zwei internationale Erfolgsacts für den Festivalfreitag - Glarus24",
+      "quelle": "Glarus24",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmpzR3FqY2x1MmpHUGJLZEhnWkdmUVFQenBJWU1rUktBYW1UeW1kRVI3dmdTM3RpcExfdWhlS0FVNFZiZFJUcGtnSk9mU094RlZzdFBpN04wR3c5b1YwWG1naTRyb3VUdVhabGcyclpPZmFjZ1dFTDhfc1lYTVpRVlIyMzB0eHFiNmR5SktwcHR2U21NUGl5YW10ODZXckE1c0d1ZlpoRFhLd0JhcjRtd3pOTnJBcXczRjRKYTRkckZPUQ?oc=5",
+      "publiziert": "2026-12-31T16:18:28+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.glarus24.ch/artikel/welshly-arms-und-clockclock-zwei-internationale-erfolgsacts-fuer-den-festivalfreitag-2446017",
+      "ausschnitt_status": "nicht_im_text",
+      "beleg": "name_im_quelltext",
+      "frei_lesbar": null,
+      "bezugsbegriff": null,
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 14,
     "anzeigen_neu": 0,
     "ausgaben_min": 5700.0,
     "ausgaben_max": 8678.0,
-    "impressionen_min": 2848300.0,
-    "impressionen_max": 3287978.0,
+    "impressionen_min": 2873300.0,
+    "impressionen_max": 3312978.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9207,
     "anzeigen": []
@@ -296,10 +371,10 @@
    "fehler": null
   },
   "news": {
-   "status": "failed",
-   "fehler": "13 Quelle(n) nicht erreichbar: Google News: HTTP 503",
-   "quellen_ok": 0,
-   "quellen_fehler": 13
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
   },
   "meta_ads": {
    "status": "ok",
@@ -310,6 +385,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2027-01-01T12:35:51+01:00",
+ "aktualisiert": "2027-01-01T15:52:43+01:00",
  "config_version": 2
 }
