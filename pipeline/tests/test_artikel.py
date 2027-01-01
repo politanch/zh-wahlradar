@@ -269,6 +269,28 @@ def test_fundstellen_nachholen():
     st = artikel.fundstellen_nachholen(snaps, S(), persons=pers)
     assert S.n == 2 and st["haupttext_nachgeholt"] == 1 and "haupttext" in h2
     assert [x[2]["titel"] for x in st["faelle"]] == ["Laubbläser"] and h1["fundorte"][0]["ort"] == "seitendaten"
-    assert snaps["2026-12-11"]["werte"]["mf"]["news"]["artikel"] == 2  # zählt nichts um
+    assert snaps["2026-12-11"]["werte"]["mf"]["news"]["artikel"] == 2  # Seitendaten + Bildlegende: zählt weiter
     st2 = artikel.fundstellen_nachholen(snaps, S(), persons=pers)
     assert S.n == 2 and len(st2["faelle"]) == 1
+
+
+def test_nur_rand():
+    assert artikel.nur_rand([{"ort": "randspalte"}, {"ort": "seitendaten"}])
+    assert artikel.nur_rand([{"ort": "kommentar"}])
+    assert not artikel.nur_rand([{"ort": "seitendaten"}])
+    assert not artikel.nur_rand([{"ort": "randspalte"}, {"ort": "bildlegende"}])
+    assert not artikel.nur_rand([])
+
+
+def test_fundstellen_randspalte_zaehlt_nicht():
+    html = "<html><body><article><p>Laubbläser sind laut.</p></article><aside class='meistgelesen'><a>Mario Fehr kritisiert Bund</a></aside></body></html>"
+    h = dict(titel="Laub", quelle="Tsüri", url="g", publiziert="2026-12-21T06:00:00+00:00", artikel_url="https://t.ch/9",
+             grund="phrasensuche", ausschnitt_status="nicht_im_text", beleg="name_im_quelltext")
+    snaps = _snaps([h], pid="mf")
+
+    class S:
+        def get(self, u, **kw):
+            return _Resp(html)
+    st = artikel.fundstellen_nachholen(snaps, S(), persons={"mf": {"id": "mf", "name": "Mario Fehr", "suchbegriffe": ["Mario Fehr"]}})
+    assert h["nicht_gezaehlt"] == "nur_randspalte" and len(st["rand"]) == 1
+    assert snaps["2026-12-11"]["werte"]["mf"]["news"]["artikel"] == 0
