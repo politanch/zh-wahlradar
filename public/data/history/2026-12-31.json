@@ -81,7 +81,7 @@
     "impressionen_min": 12000.0,
     "impressionen_max": 14497.5,
     "waehrung": "CHF",
-    "anteil_zh": 0.8587,
+    "anteil_zh": 0.8588,
     "anzeigen": []
    }
   },
@@ -136,8 +136,28 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 0,
-    "schlagzeilen": []
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Österreich: Bürgermeister Steinerberger verliert Billett - Blick",
+      "quelle": "Blick",
+      "quelle_url": "https://www.blick.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWlsY0NXOUJtT3pZMlZCNDVRLThCcmZoRUljc0V2ZHlUTjgzWXBkejFPblhWbnVLNnkta3p0UTBaQXJJT2ZGamJHX180bllMdWQzR3I3aW12YV85Ujd1TjA0ZTFNcTdobG1NZ0RCSXhyLTV0eTFvVGNZdXV1Zm5admdIZDU4RkV6b3hQcWQ0R1VPM3pTbGdOUTlB?oc=5",
+      "publiziert": "2026-12-31T16:43:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.blick.ch/ausland/oesterreich-buergermeister-steinerberger-verliert-billett/0l2yeel",
+      "ausschnitt": "… ihren Führerausweis wegen Verkehrsdelikten abgeben. 2018 hatte FDP-Nationalrat Andri Silberschmidt (32) ein Tempo-80-Schild auf der Autobahn übersehen. Er bretterte mit 123 km/h über den Asphalt und wurde im Kanton Uri geblitzt. …",
+      "ausschnitt_name": [
+       81,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
    },
    "meta_ads": {
     "anzeigen_aktiv": 5,
@@ -233,7 +253,7 @@
     "impressionen_min": 12000.0,
     "impressionen_max": 14497.5,
     "waehrung": "CHF",
-    "anteil_zh": 0.8587,
+    "anteil_zh": 0.8588,
     "anzeigen": []
    }
   },
@@ -261,6 +281,21 @@
       "frei_lesbar": null,
       "bezugsbegriff": null,
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Events 2027 in der Steiermark: Die wichtigsten Termine - Kleine Zeitung",
+      "quelle": "Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVl5Sk5udnFuRUFnUllhb2lvQ3lBSXlZeU5KYWQ5aUlBMmdvMm5sMnhNZTEyUUZTQkFjMzRnT3AzYjFlQ0tYcGhXTk9KZ21MUkN0SmdTLW5lVmo4VFFlQVo0OVM2MC1BTzVjMnh1b1pPdHRtdjVTdGEzVnNBN2RpRWlmX3NFcW9lM0tDX1p2UHFEWk5Pb3RSV2U4eE5wUUt0QTB4XzlUMHVDSWZW?oc=5",
+      "publiziert": "2026-12-31T21:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.kleinezeitung.at/artikel/41583959/diese-events-sollte-man-2027-in-der-steiermark-nicht-verpassen",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": false,
+      "bezugsbegriff": null,
+      "beleg": "ohne_bezug",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -269,8 +304,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 5700.0,
     "ausgaben_max": 8678.0,
-    "impressionen_min": 2873300.0,
-    "impressionen_max": 3312978.0,
+    "impressionen_min": 2883300.0,
+    "impressionen_max": 3322978.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9207,
     "anzeigen": []
@@ -385,6 +420,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2027-01-01T15:52:43+01:00",
+ "aktualisiert": "2027-01-01T22:00:22+01:00",
  "config_version": 2
 }
