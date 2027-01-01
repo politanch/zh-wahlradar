@@ -53,6 +53,10 @@
         "https://www.tagesanzeiger.ch/flughafen-zuerich-swiss-flug-landet-wegen-nebel-in-stuttgart-169443321858": {
           "person": "martin-huebscher",
           "grund": "Google liefert den Treffer nicht mehr; Name weder im frei lesbaren Teil noch im Quelltext (Entscheid 23.12.2026)"
+        },
+        "https://www.blick.ch/politik/deutsche-verlegen-solothurner-fuenffachmord-nach-schwyz/k0wpzzx": {
+          "person": "martin-huebscher",
+          "grund": "Name nur in einem Anriss zu einem anderen Artikel, nicht im Artikeltext (Meldung 01.01.2027)"
         }
       },
       "quellen_eigenkommunikation": {

@@ -238,3 +238,37 @@ def test_regel1_rueckwirkend_ohne_abruf():
     st = artikel.beleg_nachholen(snaps, [], S())
     assert [h.get("nicht_gezaehlt") for h in hs] == ["frei_ohne_namen", "frei_ohne_namen", None]
     assert snaps["2026-12-11"]["werte"]["mh"]["news"]["artikel"] == 1 and len(st["frei"]) == 2
+
+
+SEITE_RAND = """<html><head><title>Laubbläser-Verbot</title><script>var d={"autor":"x","related":"Mario Fehr verteidigt Asylpolitik"};</script></head>
+<body><article><p>Die Stadtpolizei erhielt 20 Meldungen.</p><figure><img alt="Foto"><figcaption>Sicherheitsdirektor Mario Fehr am Pult</figcaption></figure></article>
+<aside class="meistgelesen"><a href="/x">Mario Fehr kritisiert Bund</a></aside>
+<div class="comments"><p>Leser: Mario Fehr sollte zurücktreten</p></div></body></html>"""
+
+
+def test_fundorte():
+    orte = [f["ort"] for f in excerpts.fundorte(SEITE_RAND, ["Mario Fehr"])]
+    assert orte == ["seitendaten", "bildlegende", "randspalte", "kommentar"]
+
+
+def test_fundstellen_nachholen():
+    h1 = dict(titel="Laubbläser", quelle="Tsüri", url="g1", publiziert="2026-12-21T06:00:00+00:00", artikel_url="https://t.ch/1",
+              grund="phrasensuche", ausschnitt_status="nicht_im_text", beleg="name_im_quelltext", frei_lesbar=None)
+    h2 = dict(titel="Budget", quelle="NZZ", url="g2", publiziert="2026-12-21T06:00:00+00:00", artikel_url="https://t.ch/2",
+              grund="phrasensuche", ausschnitt_status="ok", ausschnitt="Mario Fehr sagt")
+    snaps = _snaps([h1, h2], pid="mf")
+    seiten = {"https://t.ch/1": SEITE_RAND, "https://t.ch/2": "<html><body><article><p>Regierungsrat Mario Fehr sagt, das Budget sei solide und ausgeglichen. Die Debatte im Kantonsrat dauerte lange.</p></article></body></html>"}
+
+    class S:
+        n = 0
+
+        def get(self, u, **kw):
+            S.n += 1
+            return _Resp(seiten[u])
+    pers = {"mf": {"id": "mf", "name": "Mario Fehr", "suchbegriffe": ["Mario Fehr"]}}
+    st = artikel.fundstellen_nachholen(snaps, S(), persons=pers)
+    assert S.n == 2 and st["haupttext_nachgeholt"] == 1 and "haupttext" in h2
+    assert [x[2]["titel"] for x in st["faelle"]] == ["Laubbläser"] and h1["fundorte"][0]["ort"] == "seitendaten"
+    assert snaps["2026-12-11"]["werte"]["mf"]["news"]["artikel"] == 2  # zählt nichts um
+    st2 = artikel.fundstellen_nachholen(snaps, S(), persons=pers)
+    assert S.n == 2 and len(st2["faelle"]) == 1

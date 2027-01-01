@@ -312,3 +312,51 @@ def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 15
                     st["ohne"].append((k, pid, h))
     st["geaendert"] = [k for k, s in snapshots.items() if json.dumps(s, sort_keys=True) != vorher.get(k)]
     return st
+
+
+FUND_VERSION = 1  # Beobachtung seit 25.12.2026
+
+
+def fundstellen_nachholen(snapshots: dict, session, limit: int = 120, persons: dict | None = None) -> dict:
+    """Beobachtung, zählt nichts um. Für gezählte Treffer, deren Name nur im Quelltext steht (beleg name_im_quelltext)
+    oder nur ausserhalb des Haupttexts (haupttext nur_nebenbei): festhalten, wo der Name steht (Feld fundorte).
+    Gezählte Treffer mit Ausschnitt, aber ohne Haupttext-Prüfung, werden dabei nachgeprüft (Feld haupttext).
+    """
+    from channels import excerpts
+    cache: dict[str, str | None] = {}
+    st = {"abgerufen": 0, "faelle": [], "haupttext_nachgeholt": 0}
+
+    def laden(u):
+        if u not in cache:
+            if st["abgerufen"] >= limit:
+                return None
+            st["abgerufen"] += 1
+            try:
+                r = session.get(u, timeout=20, headers={"Accept": "text/html,application/xhtml+xml"})
+                cache[u] = r.text if r.status_code == 200 else None
+            except Exception:
+                cache[u] = None
+        return cache[u]
+
+    for k in sorted(snapshots, reverse=True):
+        for pid, row in (snapshots[k].get("werte") or {}).items():
+            p = (persons or {}).get(pid) or {}
+            terms = p.get("suchbegriffe", []) + ([p["name"]] if p.get("name") else [])
+            for h in (((row or {}).get("news") or {}).get("schlagzeilen", [])):
+                u = h.get("artikel_url")
+                if h.get("zaehlt") is False or not u or not terms:
+                    continue
+                if h.get("ausschnitt_status") == "ok" and "haupttext" not in h:
+                    html = laden(u)
+                    if html:
+                        excerpts.beobachten(h, excerpts.haupttext(html), terms)
+                        st["haupttext_nachgeholt"] += 1
+                if h.get("beleg") == "name_im_quelltext" or h.get("haupttext") == "nur_nebenbei":
+                    if h.get("fund_version") != FUND_VERSION:
+                        html = laden(u)
+                        if html:
+                            h["fundorte"] = excerpts.fundorte(html, terms)
+                            h["fund_version"] = FUND_VERSION
+                    if "fundorte" in h:
+                        st["faelle"].append((k, pid, h))
+    return st
