@@ -92,7 +92,7 @@
     "impressionen_min": 9000.0,
     "impressionen_max": 10998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.8333,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -116,7 +116,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9868,
+      "anteil_zh": 0.9869,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -149,7 +149,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9709,
+      "anteil_zh": 0.971,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1007,7 +1007,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.992,
+      "anteil_zh": 0.9921,
       "ausgaben": {
        "min": 900,
        "max": 999
@@ -1109,7 +1109,7 @@
     "impressionen_min": 9000.0,
     "impressionen_max": 10998.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.8332,
+    "anteil_zh": 0.8333,
     "anzeigen": [
      {
       "id": "1862560548271545",
@@ -1133,7 +1133,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9868,
+      "anteil_zh": 0.9869,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1166,7 +1166,7 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9709,
+      "anteil_zh": 0.971,
       "ausgaben": {
        "min": 0,
        "max": 99
@@ -1999,7 +1999,7 @@
       "page_name": "Donato Scognamiglio",
       "bylines": "Komitee «Donato Scognamiglio in den Nationalrat»",
       "start": "2026-12-18",
-      "stopp": "2026-12-24",
+      "stopp": "2026-12-25",
       "plattformen": [
        "facebook",
        "instagram",
@@ -2344,6 +2344,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-25T16:58:54+01:00",
+ "aktualisiert": "2026-12-25T20:28:02+01:00",
  "config_version": 2
 }
