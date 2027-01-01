@@ -320,7 +320,9 @@ def fundstellen_pruefen(cfg, snapshots) -> list[str]:
         print(f"  fundstellen-beobachtung: fehlgeschlagen ({type(e).__name__}: {e})")
         return []
     print(f"  Fundstellen: {st['abgerufen']} Seiten abgerufen, Haupttext bei {st['haupttext_nachgeholt']} Treffern nachgeprüft; "
-          f"{len(st['faelle'])} gezählte Treffer nennen die Person nicht im Artikeltext")
+          f"{len(st['faelle'])} Treffer nennen die Person nicht im Artikeltext; {len(st['rand'])} davon nur in Randspalte/Kommentar (zählen nicht)")
+    for k, pid, h in st["rand"]:
+        print(f"    Nur Randspalte: {k} {pid} | {h.get('quelle')} | {h['titel'][:60]} | {h.get('artikel_url')}")
     for k, pid, h in st["faelle"]:
         orte = ", ".join(sorted({f["ort"] for f in h["fundorte"]})) or "nicht gefunden"
         print(f"    Fundstelle: {k} {pid} | {h.get('quelle')} | {h['titel'][:60]} | {h.get('artikel_url')} | {orte}")

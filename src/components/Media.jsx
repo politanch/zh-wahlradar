@@ -117,6 +117,7 @@ const NICHT_GEZAEHLT = {
   quelle_ausgeschlossen: 'Quelle zählt nicht (amtliche Mitteilungen oder Kopierseite)',
   nur_teaser: 'Name nur im Anriss eines anderen Beitrags',
   artikel_dublette: 'gleicher Artikel schon gezählt',
+  nur_randspalte: 'Name nur in Randspalte, Anriss oder Leserkommentar',
   von_hand_entfernt: 'Nach Prüfung entfernt (Name nicht im Artikel)',
   eigenkommunikation: 'Medienmitteilung von Kanton, Stadt, Partei oder Kandidierenden',
   frei_ohne_namen: 'Name kommt nicht vor, Artikel ohne Paywall',

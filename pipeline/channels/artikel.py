@@ -315,16 +315,25 @@ def beleg_nachholen(snapshots: dict, muster: list[str], session, limit: int = 15
 
 
 FUND_VERSION = 1  # Beobachtung seit 25.12.2026
+RAND = {"randspalte", "kommentar"}
+
+
+def nur_rand(fundorte: list[dict]) -> bool:
+    """Name nur in Randspalte/Anriss oder Leserkommentar (Seitendaten zählen dabei nicht als Beleg). Seit 01.01.2027."""
+    orte = {f["ort"] for f in fundorte}
+    return bool(orte & RAND) and orte <= RAND | {"seitendaten"}
 
 
 def fundstellen_nachholen(snapshots: dict, session, limit: int = 120, persons: dict | None = None) -> dict:
-    """Beobachtung, zählt nichts um. Für gezählte Treffer, deren Name nur im Quelltext steht (beleg name_im_quelltext)
+    """Für gezählte Treffer, deren Name nur im Quelltext steht (beleg name_im_quelltext)
     oder nur ausserhalb des Haupttexts (haupttext nur_nebenbei): festhalten, wo der Name steht (Feld fundorte).
     Gezählte Treffer mit Ausschnitt, aber ohne Haupttext-Prüfung, werden dabei nachgeprüft (Feld haupttext).
+    Steht der Name nur in Randspalte/Anriss oder Kommentar, zählt der Treffer nicht (nur_randspalte, seit 01.01.2027).
     """
     from channels import excerpts
+    from channels.srf_video import zaehle
     cache: dict[str, str | None] = {}
-    st = {"abgerufen": 0, "faelle": [], "haupttext_nachgeholt": 0}
+    st = {"abgerufen": 0, "faelle": [], "haupttext_nachgeholt": 0, "rand": []}
 
     def laden(u):
         if u not in cache:
@@ -342,7 +351,8 @@ def fundstellen_nachholen(snapshots: dict, session, limit: int = 120, persons: d
         for pid, row in (snapshots[k].get("werte") or {}).items():
             p = (persons or {}).get(pid) or {}
             terms = p.get("suchbegriffe", []) + ([p["name"]] if p.get("name") else [])
-            for h in (((row or {}).get("news") or {}).get("schlagzeilen", [])):
+            nw = (row or {}).get("news") or {}
+            for h in nw.get("schlagzeilen", []):
                 u = h.get("artikel_url")
                 if h.get("zaehlt") is False or not u or not terms:
                     continue
@@ -359,4 +369,8 @@ def fundstellen_nachholen(snapshots: dict, session, limit: int = 120, persons: d
                             h["fund_version"] = FUND_VERSION
                     if "fundorte" in h:
                         st["faelle"].append((k, pid, h))
+                        if nur_rand(h["fundorte"]):
+                            h["zaehlt"], h["nicht_gezaehlt"] = False, "nur_randspalte"
+                            zaehle(nw)
+                            st["rand"].append((k, pid, h))
     return st
