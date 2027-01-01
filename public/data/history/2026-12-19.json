@@ -177,7 +177,22 @@
       "ausschnitt_status": "ok",
       "eigener_text": false,
       "haupttext": "nur_nebenbei",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "fundorte": [
+       {
+        "ort": "kommentar",
+        "text": "Spitalfirma die Leistungsaufträge war die Aussage der Regierungsrätin Natalie Rickli."
+       },
+       {
+        "ort": "kommentar",
+        "text": "\"Erstmals lässt sich auch Gesundheitsdirektorin Natalie Rickli (SVP) zu den aktuellen Entwicklungen zitieren. Sie dankt den umliegen"
+       },
+       {
+        "ort": "kommentar",
+        "text": "Ich zitiere aus dem Tagi: Natalie Rickli: «Auf das Zürcher Gesundheitswesen ist Verlass» Hä? Wer ist jetzt Kon"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Silberschmidt und Kutter auf EU-Gratwanderung - Inside Paradeplatz",

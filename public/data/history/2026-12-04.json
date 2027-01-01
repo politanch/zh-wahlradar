@@ -26,7 +26,8 @@
        97
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Als Metallbehälter deklariert: Zoll entdeckt eine Tonne Marihuana in Fracht aus Bangkok - Polizei.news",
@@ -55,7 +56,8 @@
        83,
        93
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ],
     "treffer": 3
@@ -95,7 +97,8 @@
        97
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Aeschi, ein WEF-Jünger von Klaus Schwab - Inside Paradeplatz",
@@ -111,7 +114,8 @@
        99
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -250,7 +254,8 @@
        96
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -444,7 +449,8 @@
        79
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -483,7 +489,8 @@
        98
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },

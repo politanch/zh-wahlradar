@@ -41,7 +41,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Polizei stoppt über 250 Fahrzeuge – neun Fahrer sind fahrunfähig, fünf verlieren Ausweis - Polizei.news",
@@ -179,7 +180,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Live aus Halle - SRF",

@@ -26,7 +26,8 @@
        95
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -131,7 +132,8 @@
        102
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "«So geht es nicht»: Mitte-Stadler rechnet in der «Arena» mit SP und SVP ab - Aargauer Zeitung",
@@ -176,7 +178,8 @@
        108
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Blocher-Familie führt die Liste der reichen Schweizer Politiker an - SuaraGarut.ID",

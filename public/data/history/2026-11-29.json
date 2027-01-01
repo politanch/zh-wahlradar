@@ -102,7 +102,15 @@
       "ausschnitt_name": [
        87,
        105
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "bildlegende",
+        "text": "Grüne (FR), SP-Nationalrätin Linda De Ventura (SH), SP-Nationalrätin Priska Seiler Graf (ZH))"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "«Weiterhin keine Lösung für die Ukraine»: Kriegsmaterial-Verlierer machen jetzt Druck - Tages-Anzeiger",

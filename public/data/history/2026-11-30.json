@@ -26,7 +26,8 @@
        102
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Mario Fehr und der Kantonsrat verhindern Sozialhilfe für ukrainische Geflüchtete - Tages-Anzeiger",
@@ -42,7 +43,8 @@
        96
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Ukraine-Geflüchtete sollen in Zürich nur Asylfürsorge erhalten - Radio Central",
@@ -58,7 +60,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Ukrainische Geflüchtete sollen in Zürich nicht mehr Geld erhalten - Tsüri",
@@ -74,7 +77,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Ukraine-Geflüchtete sollen in Zürich nicht mehr Geld erhalten - Nau",
@@ -90,7 +94,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Auch nach fünf Jahren werden Ukrainer im Kanton Zürich keine Sozialhilfe erhalten - Limmattaler Zeitung",
@@ -117,7 +122,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -156,7 +162,8 @@
        101
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -228,7 +235,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": null,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "randspalte",
+        "text": "Martin Neukom eröffnet Escape Room von Geheimgang 188"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -459,7 +473,8 @@
        80,
        91
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Ukraine-Geflüchtete sollen in Zürich nur Asylfürsorge erhalten - Radio Central",
@@ -475,7 +490,8 @@
        92,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Reduzierte Hilfe für Ukraine-Geflüchtete - Zürioberland24: News vom Zürcher Oberland",
@@ -491,7 +507,8 @@
        92,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Reduzierte Hilfe für Ukraine-Geflüchtete - Züriunterland24",
@@ -507,7 +524,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },

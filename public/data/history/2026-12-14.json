@@ -64,7 +64,18 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": null,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "%2C0%2C1179%2C656\\u0026s=2ada7225ac4f8b30e8cfb7623aa23458\",\"caption\":\"Mario Fehr präsentiert «ZH 7», das erste einstellige Zürcher Kontrollschild, das"
+       },
+       {
+        "ort": "seitendaten",
+        "text": "oint\":{\"x\":0.5,\"y\":0.5}}},\"credit\":\"Kanton Zürich\",\"caption\":{\"text\":\"Mario Fehr präsentiert «ZH 7», das erste einstellige Zürcher Kontrollschild, das"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Rapper Malik bot 302'000 Franken für «ZH 7» – und hoffte, überboten zu werden - 20 Minuten",
@@ -567,7 +578,8 @@
       "ausschnitt_name": [
        86,
        105
-      ]
+      ],
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -1030,7 +1042,8 @@
       "ausschnitt_name": [
        89,
        103
-      ]
+      ],
+      "haupttext": "name_gefunden"
      }
     ]
    },

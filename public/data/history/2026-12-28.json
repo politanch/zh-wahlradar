@@ -143,7 +143,18 @@
       "frei_lesbar": null,
       "bezugsbegriff": null,
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "fundorte": [
+       {
+        "ort": "randspalte",
+        "text": "Natalie Rickli: «Spitalpersonal darf sich freuen»"
+       },
+       {
+        "ort": "seitendaten",
+        "text": "\":\"val\"},{\"ns\":\"userTag\",\"val\":\"IPW\",\"t\":\"val\"}],\"postInfo\":{\"title\":\"Natalie Rickli: «Spitalpersonal darf sich freuen»\",\"headerImage\":{\"transformations\":"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },

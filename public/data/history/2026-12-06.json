@@ -79,7 +79,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Für Guy Parmelin wäre nur eine Person aus der Romandie im Bundesrat «bedauerlich» - Le Temps",
@@ -96,7 +97,8 @@
        102
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Parmelin kritisiert SVP-Ticket und warnt vor Sprachungleichgewicht - SuaraGarut.ID",

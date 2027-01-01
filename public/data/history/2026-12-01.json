@@ -26,7 +26,8 @@
        101
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -213,7 +214,10 @@
        65
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "nur_nebenbei",
+      "fundorte": [],
+      "fund_version": 1
      }
     ]
    },

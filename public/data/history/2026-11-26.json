@@ -26,7 +26,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
@@ -42,7 +43,8 @@
        101
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
@@ -58,7 +60,8 @@
        90,
        100
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -74,7 +77,8 @@
        74,
        84
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
@@ -101,7 +105,8 @@
        87,
        97
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -139,7 +144,8 @@
        89,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Umfrage zeigt: SVP könnte Ernst Stockers Regierungsratssitz verlieren - Tsüri",
@@ -155,7 +161,8 @@
        99
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
@@ -182,7 +189,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Palästina-Trio schreit Polizei-Boss Mario Fehr nieder - Inside Paradeplatz",
@@ -197,7 +205,8 @@
        91,
        105
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
@@ -213,7 +222,8 @@
        89,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -251,7 +261,27 @@
        59,
        77
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "meta",
+        "text": "Die Sotomo-Umfrage im Kanton ZÃ¼rich sieht Mario Fehr vorn, Priska Seiler Graf Ã¼berrascht auf Platz 3, der SVP droht ein Sitzverlust."
+       },
+       {
+        "ort": "alt_text",
+        "text": "GruppenportrÃ¤t von Martin Huber, Priska Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Ber"
+       },
+       {
+        "ort": "attribut",
+        "text": "GruppenportrÃ¤t von Martin Huber, Priska Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Ber"
+       },
+       {
+        "ort": "bildlegende",
+        "text": "Martin Huber, Priska Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Ber"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
@@ -277,7 +307,8 @@
        87,
        105
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -292,7 +323,8 @@
        86,
        104
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
@@ -308,7 +340,8 @@
        89,
        107
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -346,7 +379,8 @@
        91,
        104
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
@@ -373,7 +407,8 @@
        90,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
@@ -389,7 +424,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -428,7 +464,8 @@
        89,
        108
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -444,7 +481,8 @@
        84,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
@@ -460,7 +498,8 @@
        81,
        100
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
@@ -477,7 +516,23 @@
       "ausschnitt_name": [
        85,
        104
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "Martin Huber, Priska Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Phili"
+       },
+       {
+        "ort": "attribut",
+        "text": "Martin Huber, Priska Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Phili"
+       },
+       {
+        "ort": "bildlegende",
+        "text": "Martin Huber, Priska Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Berner, Donato Scognamiglio, Mario Fehr, Nora Ernst und Phil"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -515,7 +570,8 @@
        88,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
@@ -556,7 +612,8 @@
        85,
        100
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -572,7 +629,8 @@
        83,
        98
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürcher Regierungsratswahlen: SP könnte laut Studie SVP-Sitz erobern - TeleZüri",
@@ -588,7 +646,10 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "nur_nebenbei",
+      "fundorte": [],
+      "fund_version": 1
      },
      {
       "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
@@ -604,7 +665,10 @@
        83,
        98
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [],
+      "fund_version": 1
      }
     ]
    },
@@ -642,7 +706,8 @@
        88,
        102
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -657,7 +722,8 @@
        89,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
@@ -682,7 +748,22 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "hmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       },
+       {
+        "ort": "attribut",
+        "text": "hmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       },
+       {
+        "ort": "bildlegende",
+        "text": "midt, Melanie Berner, Donato Scognamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Regierungsrat Zürich: Wie die Bürgerlichen ihre Mehrheit noch retten können - NZZ",
@@ -698,7 +779,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
@@ -714,7 +796,8 @@
        90,
        104
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -752,7 +835,8 @@
        82,
        97
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -767,7 +851,8 @@
        85,
        100
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
@@ -794,7 +879,8 @@
        91,
        106
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürcher Regierungsratswahlen: SP könnte laut Studie SVP-Sitz erobern - TeleZüri",
@@ -809,7 +895,10 @@
        91,
        106
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [],
+      "fund_version": 1
      },
      {
       "titel": "Wahlen im Kanton Zürich: Wahlumfrage RR-Wahlen 2027 - Tages-Anzeiger",
@@ -838,7 +927,8 @@
        91,
        106
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "26. November 2026: Das Wichtigste des Tages - Tages-Anzeiger",
@@ -854,7 +944,10 @@
        86,
        101
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [],
+      "fund_version": 1
      }
     ]
    },
@@ -893,7 +986,8 @@
        85,
        97
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Regierungsrat Zürich: Wie die Bürgerlichen ihre Mehrheit noch retten können - NZZ",
@@ -909,7 +1003,8 @@
        87,
        99
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -949,7 +1044,23 @@
       "ausschnitt_name": [
        90,
        100
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "Andri Silberschmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       },
+       {
+        "ort": "attribut",
+        "text": "Andri Silberschmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       },
+       {
+        "ort": "bildlegende",
+        "text": "Andri Silberschmidt, Melanie Berner, Donato Scognamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -964,7 +1075,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "er.png\\\\\\\",\\\\\\\"width\\\\\\\":1254,\\\\\\\"height\\\\\\\":1254}},{\\\\\\\"name\\\\\\\":\\\\\\\"Nora Ernst\\\\\\\",\\\\\\\"party\\\\\\\":\\\\\\\"GLP\\\\\\\",\\\\\\\"votes\\\\\\\":22,\\\\\\\"color\\\\\\\":{\\\\\\\"col"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -1003,7 +1121,15 @@
       "ausschnitt_name": [
        88,
        107
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "bildlegende",
+        "text": "olas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Berner, Donato Scognamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Die Politologin Bütikofer: «Hübscher hat Pech, gegen politische Schwergewichte anzutreten» - NZZ",
@@ -1017,7 +1143,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "1).png\\\\\\\",\\\\\\\"width\\\\\\\":1024,\\\\\\\"height\\\\\\\":1024}},{\\\\\\\"name\\\\\\\":\\\\\\\"Donato Scognamiglio\\\\\\\",\\\\\\\"party\\\\\\\":\\\\\\\"EVP\\\\\\\",\\\\\\\"votes\\\\\\\":16,\\\\\\\"color\\\\\\\":{\\\\\\\"col"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Zürcher Regierungsrat: Fehr, Rickli und Seiler Graf liegen vorn - Limmattaler Zeitung",
@@ -1106,7 +1239,23 @@
       "ausschnitt_name": [
        86,
        100
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       },
+       {
+        "ort": "attribut",
+        "text": "Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Berner, Donato Sconamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       },
+       {
+        "ort": "bildlegende",
+        "text": "Seiler Graf, Nicolas GalladÃ©, Martin HÃ¼bscher, Andri Silberschmidt, Melanie Berner, Donato Scognamiglio, Mario Fehr, Nora Ernst und Philipp Kutter"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },

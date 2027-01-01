@@ -105,7 +105,27 @@
       "ausschnitt_name": [
        89,
        103
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "Natalie Rickli, PortrÃ¤t wÃ¤hrend der Budgetdebatte im ZÃ¼rcher Kantonsrat, mit Bril"
+       },
+       {
+        "ort": "attribut",
+        "text": "Natalie Rickli, PortrÃ¤t wÃ¤hrend der Budgetdebatte im ZÃ¼rcher Kantonsrat, mit Bril"
+       },
+       {
+        "ort": "bildlegende",
+        "text": "Gesundheitsdirektorin Natalie Rickli (SVP) sagte, die Angestellten von USZ, KSW, PUK und ipw erhalten eine"
+       },
+       {
+        "ort": "seitendaten",
+        "text": "ype\":\"htmlTextItem\",\"htmlText\":\"Eine Ãberraschung gab es am Schluss: Natalie Rickli verkÃ¼ndete einen Teuerungsausgleich fÃ¼r die Angestellten der kanton"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Marco Chiesa, der ideale Aussenseiter für den Bundesrat - Le Temps",
@@ -257,7 +277,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -461,7 +482,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },

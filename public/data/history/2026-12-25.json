@@ -80,7 +80,14 @@
       "frei_lesbar": true,
       "bezugsbegriff": null,
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "H\",\"alt\":\"Martin Hübscher SVP Zürich Regierungskandidat, Kampagne mit Natalie Rickli: «Sie ist hübsch. Ich bin Hübscher!»\",\"width\":781,\"height\":1181,\"cred"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },

@@ -60,7 +60,22 @@
       "ausschnitt_status": "ok",
       "eigener_text": false,
       "haupttext": "nur_nebenbei",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "fundorte": [
+       {
+        "ort": "randspalte",
+        "text": "Palästina-Trio schreit Polizei-Boss Mario Fehr nieder"
+       },
+       {
+        "ort": "kommentar",
+        "text": "tenparadies! Wollt ihr das? Eben nein und darum auch den unabhängigen Mario Fehr wählen."
+       },
+       {
+        "ort": "kommentar",
+        "text": "den Kanton ist da nicht viel übrig. Es wird also voraussichtlich nur „Mario Fehr“ auf meinem Wahlzettel stehen."
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Wohnung in Flammen: Rund 20 Bewohner verlassen Haus – mehrere 100'000 Fr. Schaden - Polizei.news",
@@ -327,7 +342,14 @@
       ],
       "ausschnitt_status": "ok",
       "eigener_text": false,
-      "haupttext": "nur_nebenbei"
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "kommentar",
+        "text": "Immerhin besser Hübscher und Natalie als Priska Seiler- Graf und Nicolas Gallade von der SP."
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },

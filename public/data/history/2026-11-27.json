@@ -48,7 +48,8 @@
        87,
        97
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Markus Gilli ist mit 71 Jahren gestorben - St. Galler Tagblatt",
@@ -101,7 +102,8 @@
        102
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -140,7 +142,8 @@
        86,
        104
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
@@ -155,7 +158,8 @@
        84,
        102
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -265,7 +269,8 @@
        75,
        88
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Der Zürcher Wahlkampf hat plötzlich ein brisantes Duell: Galladé gegen Hübscher - NZZ",
@@ -279,7 +284,14 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "seitendaten",
+        "text": "\\\"Natalie Rickli\\\\\\\",\\\\\\\"85\\\\\\\"],[\\\\\\\"Mario Fehr\\\\\\\",\\\\\\\"79\\\\\\\"],[\\\\\\\"Martin Neukom\\\\\\\",\\\\\\\"67\\\\\\\"],[\\\\\\\"Priska Seiler Graf\\\\\\\",\\\\\\\"67\\\\\\\"],[\\\\\\\"Andri Si"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Gaza-Aktivistinnen stören Wahlpodium mit Mario Fehr in Zürich – Polizei rückt aus - Tages-Anzeiger",
@@ -404,7 +416,8 @@
        87,
        106
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Arena zu Bundesbudget 2027 - Schon vor dem Showdown im Parlament fliegen die Fetzen - SRF",
@@ -420,7 +433,8 @@
        102
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "«So geht es nicht»: Mitte-Stadler rechnet in der «Arena» mit SP und SVP ab - Watson",
@@ -436,7 +450,8 @@
        104
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
@@ -452,7 +467,8 @@
        87,
        106
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Arena - TV Digital",
@@ -502,7 +518,8 @@
        104
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
@@ -518,7 +535,8 @@
        91,
        106
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -628,7 +646,8 @@
        89,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
@@ -643,7 +662,8 @@
        75,
        89
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -681,7 +701,8 @@
        88,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Wer regiert Zürich ab 2027? - Zürcher Handelskammer",
@@ -697,7 +718,8 @@
        87,
        102
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -736,7 +758,8 @@
        88,
        100
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -775,7 +798,8 @@
        92,
        102
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -814,7 +838,8 @@
        87,
        106
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -853,7 +878,8 @@
        88,
        99
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -964,7 +990,8 @@
        78,
        92
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "name_gefunden"
      }
     ]
    },

@@ -92,7 +92,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },

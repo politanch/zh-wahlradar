@@ -26,7 +26,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Dachstuhlbrand: 16 Bewohner fliehen – Mehrfamilienhaus teilweise abgebrochen - Polizei.news",
@@ -79,7 +80,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -140,7 +142,8 @@
        104
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Films for Future feiert Publikumsrekord - Zürioberland24: News vom Zürcher Oberland",
@@ -156,7 +159,8 @@
        84
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },

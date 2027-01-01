@@ -107,7 +107,8 @@
        92
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Felchen im Zürichsee: Fischer schlagen wegen beliebtem Speisefisch Alarm - Südostschweiz",
@@ -183,7 +184,8 @@
        98
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },

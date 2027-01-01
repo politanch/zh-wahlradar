@@ -46,7 +46,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Der Kanton Zürich versteigert erstmals ein einstelliges Kontrollschild. Wer sichert sich «ZH 7»? - NZZ",
@@ -63,7 +64,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "«ZH 7»: Zürich versteigert erstmals einstelliges Kontrollschild - Nau",
@@ -80,7 +82,8 @@
        103
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ],
     "treffer": 4
@@ -121,7 +124,8 @@
        90
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -273,7 +277,8 @@
        101
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },

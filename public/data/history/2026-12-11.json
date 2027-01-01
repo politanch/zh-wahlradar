@@ -26,7 +26,18 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": false,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "Regierungsrat ZÃ¼rich Pressekonferenz im Rathaus: Mario Fehr, Ernst Stocker, Silvia Steiner und Martin Neukom sitzen am Tisch mit"
+       },
+       {
+        "ort": "attribut",
+        "text": "Regierungsrat ZÃ¼rich Pressekonferenz im Rathaus: Mario Fehr, Ernst Stocker, Silvia Steiner und Martin Neukom sitzen am Tisch mit"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Nummernschilder: Bald kommt «ZH 1 000 000» - Nau",
@@ -44,7 +55,19 @@
       "ausschnitt_name": [
        88,
        98
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "bildlegende",
+        "text": "Tiefe Autonummern sind beliebt: Der Zürcher Regierungsrat Mario Fehr mit «ZH 24», das für 299'000 Franken versteigert wurde. - Kanton Züri"
+       },
+       {
+        "ort": "seitendaten",
+        "text": "000 000»\",\"Tiefe Autonummern sind beliebt: Der Zürcher Regierungsrat Mario Fehr mit «ZH 24», das für 299'000 Franken versteigert wurde.\",\"Kanton Züri"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Sozialhilfe wird an Teuerung angepasst - Zürich24",
@@ -119,7 +142,27 @@
       "ausschnitt_name": [
        88,
        98
-      ]
+      ],
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "Sicherheitsdirektor Mario Fehr mit der ersten einstelligen Zürcher Autonummer, die versteigert wird."
+       },
+       {
+        "ort": "attribut",
+        "text": "Sicherheitsdirektor Mario Fehr mit der ersten einstelligen Zürcher Autonummer, die versteigert wird."
+       },
+       {
+        "ort": "bildlegende",
+        "text": "Sicherheitsdirektor Mario Fehr mit der ersten einstelligen Zürcher Autonummer, die versteigert wird."
+       },
+       {
+        "ort": "seitendaten",
+        "text": "\",\"image\":{\"id\":\"34xPP2uIUTVv\",\"caption\":{\"text\":\"Sicherheitsdirektor Mario Fehr mit der ersten einstelligen Zürcher Autonummer, die versteigert wird."
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Vom Umzug bis zur Ehrensalve: 20 neue Polizeikräfte legen Eid in der Kathedrale ab - Polizei.news",
@@ -174,7 +217,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "«Unterirdisch»: Parmelin kritisiert Umgang der SVP-Spitze mit Céline Amaudruz scharf - Luzerner Zeitung",
@@ -900,7 +944,8 @@
        106
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -1253,7 +1298,8 @@
        105
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Verlust an Kulturland würde in Krisenlagen zu Problem - Nau",
@@ -1270,7 +1316,8 @@
        97
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Tram gut, alles gut? - Steady",
@@ -1299,7 +1346,8 @@
        104
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Vernissage der Einsamen - Inside Paradeplatz",
@@ -2048,7 +2096,8 @@
        68
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      }
     ]
    },

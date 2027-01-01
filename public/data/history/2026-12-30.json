@@ -48,7 +48,18 @@
       "frei_lesbar": null,
       "bezugsbegriff": null,
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "fundorte": [
+       {
+        "ort": "text_sonst",
+        "text": "Natalie Rickli: «Spitalpersonal darf sich freuen»"
+       },
+       {
+        "ort": "seitendaten",
+        "text": "\":\"val\"},{\"ns\":\"userTag\",\"val\":\"IPW\",\"t\":\"val\"}],\"postInfo\":{\"title\":\"Natalie Rickli: «Spitalpersonal darf sich freuen»\",\"headerImage\":{\"transformations\":"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Neue Tarife könnten Defizit für Kispi und USZ bei Brandopferbehandlungen senken - Medinside",
@@ -64,7 +75,18 @@
       "frei_lesbar": null,
       "bezugsbegriff": null,
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "fundorte": [
+       {
+        "ort": "text_sonst",
+        "text": "Die Zürcher Gesundheitsdirektorin Natalie Rickli (SVP) versicherte deshalb, dass sie sich dafür einsetze, dass die bei"
+       },
+       {
+        "ort": "seitendaten",
+        "text": "\"entityRanges\":[],\"depth\":0,\"text\":\"Die Zürcher Gesundheitsdirektorin Natalie Rickli (SVP) versicherte deshalb, dass sie sich dafür einsetze, dass die bei"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -73,10 +95,10 @@
     "anzeigen_neu": 1,
     "ausgaben_min": 0.0,
     "ausgaben_max": 247.5,
-    "impressionen_min": 11500.0,
-    "impressionen_max": 13997.5,
+    "impressionen_min": 12000.0,
+    "impressionen_max": 14497.5,
     "waehrung": "CHF",
-    "anteil_zh": 0.8593,
+    "anteil_zh": 0.8587,
     "anzeigen": [
      {
       "id": "1240124708341020",
@@ -99,14 +121,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9691,
+      "anteil_zh": 0.9665,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1240124708341020"
@@ -173,8 +195,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 1900.0,
     "ausgaben_max": 2795.0,
-    "impressionen_min": 245000.0,
-    "impressionen_max": 314995.0,
+    "impressionen_min": 250000.0,
+    "impressionen_max": 319995.0,
     "waehrung": "CHF",
     "anteil_zh": 0.9999,
     "anzeigen": []
@@ -231,7 +253,7 @@
     "kein_artikel": false
    },
    "news": {
-    "artikel": 1,
+    "artikel": 0,
     "schlagzeilen": [
      {
       "titel": "Fünffachmord: Reiseführer Marco Polo verwechselt Seewen - Blick",
@@ -247,19 +269,23 @@
       "frei_lesbar": true,
       "bezugsbegriff": null,
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "von_hand_entfernt",
+      "entfernt_grund": "Name nur in einem Anriss zu einem anderen Artikel, nicht im Artikeltext (Meldung 01.01.2027)"
      }
-    ]
+    ],
+    "treffer": 1
    },
    "meta_ads": {
     "anzeigen_aktiv": 1,
     "anzeigen_neu": 1,
     "ausgaben_min": 0.0,
     "ausgaben_max": 247.5,
-    "impressionen_min": 11500.0,
-    "impressionen_max": 13997.5,
+    "impressionen_min": 12000.0,
+    "impressionen_max": 14497.5,
     "waehrung": "CHF",
-    "anteil_zh": 0.8593,
+    "anteil_zh": 0.8587,
     "anzeigen": [
      {
       "id": "1240124708341020",
@@ -282,14 +308,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9691,
+      "anteil_zh": 0.9665,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 2000,
-       "max": 2999
+       "min": 3000,
+       "max": 3999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1240124708341020"
@@ -346,12 +372,12 @@
    "meta_ads": {
     "anzeigen_aktiv": 14,
     "anzeigen_neu": 0,
-    "ausgaben_min": 7100.0,
-    "ausgaben_max": 10474.0,
-    "impressionen_min": 3523300.0,
-    "impressionen_max": 4072974.0,
+    "ausgaben_min": 5700.0,
+    "ausgaben_max": 8678.0,
+    "impressionen_min": 2848300.0,
+    "impressionen_max": 3287978.0,
     "waehrung": "CHF",
-    "anteil_zh": 0.9329,
+    "anteil_zh": 0.9207,
     "anzeigen": []
    }
   },
@@ -459,11 +485,11 @@
    "status": "ok",
    "fehler": null,
    "token_gueltig": true,
-   "anzeigen_geliefert": 45,
+   "anzeigen_geliefert": 41,
    "anzeigen_aus_frueheren_laeufen": 0,
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2026-12-31T21:41:37+01:00",
+ "aktualisiert": "2027-01-01T12:35:51+01:00",
  "config_version": 2
 }

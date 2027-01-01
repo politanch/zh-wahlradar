@@ -93,7 +93,8 @@
        98
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Neue Regeln für Pflegeheime und Spitex - Zürich24",
@@ -110,7 +111,8 @@
        102
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Nach der Bundesratswahl: Die Noten für Aeschi, Blocher & Co. - Luzerner Zeitung",
@@ -139,7 +141,8 @@
        93
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Zürich deckelt anrechenbare Spitex-Ausgaben - Medinside",
@@ -155,7 +158,18 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": null,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "text_sonst",
+        "text": "n der Prämien- und Steuerzahlenden gehen», sagt Gesundheitsdirektorin Natalie Rickli."
+       },
+       {
+        "ort": "seitendaten",
+        "text": "n der Prämien- und Steuerzahlenden gehen», sagt Gesundheitsdirektorin Natalie Rickli.\",\"data\":{}},{\"key\":\"9dp8t\",\"type\":\"unstyled\",\"inlineStyleRanges\":[],"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Zürich begrenzt Spitex-Kosten und verschärft Kontrollen - SuaraGarut.ID",
@@ -500,7 +514,31 @@
        42
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "meta",
+        "text": "FDP-Nationalrat Andri Silberschmidt spricht über die Bundesratswahlen und seine Pläne im Zürcher Regierun"
+       },
+       {
+        "ort": "meta",
+        "text": "FDP-Nationalrat Andri Silberschmidt über die Bundesratswahlen und was er im Zürcher Regierungsrat anpacke"
+       },
+       {
+        "ort": "meta",
+        "text": "eltwoche.ch/daily/harmonie-gibt-es-sicher-ausreichend-fdp-nationalrat-andri-silberschmidt-ueber-die-bundesratswahlen-und-was-er-im-zuercher-regierungsrat-anpac"
+       },
+       {
+        "ort": "seitentitel",
+        "text": "Video: FDP-Nationalrat Andri Silberschmidt über die Bundesratswahlen und was er im Zürcher Regierungsrat anpacke"
+       },
+       {
+        "ort": "meta",
+        "text": "Video: FDP-Nationalrat Andri Silberschmidt spricht über die Bundesratswahlen und seine Pläne im Zürcher Regierun"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },

@@ -26,7 +26,9 @@
       "frei_lesbar": null,
       "bezugsbegriff": null,
       "kreuz_geprueft": 2,
-      "beleg_version": 2
+      "beleg_version": 2,
+      "fundorte": [],
+      "fund_version": 1
      }
     ]
    },
@@ -370,7 +372,30 @@
       "ausschnitt_status": "ok",
       "eigener_text": false,
       "haupttext": "nur_nebenbei",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "fundorte": [
+       {
+        "ort": "text_sonst",
+        "text": "offizielle Porträt des Zürcher Regierungsrats Martin Neukom"
+       },
+       {
+        "ort": "alt_text",
+        "text": "Künstler Hans Witschi fertigte drei Porträts von Martin Neukom an. Doch keines davon gefiel dem Grünen-Regierungsrat."
+       },
+       {
+        "ort": "attribut",
+        "text": "Künstler Hans Witschi fertigte drei Porträts von Martin Neukom an. Doch keines davon gefiel dem Grünen-Regierungsrat."
+       },
+       {
+        "ort": "bildlegende",
+        "text": "Künstler Hans Witschi fertigte drei Porträts von Martin Neukom an. Doch keines davon gefiel dem Grünen-Regierungsrat."
+       },
+       {
+        "ort": "seitendaten",
+        "text": "ternalLink\",\"htmlText\":\"offizielle Porträt des Zürcher Regierungsrats Martin Neukom\",\"metadataID\":103551990,\"url\":\"/story/kunststreit-neukom-zahlt-20-000"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Diese Walliser SAC-Hütte wurde 2025 teuer renoviert – nun muss sie schliessen - Watson",

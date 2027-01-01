@@ -70,7 +70,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -109,7 +110,8 @@
        101
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Neue Grundlage für effiziente und wirksame Biodiversitätsförderung - Kanton Zürich",

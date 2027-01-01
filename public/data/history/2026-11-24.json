@@ -55,7 +55,8 @@
       "ausschnitt_name": [
        92,
        102
-      ]
+      ],
+      "haupttext": "name_gefunden"
      }
     ],
     "treffer": 3
@@ -95,7 +96,19 @@
        96
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": 2
+      "kreuz_geprueft": 2,
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "meta",
+        "text": "Züri» für das gemeinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutte"
+       },
+       {
+        "ort": "text_sonst",
+        "text": "Züri» für das gemeinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutte"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "GZO-Poker: Der Kanton ist die grosse Unbekannte - Medinside",
@@ -110,7 +123,18 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": null,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "randspalte",
+        "text": "Entscheidende Rolle: Natalie Rickli, Gesundheitsdirektorin Kanton Zürich – GZO Spital Wetzikon | Bilder"
+       },
+       {
+        "ort": "seitendaten",
+        "text": "st die grosse Unbekannte\",\"imageMeta\":{\"legend\":\"Entscheidende Rolle: Natalie Rickli, Gesundheitsdirektorin Kanton Zürich – GZO Spital Wetzikon | Bilder"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -193,7 +217,19 @@
        73,
        92
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "meta",
+        "text": "on SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam"
+       },
+       {
+        "ort": "text_sonst",
+        "text": "on SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -253,7 +289,19 @@
        88,
        102
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "meta",
+        "text": "atalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an."
+       },
+       {
+        "ort": "text_sonst",
+        "text": "atalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4. April 2027 gemeinsam an."
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -291,7 +339,19 @@
        88,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "meta",
+        "text": "meinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den"
+       },
+       {
+        "ort": "text_sonst",
+        "text": "meinsame Regierungsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den"
+       }
+      ],
+      "fund_version": 1
      }
     ]
    },
@@ -330,7 +390,19 @@
        91,
        103
       ],
-      "ausschnitt_status": "ok"
+      "ausschnitt_status": "ok",
+      "haupttext": "nur_nebenbei",
+      "fundorte": [
+       {
+        "ort": "meta",
+        "text": "gsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4."
+       },
+       {
+        "ort": "text_sonst",
+        "text": "gsratsticket von SVP, FDP und Mitte. Natalie Rickli, Martin Hübscher, Martin Huber, Andri Silberschmidt und Philipp Kutter treten bei den Wahlen vom 4."
+       }
+      ],
+      "fund_version": 1
      }
     ],
     "ohne_kontext": [

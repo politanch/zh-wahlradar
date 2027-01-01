@@ -48,7 +48,8 @@
        100
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -108,7 +109,18 @@
       "beleg_version": 2,
       "beleg": "name_im_quelltext",
       "frei_lesbar": true,
-      "bezugsbegriff": null
+      "bezugsbegriff": null,
+      "fundorte": [
+       {
+        "ort": "alt_text",
+        "text": "Baudirektor Martin Neukom (Grüne) will ein Anreizsystem für die Artenvielfalt: Wer Wald oder of"
+       },
+       {
+        "ort": "text_sonst",
+        "text": "Baudirektor Martin Neukom (Grüne) will ein Anreizsystem für die Artenvielfalt: Wer Wald oder of"
+       }
+      ],
+      "fund_version": 1
      },
      {
       "titel": "Der grüne Zürcher Baudirektor Martin Neukom bewegt sich: Hitzegeplagte sollen Klimaanlagen unkomplizierter einbauen können - Die Weltwoche",
@@ -124,7 +136,8 @@
        101
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      },
      {
       "titel": "Le directeur vert des travaux publics zurichois Martin Neukom bouge: les personnes accablées par la chaleur devraient pouvoir installer plus facilement des climatiseurs - weltwoche.ch",
@@ -140,7 +153,8 @@
        101
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },
@@ -245,7 +259,8 @@
        93
       ],
       "ausschnitt_status": "ok",
-      "kreuz_geprueft": true
+      "kreuz_geprueft": true,
+      "haupttext": "name_gefunden"
      }
     ]
    },
