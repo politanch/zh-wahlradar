@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "bezugstag": "2027-01-01",
+ "erstellt": "2027-01-02T14:32:35+01:00",
+ "werte": {
+  "mario-fehr": {
+   "wikipedia": {
+    "aufrufe": 18,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [
+     {
+      "titel": "Briefkästen und Auspuffanlagen gesprengt – Polizei meldet zahlreiche Schäden an Silvester - Polizei.news",
+      "quelle": "Polizei.news",
+      "quelle_url": "https://polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQm5TcjY2ZTZQRjlYOXRiaUtuUEFtQVBQQzQzOEhfSlc3LXVBRWxNNzZqd0hyUnZUSGhCTmIxNG5YQ0JnQ0NWRHU2NjFSNVdvSVVGOW4zQ3ltYVFlN0lSNGtjeTJvNGptM1J0UnpDeDFRSmV6VGQ0YkthY2ExanN2Nm5OMzc5MV9kWTFua1RDM1lPXzAtb21SSVZQUVUxZl81SDlWVmZuUGJFaGZib3BiVTVOTURzWUNJOW0tX0Z3cw?oc=5",
+      "publiziert": "2027-01-01T08:27:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://polizei.news/2027/01/01/briefkaesten-und-auspuffanlagen-gesprengt-polizei-meldet-zahlreiche-schaeden-an-silvester/",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": null,
+      "bezugsbegriff": "Kanton Zürich",
+      "beleg": "frei_ohne_namen",
+      "kreuz_geprueft": 2,
+      "zaehlt": false,
+      "nicht_gezaehlt": "quelle_ausgeschlossen"
+     }
+    ],
+    "treffer": 1
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "natalie-rickli": {
+   "wikipedia": {
+    "aufrufe": 33,
+    "bots": 9,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Winterthur vor einem bewegten Jahr: Diese elf Themen prägen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oSk45R05BZkhCbWhsdkd6S0dYSXR5Rmw1cUZJR3g0NmJaLWVEWkFNY0lNeDVfQWRoenRTSGVMdTAtQUdMajZFVXg1Nm1vNlpPdnpNeXV4cG96bG9kcUxXbVRMbmFSNmtfa1hqS29HbXAxcWpNR0pCMDhlbXFEd0E?oc=5",
+      "publiziert": "2027-01-01T05:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/winterthur-was-2027-wichtig-wird-865847258637",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": false,
+      "bezugsbegriff": "Regierungsrat",
+      "beleg": "mit_bezug",
+      "kreuz_geprueft": 2,
+      "beleg_version": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 247.5,
+    "impressionen_min": 12500.0,
+    "impressionen_max": 14997.5,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8587,
+    "anzeigen": []
+   }
+  },
+  "priska-seiler-graf": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "martin-neukom": {
+   "wikipedia": {
+    "aufrufe": 6,
+    "bots": 6,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Winterthur vor einem bewegten Jahr: Diese elf Themen prägen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oSk45R05BZkhCbWhsdkd6S0dYSXR5Rmw1cUZJR3g0NmJaLWVEWkFNY0lNeDVfQWRoenRTSGVMdTAtQUdMajZFVXg1Nm1vNlpPdnpNeXV4cG96bG9kcUxXbVRMbmFSNmtfa1hqS29HbXAxcWpNR0pCMDhlbXFEd0E?oc=5",
+      "publiziert": "2027-01-01T05:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/winterthur-was-2027-wichtig-wird-865847258637",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": false,
+      "bezugsbegriff": "Regierungsrat",
+      "beleg": "mit_bezug",
+      "beleg_version": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "andri-silberschmidt": {
+   "wikipedia": {
+    "aufrufe": 19,
+    "bots": 2,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 5,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 1900.0,
+    "ausgaben_max": 2795.0,
+    "impressionen_min": 250000.0,
+    "impressionen_max": 319995.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.9999,
+    "anzeigen": []
+   }
+  },
+  "nicolas-gallade": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 1,
+    "schlagzeilen": [
+     {
+      "titel": "Winterthur vor einem bewegten Jahr: Diese elf Themen prägen 2027 - Tages-Anzeiger",
+      "quelle": "Tages-Anzeiger",
+      "quelle_url": "https://www.tagesanzeiger.ch",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oSk45R05BZkhCbWhsdkd6S0dYSXR5Rmw1cUZJR3g0NmJaLWVEWkFNY0lNeDVfQWRoenRTSGVMdTAtQUdMajZFVXg1Nm1vNlpPdnpNeXV4cG96bG9kcUxXbVRMbmFSNmtfa1hqS29HbXAxcWpNR0pCMDhlbXFEd0E?oc=5",
+      "publiziert": "2027-01-01T05:00:00+00:00",
+      "grund": "phrasensuche",
+      "kanal": "google_news",
+      "artikel_url": "https://www.tagesanzeiger.ch/winterthur-was-2027-wichtig-wird-865847258637",
+      "ausschnitt_status": "nicht_im_text",
+      "frei_lesbar": false,
+      "bezugsbegriff": "Regierungsrat",
+      "beleg": "mit_bezug",
+      "beleg_version": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "philipp-kutter": {
+   "wikipedia": {
+    "aufrufe": 11,
+    "bots": 3,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 4,
+    "anzeigen_neu": 1,
+    "ausgaben_min": 3400.0,
+    "ausgaben_max": 5095.0,
+    "impressionen_min": 1826000.0,
+    "impressionen_max": 2131995.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.7397,
+    "anzeigen": [
+     {
+      "id": "28888344350839133",
+      "page_id": "111761971844210",
+      "page_name": "Streetlife",
+      "bylines": "Streetlife Media AG",
+      "start": "2027-01-01",
+      "stopp": null,
+      "plattformen": [
+       "facebook",
+       "instagram",
+       "threads"
+      ],
+      "text_kurz": "🚘🚥🚗 Was muss passieren, damit es auf unseren Strassen endlich wieder vorwärts geht? STREETLIFE hat prominente National- und Ständeräte befragt, welche Lösungsansätze sie in der oft ideologisch festgefahrenen Verkehrspolitik sehen. Hier kommen ihre Antworten. \nThierry Burkart, Stä",
+      "texte": [
+       "🚘🚥🚗 Was muss passieren, damit es auf unseren Strassen endlich wieder vorwärts geht? STREETLIFE hat prominente National- und Ständeräte befragt, welche Lösungsansätze sie in der oft ideologisch festgefahrenen Verkehrspolitik sehen. Hier kommen ihre Antworten. \nThierry Burkart, Ständerat Nationalrat Thomas Knutti Philipp Kutter Stefan Engler Thomas Hurter"
+      ],
+      "link_titel": [
+       "Kampf gegen den Stau: Das sind die Rezepte der Verkehrspolitiker"
+      ],
+      "link_beschreibungen": [
+       "Was muss passieren, damit es auf unseren Strassen endlich wieder vorwärts geht? STREETLIFE hat prominente National- und Ständeräte befragt, welche Lösungsansätze sie in der oft ideologisch festgefahrenen Verkehrspolitik sehen. Hier kommen ihre Antworten."
+      ],
+      "link_ziele": [
+       "streetlife.ch"
+      ],
+      "sprachen": [
+       "de"
+      ],
+      "anteil_zh": 0.2176,
+      "ausgaben": {
+       "min": 0,
+       "max": 99
+      },
+      "impressionen": {
+       "min": 1000,
+       "max": 1999
+      },
+      "aufgeteilt_auf": 1,
+      "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=28888344350839133"
+     }
+    ]
+   }
+  },
+  "martin-huebscher": {
+   "wikipedia": {
+    "aufrufe": 9,
+    "bots": 4,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 1,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 247.5,
+    "impressionen_min": 12500.0,
+    "impressionen_max": 14997.5,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8587,
+    "anzeigen": []
+   }
+  },
+  "martin-huber": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": [],
+    "ohne_kontext": [
+     {
+      "titel": "Die Rosenheim-Cops - tele.at",
+      "quelle": "tele.at",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjgtMTdwbW1iZWNqbk9HRkljUUFiY0RTZzBQZnBHc25nSnY5eFNWWWUwSlZpNkdzQmtLS2FwRXlRSThJVHh0X1p2ZFU4WF9UMDlPQXZpN0xubzFlUFZaWi1RVW8zZDhtbHl0aTl0cjBOc2VCdm9FazBYZ0tCMzVfclh6b2JzUHdfWkF4QVpON3BaQXhYZUtZWmdTbw?oc=5",
+      "publiziert": "2027-01-01T05:03:01+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.tele.at/tv-programm/sendungen/204578/die-rosenheim-cops-ein-schnaps-und-eine-leiche",
+      "ausschnitt": "… ein Spaziergänger eine grausame Entdeckung: Im Schilf treibt die Leiche des Biobauern Martin Huber. Die Kommissare Sven Hansen und Tobias Hartl suchen die Ehefrau des Toten auf, die sofort Boris Birkenmeyer verdächtigt. Der Betreiber …",
+      "ausschnitt_name": [
+       88,
+       100
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": "voll",
+      "haupttext": "name_gefunden",
+      "kreuz_geprueft": 2
+     }
+    ]
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 14,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 4300.0,
+    "ausgaben_max": 6383.0,
+    "impressionen_min": 1833300.0,
+    "impressionen_max": 2122983.0,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8981,
+    "anzeigen": []
+   }
+  },
+  "nora-ernst": {
+   "wikipedia": {
+    "aufrufe": 5,
+    "bots": 12,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0,
+    "ausgaben_max": 0,
+    "impressionen_min": 0,
+    "impressionen_max": 0,
+    "waehrung": "CHF",
+    "anteil_zh": null,
+    "anzeigen": []
+   }
+  },
+  "donato-scognamiglio": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 200.0,
+    "ausgaben_max": 497.0,
+    "impressionen_min": 25000.0,
+    "impressionen_max": 31997.0,
+    "waehrung": "CHF",
+    "anteil_zh": 1.0,
+    "anzeigen": []
+   }
+  },
+  "nicole-wyss": {
+   "wikipedia": {
+    "aufrufe": 3,
+    "bots": 1,
+    "kein_artikel": false
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 0.0,
+    "ausgaben_max": 19.8,
+    "impressionen_min": 2000.0,
+    "impressionen_max": 2999.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8526,
+    "anzeigen": []
+   }
+  },
+  "melanie-berner": {
+   "wikipedia": {
+    "aufrufe": 0,
+    "bots": 0,
+    "kein_artikel": true
+   },
+   "news": {
+    "artikel": 0,
+    "schlagzeilen": []
+   },
+   "meta_ads": {
+    "anzeigen_aktiv": 0,
+    "anzeigen_neu": 0,
+    "ausgaben_min": 100.0,
+    "ausgaben_max": 218.8,
+    "impressionen_min": 17000.0,
+    "impressionen_max": 22998.8,
+    "waehrung": "CHF",
+    "anteil_zh": 0.8679,
+    "anzeigen": []
+   }
+  }
+ },
+ "kanal_status": {
+  "wikipedia": {
+   "status": "ok",
+   "fehler": null
+  },
+  "news": {
+   "status": "ok",
+   "fehler": null,
+   "quellen_ok": 13,
+   "quellen_fehler": 0
+  },
+  "meta_ads": {
+   "status": "ok",
+   "fehler": null,
+   "token_gueltig": true,
+   "anzeigen_geliefert": 37,
+   "anzeigen_aus_frueheren_laeufen": 0,
+   "seiten_ohne_hinterlegte_id": []
+  }
+ },
+ "aktualisiert": "2027-01-02T14:32:35+01:00",
+ "config_version": 2
+}
