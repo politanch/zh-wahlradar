@@ -78,8 +78,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 247.5,
-    "impressionen_min": 12500.0,
-    "impressionen_max": 14997.5,
+    "impressionen_min": 13000.0,
+    "impressionen_max": 15497.5,
     "waehrung": "CHF",
     "anteil_zh": 0.8587,
     "anzeigen": []
@@ -253,8 +253,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 0.0,
     "ausgaben_max": 247.5,
-    "impressionen_min": 12500.0,
-    "impressionen_max": 14997.5,
+    "impressionen_min": 13000.0,
+    "impressionen_max": 15497.5,
     "waehrung": "CHF",
     "anteil_zh": 0.8587,
     "anzeigen": []
@@ -299,6 +299,25 @@
       "bezugsbegriff": null,
       "beleg": "ohne_bezug",
       "kreuz_geprueft": 2
+     },
+     {
+      "titel": "Tipico Bonus Code TIPICODE5: Exklusiver Promo Code für 5€ Freebet Gutschein + 100€ Bonus im [current-month] - Wettfreunde",
+      "quelle": "Wettfreunde",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54MGI1aG1DbEdDVFlaRUhDcnFvUE4tVWpjYnBRZkpOYS03TjlhT29jdG9CWTJyelZzbkM0ZE01OU9xTFJodG1VQ2hMOUp1ajI1U2JZcF9WVHE?oc=5",
+      "publiziert": "2026-12-31T08:00:00+00:00",
+      "kanal": "google_news",
+      "nicht_gezaehlt": "kein_kontextbegriff",
+      "grund": "phrasensuche",
+      "artikel_url": "https://www.wettfreunde.net/tipico-wettbonus/",
+      "ausschnitt": "… 0;\" class=\"mce_SELRES_start\"></span> Aktualisiert am 02.01.2027 - 10:50 Uhr Von Martin Huber Sport & Sportwetten-Experte Tipico auswählen Registrierung starten Bonuscode suchen Code kopieren Bonus sichern Die Tipico Bonus …",
+      "ausschnitt_name": [
+       82,
+       94
+      ],
+      "ausschnitt_status": "ok",
+      "eigener_text": false,
+      "haupttext": "nur_nebenbei",
+      "kreuz_geprueft": 2
      }
     ]
    },
@@ -307,8 +326,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 4300.0,
     "ausgaben_max": 6383.0,
-    "impressionen_min": 1833300.0,
-    "impressionen_max": 2122983.0,
+    "impressionen_min": 1838300.0,
+    "impressionen_max": 2127983.0,
     "waehrung": "CHF",
     "anteil_zh": 0.8981,
     "anzeigen": []
@@ -423,6 +442,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2027-01-02T14:32:35+01:00",
+ "aktualisiert": "2027-01-02T20:08:11+01:00",
  "config_version": 2
 }

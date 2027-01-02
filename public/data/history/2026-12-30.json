@@ -95,8 +95,8 @@
     "anzeigen_neu": 1,
     "ausgaben_min": 0.0,
     "ausgaben_max": 247.5,
-    "impressionen_min": 12500.0,
-    "impressionen_max": 14997.5,
+    "impressionen_min": 13000.0,
+    "impressionen_max": 15497.5,
     "waehrung": "CHF",
     "anteil_zh": 0.8587,
     "anzeigen": [
@@ -121,14 +121,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9661,
+      "anteil_zh": 0.9663,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1240124708341020"
@@ -942,8 +942,8 @@
     "anzeigen_neu": 1,
     "ausgaben_min": 0.0,
     "ausgaben_max": 247.5,
-    "impressionen_min": 12500.0,
-    "impressionen_max": 14997.5,
+    "impressionen_min": 13000.0,
+    "impressionen_max": 15497.5,
     "waehrung": "CHF",
     "anteil_zh": 0.8587,
     "anzeigen": [
@@ -968,14 +968,14 @@
       "sprachen": [
        "de"
       ],
-      "anteil_zh": 0.9661,
+      "anteil_zh": 0.9663,
       "ausgaben": {
        "min": 0,
        "max": 99
       },
       "impressionen": {
-       "min": 4000,
-       "max": 4999
+       "min": 5000,
+       "max": 5999
       },
       "aufgeteilt_auf": 2,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1240124708341020"
@@ -1168,8 +1168,8 @@
     "anzeigen_neu": 0,
     "ausgaben_min": 4300.0,
     "ausgaben_max": 6383.0,
-    "impressionen_min": 1833300.0,
-    "impressionen_max": 2122983.0,
+    "impressionen_min": 1838300.0,
+    "impressionen_max": 2127983.0,
     "waehrung": "CHF",
     "anteil_zh": 0.8981,
     "anzeigen": [
@@ -1311,8 +1311,8 @@
        "max": 199
       },
       "impressionen": {
-       "min": 40000,
-       "max": 44999
+       "min": 45000,
+       "max": 49999
       },
       "aufgeteilt_auf": 1,
       "snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=3859723354176167"
@@ -2091,6 +2091,6 @@
    "seiten_ohne_hinterlegte_id": []
   }
  },
- "aktualisiert": "2027-01-02T14:32:35+01:00",
+ "aktualisiert": "2027-01-02T20:08:11+01:00",
  "config_version": 2
 }
